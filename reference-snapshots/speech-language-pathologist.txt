@@ -1,0 +1,367 @@
+SOURCE SNAPSHOT
+URL: https://www.rehabilitycare.com/checklists/SLP.html
+Index group: Therapist Skills Checklists
+Index title: Speech Language Pathologist
+Document title: Speech Language Pathologist Skills Checklist
+Fetched: 2026-10-25T00:45:32.465Z
+Rating panel count: 95
+Rendered widget count: 95
+Rated row count: 95
+Scrolled to bottom: true
+
+--- Rendered page text ---
+	 	Speech Language Pathologist Skills Checklist
+   NAME		 	 
+
+	
+	
+	
+
+   LAST 4 OF SSN		 	 	 
+
+	
+	
+	
+
+   DATE	
+	 	 
+
+	
+	
+	
+
+	I hereby certify that ALL information I have provided on this skills checklist and all other documentation, is true and accurate. I understand and acknowledge that any misrepresentation or omission may result in disqualification from employment and/or immediate termination.	 
+
+	
+
+Instructions: This checklist is meant to serve as a general guideline for our client facilities as to the level of your skills within your nursing specialty. Please use the scale below to describe your experience/expertise in each area listed below.	 
+Proficiency Scale:	1 = No Experience
+2 = Need Training
+3 = Able to perform with supervision
+4 = Able to perform independently
+
+	 
+ 	 	 	 
+Rating Stars (Click)	Work Settings	1	2	3	4	 
+
+	Acute care					 
+
+	Children’s hospital					 
+
+	Daily treatment center					 
+
+	Home health care					 
+
+	Inpatient acute rehab					 
+
+	Neonatal intensive care					 
+
+	Outpatient/outpatient community re-entry					 
+
+	Pediatrics					 
+
+	Psychiatric hospital					 
+
+	Private practice					 
+
+	School setting					 
+
+	Early intervention					 
+
+	Skilled nursing facility					 
+Rating Stars (Click)	Patient Populations	1	2	3	4	 
+
+	Geriatrics					 
+
+	Hearing impaired					 
+
+	Learning disabilities					 
+
+	Pediatrics/school age					 
+
+	Progressive neurologic disease					 
+
+	Trachs/ventilators					 
+
+	Transient Ischemic Attach (TIA)					 
+
+	Traumatic brain injury					 
+
+	Voice/laryngectomy					 
+Rating Stars (Click)	Assessment Tools	1	2	3	4	 
+
+	Boston assessment of severe aphasia					 
+
+	Boston diagnostic aphasia examination					 
+
+	Minnesota test for differential diagnosis of aphasia					 
+
+	Informal testing					 
+
+	Porch index of communicative abilities					 
+
+	Reading comprehension battery for aphasia					 
+
+	Ross information processing assessment-geriatric					 
+
+	Western aphasia battery					 
+
+	Bedside swallow evaluation					 
+
+	Blue dye test					 
+
+	Cervical auscultation					 
+
+	Fiber endoscopic evaluation study					 
+
+	Modified barium swallow study					 
+
+	Rehab Institute of Chicago evaluation of communication					 
+
+	Augmentative devices					 
+
+	Pure tone screening					 
+Rating Stars (Click)	Types of Disorders	1	2	3	4	 
+
+	Aphasia					 
+
+	Apraxia					 
+
+	Autism					 
+
+	Cleft palate					 
+
+	CVA/stroke					 
+
+	Fluency					 
+
+	Dementia/alzheimers					 
+
+	Dysarthria					 
+
+	Dysphagia					 
+
+	Hearing loss					 
+
+	Learning disabilities					 
+
+	Traumatic brain injury					 
+Rating Stars (Click)	Treatment	1	2	3	4	 
+
+	Augmentative devices					 
+
+	Behavior modification					 
+
+	Cognitive training					 
+
+	Community re-entry					 
+
+	Computer					 
+
+	Co-treatment					 
+Rating Stars (Click)	Treatment - cont.	1	2	3	4	 
+
+	Group					 
+
+	Individual					 
+
+	Safety awareness					 
+
+	Total communication					 
+
+	Vital stimulation					 
+
+	Dysphagia across the age-spectrum					 
+Rating Stars (Click)	Regulations	1	2	3	4	 
+
+	FIMS					 
+
+	Medi-Cal					 
+
+	Medicare					 
+
+	Omnibus budget reconciliation					 
+
+	RUG levels					 
+Rating Stars (Click)	General Skills	1	2	3	4	 
+
+	Patient/family teaching					 
+
+	Patients in isolation					 
+
+	Patients in restraints					 
+
+	Initial evaluation					 
+
+	Lift/transfer devices					 
+
+	Specialty beds					 
+
+	End of life care/palliative care					 
+ 	Computerized Charting:	 	 
+
+	Cerner					 
+
+	EPIC					 
+
+	McKesson					 
+
+	Meditech					 
+ 	National Patient Safety Goals:	 	 
+
+	Accurate patient identification					 
+
+	Effective communication					 
+
+	Pain assessment & management					 
+
+	Infection control					 
+
+	Universal precautions					 
+
+	Care of patients in isolation					 
+
+	Minimize risk of falls					 
+
+	Prevention of pressure ulcers					 
+Rating Stars (Click)	Age Specific Competencies	1	2	3	4	 
+
+	Infant (birth to 1 year)					 
+
+	Toddler (ages 1-3 years)					 
+
+	Preschooler (ages 3-5 years)					 
+
+	Childhood (ages 6-12 years)					 
+
+	Adolescents (ages 12-21 years)					 
+
+	Young Adults (ages 21-39 years)					 
+
+	Adults (ages 40-64 years)					 
+
+	Older Adults (ages 65-79 years)					 
+
+	Elderly (ages 80+ years)					 
+ 	Please list any Additional Skills:	 
+1		 
+2		 
+3		 
+4		 
+ 	Additional training:	 
+1		 
+2		 
+3		 
+4		 
+ 	Additional equipment:	 
+1		 
+2		 
+3		 
+4		 
+Reset	Print	Submit
+
+--- Counted proficiency content (rendered whitespace normalized) ---
+SECTION	Work Settings
+SKILL	Acute care
+SKILL	Children’s hospital
+SKILL	Daily treatment center
+SKILL	Home health care
+SKILL	Inpatient acute rehab
+SKILL	Neonatal intensive care
+SKILL	Outpatient/outpatient community re-entry
+SKILL	Pediatrics
+SKILL	Psychiatric hospital
+SKILL	Private practice
+SKILL	School setting
+SKILL	Early intervention
+SKILL	Skilled nursing facility
+SECTION	Patient Populations
+SKILL	Geriatrics
+SKILL	Hearing impaired
+SKILL	Learning disabilities
+SKILL	Pediatrics/school age
+SKILL	Progressive neurologic disease
+SKILL	Trachs/ventilators
+SKILL	Transient Ischemic Attach (TIA)
+SKILL	Traumatic brain injury
+SKILL	Voice/laryngectomy
+SECTION	Assessment Tools
+SKILL	Boston assessment of severe aphasia
+SKILL	Boston diagnostic aphasia examination
+SKILL	Minnesota test for differential diagnosis of aphasia
+SKILL	Informal testing
+SKILL	Porch index of communicative abilities
+SKILL	Reading comprehension battery for aphasia
+SKILL	Ross information processing assessment-geriatric
+SKILL	Western aphasia battery
+SKILL	Bedside swallow evaluation
+SKILL	Blue dye test
+SKILL	Cervical auscultation
+SKILL	Fiber endoscopic evaluation study
+SKILL	Modified barium swallow study
+SKILL	Rehab Institute of Chicago evaluation of communication
+SKILL	Augmentative devices
+SKILL	Pure tone screening
+SECTION	Types of Disorders
+SKILL	Aphasia
+SKILL	Apraxia
+SKILL	Autism
+SKILL	Cleft palate
+SKILL	CVA/stroke
+SKILL	Fluency
+SKILL	Dementia/alzheimers
+SKILL	Dysarthria
+SKILL	Dysphagia
+SKILL	Hearing loss
+SKILL	Learning disabilities
+SKILL	Traumatic brain injury
+SECTION	Treatment
+SKILL	Augmentative devices
+SKILL	Behavior modification
+SKILL	Cognitive training
+SKILL	Community re-entry
+SKILL	Computer
+SKILL	Co-treatment
+SECTION	Treatment - cont.
+SKILL	Group
+SKILL	Individual
+SKILL	Safety awareness
+SKILL	Total communication
+SKILL	Vital stimulation
+SKILL	Dysphagia across the age-spectrum
+SECTION	Regulations
+SKILL	FIMS
+SKILL	Medi-Cal
+SKILL	Medicare
+SKILL	Omnibus budget reconciliation
+SKILL	RUG levels
+SECTION	General Skills
+SKILL	Patient/family teaching
+SKILL	Patients in isolation
+SKILL	Patients in restraints
+SKILL	Initial evaluation
+SKILL	Lift/transfer devices
+SKILL	Specialty beds
+SKILL	End of life care/palliative care
+SKILL	Cerner
+SKILL	EPIC
+SKILL	McKesson
+SKILL	Meditech
+SKILL	Accurate patient identification
+SKILL	Effective communication
+SKILL	Pain assessment & management
+SKILL	Infection control
+SKILL	Universal precautions
+SKILL	Care of patients in isolation
+SKILL	Minimize risk of falls
+SKILL	Prevention of pressure ulcers
+SECTION	Age Specific Competencies
+SKILL	Infant (birth to 1 year)
+SKILL	Toddler (ages 1-3 years)
+SKILL	Preschooler (ages 3-5 years)
+SKILL	Childhood (ages 6-12 years)
+SKILL	Adolescents (ages 12-21 years)
+SKILL	Young Adults (ages 21-39 years)
+SKILL	Adults (ages 40-64 years)
+SKILL	Older Adults (ages 65-79 years)
+SKILL	Elderly (ages 80+ years)

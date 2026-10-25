@@ -1,0 +1,329 @@
+{
+  "id": "dialysis-nursing",
+  "slug": "dialysis-nursing",
+  "title": "Dialysis Nursing",
+  "category": "Nurse",
+  "description": "Skills checklist covering Dialysis Nursing.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "WORK SETTINGS",
+      "skills": [
+        {
+          "id": "dialysis-nursing-acute-inpatient-dialysis",
+          "label": "Acute/Inpatient Dialysis"
+        },
+        {
+          "id": "dialysis-nursing-chronic-outpatient-dialysis",
+          "label": "Chronic/Outpatient Dialysis"
+        },
+        {
+          "id": "dialysis-nursing-dialysis-home-care",
+          "label": "Dialysis Home Care"
+        },
+        {
+          "id": "dialysis-nursing-pediatric-dialysis",
+          "label": "Pediatric Dialysis"
+        },
+        {
+          "id": "dialysis-nursing-apheresis",
+          "label": "Apheresis"
+        },
+        {
+          "id": "dialysis-nursing-plasmapheresis",
+          "label": "Plasmapheresis"
+        },
+        {
+          "id": "dialysis-nursing-predialysis-nursing-assessment",
+          "label": "Predialysis Nursing Assessment"
+        },
+        {
+          "id": "dialysis-nursing-charge-experience",
+          "label": "Charge Experience"
+        }
+      ]
+    },
+    {
+      "title": "SET UP/INITIATE DIALYSIS TREATMENT",
+      "skills": [
+        {
+          "id": "dialysis-nursing-bicarbonate-dialysate",
+          "label": "Bicarbonate Dialysate"
+        },
+        {
+          "id": "dialysis-nursing-conductivity-testing",
+          "label": "Conductivity Testing"
+        },
+        {
+          "id": "dialysis-nursing-priming-dialyzer",
+          "label": "Priming Dialyzer"
+        },
+        {
+          "id": "dialysis-nursing-prep-vascular-access",
+          "label": "Prep Vascular Access"
+        },
+        {
+          "id": "dialysis-nursing-fistula-gortex-bovine-graft",
+          "label": "Fistula Gortex/Bovine Graft"
+        },
+        {
+          "id": "dialysis-nursing-anticoagulation-management",
+          "label": "Anticoagulation Management"
+        },
+        {
+          "id": "dialysis-nursing-apheresis-098ab53a9f",
+          "label": "Apheresis"
+        },
+        {
+          "id": "dialysis-nursing-plasmapheresis-d6d32fe555",
+          "label": "Plasmapheresis"
+        },
+        {
+          "id": "dialysis-nursing-cannulating-buttonholes",
+          "label": "Cannulating Buttonholes"
+        },
+        {
+          "id": "dialysis-nursing-continuous-renal-replacement-therapy",
+          "label": "Continuous Renal Replacement Therapy"
+        },
+        {
+          "id": "dialysis-nursing-peritoneal-dialysis",
+          "label": "Peritoneal Dialysis"
+        }
+      ]
+    },
+    {
+      "title": "ASSESSMENT DURING DIALYSIS",
+      "skills": [
+        {
+          "id": "dialysis-nursing-vascular-access-function",
+          "label": "Vascular Access Function"
+        },
+        {
+          "id": "dialysis-nursing-arterial-and-venous-pressures",
+          "label": "Arterial and Venous Pressures"
+        },
+        {
+          "id": "dialysis-nursing-blood-flow-rate",
+          "label": "Blood Flow Rate"
+        },
+        {
+          "id": "dialysis-nursing-management-of-anticoagulation",
+          "label": "Management of Anticoagulation"
+        },
+        {
+          "id": "dialysis-nursing-conductivity",
+          "label": "Conductivity"
+        },
+        {
+          "id": "dialysis-nursing-ultra-filtration-calculation",
+          "label": "Ultra Filtration Calculation"
+        },
+        {
+          "id": "dialysis-nursing-operation-of-myron-l-meter",
+          "label": "Operation of Myron L. Meter"
+        },
+        {
+          "id": "dialysis-nursing-administration-of-blood-and-blood-products",
+          "label": "Administration of Blood and Blood Products"
+        },
+        {
+          "id": "dialysis-nursing-administration-of-mannitol",
+          "label": "Administration of Mannitol"
+        },
+        {
+          "id": "dialysis-nursing-sequential-ultrafiltration-puf",
+          "label": "Sequential Ultrafiltration/PUF"
+        }
+      ]
+    },
+    {
+      "title": "PATIENT MANAGEMENT",
+      "skills": [
+        {
+          "id": "dialysis-nursing-fluid-overload",
+          "label": "Fluid Overload"
+        },
+        {
+          "id": "dialysis-nursing-hypertension",
+          "label": "Hypertension"
+        },
+        {
+          "id": "dialysis-nursing-hypotension",
+          "label": "Hypotension"
+        },
+        {
+          "id": "dialysis-nursing-disequilibrium-syndrome",
+          "label": "Disequilibrium Syndrome"
+        },
+        {
+          "id": "dialysis-nursing-hyperkalemia",
+          "label": "Hyperkalemia"
+        },
+        {
+          "id": "dialysis-nursing-seizures",
+          "label": "Seizures"
+        },
+        {
+          "id": "dialysis-nursing-muscle-cramps",
+          "label": "Muscle Cramps"
+        },
+        {
+          "id": "dialysis-nursing-clotted-access-poor-blood-flow-rate-from-catheter",
+          "label": "Clotted Access/Poor Blood Flow Rate from Catheter"
+        },
+        {
+          "id": "dialysis-nursing-pyrogenic-reaction",
+          "label": "Pyrogenic Reaction"
+        },
+        {
+          "id": "dialysis-nursing-hemolysis",
+          "label": "Hemolysis"
+        },
+        {
+          "id": "dialysis-nursing-air-embolus",
+          "label": "Air Embolus"
+        },
+        {
+          "id": "dialysis-nursing-chest-pain",
+          "label": "Chest Pain"
+        },
+        {
+          "id": "dialysis-nursing-anemia",
+          "label": "Anemia"
+        },
+        {
+          "id": "dialysis-nursing-neuropathy",
+          "label": "Neuropathy"
+        },
+        {
+          "id": "dialysis-nursing-pericarditis",
+          "label": "Pericarditis"
+        },
+        {
+          "id": "dialysis-nursing-filter-blood-leak",
+          "label": "Filter Blood Leak"
+        },
+        {
+          "id": "dialysis-nursing-cardiopulmonary-arrest",
+          "label": "Cardiopulmonary Arrest"
+        },
+        {
+          "id": "dialysis-nursing-anticoagulation-emergencies",
+          "label": "Anticoagulation Emergencies"
+        }
+      ]
+    },
+    {
+      "title": "DIALYSIS EQUIPMENT",
+      "skills": [
+        {
+          "id": "dialysis-nursing-baxter",
+          "label": "Baxter"
+        },
+        {
+          "id": "dialysis-nursing-cobe",
+          "label": "Cobe"
+        },
+        {
+          "id": "dialysis-nursing-fresenius-h-k",
+          "label": "Fresenius H/K"
+        },
+        {
+          "id": "dialysis-nursing-gambro",
+          "label": "Gambro"
+        },
+        {
+          "id": "dialysis-nursing-phoenix",
+          "label": "Phoenix"
+        },
+        {
+          "id": "dialysis-nursing-t-machine",
+          "label": "T Machine"
+        },
+        {
+          "id": "dialysis-nursing-other",
+          "label": "Other"
+        }
+      ]
+    },
+    {
+      "title": "PROFESSIONAL KNOWLEDGE AND SKILLS",
+      "skills": [
+        {
+          "id": "dialysis-nursing-national-patient-safety-goals",
+          "label": "National Patient Safety Goals"
+        },
+        {
+          "id": "dialysis-nursing-patient-isolation-infection-prevention",
+          "label": "Patient Isolation/Infection Prevention"
+        },
+        {
+          "id": "dialysis-nursing-management-of-dialysis-equipment-alarms",
+          "label": "Management of Dialysis Equipment Alarms"
+        },
+        {
+          "id": "dialysis-nursing-bedside-blood-glucose-monitoring",
+          "label": "Bedside Blood Glucose Monitoring"
+        },
+        {
+          "id": "dialysis-nursing-pyxis-medication-admin-system",
+          "label": "Pyxis Medication Admin. System"
+        },
+        {
+          "id": "dialysis-nursing-computerized-charting",
+          "label": "Computerized Charting"
+        },
+        {
+          "id": "dialysis-nursing-proton-charting-experience",
+          "label": "Proton Charting Experience"
+        },
+        {
+          "id": "dialysis-nursing-ami-charting-experience",
+          "label": "AMI Charting Experience"
+        },
+        {
+          "id": "dialysis-nursing-ecube-charting-experience",
+          "label": "Ecube Charting Experience"
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Competencies",
+      "skills": [
+        {
+          "id": "dialysis-nursing-infant-birth-1-year",
+          "label": "Infant (Birth - 1 year)"
+        },
+        {
+          "id": "dialysis-nursing-preschooler-ages-2-5-years",
+          "label": "Preschooler (ages 2-5 years)"
+        },
+        {
+          "id": "dialysis-nursing-childhood-ages-6-12-years",
+          "label": "Childhood (ages 6-12 years)"
+        },
+        {
+          "id": "dialysis-nursing-adolescents-ages-13-21-years",
+          "label": "Adolescents (ages 13-21 years)"
+        },
+        {
+          "id": "dialysis-nursing-young-adults-ages-22-39-years",
+          "label": "Young Adults (ages 22-39 years)"
+        },
+        {
+          "id": "dialysis-nursing-adults-ages-40-64-years",
+          "label": "Adults (ages 40-64 years)"
+        },
+        {
+          "id": "dialysis-nursing-older-adults-ages-65-79-years",
+          "label": "Older Adults (ages 65-79 years)"
+        },
+        {
+          "id": "dialysis-nursing-elderly-ages-80-years",
+          "label": "Elderly (ages 80+ years)"
+        }
+      ]
+    }
+  ]
+}

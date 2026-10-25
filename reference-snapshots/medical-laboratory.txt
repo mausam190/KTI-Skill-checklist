@@ -1,0 +1,562 @@
+SOURCE SNAPSHOT
+URL: https://www.rehabilitycare.com/checklists/medical_laboratory.html
+Index group: Other Skills Checklists
+Index title: Medical Laboratory
+Document title: Medical Laboratory Skills Checklist
+Fetched: 2026-10-25T00:45:43.017Z
+Rating panel count: 158
+Rendered widget count: 158
+Rated row count: 158
+Scrolled to bottom: true
+
+--- Rendered page text ---
+	 	Medical Laboratory Skills Checklist
+   NAME		 	 
+
+	
+	
+	
+
+   LAST 4 OF SSN		 	 	 
+
+	
+	
+	
+
+   DATE	
+	 	 
+
+	
+	
+	
+
+	I hereby certify that ALL information I have provided to FILL IN THE BLANK on this skills checklist and all other documentation, is true and accurate. I understand and acknowledge that any misrepresentation or omission may result in disqualification from employment and/or immediate termination.	 
+
+	
+
+Instructions: This checklist is meant to serve as a general guideline for our client facilities as to the level of your skills within your nursing specialty. Please use the scale below to describe your experience/expertise in each area listed below.	 
+Proficiency Scale:	1 = No Experience
+2 = Need Training
+3 = Able to perform with supervision
+4 = Able to perform independently
+
+	 
+ 	 	 	 
+Rating Stars (Click)	Medical Laboratory	1	2	3	4	 
+
+	Blood bank					 
+
+	Chem					 
+
+	Hemo					 
+
+	Micro					 
+
+	Serol					 
+Rating Stars (Click)	Medical Laboratory	1	2	3	4	 
+ 	Procedure	 	 
+
+	Patient positioning					 
+
+	Fingerstick					 
+
+	Venipuncture					 
+
+	Warming the puncture site					 
+
+	Tourniquet application & removal					 
+
+	Decontamination of the puncture site					 
+
+	Tuberculosis exposure control plan					 
+
+	Post venipuncture site care					 
+
+	Order of tube collection					 
+ 	Equipment	 	 
+
+	Arterial blood gas kits					 
+
+	Occult blood packets					 
+
+	Heel warmers					 
+
+	Pin worm kits					 
+
+	Serum separators					 
+
+	Blood culture preparation kits					 
+
+	Centrifuge					 
+
+	Capillary blood kits					 
+
+	Bacteria media					 
+
+	Drug screen kits					 
+
+	Ova parasite containers					 
+
+	Legal blood draw kits					 
+
+	Paternity blood draw kits					 
+
+	RSV kits					 
+Rating Stars (Click)	Chemistry	1	2	3	4	 
+
+	Acetone analysis					 
+
+	Atomic absorption					 
+
+	B12/folates					 
+
+	CSF protein					 
+
+	Drug monitoring					 
+
+	Electrolytes					 
+
+	Electrophoresis					 
+
+	Gas chromatography					 
+
+	Hepatitis					 
+
+	Hormone testing					 
+
+	Immunoelectrophoresis					 
+
+	Include blood gas					 
+
+	Main chemistry unit					 
+
+	Osmolality					 
+
+	Stool analysis (fecal fats)					 
+
+	Thin layer chromatography					 
+
+	Thyroid testing					 
+
+	Tumor markers					 
+Rating Stars (Click)	RIA	1	2	3	4	 
+
+	Background counts					 
+
+	Counters					 
+
+	Curves/regressions					 
+
+	Data reduction					 
+
+	Instrumentation/gamma					 
+
+	Radiation safety techniques					 
+
+	Scintillation counter					 
+Rating Stars (Click)	Blood Bank	1	2	3	4	 
+
+	Antibody identification					 
+
+	Antibody titer					 
+
+	Blood irradiation					 
+
+	Component preparation					 
+ 	Coombs test:	 	 
+
+	Direct					 
+
+	Indirect					 
+
+	Cross match					 
+
+	Donor unit collections					 
+
+	Emergency release					 
+
+	Freezing blood					 
+
+	Immediate spin cross match					 
+
+	Patient identification					 
+
+	Plasmapheresis					 
+
+	Plateletpheresis					 
+
+	Procedures					 
+
+	Rhogam					 
+
+	Antigen typing					 
+
+	Type, RH					 
+Rating Stars (Click)	Microbiology/Virology	1	2	3	4	 
+
+	Concentration techniques					 
+
+	Identification					 
+
+	Acid fast stain (fluorescent)					 
+
+	Acid fast stain (kinyoun)					 
+
+	Anaerobic culture					 
+
+	Anaerobic identification					 
+
+	Blood culture					 
+
+	C. difficile assay					 
+
+	Cell culture technique (viral)					 
+
+	Chlamydia culture					 
+
+	Chlamydia smear					 
+
+	Culture plating					 
+
+	Darkfield					 
+
+	Gram stain					 
+
+	India ink					 
+
+	KOH prep					 
+
+	Malarial examination					 
+
+	Myobacteria culture					 
+
+	Occult blood					 
+
+	Organism identification					 
+
+	Ova & parasite concentration					 
+
+	Trichcone					 
+
+	Wet mount					 
+ 	Sensitives:	 	 
+
+	K.B.					 
+
+	M.I.C.					 
+
+	Virus isolation					 
+
+	Wet mount-motility					 
+Rating Stars (Click)	Urinalysis	1	2	3	4	 
+
+	Automated instrumentation:					 
+
+	Large volume automation equipment					 
+
+	Small volume automation equipment					 
+
+	Crystal identification					 
+
+	Macroscopic U.A					 
+
+	Microscopic U.A					 
+
+	Semen analysis					 
+Rating Stars (Click)	Hematology	1	2	3	4	 
+
+	Bleeding time					 
+
+	Body fluid count					 
+
+	CBC					 
+
+	D-dimer					 
+
+	Differential					 
+
+	Eosinophil count					 
+
+	Factor assays					 
+
+	Fetal hemoglobin					 
+
+	Fibrin split products/FDP					 
+
+	Fibrinogen					 
+
+	Lee-White clotting time					 
+
+	Platelet aggregation					 
+
+	Platelet count					 
+
+	PT & PTT					 
+
+	Reticulocyte count					 
+
+	Sedimentation rate					 
+
+	Special stains (PAS, peroxidase, leukocyte alkaline phosphatase)					 
+
+	Sickle cell prep					 
+
+	Thrombin time					 
+Rating Stars (Click)	Serology / Immunology	1	2	3	4	 
+
+	ANA					 
+
+	ASO titer					 
+
+	C3, C4, total complement					 
+
+	Cold agglutinins					 
+
+	C-reactive protein					 
+
+	ELISA testing					 
+
+	Febrile agglutinations					 
+
+	Fluorescent testing					 
+
+	FTA-ABS					 
+
+	Hemagglutination inhibition					 
+
+	LE cell prep					 
+
+	Monospot					 
+
+	Pregnancy testing					 
+
+	Radial immuno diffusion					 
+
+	Rheumatoid factor					 
+
+	RPR					 
+
+	Rubella serology					 
+
+	TORCH studies					 
+Rating Stars (Click)	National Patient Safety Goals	1	2	3	4	 
+
+	Accurate patient identification					 
+
+	Labeling					 
+
+	Effective communication					 
+
+	Infection control					 
+
+	Quality control/quality assurance					 
+
+	Assist with On-site procedure					 
+Rating Stars (Click)	Age Specific Competencies	1	2	3	4	 
+
+	Newborn / neonate (Birth-30 days)					 
+
+	Infant (31 days-1 year)					 
+
+	Toddler (2-3 years)					 
+
+	Preschool (ages 4-5 years)					 
+
+	School Age (ages 6-12 years)					 
+
+	Adolescents (ages 13-21 years)					 
+
+	Young Adult (ages 22-39 years)					 
+
+	Adults (ages 40-64 years)					 
+
+	Older Adult (ages 65-79 years)					 
+
+	Elderly (80+ years)					 
+ 	Please list any Additional Skills:	 
+1		 
+2		 
+3		 
+4		 
+ 	Additional training:	 
+1		 
+2		 
+3		 
+4		 
+ 	Additional training:	 
+1		 
+2		 
+3		 
+4		 
+Reset	Print	Submit
+
+--- Counted proficiency content (rendered whitespace normalized) ---
+SECTION	Medical Laboratory
+SKILL	Blood bank
+SKILL	Chem
+SKILL	Hemo
+SKILL	Micro
+SKILL	Serol
+SECTION	Medical Laboratory
+SKILL	Patient positioning
+SKILL	Fingerstick
+SKILL	Venipuncture
+SKILL	Warming the puncture site
+SKILL	Tourniquet application & removal
+SKILL	Decontamination of the puncture site
+SKILL	Tuberculosis exposure control plan
+SKILL	Post venipuncture site care
+SKILL	Order of tube collection
+SKILL	Arterial blood gas kits
+SKILL	Occult blood packets
+SKILL	Heel warmers
+SKILL	Pin worm kits
+SKILL	Serum separators
+SKILL	Blood culture preparation kits
+SKILL	Centrifuge
+SKILL	Capillary blood kits
+SKILL	Bacteria media
+SKILL	Drug screen kits
+SKILL	Ova parasite containers
+SKILL	Legal blood draw kits
+SKILL	Paternity blood draw kits
+SKILL	RSV kits
+SECTION	Chemistry
+SKILL	Acetone analysis
+SKILL	Atomic absorption
+SKILL	B12/folates
+SKILL	CSF protein
+SKILL	Drug monitoring
+SKILL	Electrolytes
+SKILL	Electrophoresis
+SKILL	Gas chromatography
+SKILL	Hepatitis
+SKILL	Hormone testing
+SKILL	Immunoelectrophoresis
+SKILL	Include blood gas
+SKILL	Main chemistry unit
+SKILL	Osmolality
+SKILL	Stool analysis (fecal fats)
+SKILL	Thin layer chromatography
+SKILL	Thyroid testing
+SKILL	Tumor markers
+SECTION	RIA
+SKILL	Background counts
+SKILL	Counters
+SKILL	Curves/regressions
+SKILL	Data reduction
+SKILL	Instrumentation/gamma
+SKILL	Radiation safety techniques
+SKILL	Scintillation counter
+SECTION	Blood Bank
+SKILL	Antibody identification
+SKILL	Antibody titer
+SKILL	Blood irradiation
+SKILL	Component preparation
+SKILL	Direct
+SKILL	Indirect
+SKILL	Cross match
+SKILL	Donor unit collections
+SKILL	Emergency release
+SKILL	Freezing blood
+SKILL	Immediate spin cross match
+SKILL	Patient identification
+SKILL	Plasmapheresis
+SKILL	Plateletpheresis
+SKILL	Procedures
+SKILL	Rhogam
+SKILL	Antigen typing
+SKILL	Type, RH
+SECTION	Microbiology/Virology
+SKILL	Concentration techniques
+SKILL	Identification
+SKILL	Acid fast stain (fluorescent)
+SKILL	Acid fast stain (kinyoun)
+SKILL	Anaerobic culture
+SKILL	Anaerobic identification
+SKILL	Blood culture
+SKILL	C. difficile assay
+SKILL	Cell culture technique (viral)
+SKILL	Chlamydia culture
+SKILL	Chlamydia smear
+SKILL	Culture plating
+SKILL	Darkfield
+SKILL	Gram stain
+SKILL	India ink
+SKILL	KOH prep
+SKILL	Malarial examination
+SKILL	Myobacteria culture
+SKILL	Occult blood
+SKILL	Organism identification
+SKILL	Ova & parasite concentration
+SKILL	Trichcone
+SKILL	Wet mount
+SKILL	K.B.
+SKILL	M.I.C.
+SKILL	Virus isolation
+SKILL	Wet mount-motility
+SECTION	Urinalysis
+SKILL	Automated instrumentation:
+SKILL	Large volume automation equipment
+SKILL	Small volume automation equipment
+SKILL	Crystal identification
+SKILL	Macroscopic U.A
+SKILL	Microscopic U.A
+SKILL	Semen analysis
+SECTION	Hematology
+SKILL	Bleeding time
+SKILL	Body fluid count
+SKILL	CBC
+SKILL	D-dimer
+SKILL	Differential
+SKILL	Eosinophil count
+SKILL	Factor assays
+SKILL	Fetal hemoglobin
+SKILL	Fibrin split products/FDP
+SKILL	Fibrinogen
+SKILL	Lee-White clotting time
+SKILL	Platelet aggregation
+SKILL	Platelet count
+SKILL	PT & PTT
+SKILL	Reticulocyte count
+SKILL	Sedimentation rate
+SKILL	Special stains (PAS, peroxidase, leukocyte alkaline phosphatase)
+SKILL	Sickle cell prep
+SKILL	Thrombin time
+SECTION	Serology / Immunology
+SKILL	ANA
+SKILL	ASO titer
+SKILL	C3, C4, total complement
+SKILL	Cold agglutinins
+SKILL	C-reactive protein
+SKILL	ELISA testing
+SKILL	Febrile agglutinations
+SKILL	Fluorescent testing
+SKILL	FTA-ABS
+SKILL	Hemagglutination inhibition
+SKILL	LE cell prep
+SKILL	Monospot
+SKILL	Pregnancy testing
+SKILL	Radial immuno diffusion
+SKILL	Rheumatoid factor
+SKILL	RPR
+SKILL	Rubella serology
+SKILL	TORCH studies
+SECTION	National Patient Safety Goals
+SKILL	Accurate patient identification
+SKILL	Labeling
+SKILL	Effective communication
+SKILL	Infection control
+SKILL	Quality control/quality assurance
+SKILL	Assist with On-site procedure
+SECTION	Age Specific Competencies
+SKILL	Newborn / neonate (Birth-30 days)
+SKILL	Infant (31 days-1 year)
+SKILL	Toddler (2-3 years)
+SKILL	Preschool (ages 4-5 years)
+SKILL	School Age (ages 6-12 years)
+SKILL	Adolescents (ages 13-21 years)
+SKILL	Young Adult (ages 22-39 years)
+SKILL	Adults (ages 40-64 years)
+SKILL	Older Adult (ages 65-79 years)
+SKILL	Elderly (80+ years)

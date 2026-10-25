@@ -1,0 +1,614 @@
+{
+  "id": "cvor",
+  "slug": "cvor",
+  "title": "CVOR RN",
+  "category": "Nurse",
+  "description": "Skills checklist covering CVOR RN.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "SCRUB GENERAL SURGERY",
+      "skills": [
+        {
+          "id": "cvor-aka-bka-amputation",
+          "label": "AKA/BKA (Amputation)"
+        },
+        {
+          "id": "cvor-radical-mastectomy",
+          "label": "Radical Mastectomy"
+        },
+        {
+          "id": "cvor-abdominal-perineal-resection",
+          "label": "Abdominal - Perineal Resection"
+        },
+        {
+          "id": "cvor-cholecystectomy-open",
+          "label": "Cholecystectomy (Open)"
+        },
+        {
+          "id": "cvor-exploratory-laparatomy",
+          "label": "Exploratory Laparatomy"
+        },
+        {
+          "id": "cvor-appendectomy",
+          "label": "Appendectomy"
+        }
+      ]
+    },
+    {
+      "title": "SCRUB CARDIAC",
+      "skills": [
+        {
+          "id": "cvor-davinci-procedures",
+          "label": "DaVinci Procedures"
+        },
+        {
+          "id": "cvor-coronary-artery-by-pass",
+          "label": "Coronary Artery By-Pass"
+        },
+        {
+          "id": "cvor-mitral-valve-repair-replacement",
+          "label": "Mitral Valve Repair/Replacement"
+        },
+        {
+          "id": "cvor-aortic-valve-replacement",
+          "label": "Aortic Valve Replacement"
+        },
+        {
+          "id": "cvor-multiple-valve-transposition",
+          "label": "Multiple Valve Transposition"
+        },
+        {
+          "id": "cvor-septal-defects",
+          "label": "Septal Defects"
+        },
+        {
+          "id": "cvor-ventricular-aneurysm-repair",
+          "label": "Ventricular aneurysm Repair"
+        },
+        {
+          "id": "cvor-bring-back-heart",
+          "label": "Bring Back Heart"
+        },
+        {
+          "id": "cvor-pericardial-window",
+          "label": "Pericardial Window"
+        },
+        {
+          "id": "cvor-intra-aortic-balloon-insertion",
+          "label": "Intra-Aortic Balloon Insertion"
+        },
+        {
+          "id": "cvor-heartport-or-similar-cabg",
+          "label": "Heartport or Similar CABG"
+        },
+        {
+          "id": "cvor-thoraco-approach-mid-cab",
+          "label": "Thoraco approach Mid-Cab"
+        },
+        {
+          "id": "cvor-aortic-arch-replacement",
+          "label": "Aortic Arch Replacement"
+        },
+        {
+          "id": "cvor-aortic-valve-conduit",
+          "label": "Aortic Valve Conduit"
+        },
+        {
+          "id": "cvor-mechanical-heart-lvad",
+          "label": "Mechanical Heart/LVAD"
+        },
+        {
+          "id": "cvor-pediatric-hearts",
+          "label": "Pediatric Hearts"
+        },
+        {
+          "id": "cvor-tetrology-of-fallot",
+          "label": "Tetrology of Fallot"
+        },
+        {
+          "id": "cvor-chamberlain-procedure",
+          "label": "Chamberlain Procedure"
+        },
+        {
+          "id": "cvor-femoral-artery-cannulation",
+          "label": "Femoral Artery Cannulation"
+        },
+        {
+          "id": "cvor-aicd-insertion",
+          "label": "AICD Insertion"
+        },
+        {
+          "id": "cvor-saphenous-vein-harvest",
+          "label": "Saphenous Vein Harvest"
+        },
+        {
+          "id": "cvor-endoscopic-vein-harvest",
+          "label": "Endoscopic Vein Harvest"
+        },
+        {
+          "id": "cvor-gastric-artery-harvest",
+          "label": "Gastric Artery Harvest"
+        },
+        {
+          "id": "cvor-radial-vein-harvest",
+          "label": "Radial Vein Harvest"
+        },
+        {
+          "id": "cvor-carotid-endarterectomy",
+          "label": "Carotid Endarterectomy"
+        },
+        {
+          "id": "cvor-abdominal-aortic-aneurysm",
+          "label": "Abdominal Aortic Aneurysm"
+        },
+        {
+          "id": "cvor-femoral-popliteal-by-pass-graft",
+          "label": "Femoral-Popliteal By-Pass Graft"
+        },
+        {
+          "id": "cvor-thrombectomy",
+          "label": "Thrombectomy"
+        },
+        {
+          "id": "cvor-av-shunt",
+          "label": "AV Shunt"
+        },
+        {
+          "id": "cvor-pacemaker-insertion",
+          "label": "Pacemaker Insertion"
+        }
+      ]
+    },
+    {
+      "title": "SCRUB LAPARASCOPIC PROCEDURES",
+      "skills": [
+        {
+          "id": "cvor-cholecystectomy-open-296573d34b",
+          "label": "Cholecystectomy (Open)"
+        },
+        {
+          "id": "cvor-appendectomy-446b1a70c2",
+          "label": "Appendectomy"
+        },
+        {
+          "id": "cvor-hernia",
+          "label": "Hernia"
+        },
+        {
+          "id": "cvor-nissan",
+          "label": "Nissan"
+        },
+        {
+          "id": "cvor-colectomy",
+          "label": "Colectomy"
+        },
+        {
+          "id": "cvor-gastrectomy",
+          "label": "Gastrectomy"
+        },
+        {
+          "id": "cvor-inguinal-ventral-hernia-repair",
+          "label": "Inguinal/Ventral hernia Repair"
+        },
+        {
+          "id": "cvor-splenectomy",
+          "label": "Splenectomy"
+        },
+        {
+          "id": "cvor-bowel-rescetion-colostomy",
+          "label": "Bowel Rescetion/Colostomy"
+        },
+        {
+          "id": "cvor-thyroidectomy",
+          "label": "Thyroidectomy"
+        },
+        {
+          "id": "cvor-rectal-procedures",
+          "label": "Rectal Procedures"
+        },
+        {
+          "id": "cvor-esophagascopy-gastrocopy",
+          "label": "Esophagascopy/Gastrocopy"
+        }
+      ]
+    },
+    {
+      "title": "SCRUB PEDIATRIC CASES",
+      "skills": [
+        {
+          "id": "cvor-inguinal-hernia-repair",
+          "label": "Inguinal Hernia Repair"
+        },
+        {
+          "id": "cvor-pyloric-stenosis",
+          "label": "Pyloric Stenosis"
+        },
+        {
+          "id": "cvor-circumcision",
+          "label": "Circumcision"
+        },
+        {
+          "id": "cvor-exploratory-laparotomy",
+          "label": "Exploratory Laparotomy"
+        }
+      ]
+    },
+    {
+      "title": "SCRUB VASCULAR SURGERY",
+      "skills": [
+        {
+          "id": "cvor-carotid-endarterectomy-848a4557f3",
+          "label": "Carotid Endarterectomy"
+        },
+        {
+          "id": "cvor-abdominal-aoric-aneurysm",
+          "label": "Abdominal Aoric Aneurysm"
+        },
+        {
+          "id": "cvor-femoral-popliteal-by-pass-graft-insitu",
+          "label": "Femoral-Popliteal By-Pass Graft (Insitu)"
+        },
+        {
+          "id": "cvor-femoral-popliteal-by-pass-graft-graph",
+          "label": "Femoral-Popliteal By-Pass Graft (Graph)"
+        },
+        {
+          "id": "cvor-portacath-tesio-hickman",
+          "label": "Portacath, Tesio, Hickman"
+        },
+        {
+          "id": "cvor-av-shunt-e17b17b611",
+          "label": "AV Shunt"
+        },
+        {
+          "id": "cvor-thrombecomy",
+          "label": "Thrombecomy"
+        },
+        {
+          "id": "cvor-pacemaker-insertion-e5b60b2c97",
+          "label": "Pacemaker Insertion"
+        },
+        {
+          "id": "cvor-arterial-stenting",
+          "label": "Arterial Stenting"
+        },
+        {
+          "id": "cvor-intra-operative-angioplasty",
+          "label": "Intra-Operative Angioplasty"
+        },
+        {
+          "id": "cvor-subclavian-carotid-by-pass",
+          "label": "Subclavian/Carotid By-Pass"
+        }
+      ]
+    },
+    {
+      "title": "SCRUB ORTHOPEDICS",
+      "skills": [
+        {
+          "id": "cvor-total-hip-replacement",
+          "label": "Total Hip Replacement"
+        },
+        {
+          "id": "cvor-bipolar-hip",
+          "label": "Bipolar Hip"
+        },
+        {
+          "id": "cvor-compression-hip-screw",
+          "label": "Compression Hip Screw"
+        },
+        {
+          "id": "cvor-total-knee-replacement",
+          "label": "Total Knee Replacement"
+        },
+        {
+          "id": "cvor-knee-artoscopy",
+          "label": "Knee Artoscopy"
+        },
+        {
+          "id": "cvor-acl-knee-repair",
+          "label": "ACL Knee Repair"
+        },
+        {
+          "id": "cvor-harrington-rod-or-similar",
+          "label": "harrington Rod or Similar"
+        },
+        {
+          "id": "cvor-i-m-rodding",
+          "label": "I.M. Rodding"
+        },
+        {
+          "id": "cvor-hand-and-foot-procedures",
+          "label": "Hand and Foot procedures"
+        },
+        {
+          "id": "cvor-mini-fragment-screws-plates",
+          "label": "Mini Fragment Screws & Plates"
+        },
+        {
+          "id": "cvor-external-fixation",
+          "label": "External Fixation"
+        },
+        {
+          "id": "cvor-shoulder-repair",
+          "label": "Shoulder Repair"
+        },
+        {
+          "id": "cvor-shoulder-arthoscopy",
+          "label": "Shoulder Arthoscopy"
+        },
+        {
+          "id": "cvor-spinal-fusion",
+          "label": "Spinal Fusion"
+        },
+        {
+          "id": "cvor-fracture-table-set-up",
+          "label": "Fracture Table Set-Up"
+        },
+        {
+          "id": "cvor-drills-saws-and-reamers",
+          "label": "Drills, Saws and Reamers"
+        }
+      ]
+    },
+    {
+      "title": "SCRUB GYNECOLOGY",
+      "skills": [
+        {
+          "id": "cvor-d-c",
+          "label": "D&C"
+        },
+        {
+          "id": "cvor-diagnostic-laparascope",
+          "label": "Diagnostic Laparascope"
+        },
+        {
+          "id": "cvor-laparoscopic-asst-d-vaginal-hysterectomy",
+          "label": "Laparoscopic Asst'd Vaginal Hysterectomy"
+        },
+        {
+          "id": "cvor-abdominal-hysterectomy",
+          "label": "Abdominal Hysterectomy"
+        },
+        {
+          "id": "cvor-vaginal-hysterectomy",
+          "label": "Vaginal Hysterectomy"
+        },
+        {
+          "id": "cvor-anterior-posterior-repair",
+          "label": "Anterior/Posterior Repair"
+        },
+        {
+          "id": "cvor-mmk-marshall-marchetti-krantz",
+          "label": "MMK (Marshall Marchetti Krantz)"
+        },
+        {
+          "id": "cvor-tuboplasty",
+          "label": "Tuboplasty"
+        },
+        {
+          "id": "cvor-blt-bilateral-tubal-ligation",
+          "label": "BLT (Bilateral Tubal Ligation)"
+        },
+        {
+          "id": "cvor-c-section",
+          "label": "C-Section"
+        }
+      ]
+    },
+    {
+      "title": "SCRUB UROLOGY",
+      "skills": [
+        {
+          "id": "cvor-radical-prostatectomy",
+          "label": "Radical Prostatectomy"
+        },
+        {
+          "id": "cvor-radical-lymph-node-dissection",
+          "label": "Radical Lymph Node Dissection"
+        },
+        {
+          "id": "cvor-insertion-penile-prosthesis",
+          "label": "Insertion Penile Prosthesis"
+        },
+        {
+          "id": "cvor-hydrocelectomy",
+          "label": "Hydrocelectomy"
+        },
+        {
+          "id": "cvor-cystoscopy",
+          "label": "Cystoscopy"
+        },
+        {
+          "id": "cvor-ureteroscopy",
+          "label": "Ureteroscopy"
+        },
+        {
+          "id": "cvor-turp-turbt",
+          "label": "TURP/TURBT"
+        }
+      ]
+    },
+    {
+      "title": "SCRUB NEUROLOGY",
+      "skills": [
+        {
+          "id": "cvor-cervical-laminectomy-anterior",
+          "label": "Cervical Laminectomy (Anterior)"
+        },
+        {
+          "id": "cvor-cervical-laminectomy-posterior",
+          "label": "Cervical Laminectomy (Posterior)"
+        },
+        {
+          "id": "cvor-lumbar-lamincetomy-discectomy",
+          "label": "Lumbar Lamincetomy, Discectomy"
+        },
+        {
+          "id": "cvor-percutaneous-micro-discectomy",
+          "label": "Percutaneous Micro Discectomy"
+        },
+        {
+          "id": "cvor-craniotomy-for-tumor",
+          "label": "Craniotomy for Tumor"
+        },
+        {
+          "id": "cvor-craniotomy-for-aneurysm",
+          "label": "Craniotomy for Aneurysm"
+        },
+        {
+          "id": "cvor-burr-holes",
+          "label": "Burr Holes"
+        },
+        {
+          "id": "cvor-vp-shunts",
+          "label": "VP Shunts"
+        },
+        {
+          "id": "cvor-transphenoidal-hypothypectomy",
+          "label": "Transphenoidal Hypothypectomy"
+        },
+        {
+          "id": "cvor-harrington-rod-or-similar-67d15ccdb3",
+          "label": "Harrington Rod or Similar"
+        },
+        {
+          "id": "cvor-scrub-plastics",
+          "label": "SCRUB PLASTICS"
+        },
+        {
+          "id": "cvor-mammoplasty",
+          "label": "Mammoplasty"
+        },
+        {
+          "id": "cvor-facelifts",
+          "label": "Facelifts"
+        },
+        {
+          "id": "cvor-skin-grafts",
+          "label": "Skin Grafts"
+        },
+        {
+          "id": "cvor-rhinoplasty",
+          "label": "Rhinoplasty"
+        },
+        {
+          "id": "cvor-cleft-lip-repair",
+          "label": "Cleft Lip Repair"
+        },
+        {
+          "id": "cvor-abdominalplasty",
+          "label": "Abdominalplasty"
+        },
+        {
+          "id": "cvor-blepharoplasty",
+          "label": "Blepharoplasty"
+        },
+        {
+          "id": "cvor-otoplasty",
+          "label": "Otoplasty"
+        },
+        {
+          "id": "cvor-muscle-flaps",
+          "label": "Muscle Flaps"
+        },
+        {
+          "id": "cvor-trauma",
+          "label": "Trauma"
+        },
+        {
+          "id": "cvor-transplant-surgery",
+          "label": "Transplant Surgery"
+        },
+        {
+          "id": "cvor-organ-procurements-harvest",
+          "label": "Organ Procurements (Harvest)"
+        }
+      ]
+    },
+    {
+      "title": "SCRUB ENT",
+      "skills": [
+        {
+          "id": "cvor-middle-ear",
+          "label": "Middle Ear"
+        },
+        {
+          "id": "cvor-t-a",
+          "label": "T&A"
+        },
+        {
+          "id": "cvor-myringotomy",
+          "label": "Myringotomy"
+        },
+        {
+          "id": "cvor-tympanoplasty",
+          "label": "Tympanoplasty"
+        },
+        {
+          "id": "cvor-radical-neck-dissection",
+          "label": "Radical Neck Dissection"
+        },
+        {
+          "id": "cvor-septoplasty",
+          "label": "Septoplasty"
+        },
+        {
+          "id": "cvor-sinus-endoscopy",
+          "label": "Sinus Endoscopy"
+        }
+      ]
+    },
+    {
+      "title": "SCRUB THORACIC",
+      "skills": [
+        {
+          "id": "cvor-thoracotomy",
+          "label": "Thoracotomy"
+        },
+        {
+          "id": "cvor-thoracoscopy",
+          "label": "Thoracoscopy"
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Competencies",
+      "skills": [
+        {
+          "id": "cvor-infant-birth-1-year",
+          "label": "Infant (Birth - 1 year)"
+        },
+        {
+          "id": "cvor-preschooler-ages-2-5-years",
+          "label": "Preschooler (ages 2-5 years)"
+        },
+        {
+          "id": "cvor-childhood-ages-6-12-years",
+          "label": "Childhood (ages 6-12 years)"
+        },
+        {
+          "id": "cvor-adolescents-ages-13-21-years",
+          "label": "Adolescents (ages 13-21 years)"
+        },
+        {
+          "id": "cvor-young-adults-ages-22-39-years",
+          "label": "Young Adults (ages 22-39 years)"
+        },
+        {
+          "id": "cvor-adults-ages-40-64-years",
+          "label": "Adults (ages 40-64 years)"
+        },
+        {
+          "id": "cvor-older-adults-ages-65-79-years",
+          "label": "Older Adults (ages 65-79 years)"
+        },
+        {
+          "id": "cvor-elderly-ages-80-years",
+          "label": "Elderly (ages 80+ years)"
+        }
+      ]
+    }
+  ]
+}

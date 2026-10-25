@@ -1,0 +1,371 @@
+{
+  "id": "ob-labor-and-delivery",
+  "slug": "ob-labor-and-delivery",
+  "title": "OB/Labor & Delivery",
+  "category": "Nurse",
+  "description": "Skills checklist covering OB/Labor & Delivery.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "PATIENT RIGHTS",
+      "skills": [
+        {
+          "id": "ob-labor-and-delivery-communicates-and-obtains-information-while-respecting-the-rights-and-privacy-and-confidentiality-of-information",
+          "label": "Communicates and obtains information while respecting the rights and privacy and confidentiality of information"
+        },
+        {
+          "id": "ob-labor-and-delivery-involves-the-patient-and-family-and-respects-their-role-in-determining-the-nature-of-care-to-be-provided-including-advanced-directives",
+          "label": "Involves the patient and family and respects their role in determining the nature of care to be provided, including Advanced Directives"
+        },
+        {
+          "id": "ob-labor-and-delivery-complies-with-nursing-staff-responsibility-include-in-the-hospital-policy-related-to-organ-donation",
+          "label": "Complies with nursing staff responsibility include in the hospital policy related to Organ Donation"
+        },
+        {
+          "id": "ob-labor-and-delivery-provides-accurate-information-to-patient-and-families-in-a-timely-manner",
+          "label": "Provides accurate information to patient and families in a timely manner"
+        }
+      ]
+    },
+    {
+      "title": "LABOR AND DELIVERY",
+      "skills": [
+        {
+          "id": "ob-labor-and-delivery-assess-cervical-dilation",
+          "label": "Assess cervical dilation"
+        },
+        {
+          "id": "ob-labor-and-delivery-assess-labor-status",
+          "label": "Assess labor status"
+        },
+        {
+          "id": "ob-labor-and-delivery-speculum-examination",
+          "label": "Speculum examination"
+        },
+        {
+          "id": "ob-labor-and-delivery-obtaining-vaginal-cervical-cultures",
+          "label": "Obtaining vaginal/cervical cultures"
+        },
+        {
+          "id": "ob-labor-and-delivery-application-of-external-ecg-toco-efm",
+          "label": "Application of external ECG/TOCO EFM"
+        },
+        {
+          "id": "ob-labor-and-delivery-application-of-internal-ecg",
+          "label": "Application of internal ECG"
+        },
+        {
+          "id": "ob-labor-and-delivery-interpretation-of-external-internal-ecg",
+          "label": "Interpretation of external/internal ECG"
+        },
+        {
+          "id": "ob-labor-and-delivery-assisting-with-insertion-of-iupc",
+          "label": "Assisting with insertion of IUPC"
+        },
+        {
+          "id": "ob-labor-and-delivery-conducting-nst-bsst",
+          "label": "Conducting NST/BSST"
+        },
+        {
+          "id": "ob-labor-and-delivery-iv-insertion",
+          "label": "IV insertion"
+        },
+        {
+          "id": "ob-labor-and-delivery-pitocin-titration-for-induction-augmentation",
+          "label": "Pitocin Titration for induction/augmentation"
+        },
+        {
+          "id": "ob-labor-and-delivery-assist-with-epidural",
+          "label": "Assist with epidural"
+        },
+        {
+          "id": "ob-labor-and-delivery-assist-monitor-amnioinfusion",
+          "label": "Assist/monitor amnioinfusion"
+        },
+        {
+          "id": "ob-labor-and-delivery-assist-with-scalp-ph-test",
+          "label": "Assist with scalp pH test"
+        },
+        {
+          "id": "ob-labor-and-delivery-assist-with-vacuum-delivery",
+          "label": "Assist with vacuum delivery"
+        },
+        {
+          "id": "ob-labor-and-delivery-assist-with-forceps-delivery",
+          "label": "Assist with forceps delivery"
+        },
+        {
+          "id": "ob-labor-and-delivery-assist-with-vaginal-delivery",
+          "label": "Assist with vaginal delivery"
+        },
+        {
+          "id": "ob-labor-and-delivery-circulate-for-cesarean-section-delivery",
+          "label": "Circulate for cesarean section delivery"
+        },
+        {
+          "id": "ob-labor-and-delivery-emergency-cesarean-section-set-up",
+          "label": "Emergency cesarean section set up"
+        },
+        {
+          "id": "ob-labor-and-delivery-assist-with-twin-deliveries",
+          "label": "Assist with twin deliveries"
+        },
+        {
+          "id": "ob-labor-and-delivery-assist-with-breech",
+          "label": "Assist with breech"
+        },
+        {
+          "id": "ob-labor-and-delivery-management-of-d-c",
+          "label": "Management of D&C"
+        },
+        {
+          "id": "ob-labor-and-delivery-management-of-fetal-demise-stillborn",
+          "label": "Management of fetal demise/stillborn"
+        },
+        {
+          "id": "ob-labor-and-delivery-adoption-procedures",
+          "label": "Adoption procedures"
+        },
+        {
+          "id": "ob-labor-and-delivery-management-of-diabetic-mother",
+          "label": "Management of diabetic mother"
+        },
+        {
+          "id": "ob-labor-and-delivery-diabetic-mother",
+          "label": "Diabetic mother"
+        },
+        {
+          "id": "ob-labor-and-delivery-pih",
+          "label": "PIH"
+        },
+        {
+          "id": "ob-labor-and-delivery-pre-eclamptic",
+          "label": "Pre-eclamptic"
+        },
+        {
+          "id": "ob-labor-and-delivery-preterm-labor",
+          "label": "Preterm labor"
+        },
+        {
+          "id": "ob-labor-and-delivery-prolapsed-cord",
+          "label": "Prolapsed cord"
+        },
+        {
+          "id": "ob-labor-and-delivery-abruption",
+          "label": "Abruption"
+        },
+        {
+          "id": "ob-labor-and-delivery-placenta-previa",
+          "label": "Placenta previa"
+        },
+        {
+          "id": "ob-labor-and-delivery-retained-placenta",
+          "label": "Retained placenta"
+        },
+        {
+          "id": "ob-labor-and-delivery-herpes",
+          "label": "Herpes"
+        },
+        {
+          "id": "ob-labor-and-delivery-uterine-prolapse",
+          "label": "Uterine prolapse"
+        },
+        {
+          "id": "ob-labor-and-delivery-hemorrhage",
+          "label": "Hemorrhage"
+        },
+        {
+          "id": "ob-labor-and-delivery-shoulder-dystocia",
+          "label": "Shoulder dystocia"
+        },
+        {
+          "id": "ob-labor-and-delivery-dic",
+          "label": "DIC"
+        },
+        {
+          "id": "ob-labor-and-delivery-accretia",
+          "label": "Accretia"
+        },
+        {
+          "id": "ob-labor-and-delivery-episiotomy",
+          "label": "Episiotomy"
+        },
+        {
+          "id": "ob-labor-and-delivery-delivery-table-set-up",
+          "label": "Delivery table set-up"
+        }
+      ]
+    },
+    {
+      "title": "MEDICATIONS",
+      "skills": [
+        {
+          "id": "ob-labor-and-delivery-magnesium",
+          "label": "Magnesium"
+        },
+        {
+          "id": "ob-labor-and-delivery-pitocin",
+          "label": "Pitocin"
+        },
+        {
+          "id": "ob-labor-and-delivery-terbutaline",
+          "label": "Terbutaline"
+        },
+        {
+          "id": "ob-labor-and-delivery-antibiotics",
+          "label": "Antibiotics"
+        },
+        {
+          "id": "ob-labor-and-delivery-narcotics",
+          "label": "Narcotics"
+        },
+        {
+          "id": "ob-labor-and-delivery-hemabate",
+          "label": "Hemabate"
+        },
+        {
+          "id": "ob-labor-and-delivery-methergine",
+          "label": "Methergine"
+        },
+        {
+          "id": "ob-labor-and-delivery-narcan",
+          "label": "Narcan"
+        },
+        {
+          "id": "ob-labor-and-delivery-insulin",
+          "label": "Insulin"
+        },
+        {
+          "id": "ob-labor-and-delivery-heparin",
+          "label": "Heparin"
+        }
+      ]
+    },
+    {
+      "title": "MATERNITY",
+      "skills": [
+        {
+          "id": "ob-labor-and-delivery-oobtain-cord-blood-gas",
+          "label": "Oobtain cord blood gas"
+        },
+        {
+          "id": "ob-labor-and-delivery-postpartum-care",
+          "label": "Postpartum care"
+        },
+        {
+          "id": "ob-labor-and-delivery-nipple-care",
+          "label": "Nipple care"
+        },
+        {
+          "id": "ob-labor-and-delivery-episiotomy-care",
+          "label": "Episiotomy care"
+        },
+        {
+          "id": "ob-labor-and-delivery-pih-61771552c1",
+          "label": "PIH"
+        },
+        {
+          "id": "ob-labor-and-delivery-pre-eclamptic-b72b4ec37f",
+          "label": "Pre-eclamptic"
+        },
+        {
+          "id": "ob-labor-and-delivery-postpartum-hemorrhage",
+          "label": "Postpartum hemorrhage"
+        },
+        {
+          "id": "ob-labor-and-delivery-care-of-newborn",
+          "label": "Care of newborn"
+        },
+        {
+          "id": "ob-labor-and-delivery-breastfeeding",
+          "label": "Breastfeeding"
+        },
+        {
+          "id": "ob-labor-and-delivery-bottle-feeding",
+          "label": "Bottle feeding"
+        },
+        {
+          "id": "ob-labor-and-delivery-infant-formulas",
+          "label": "Infant formulas"
+        },
+        {
+          "id": "ob-labor-and-delivery-d10w",
+          "label": "D10W"
+        },
+        {
+          "id": "ob-labor-and-delivery-pku-testing",
+          "label": "PKU Testing"
+        },
+        {
+          "id": "ob-labor-and-delivery-stabilize-admit-to-nursery",
+          "label": "Stabilize/admit to nursery"
+        },
+        {
+          "id": "ob-labor-and-delivery-care-of-newborn-with-anomaly",
+          "label": "Care of newborn with anomaly"
+        },
+        {
+          "id": "ob-labor-and-delivery-heel-sticks-dorsal-sticks",
+          "label": "Heel sticks/dorsal sticks"
+        },
+        {
+          "id": "ob-labor-and-delivery-blood-glucose-monitoring",
+          "label": "Blood glucose monitoring"
+        },
+        {
+          "id": "ob-labor-and-delivery-phototherapy",
+          "label": "Phototherapy"
+        },
+        {
+          "id": "ob-labor-and-delivery-set-up-care-of-newborn-receiving-phototherapy",
+          "label": "Set up/care of newborn receiving phototherapy"
+        },
+        {
+          "id": "ob-labor-and-delivery-set-up-assist-with-circumcision",
+          "label": "Set up/assist with circumcision"
+        },
+        {
+          "id": "ob-labor-and-delivery-discharge-of-mother-baby",
+          "label": "Discharge of mother/baby"
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Competencies",
+      "skills": [
+        {
+          "id": "ob-labor-and-delivery-infant-birth-1-year",
+          "label": "Infant (Birth - 1 year)"
+        },
+        {
+          "id": "ob-labor-and-delivery-preschooler-ages-2-5-years",
+          "label": "Preschooler (ages 2-5 years)"
+        },
+        {
+          "id": "ob-labor-and-delivery-childhood-ages-6-12-years",
+          "label": "Childhood (ages 6-12 years)"
+        },
+        {
+          "id": "ob-labor-and-delivery-adolescents-ages-13-21-years",
+          "label": "Adolescents (ages 13-21 years)"
+        },
+        {
+          "id": "ob-labor-and-delivery-young-adults-ages-22-39-years",
+          "label": "Young Adults (ages 22-39 years)"
+        },
+        {
+          "id": "ob-labor-and-delivery-adults-ages-40-64-years",
+          "label": "Adults (ages 40-64 years)"
+        },
+        {
+          "id": "ob-labor-and-delivery-older-adults-ages-65-79-years",
+          "label": "Older Adults (ages 65-79 years)"
+        },
+        {
+          "id": "ob-labor-and-delivery-elderly-ages-80-years",
+          "label": "Elderly (ages 80+ years)"
+        }
+      ]
+    }
+  ]
+}

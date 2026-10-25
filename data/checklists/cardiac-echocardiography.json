@@ -1,0 +1,414 @@
+{
+  "id": "cardiac-echocardiography",
+  "slug": "cardiac-echocardiography",
+  "title": "Cardiac Echocardiography",
+  "category": "Nurse",
+  "description": "Skills checklist covering Cardiac Echocardiography.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "ULTRASOUND-ECHOCARDIOGRAPHY",
+      "skills": [
+        {
+          "id": "cardiac-echocardiography-adult-echocardiography",
+          "label": "Adult Echocardiography"
+        },
+        {
+          "id": "cardiac-echocardiography-pediatric-echocardiography",
+          "label": "Pediatric Echocardiography"
+        },
+        {
+          "id": "cardiac-echocardiography-fetal-echocardiography",
+          "label": "Fetal Echocardiography"
+        },
+        {
+          "id": "cardiac-echocardiography-trauma-echocardiography",
+          "label": "Trauma Echocardiography"
+        },
+        {
+          "id": "cardiac-echocardiography-stress-echocardiography",
+          "label": "Stress Echocardiography"
+        },
+        {
+          "id": "cardiac-echocardiography-treadmill-testing",
+          "label": "Treadmill Testing"
+        },
+        {
+          "id": "cardiac-echocardiography-dobutamine",
+          "label": "Dobutamine"
+        },
+        {
+          "id": "cardiac-echocardiography-pharmacologic-stress-echo",
+          "label": "Pharmacologic Stress Echo"
+        },
+        {
+          "id": "cardiac-echocardiography-transesophageal-echocardiography-tee",
+          "label": "Transesophageal Echocardiography (TEE)"
+        },
+        {
+          "id": "cardiac-echocardiography-intraoperative-echocardiography",
+          "label": "Intraoperative Echocardiography"
+        },
+        {
+          "id": "cardiac-echocardiography-contrast-echocardiography",
+          "label": "Contrast Echocardiography"
+        },
+        {
+          "id": "cardiac-echocardiography-myocardial-contrast",
+          "label": "Myocardial Contrast"
+        },
+        {
+          "id": "cardiac-echocardiography-echo-guided-procedures",
+          "label": "Echo-Guided Procedures"
+        },
+        {
+          "id": "cardiac-echocardiography-plethysmography",
+          "label": "Plethysmography"
+        },
+        {
+          "id": "cardiac-echocardiography-doppler-vascular-procedures",
+          "label": "Doppler Vascular Procedures"
+        },
+        {
+          "id": "cardiac-echocardiography-pressure-measurements",
+          "label": "Pressure Measurements"
+        },
+        {
+          "id": "cardiac-echocardiography-two-dimensional-mode",
+          "label": "Two-Dimensional Mode"
+        },
+        {
+          "id": "cardiac-echocardiography-three-dimensional-mode",
+          "label": "Three-Dimensional Mode"
+        },
+        {
+          "id": "cardiac-echocardiography-m-mode",
+          "label": "M-Mode"
+        },
+        {
+          "id": "cardiac-echocardiography-ped-off-probe",
+          "label": "Ped Off Probe"
+        },
+        {
+          "id": "cardiac-echocardiography-pulsed-wave-doppler",
+          "label": "Pulsed Wave Doppler"
+        },
+        {
+          "id": "cardiac-echocardiography-continuous-wave-doppler",
+          "label": "Continuous Wave Doppler"
+        },
+        {
+          "id": "cardiac-echocardiography-color-doppler-mapping",
+          "label": "Color Doppler Mapping"
+        },
+        {
+          "id": "cardiac-echocardiography-portable-studies",
+          "label": "Portable Studies"
+        },
+        {
+          "id": "cardiac-echocardiography-invasive-procedure-guidance",
+          "label": "Invasive Procedure Guidance"
+        },
+        {
+          "id": "cardiac-echocardiography-ekg-ecg",
+          "label": "EKG/ECG"
+        },
+        {
+          "id": "cardiac-echocardiography-parasternal-long-axis-view",
+          "label": "Parasternal Long Axis View"
+        },
+        {
+          "id": "cardiac-echocardiography-rvit",
+          "label": "RVIT"
+        },
+        {
+          "id": "cardiac-echocardiography-rvot",
+          "label": "RVOT"
+        },
+        {
+          "id": "cardiac-echocardiography-parasternal-short-axis-view",
+          "label": "Parasternal Short Axis View"
+        },
+        {
+          "id": "cardiac-echocardiography-4-chamber-view",
+          "label": "4 Chamber View"
+        },
+        {
+          "id": "cardiac-echocardiography-2-chamber-view",
+          "label": "2 Chamber View"
+        },
+        {
+          "id": "cardiac-echocardiography-apical-long",
+          "label": "Apical Long"
+        },
+        {
+          "id": "cardiac-echocardiography-subcostal-view",
+          "label": "Subcostal View"
+        },
+        {
+          "id": "cardiac-echocardiography-subcostal-short-axis-of-rv-inflow-and-outflow",
+          "label": "Subcostal Short Axis of RV Inflow and Outflow"
+        },
+        {
+          "id": "cardiac-echocardiography-ivc",
+          "label": "IVC"
+        },
+        {
+          "id": "cardiac-echocardiography-hepatic-veins",
+          "label": "Hepatic Veins"
+        },
+        {
+          "id": "cardiac-echocardiography-abdominal-aorta",
+          "label": "Abdominal Aorta"
+        },
+        {
+          "id": "cardiac-echocardiography-suprasternal-notch",
+          "label": "Suprasternal Notch"
+        },
+        {
+          "id": "cardiac-echocardiography-simpson-s-rule",
+          "label": "Simpson’s Rule"
+        },
+        {
+          "id": "cardiac-echocardiography-proximal-isovelocity-surface-area",
+          "label": "Proximal Isovelocity Surface Area"
+        },
+        {
+          "id": "cardiac-echocardiography-diastolgy-with-tdi",
+          "label": "Diastolgy with TDI"
+        },
+        {
+          "id": "cardiac-echocardiography-continuity-equation",
+          "label": "Continuity Equation"
+        }
+      ]
+    },
+    {
+      "title": "PEDIATRIC ECHO",
+      "skills": [
+        {
+          "id": "cardiac-echocardiography-two-dimensional-mode-13f451c658",
+          "label": "Two-Dimensional Mode"
+        },
+        {
+          "id": "cardiac-echocardiography-three-dimensional-mode-b49a15a49e",
+          "label": "Three-Dimensional Mode"
+        },
+        {
+          "id": "cardiac-echocardiography-m-mode-7e07ae6772",
+          "label": "M-Mode"
+        },
+        {
+          "id": "cardiac-echocardiography-ped-off-probe-e9df7c11f5",
+          "label": "Ped Off Probe"
+        },
+        {
+          "id": "cardiac-echocardiography-pulsed-wave-doppler-f07b839914",
+          "label": "Pulsed Wave Doppler"
+        },
+        {
+          "id": "cardiac-echocardiography-continuous-wave-doppler-65640d818c",
+          "label": "Continuous Wave Doppler"
+        },
+        {
+          "id": "cardiac-echocardiography-color-doppler-mapping-a31b1c064d",
+          "label": "Color Doppler Mapping"
+        },
+        {
+          "id": "cardiac-echocardiography-portable-studies-8ad9fffc49",
+          "label": "Portable Studies"
+        },
+        {
+          "id": "cardiac-echocardiography-invasive-procedure-guidance-794e09713d",
+          "label": "Invasive Procedure Guidance"
+        },
+        {
+          "id": "cardiac-echocardiography-ekg-ecg-1bb55d194f",
+          "label": "EKG/ECG"
+        },
+        {
+          "id": "cardiac-echocardiography-parasternal-long-axis-view-124192dd70",
+          "label": "Parasternal Long Axis View"
+        },
+        {
+          "id": "cardiac-echocardiography-rvit-0aa95c141a",
+          "label": "RVIT"
+        },
+        {
+          "id": "cardiac-echocardiography-rvot-0e72045972",
+          "label": "RVOT"
+        },
+        {
+          "id": "cardiac-echocardiography-parasternal-short-axis-view-822868ca41",
+          "label": "Parasternal Short Axis View"
+        },
+        {
+          "id": "cardiac-echocardiography-4-chamber-view-1b22db026e",
+          "label": "4 Chamber View"
+        },
+        {
+          "id": "cardiac-echocardiography-2-chamber-view-843acf8418",
+          "label": "2 Chamber View"
+        },
+        {
+          "id": "cardiac-echocardiography-inverted-apical-4-chamber-view",
+          "label": "Inverted Apical 4 Chamber View"
+        },
+        {
+          "id": "cardiac-echocardiography-inverterd-apical-5-chamber-view",
+          "label": "Inverterd Apical 5 Chamber View"
+        },
+        {
+          "id": "cardiac-echocardiography-subcostal-long-view",
+          "label": "Subcostal Long View"
+        },
+        {
+          "id": "cardiac-echocardiography-subcostal-long-with-sweep",
+          "label": "Subcostal Long with Sweep"
+        },
+        {
+          "id": "cardiac-echocardiography-subcostal-short-with-sweep-bi-caval-view",
+          "label": "Subcostal Short with Sweep (Bi Caval View)"
+        },
+        {
+          "id": "cardiac-echocardiography-subcostal-aortic-arch",
+          "label": "Subcostal Aortic Arch"
+        },
+        {
+          "id": "cardiac-echocardiography-subcostal-abdominal-aorta",
+          "label": "Subcostal Abdominal Aorta"
+        },
+        {
+          "id": "cardiac-echocardiography-subcostal-situs-view",
+          "label": "Subcostal Situs View"
+        },
+        {
+          "id": "cardiac-echocardiography-suprasternal-notch-view-long",
+          "label": "Suprasternal Notch View- Long"
+        },
+        {
+          "id": "cardiac-echocardiography-suprasternal-notch-view-short",
+          "label": "Suprasternal Notch View- Short"
+        },
+        {
+          "id": "cardiac-echocardiography-left-atrium-with-pulmonary-veins-with-suprasternal-notch",
+          "label": "Left Atrium with Pulmonary Veins with Suprasternal Notch"
+        },
+        {
+          "id": "cardiac-echocardiography-pulmonary-artery-branches",
+          "label": "Pulmonary Artery Branches"
+        },
+        {
+          "id": "cardiac-echocardiography-ductal-view",
+          "label": "Ductal View"
+        },
+        {
+          "id": "cardiac-echocardiography-arch-sidedness",
+          "label": "Arch Sidedness"
+        },
+        {
+          "id": "cardiac-echocardiography-scanning-complex-anomolies",
+          "label": "Scanning Complex Anomolies"
+        },
+        {
+          "id": "cardiac-echocardiography-scanning-post-surgical-repairs",
+          "label": "Scanning Post-Surgical Repairs"
+        },
+        {
+          "id": "cardiac-echocardiography-simpson-s-rule-91ca2f8424",
+          "label": "Simpson’s Rule"
+        },
+        {
+          "id": "cardiac-echocardiography-proximal-isovelocity-surface-area-ffdedc1cde",
+          "label": "Proximal Isovelocity Surface Area"
+        },
+        {
+          "id": "cardiac-echocardiography-diastology",
+          "label": "Diastology"
+        },
+        {
+          "id": "cardiac-echocardiography-stress-echo",
+          "label": "Stress Echo"
+        },
+        {
+          "id": "cardiac-echocardiography-continuity-equation-75156b45cf",
+          "label": "Continuity Equation"
+        }
+      ]
+    },
+    {
+      "title": "EQUIPMENT",
+      "skills": [
+        {
+          "id": "cardiac-echocardiography-phillips",
+          "label": "Phillips"
+        },
+        {
+          "id": "cardiac-echocardiography-siemens",
+          "label": "Siemens"
+        },
+        {
+          "id": "cardiac-echocardiography-toshiba",
+          "label": "Toshiba"
+        },
+        {
+          "id": "cardiac-echocardiography-hitachi",
+          "label": "Hitachi"
+        },
+        {
+          "id": "cardiac-echocardiography-general-electric",
+          "label": "General Electric"
+        },
+        {
+          "id": "cardiac-echocardiography-hp",
+          "label": "HP"
+        },
+        {
+          "id": "cardiac-echocardiography-other",
+          "label": "Other"
+        }
+      ]
+    },
+    {
+      "title": "AGE SPECIFIC EXPERIENCE",
+      "skills": [
+        {
+          "id": "cardiac-echocardiography-newborn-neonate-birth-to-30-days",
+          "label": "Newborn/Neonate (birth to 30 days)"
+        },
+        {
+          "id": "cardiac-echocardiography-infant-1-month-to-1-year",
+          "label": "Infant (1 month to 1 year)"
+        },
+        {
+          "id": "cardiac-echocardiography-toddler-1-year-to-3-years",
+          "label": "Toddler (1 year to 3 years)"
+        },
+        {
+          "id": "cardiac-echocardiography-preschooler-3-years-to-5-years",
+          "label": "Preschooler (3 years to 5 years)"
+        },
+        {
+          "id": "cardiac-echocardiography-school-age-child-5-years-to-12-years",
+          "label": "School Age Child (5 years to 12 years)"
+        },
+        {
+          "id": "cardiac-echocardiography-adolescents-12-years-to-18-years",
+          "label": "Adolescents (12 years to 18 years)"
+        },
+        {
+          "id": "cardiac-echocardiography-young-adults-18-years-to-39-years",
+          "label": "Young Adults (18 years to 39 years)"
+        },
+        {
+          "id": "cardiac-echocardiography-middle-adults-39-to-64-years",
+          "label": "Middle Adults (39 to 64 years)"
+        },
+        {
+          "id": "cardiac-echocardiography-geriatric-adults-65-years",
+          "label": "Geriatric Adults (65+ years)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "id": "sterile-processing-technologist",
+  "slug": "sterile-processing-technologist",
+  "title": "STERILE PROCESSING TECHNOLOGIST",
+  "category": "Allied/Other",
+  "description": "Skills checklist covering STERILE PROCESSING TECHNOLOGIST.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "Processing",
+      "skills": [
+        {
+          "id": "sterile-processing-technologist-single-instruments",
+          "label": "Single instruments"
+        },
+        {
+          "id": "sterile-processing-technologist-endoscopes",
+          "label": "Endoscopes"
+        },
+        {
+          "id": "sterile-processing-technologist-repair",
+          "label": "Repair"
+        },
+        {
+          "id": "sterile-processing-technologist-sets-trays",
+          "label": "Sets/ Trays"
+        },
+        {
+          "id": "sterile-processing-technologist-care-of-instruments",
+          "label": "Care of instruments"
+        },
+        {
+          "id": "sterile-processing-technologist-other-list",
+          "label": "Other (list):"
+        }
+      ]
+    },
+    {
+      "title": "Decontamination",
+      "skills": [
+        {
+          "id": "sterile-processing-technologist-manual-cleaning",
+          "label": "Manual cleaning"
+        },
+        {
+          "id": "sterile-processing-technologist-washer-sterilizer",
+          "label": "Washer sterilizer"
+        },
+        {
+          "id": "sterile-processing-technologist-soiled-linen",
+          "label": "Soiled linen"
+        },
+        {
+          "id": "sterile-processing-technologist-disinfectants",
+          "label": "Disinfectants"
+        },
+        {
+          "id": "sterile-processing-technologist-sharps",
+          "label": "Sharps"
+        },
+        {
+          "id": "sterile-processing-technologist-disposable-items",
+          "label": "Disposable items"
+        },
+        {
+          "id": "sterile-processing-technologist-cleaning-equipment",
+          "label": "Cleaning equipment"
+        },
+        {
+          "id": "sterile-processing-technologist-detergents",
+          "label": "Detergents"
+        },
+        {
+          "id": "sterile-processing-technologist-dress-code",
+          "label": "Dress code"
+        },
+        {
+          "id": "sterile-processing-technologist-other-list-9fc11da557",
+          "label": "Other (list):"
+        }
+      ]
+    },
+    {
+      "title": "Steam Sterilization",
+      "skills": [
+        {
+          "id": "sterile-processing-technologist-chart-recording",
+          "label": "Chart recording"
+        },
+        {
+          "id": "sterile-processing-technologist-biological-monitoring",
+          "label": "Biological monitoring"
+        },
+        {
+          "id": "sterile-processing-technologist-time",
+          "label": "Time"
+        },
+        {
+          "id": "sterile-processing-technologist-testing-monitoring",
+          "label": "Testing/ Monitoring"
+        },
+        {
+          "id": "sterile-processing-technologist-other-list-cbbec544d1",
+          "label": "Other (list):"
+        }
+      ]
+    },
+    {
+      "title": "Tests",
+      "skills": [
+        {
+          "id": "sterile-processing-technologist-test-control",
+          "label": "Test control"
+        },
+        {
+          "id": "sterile-processing-technologist-recording",
+          "label": "Recording"
+        },
+        {
+          "id": "sterile-processing-technologist-other-list-9bdd3dce0e",
+          "label": "Other (list):"
+        }
+      ]
+    },
+    {
+      "title": "Assembly andPreparation",
+      "skills": [
+        {
+          "id": "sterile-processing-technologist-wrapping-materials",
+          "label": "Wrapping materials"
+        },
+        {
+          "id": "sterile-processing-technologist-autoclave-tape",
+          "label": "Autoclave tape"
+        },
+        {
+          "id": "sterile-processing-technologist-dust-covers",
+          "label": "Dust covers"
+        },
+        {
+          "id": "sterile-processing-technologist-proper-towel-linen-folding",
+          "label": "Proper towel/ linen folding"
+        },
+        {
+          "id": "sterile-processing-technologist-proper-labeling",
+          "label": "Proper labeling"
+        },
+        {
+          "id": "sterile-processing-technologist-expiration-dates",
+          "label": "Expiration dates"
+        },
+        {
+          "id": "sterile-processing-technologist-packing-for-steam",
+          "label": "Packing for steam"
+        },
+        {
+          "id": "sterile-processing-technologist-heat-sealing",
+          "label": "Heat sealing"
+        },
+        {
+          "id": "sterile-processing-technologist-instrument-count-sheets",
+          "label": "Instrument count sheets"
+        },
+        {
+          "id": "sterile-processing-technologist-placing-instruments-on-trays",
+          "label": "Placing instruments on trays"
+        },
+        {
+          "id": "sterile-processing-technologist-other-list-966aceb1c0",
+          "label": "Other (list):"
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Competencies",
+      "skills": [
+        {
+          "id": "sterile-processing-technologist-infant-birth-1-year",
+          "label": "Infant (Birth - 1 year)"
+        },
+        {
+          "id": "sterile-processing-technologist-preschooler-ages-2-5-years",
+          "label": "Preschooler (ages 2-5 years)"
+        },
+        {
+          "id": "sterile-processing-technologist-childhood-ages-6-12-years",
+          "label": "Childhood (ages 6-12 years)"
+        },
+        {
+          "id": "sterile-processing-technologist-adolescents-ages-13-21-years",
+          "label": "Adolescents (ages 13-21 years)"
+        },
+        {
+          "id": "sterile-processing-technologist-young-adults-ages-22-39-years",
+          "label": "Young Adults (ages 22-39 years)"
+        },
+        {
+          "id": "sterile-processing-technologist-adults-ages-40-64-years",
+          "label": "Adults (ages 40-64 years)"
+        },
+        {
+          "id": "sterile-processing-technologist-older-adults-ages-65-79-years",
+          "label": "Older Adults (ages 65-79 years)"
+        },
+        {
+          "id": "sterile-processing-technologist-elderly-ages-80-years",
+          "label": "Elderly (ages 80+ years)"
+        }
+      ]
+    }
+  ]
+}

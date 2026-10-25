@@ -1,0 +1,593 @@
+SOURCE SNAPSHOT
+URL: https://www.rehabilitycare.com/checklists/Oncology.html
+Index group: Nurse Skills Checklists
+Index title: Oncology
+Document title: ONCOLOGY NURSING CHECKLIST
+Fetched: 2026-10-25T00:42:43.688Z
+Rating panel count: 176
+Rendered widget count: 176
+Rated row count: 176
+Scrolled to bottom: true
+
+--- Rendered page text ---
+	 	ONCOLOGY NURSING CHECKLIST
+   NAME		 	 
+
+	
+	
+	
+
+   LAST 4 OF SSN		 	 	 
+
+	
+	
+	
+
+   DATE	
+	 	 
+
+	
+	
+	
+
+	I hereby certify that ALL information I have provided on this skills checklist and all other documentation, is true and accurate. I understand and acknowledge that any misrepresentation or omission may result in disqualification from employment and/or immediate termination.	 
+
+	
+
+Instructions: This checklist is meant to serve as a general guideline for our client facilities as to the level of your skills within your nursing specialty. Please use the scale below to describe your experience/expertise in each area listed below.	 
+Proficiency Scale:	1 = No Experience
+2 = Need Training
+3 = Able to perform with supervision
+4 = Able to perform independently
+
+	 
+ 	 	 	 
+Rating Stars (Click)	RADIATION THERAPY:	1	2	3	4	 
+
+	Skin Assessment					 
+
+	Total Body Irradiation					 
+
+	Side Effect Management					 
+
+	External Radiotherapy					 
+
+	Brachytherapy					 
+
+	Radiation Safety Precautions					 
+
+	Intraoperative Radiation					 
+Rating Stars (Click)	ONCOLOGY PATIENT CARE:	1	2	3	4	 
+
+	Renal Failure					 
+
+	Fever					 
+
+	Pneumonia					 
+
+	Cqrdiac Arrhymias					 
+
+	Hypercalcemia					 
+
+	Hyperkalemia					 
+
+	Pancreatitis					 
+
+	Pulmonary Embolism					 
+
+	Bowel Obstruction					 
+
+	Diabetes					 
+
+	Pneumothorax					 
+
+	Stress Fractures					 
+
+	RespiratoryDistress					 
+
+	Spinal Cord Compression					 
+
+	GI Bleed					 
+
+	Pleural Effusion					 
+
+	Infection					 
+
+	Hypokalemia					 
+
+	DIC					 
+
+	Atlelectasis					 
+
+	Lymphedema					 
+Rating Stars (Click)	VASCULAR DEVICES:	1	2	3	4	 
+
+	Flush Catheter					 
+
+	Punctured Catheter					 
+
+	Chemo Port					 
+
+	Omega-Port					 
+
+	S.E.A. Port					 
+
+	Port-A-Cath					 
+
+	Opti-Port					 
+
+	PICC Lines					 
+
+	Obtain Blood Specimens					 
+
+	Line Insertion Assistance					 
+
+	De-Clotting Ports					 
+
+	Groshong Catheters					 
+
+	Catheter Port					 
+
+	Site Care					 
+
+	Broviac Catheters					 
+
+	Patient/Teaching					 
+
+	Hickan Catheters					 
+Rating Stars (Click)	CARE OF PATIENTS WITH:	1	2	3	4	 
+
+	Foley Catheter Irrigations					 
+
+	CVP Line Insertion					 
+
+	Jejunostomy Tubes					 
+
+	Wound Care					 
+
+	Colostomy Care					 
+
+	TURP					 
+
+	Reverse Isolation					 
+
+	Liver Biopsy					 
+
+	Platelet Precautions					 
+
+	Accucheck					 
+
+	NG Tube Insertion					 
+
+	Suprapubic Catheter					 
+
+	Ileostomy					 
+
+	Thoracentesis					 
+
+	Isolation					 
+
+	Foley Catheter Irrigations					 
+
+	Bone Marrow Biopsy					 
+
+	Enterostomal Care					 
+
+	Chest Tube Care					 
+
+	Paracentesis					 
+
+	Gastrostomy Tube					 
+
+	Narcotic Infusion					 
+
+	Hemodialysis					 
+
+	Nephrostomy Tube					 
+
+	Pain Management					 
+
+	Pulse Oximetry					 
+
+	Fistulas/Shunts					 
+
+	Seizure Precautions					 
+
+	Peritoneal Dialysis					 
+
+	Nasotracheal Suctioning					 
+
+	PCA Pumps					 
+Rating Stars (Click)	CARDIOVASCULAR:	1	2	3	4	 
+
+	Hyperalimentation					 
+
+	Peripheral Blood Stem Cells					 
+
+	Packed RBC’s					 
+
+	IV Fluid Hydration					 
+
+	Venoclusive Disease					 
+
+	Fresh Frozen Plasma					 
+
+	Infections					 
+
+	Pneumonitis					 
+
+	Graft Rejection					 
+
+	Platelets					 
+
+	WBC/Lukocytes					 
+
+	Blood /Byproducts					 
+
+	Antivirals					 
+
+	Donor Education					 
+
+	Allogeneic BMT					 
+
+	Antibiotics					 
+
+	GVHD Graft					 
+
+	Autologous BMT					 
+
+	Antifungals					 
+
+	Implantable Infusion Pumps					 
+
+	Medtronic					 
+
+	Infusaid					 
+
+	Ambulatory Infusion Pumps					 
+
+	Synchormed					 
+
+	Cormed					 
+
+	Pharmacia					 
+
+	Auto Syringe					 
+
+	Pancretec					 
+
+	Patency Maintenance					 
+
+	Patient Teaching					 
+Rating Stars (Click)	PSYCHO & SOCIAL CARE:	1	2	3	4	 
+
+	Palliative Care					 
+
+	Hospice Care					 
+
+	Family Support					 
+
+	Counseling/Death/Dying					 
+
+	Identifying Support Groups					 
+
+	Advance Directives					 
+
+	Identifying Resources					 
+
+	Health Care Proxy					 
+Rating Stars (Click)	PHARMACOLOGY:	1	2	3	4	 
+
+	Floxuridine/FUDR					 
+
+	Doxorubicin/Adrianycin					 
+
+	Heparin/Coumadin					 
+
+	Carmustine/BiCNU					 
+
+	Dopamine					 
+
+	Cistplatin					 
+
+	Mitonycin/Mutanycin					 
+
+	Dilantin					 
+
+	Fluorouracil/-FU					 
+
+	Usulfan/Myleran					 
+
+	Neupogen/Epogen					 
+
+	Hydroxyurea/Hydrea					 
+
+	Corticosteroids					 
+
+	Vincristine/Oncovin					 
+
+	Methotrexate/Amethopterin					 
+
+	Morphine					 
+
+	Etoposide/VP-6-					 
+
+	Cyclophosphamide/Cytoxan					 
+
+	Decadron					 
+
+	Belomycin/Blenoxane					 
+
+	Vinblastine/Velban					 
+
+	Melphalan/Alkeran					 
+
+	IV Care/Skills					 
+
+	Chemotherapy Adm					 
+
+	IM/SQ					 
+
+	IVPB					 
+
+	IV Push/Intrathecal					 
+Rating Stars (Click)	ONCOLOGY & GENERAL CARE:	1	2	3	4	 
+
+	Thrombocytopenia					 
+
+	Stomatitis					 
+
+	Hemorrhabe					 
+
+	Oncology PCU					 
+
+	Neuropathy					 
+
+	Bone Marrow Transplant					 
+
+	Death /Dying					 
+
+	Venous Access Devices					 
+
+	Electrolyte Imbalance					 
+
+	Palliative/Hospice Care					 
+
+	Neutropenia					 
+
+	Pain Management					 
+
+	Telemetry					 
+
+	Nutritional Needs					 
+
+	Immunosuppression					 
+
+	IV Maintenance					 
+
+	Septic Shock					 
+
+	Vomiting/Diarrhea/Nausea					 
+
+	Skin Care					 
+
+	Blood/Blood Byproducts					 
+
+	Normal Serum Labs Values					 
+
+	Radiation Therapy					 
+
+	Surgical Patient Care					 
+
+	Chemotherapy Protocols					 
+
+	Implantable Vascular Ports					 
+
+	Patient Teaching					 
+
+	Implantable Infusion Pumps					 
+Rating Stars (Click)	Age Specific Competencies	1	2	3	4	 
+
+	Infant (Birth - 1 year)					 
+
+	Preschooler (ages 2-5 years)					 
+
+	Childhood (ages 6-12 years)					 
+
+	Adolescents (ages 13-21 years)					 
+
+	Young Adults (ages 22-39 years)					 
+
+	Adults (ages 40-64 years)					 
+
+	Older Adults (ages 65-79 years)					 
+
+	Elderly (ages 80+ years)					 
+Reset	Print	Submit
+
+--- Counted proficiency content (rendered whitespace normalized) ---
+SECTION	RADIATION THERAPY:
+SKILL	Skin Assessment
+SKILL	Total Body Irradiation
+SKILL	Side Effect Management
+SKILL	External Radiotherapy
+SKILL	Brachytherapy
+SKILL	Radiation Safety Precautions
+SKILL	Intraoperative Radiation
+SECTION	ONCOLOGY PATIENT CARE:
+SKILL	Renal Failure
+SKILL	Fever
+SKILL	Pneumonia
+SKILL	Cqrdiac Arrhymias
+SKILL	Hypercalcemia
+SKILL	Hyperkalemia
+SKILL	Pancreatitis
+SKILL	Pulmonary Embolism
+SKILL	Bowel Obstruction
+SKILL	Diabetes
+SKILL	Pneumothorax
+SKILL	Stress Fractures
+SKILL	RespiratoryDistress
+SKILL	Spinal Cord Compression
+SKILL	GI Bleed
+SKILL	Pleural Effusion
+SKILL	Infection
+SKILL	Hypokalemia
+SKILL	DIC
+SKILL	Atlelectasis
+SKILL	Lymphedema
+SECTION	VASCULAR DEVICES:
+SKILL	Flush Catheter
+SKILL	Punctured Catheter
+SKILL	Chemo Port
+SKILL	Omega-Port
+SKILL	S.E.A. Port
+SKILL	Port-A-Cath
+SKILL	Opti-Port
+SKILL	PICC Lines
+SKILL	Obtain Blood Specimens
+SKILL	Line Insertion Assistance
+SKILL	De-Clotting Ports
+SKILL	Groshong Catheters
+SKILL	Catheter Port
+SKILL	Site Care
+SKILL	Broviac Catheters
+SKILL	Patient/Teaching
+SKILL	Hickan Catheters
+SECTION	CARE OF PATIENTS WITH:
+SKILL	Foley Catheter Irrigations
+SKILL	CVP Line Insertion
+SKILL	Jejunostomy Tubes
+SKILL	Wound Care
+SKILL	Colostomy Care
+SKILL	TURP
+SKILL	Reverse Isolation
+SKILL	Liver Biopsy
+SKILL	Platelet Precautions
+SKILL	Accucheck
+SKILL	NG Tube Insertion
+SKILL	Suprapubic Catheter
+SKILL	Ileostomy
+SKILL	Thoracentesis
+SKILL	Isolation
+SKILL	Foley Catheter Irrigations
+SKILL	Bone Marrow Biopsy
+SKILL	Enterostomal Care
+SKILL	Chest Tube Care
+SKILL	Paracentesis
+SKILL	Gastrostomy Tube
+SKILL	Narcotic Infusion
+SKILL	Hemodialysis
+SKILL	Nephrostomy Tube
+SKILL	Pain Management
+SKILL	Pulse Oximetry
+SKILL	Fistulas/Shunts
+SKILL	Seizure Precautions
+SKILL	Peritoneal Dialysis
+SKILL	Nasotracheal Suctioning
+SKILL	PCA Pumps
+SECTION	CARDIOVASCULAR:
+SKILL	Hyperalimentation
+SKILL	Peripheral Blood Stem Cells
+SKILL	Packed RBC’s
+SKILL	IV Fluid Hydration
+SKILL	Venoclusive Disease
+SKILL	Fresh Frozen Plasma
+SKILL	Infections
+SKILL	Pneumonitis
+SKILL	Graft Rejection
+SKILL	Platelets
+SKILL	WBC/Lukocytes
+SKILL	Blood /Byproducts
+SKILL	Antivirals
+SKILL	Donor Education
+SKILL	Allogeneic BMT
+SKILL	Antibiotics
+SKILL	GVHD Graft
+SKILL	Autologous BMT
+SKILL	Antifungals
+SKILL	Implantable Infusion Pumps
+SKILL	Medtronic
+SKILL	Infusaid
+SKILL	Ambulatory Infusion Pumps
+SKILL	Synchormed
+SKILL	Cormed
+SKILL	Pharmacia
+SKILL	Auto Syringe
+SKILL	Pancretec
+SKILL	Patency Maintenance
+SKILL	Patient Teaching
+SECTION	PSYCHO & SOCIAL CARE:
+SKILL	Palliative Care
+SKILL	Hospice Care
+SKILL	Family Support
+SKILL	Counseling/Death/Dying
+SKILL	Identifying Support Groups
+SKILL	Advance Directives
+SKILL	Identifying Resources
+SKILL	Health Care Proxy
+SECTION	PHARMACOLOGY:
+SKILL	Floxuridine/FUDR
+SKILL	Doxorubicin/Adrianycin
+SKILL	Heparin/Coumadin
+SKILL	Carmustine/BiCNU
+SKILL	Dopamine
+SKILL	Cistplatin
+SKILL	Mitonycin/Mutanycin
+SKILL	Dilantin
+SKILL	Fluorouracil/-FU
+SKILL	Usulfan/Myleran
+SKILL	Neupogen/Epogen
+SKILL	Hydroxyurea/Hydrea
+SKILL	Corticosteroids
+SKILL	Vincristine/Oncovin
+SKILL	Methotrexate/Amethopterin
+SKILL	Morphine
+SKILL	Etoposide/VP-6-
+SKILL	Cyclophosphamide/Cytoxan
+SKILL	Decadron
+SKILL	Belomycin/Blenoxane
+SKILL	Vinblastine/Velban
+SKILL	Melphalan/Alkeran
+SKILL	IV Care/Skills
+SKILL	Chemotherapy Adm
+SKILL	IM/SQ
+SKILL	IVPB
+SKILL	IV Push/Intrathecal
+SECTION	ONCOLOGY & GENERAL CARE:
+SKILL	Thrombocytopenia
+SKILL	Stomatitis
+SKILL	Hemorrhabe
+SKILL	Oncology PCU
+SKILL	Neuropathy
+SKILL	Bone Marrow Transplant
+SKILL	Death /Dying
+SKILL	Venous Access Devices
+SKILL	Electrolyte Imbalance
+SKILL	Palliative/Hospice Care
+SKILL	Neutropenia
+SKILL	Pain Management
+SKILL	Telemetry
+SKILL	Nutritional Needs
+SKILL	Immunosuppression
+SKILL	IV Maintenance
+SKILL	Septic Shock
+SKILL	Vomiting/Diarrhea/Nausea
+SKILL	Skin Care
+SKILL	Blood/Blood Byproducts
+SKILL	Normal Serum Labs Values
+SKILL	Radiation Therapy
+SKILL	Surgical Patient Care
+SKILL	Chemotherapy Protocols
+SKILL	Implantable Vascular Ports
+SKILL	Patient Teaching
+SKILL	Implantable Infusion Pumps
+SECTION	Age Specific Competencies
+SKILL	Infant (Birth - 1 year)
+SKILL	Preschooler (ages 2-5 years)
+SKILL	Childhood (ages 6-12 years)
+SKILL	Adolescents (ages 13-21 years)
+SKILL	Young Adults (ages 22-39 years)
+SKILL	Adults (ages 40-64 years)
+SKILL	Older Adults (ages 65-79 years)
+SKILL	Elderly (ages 80+ years)

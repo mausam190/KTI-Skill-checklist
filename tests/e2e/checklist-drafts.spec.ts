@@ -1,0 +1,91 @@
+import icu from "../../data/checklists/icu.json" with { type: "json" };
+import { expect, test } from "@playwright/test";
+
+const key = (slug: string) => `kti-health:checklist-draft:${slug}`;
+
+test("drafts survive immediate navigation and reload and remain isolated by slug", async ({ page }) => {
+  await page.goto("/checklists/icu");
+  await expect(page.getByLabel("Date", { exact: true })).not.toHaveValue("");
+  await page.getByRole("textbox", { name: "Full name", exact: true }).fill("Draft Applicant");
+  await page.getByRole("textbox", { name: "Email", exact: true }).fill("unfinished@");
+  await page.getByRole("textbox", { name: "Last 4 SSN", exact: true }).fill("00");
+  await page.getByLabel("Date", { exact: true }).fill("2026-10-20");
+  await page.getByRole("checkbox").check();
+  await page.getByRole("group", { name: icu.sections[0].skills[0].label, exact: true }).getByRole("radio", { name: "3 — Able to perform with supervision", exact: true }).check();
+  await expect(page.getByText("Draft saved", { exact: true })).toBeVisible();
+  await page.getByRole("textbox", { name: "Full name", exact: true }).fill("Latest Applicant");
+  await page.getByRole("link", { name: "All checklists" }).click();
+  await page.getByRole("link", { name: /^Medical Assistant / }).click();
+  await expect(page.getByRole("textbox", { name: "Full name", exact: true })).toHaveValue("");
+  await page.getByRole("textbox", { name: "Full name", exact: true }).fill("Different Applicant");
+  await page.goto("/checklists/icu");
+  await expect(page.getByRole("textbox", { name: "Full name", exact: true })).toHaveValue("Latest Applicant");
+  await expect(page.getByRole("textbox", { name: "Email", exact: true })).toHaveValue("unfinished@");
+  await expect(page.getByRole("textbox", { name: "Last 4 SSN", exact: true })).toHaveValue("00");
+  await expect(page.getByLabel("Date", { exact: true })).toHaveValue("2026-10-20");
+  await expect(page.getByRole("checkbox")).toBeChecked();
+  await expect(page.getByRole("progressbar")).toHaveAttribute("value", "1");
+  await page.getByRole("textbox", { name: "Phone", exact: true }).fill("123");
+  await page.reload();
+  await expect(page.getByRole("textbox", { name: "Phone", exact: true })).toHaveValue("123");
+  await page.getByRole("button", { name: "Submit", exact: true }).click();
+  expect(await page.evaluate((draftKey) => localStorage.getItem(draftKey), key("icu"))).not.toBeNull();
+  page.once("dialog", (dialog) => dialog.accept());
+  await page.getByRole("button", { name: "Reset", exact: true }).click();
+  await expect(page.getByText("Draft cleared", { exact: true })).toBeVisible();
+  await page.reload();
+  await expect(page.getByRole("textbox", { name: "Full name", exact: true })).toHaveValue("");
+  expect(await page.evaluate((draftKey) => localStorage.getItem(draftKey), key("icu"))).toBeNull();
+  await page.goto("/checklists/medical-assistant");
+  await expect(page.getByRole("textbox", { name: "Full name", exact: true })).toHaveValue("Different Applicant");
+});
+
+test("section bulk ratings undo mixed values and row shortcuts stay scoped", async ({ page }) => {
+  await page.goto("/checklists/icu");
+  const first = page.getByRole("group", { name: icu.sections[0].skills[0].label, exact: true });
+  const second = page.getByRole("group", { name: icu.sections[0].skills[1].label, exact: true });
+  await first.focus();
+  await page.keyboard.press("2");
+  await expect(first.getByRole("radio", { name: "2 — Need Training", exact: true })).toBeChecked();
+  await page.keyboard.press("Control+3");
+  await expect(first.getByRole("radio", { name: "2 — Need Training", exact: true })).toBeChecked();
+  const section = page.locator(".checklist-section").first();
+  await section.getByRole("combobox").selectOption("4");
+  await section.getByRole("button", { name: "Apply to section", exact: true }).click();
+  await expect(first.getByRole("radio", { name: "4 — Able to perform independently", exact: true })).toBeChecked();
+  await expect(second.getByRole("radio", { name: "4 — Able to perform independently", exact: true })).toBeChecked();
+  await expect(page.getByRole("progressbar")).toHaveAttribute("value", String(icu.sections[0].skills.length));
+  await section.getByRole("button", { name: "Undo", exact: true }).click();
+  await expect(first.getByRole("radio", { name: "2 — Need Training", exact: true })).toBeChecked();
+  await expect(second.locator("input:checked")).toHaveCount(0);
+  await expect(page.getByRole("progressbar")).toHaveAttribute("value", "1");
+  await section.getByRole("button", { name: "Apply to section", exact: true }).click();
+  await first.focus();
+  await page.keyboard.press("1");
+  await expect(section.getByRole("button", { name: "Undo", exact: true })).toBeDisabled();
+  await page.getByRole("textbox", { name: "Full name", exact: true }).fill("1234");
+  await expect(first.getByRole("radio", { name: "1 — No Experience", exact: true })).toBeChecked();
+  await page.reload();
+  await expect(first.getByRole("radio", { name: "1 — No Experience", exact: true })).toBeChecked();
+  await expect(second.getByRole("radio", { name: "4 — Able to perform independently", exact: true })).toBeChecked();
+});
+
+test("corrupt drafts and blocked storage leave a usable form with honest status", async ({ page }) => {
+  await page.goto("/");
+  await page.evaluate((draftKey) => localStorage.setItem(draftKey, "{bad"), key("icu"));
+  await page.goto("/checklists/icu");
+  await expect(page.getByText(/Saved draft could not be restored/)).toBeVisible();
+  await page.getByRole("textbox", { name: "Full name", exact: true }).fill("New Applicant");
+  await expect(page.getByText("Draft saved", { exact: true })).toBeVisible();
+  await page.addInitScript(() => {
+    Object.defineProperty(window, "localStorage", { get() { throw new DOMException("Blocked", "SecurityError"); } });
+  });
+  await page.reload();
+  await expect(page.getByText(/Browser storage is unavailable/)).toBeVisible();
+  await page.getByRole("textbox", { name: "Full name", exact: true }).fill("Still usable");
+  const row = page.getByRole("group", { name: icu.sections[0].skills[0].label, exact: true });
+  await row.focus();
+  await page.keyboard.press("3");
+  await expect(page.getByRole("progressbar")).toHaveAttribute("value", "1");
+  await expect(page.getByText(/Browser storage is unavailable/)).toBeVisible();
+});

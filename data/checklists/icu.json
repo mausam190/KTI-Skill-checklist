@@ -1,0 +1,653 @@
+{
+  "id": "icu",
+  "slug": "icu",
+  "title": "ICU",
+  "category": "Nurse",
+  "description": "Skills checklist covering ICU.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "Cardiac",
+      "skills": [
+        {
+          "id": "icu-defibrillation-cardioversion",
+          "label": "Defibrillation/Cardioversion"
+        },
+        {
+          "id": "icu-assisting-with-insertion-of-central-lines",
+          "label": "Assisting with Insertion of Central Lines"
+        },
+        {
+          "id": "icu-pacemakers-external",
+          "label": "Pacemakers‐External"
+        },
+        {
+          "id": "icu-permanent-or-temporary-pacemaker",
+          "label": "Permanent or Temporary Pacemaker"
+        },
+        {
+          "id": "icu-cardiac-arrest-cpr",
+          "label": "Cardiac Arrest/CPR"
+        },
+        {
+          "id": "icu-a-line-transducer-setup-d-c",
+          "label": "A‐Line (Transducer setup‐D/C)"
+        },
+        {
+          "id": "icu-swan-ganz-transducer-setup-d-c",
+          "label": "Swan Ganz (Transducer setup‐D/C)"
+        },
+        {
+          "id": "icu-balloon-pump-iabp",
+          "label": "Balloon Pump (IABP)"
+        },
+        {
+          "id": "icu-svo2-monitoring",
+          "label": "SVO2 Monitoring"
+        },
+        {
+          "id": "icu-automatic-internal-cardioverter-defib",
+          "label": "Automatic Internal Cardioverter Defib"
+        }
+      ]
+    },
+    {
+      "title": "Care of patient with",
+      "skills": [
+        {
+          "id": "icu-aneurysm",
+          "label": "Aneurysm"
+        },
+        {
+          "id": "icu-acute-mi-unstable-angina",
+          "label": "Acute MI/Unstable Angina"
+        },
+        {
+          "id": "icu-cardiogenic-hypovolemic-shock",
+          "label": "Cardiogenic/Hypovolemic Shock"
+        },
+        {
+          "id": "icu-pre-post-cardiac-surgery",
+          "label": "Pre/Post Cardiac Surgery"
+        },
+        {
+          "id": "icu-heart-transplant",
+          "label": "Heart Transplant"
+        },
+        {
+          "id": "icu-ptca",
+          "label": "PTCA"
+        },
+        {
+          "id": "icu-copd",
+          "label": "COPD"
+        },
+        {
+          "id": "icu-ards",
+          "label": "ARDS"
+        },
+        {
+          "id": "icu-pulmonary-embolism",
+          "label": "Pulmonary Embolism"
+        },
+        {
+          "id": "icu-pulmonary-edema",
+          "label": "Pulmonary Edema"
+        },
+        {
+          "id": "icu-pneumonia",
+          "label": "Pneumonia"
+        },
+        {
+          "id": "icu-inhalation-injuries",
+          "label": "Inhalation Injuries"
+        },
+        {
+          "id": "icu-cva",
+          "label": "CVA"
+        },
+        {
+          "id": "icu-seizure-disorder",
+          "label": "Seizure Disorder"
+        },
+        {
+          "id": "icu-overdose",
+          "label": "Overdose"
+        },
+        {
+          "id": "icu-neuro-injury-trauma",
+          "label": "Neuro Injury/Trauma"
+        },
+        {
+          "id": "icu-pre-post-neuro-surgery",
+          "label": "Pre/Post Neuro Surgery"
+        },
+        {
+          "id": "icu-cranial-hemorrhage",
+          "label": "Cranial Hemorrhage"
+        },
+        {
+          "id": "icu-aphasia",
+          "label": "Aphasia"
+        },
+        {
+          "id": "icu-multiple-sclerosis",
+          "label": "Multiple Sclerosis"
+        },
+        {
+          "id": "icu-pancreatitis",
+          "label": "Pancreatitis"
+        },
+        {
+          "id": "icu-gi-bleed",
+          "label": "GI Bleed"
+        },
+        {
+          "id": "icu-esophageal-bleeding",
+          "label": "Esophageal Bleeding"
+        },
+        {
+          "id": "icu-bowel-obstruction",
+          "label": "Bowel Obstruction"
+        },
+        {
+          "id": "icu-liver-transplant",
+          "label": "Liver Transplant"
+        },
+        {
+          "id": "icu-paralitic-ileus",
+          "label": "Paralitic Ileus"
+        },
+        {
+          "id": "icu-turp",
+          "label": "TURP"
+        },
+        {
+          "id": "icu-shunts-and-fistulas",
+          "label": "Shunts and Fistulas"
+        },
+        {
+          "id": "icu-nephrectomy",
+          "label": "Nephrectomy"
+        },
+        {
+          "id": "icu-renal-transplant",
+          "label": "Renal Transplant"
+        },
+        {
+          "id": "icu-renal-trauma",
+          "label": "Renal Trauma"
+        }
+      ]
+    },
+    {
+      "title": "Use and Administration of the following",
+      "skills": [
+        {
+          "id": "icu-atropine",
+          "label": "Atropine"
+        },
+        {
+          "id": "icu-bretylol",
+          "label": "Bretylol"
+        },
+        {
+          "id": "icu-bumex",
+          "label": "Bumex"
+        },
+        {
+          "id": "icu-digoxin",
+          "label": "Digoxin"
+        },
+        {
+          "id": "icu-dopamine",
+          "label": "Dopamine"
+        },
+        {
+          "id": "icu-dobutrex",
+          "label": "Dobutrex"
+        },
+        {
+          "id": "icu-inderal",
+          "label": "Inderal"
+        },
+        {
+          "id": "icu-inocor",
+          "label": "Inocor"
+        },
+        {
+          "id": "icu-isuprel",
+          "label": "Isuprel"
+        },
+        {
+          "id": "icu-lidocaine",
+          "label": "Lidocaine"
+        },
+        {
+          "id": "icu-neosynephrine-nipride",
+          "label": "Neosynephrine/Nipride"
+        },
+        {
+          "id": "icu-ntg",
+          "label": "NTG"
+        },
+        {
+          "id": "icu-pronestyl",
+          "label": "Pronestyl"
+        },
+        {
+          "id": "icu-titrate-morphine",
+          "label": "Titrate Morphine"
+        },
+        {
+          "id": "icu-verapamil",
+          "label": "Verapamil"
+        },
+        {
+          "id": "icu-thrombolitic-agents",
+          "label": "Thrombolitic Agents"
+        },
+        {
+          "id": "icu-prep-titration-of-emergency-drugs",
+          "label": "Prep/Titration of Emergency Drugs"
+        },
+        {
+          "id": "icu-aminophylline",
+          "label": "Aminophylline"
+        },
+        {
+          "id": "icu-corticosteroids",
+          "label": "Corticosteroids"
+        },
+        {
+          "id": "icu-bronkosol",
+          "label": "Bronkosol"
+        },
+        {
+          "id": "icu-ventolin",
+          "label": "Ventolin"
+        },
+        {
+          "id": "icu-alupent",
+          "label": "Alupent"
+        },
+        {
+          "id": "icu-decadron",
+          "label": "Decadron"
+        },
+        {
+          "id": "icu-dilantin",
+          "label": "Dilantin"
+        },
+        {
+          "id": "icu-magnesium-sulfate",
+          "label": "Magnesium Sulfate"
+        },
+        {
+          "id": "icu-phenobarbital",
+          "label": "Phenobarbital"
+        },
+        {
+          "id": "icu-steroids",
+          "label": "Steroids"
+        },
+        {
+          "id": "icu-valium",
+          "label": "Valium"
+        },
+        {
+          "id": "icu-versed",
+          "label": "Versed"
+        }
+      ]
+    },
+    {
+      "title": "Respiratory",
+      "skills": [
+        {
+          "id": "icu-lung-transplant",
+          "label": "Lung Transplant"
+        },
+        {
+          "id": "icu-establishing-an-airway",
+          "label": "Establishing an Airway"
+        },
+        {
+          "id": "icu-pulse-oximetry",
+          "label": "Pulse Oximetry"
+        },
+        {
+          "id": "icu-interpretation-of-abg",
+          "label": "Interpretation of ABG"
+        },
+        {
+          "id": "icu-drawing-abg-blood-sample-from-a-line",
+          "label": "Drawing ABG Blood Sample from A‐Line"
+        },
+        {
+          "id": "icu-incentive-spirometer",
+          "label": "Incentive Spirometer"
+        }
+      ]
+    },
+    {
+      "title": "Neurology",
+      "skills": [
+        {
+          "id": "icu-assessment-of-neuro-signs",
+          "label": "Assessment of Neuro Signs"
+        },
+        {
+          "id": "icu-use-of-glascow-coma-scale",
+          "label": "Use of Glascow Coma Scale"
+        },
+        {
+          "id": "icu-seizure-precautions",
+          "label": "Seizure Precautions"
+        },
+        {
+          "id": "icu-assist-with-lumbar-puncture",
+          "label": "Assist with Lumbar Puncture"
+        },
+        {
+          "id": "icu-icp-monitoring",
+          "label": "ICP Monitoring"
+        },
+        {
+          "id": "icu-crutchfield-tongs",
+          "label": "Crutchfield Tongs"
+        },
+        {
+          "id": "icu-halo-traction",
+          "label": "Halo Traction"
+        },
+        {
+          "id": "icu-stryker-frame",
+          "label": "Stryker Frame"
+        },
+        {
+          "id": "icu-assessment-of-sensory-motor-function",
+          "label": "Assessment of Sensory‐Motor Function"
+        },
+        {
+          "id": "icu-cervical-traction",
+          "label": "Cervical Traction"
+        },
+        {
+          "id": "icu-cranial-nerve-assessment",
+          "label": "Cranial Nerve Assessment"
+        },
+        {
+          "id": "icu-loc-assessment",
+          "label": "LOC Assessment"
+        },
+        {
+          "id": "icu-pre-post-neuro-surgical-care",
+          "label": "Pre/Post Neuro Surgical Care"
+        },
+        {
+          "id": "icu-visual-acuity-measurement",
+          "label": "Visual Acuity Measurement"
+        }
+      ]
+    },
+    {
+      "title": "Vascular",
+      "skills": [
+        {
+          "id": "icu-peripheral-pulses",
+          "label": "Peripheral Pulses"
+        },
+        {
+          "id": "icu-fluid-overload",
+          "label": "Fluid Overload"
+        },
+        {
+          "id": "icu-starting-iv-s",
+          "label": "Starting IV's"
+        },
+        {
+          "id": "icu-subcutaneous-central-line",
+          "label": "Subcutaneous Central Line"
+        },
+        {
+          "id": "icu-hickman-broviac-groshong-catheters",
+          "label": "Hickman/Broviac/Groshong Catheters"
+        },
+        {
+          "id": "icu-mainenance-of-heparin-lock",
+          "label": "Mainenance of Heparin Lock"
+        },
+        {
+          "id": "icu-tpn-hyperalimentation",
+          "label": "TPN/Hyperalimentation"
+        },
+        {
+          "id": "icu-air-occlusive-dressing",
+          "label": "Air Occlusive Dressing"
+        },
+        {
+          "id": "icu-infusion-pump",
+          "label": "Infusion Pump"
+        },
+        {
+          "id": "icu-peritoneal-dialysis",
+          "label": "Peritoneal Dialysis"
+        },
+        {
+          "id": "icu-hemodialysis",
+          "label": "Hemodialysis"
+        },
+        {
+          "id": "icu-heparin-drip-precautions-and-maintenance",
+          "label": "Heparin Drip ‐ Precautions and Maintenance"
+        }
+      ]
+    },
+    {
+      "title": "Gastrointestinal",
+      "skills": [
+        {
+          "id": "icu-ng-tube-insertion",
+          "label": "NG Tube Insertion"
+        },
+        {
+          "id": "icu-gastronomy-tube",
+          "label": "Gastronomy Tube"
+        },
+        {
+          "id": "icu-jejunoostomy-tube",
+          "label": "Jejunoostomy Tube"
+        },
+        {
+          "id": "icu-enterostomal-care",
+          "label": "Enterostomal Care"
+        }
+      ]
+    },
+    {
+      "title": "Genito Urinary/Renal",
+      "skills": [
+        {
+          "id": "icu-foley-catheter-insertion",
+          "label": "Foley Catheter Insertion"
+        },
+        {
+          "id": "icu-gu-irrigations",
+          "label": "GU Irrigations"
+        },
+        {
+          "id": "icu-nephrostomy-tube",
+          "label": "Nephrostomy Tube"
+        },
+        {
+          "id": "icu-suprapubic-tube",
+          "label": "Suprapubic Tube"
+        },
+        {
+          "id": "icu-electrolyte-imbalance-replacement",
+          "label": "Electrolyte Imbalance/Replacement"
+        }
+      ]
+    },
+    {
+      "title": "Other",
+      "skills": [
+        {
+          "id": "icu-oncology",
+          "label": "Oncology"
+        },
+        {
+          "id": "icu-chemotherapy",
+          "label": "Chemotherapy"
+        },
+        {
+          "id": "icu-isolation-techniques",
+          "label": "Isolation Techniques"
+        },
+        {
+          "id": "icu-hyperbaric-oxygenation",
+          "label": "Hyperbaric Oxygenation"
+        },
+        {
+          "id": "icu-fingerstick-blood-glucose-monitoring",
+          "label": "Fingerstick Blood Glucose monitoring"
+        }
+      ]
+    },
+    {
+      "title": "Equipment",
+      "skills": [
+        {
+          "id": "icu-bear-i",
+          "label": "Bear I"
+        },
+        {
+          "id": "icu-bear-ii",
+          "label": "Bear II"
+        },
+        {
+          "id": "icu-bear-v",
+          "label": "Bear V"
+        },
+        {
+          "id": "icu-bennett-7200",
+          "label": "Bennett 7200"
+        },
+        {
+          "id": "icu-cpap",
+          "label": "CPAP"
+        },
+        {
+          "id": "icu-emerson",
+          "label": "Emerson"
+        },
+        {
+          "id": "icu-emv",
+          "label": "EMV"
+        },
+        {
+          "id": "icu-ma-i",
+          "label": "MA‐I"
+        },
+        {
+          "id": "icu-ma-ii",
+          "label": "MA‐II"
+        },
+        {
+          "id": "icu-monihan",
+          "label": "Monihan"
+        },
+        {
+          "id": "icu-ohio-560",
+          "label": "Ohio 560"
+        },
+        {
+          "id": "icu-peep",
+          "label": "PEEP"
+        },
+        {
+          "id": "icu-pressure-pre-set",
+          "label": "Pressure Pre‐Set"
+        },
+        {
+          "id": "icu-servo-900b",
+          "label": "Servo 900b"
+        },
+        {
+          "id": "icu-servo-900c",
+          "label": "Servo 900c"
+        },
+        {
+          "id": "icu-servo-900e",
+          "label": "Servo 900e"
+        },
+        {
+          "id": "icu-siemens",
+          "label": "Siemens"
+        },
+        {
+          "id": "icu-hewlett-packard",
+          "label": "Hewlett‐Packard"
+        },
+        {
+          "id": "icu-spacelab",
+          "label": "Spacelab"
+        },
+        {
+          "id": "icu-marquette",
+          "label": "Marquette"
+        },
+        {
+          "id": "icu-mennen",
+          "label": "Mennen"
+        },
+        {
+          "id": "icu-lifecare",
+          "label": "Lifecare"
+        },
+        {
+          "id": "icu-nihon-koder",
+          "label": "Nihon‐Koder"
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Competencies",
+      "skills": [
+        {
+          "id": "icu-infant-birth-1-year",
+          "label": "Infant (Birth - 1 year)"
+        },
+        {
+          "id": "icu-preschooler-ages-2-5-years",
+          "label": "Preschooler (ages 2-5 years)"
+        },
+        {
+          "id": "icu-childhood-ages-6-12-years",
+          "label": "Childhood (ages 6-12 years)"
+        },
+        {
+          "id": "icu-adolescents-ages-13-21-years",
+          "label": "Adolescents (ages 13-21 years)"
+        },
+        {
+          "id": "icu-young-adults-ages-22-39-years",
+          "label": "Young Adults (ages 22-39 years)"
+        },
+        {
+          "id": "icu-adults-ages-40-64-years",
+          "label": "Adults (ages 40-64 years)"
+        },
+        {
+          "id": "icu-older-adults-ages-65-79-years",
+          "label": "Older Adults (ages 65-79 years)"
+        },
+        {
+          "id": "icu-elderly-ages-80-years",
+          "label": "Elderly (ages 80+ years)"
+        }
+      ]
+    }
+  ]
+}

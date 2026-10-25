@@ -1,0 +1,174 @@
+{
+  "id": "social-worker",
+  "slug": "social-worker",
+  "title": "SOCIAL WORKER",
+  "category": "Allied/Other",
+  "description": "Skills checklist covering SOCIAL WORKER.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "Personal and People Development",
+      "skills": [
+        {
+          "id": "social-worker-develop-oneself-and-contribute-to-the-development-of-others",
+          "label": "Develop oneself and contribute to the development of others"
+        }
+      ]
+    },
+    {
+      "title": "Quality Improvement & Service",
+      "skills": [
+        {
+          "id": "social-worker-contribute-to-the-improvement-of-services-maintain-quality-in-own-work-and-encourage-others-to-do-so",
+          "label": "Contribute to the improvement of services & maintain quality in own work and encourage others to do so"
+        }
+      ]
+    },
+    {
+      "title": "Health Protection & Well Being",
+      "skills": [
+        {
+          "id": "social-worker-implement-aspects-of-a-protection-plan-and-review-its-effectiveness",
+          "label": "Implement aspects of a protection plan and review its effectiveness"
+        },
+        {
+          "id": "social-worker-high-risk-intervention-patient-vulnerability-or-safety-risk",
+          "label": "High risk intervention / patient vulnerability or safety risk"
+        },
+        {
+          "id": "social-worker-monitor-and-maintain-health-safety-and-security-of-self-and-others",
+          "label": "Monitor and maintain health, safety and security of self and others"
+        },
+        {
+          "id": "social-worker-provide-crisis-intervention",
+          "label": "Provide crisis intervention"
+        }
+      ]
+    },
+    {
+      "title": "Care Planning",
+      "skills": [
+        {
+          "id": "social-worker-assess-complex-health-and-well-being-needs-and-develop-monitor-and-review-care-plans-to-meet-those-needs",
+          "label": "Assess complex health and well being needs and develop, monitor and review care plans to meet those needs"
+        }
+      ]
+    },
+    {
+      "title": "Knowledge and InformationResources",
+      "skills": [
+        {
+          "id": "social-worker-organize-knowledge-and-information-resources-and-provide-information-to-meet-needs",
+          "label": "Organize knowledge and information resources and provide information to meet needs"
+        },
+        {
+          "id": "social-worker-demonstrates-respect-for-patient-family-confidentiality",
+          "label": "Demonstrates respect for patient/family confidentiality"
+        },
+        {
+          "id": "social-worker-documentation-skills-accurate-timely-complete-and-legible",
+          "label": "Documentation Skills (accurate, timely, complete and legible)"
+        },
+        {
+          "id": "social-worker-counseling-for-long-range-planning-and-decision-making",
+          "label": "Counseling for long range planning and decision making"
+        }
+      ]
+    },
+    {
+      "title": "Equality and Diversity",
+      "skills": [
+        {
+          "id": "social-worker-promote-equality-and-value-diversity",
+          "label": "Promote equality and value diversity"
+        }
+      ]
+    },
+    {
+      "title": "Experience in all or any of the following:",
+      "skills": [
+        {
+          "id": "social-worker-medical-social-work",
+          "label": "Medical Social Work"
+        },
+        {
+          "id": "social-worker-school-social-work",
+          "label": "School Social Work"
+        },
+        {
+          "id": "social-worker-clinical-social-work",
+          "label": "Clinical Social Work"
+        },
+        {
+          "id": "social-worker-social-work-admin-management",
+          "label": "Social Work-Admin/management"
+        },
+        {
+          "id": "social-worker-social-work-case-manager",
+          "label": "Social work-case manager"
+        },
+        {
+          "id": "social-worker-international-social-work",
+          "label": "International Social Work"
+        },
+        {
+          "id": "social-worker-social-work-children-families",
+          "label": "Social Work-Children & Families"
+        },
+        {
+          "id": "social-worker-social-work-in-acute-psychiatric-hospital",
+          "label": "Social Work in Acute Psychiatric Hospital"
+        },
+        {
+          "id": "social-worker-forensic-social-work",
+          "label": "Forensic Social Work"
+        },
+        {
+          "id": "social-worker-employment-occupational-social-work",
+          "label": "Employment/Occupational Social Work"
+        },
+        {
+          "id": "social-worker-social-work-community-organizer",
+          "label": "Social Work- Community Organizer"
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Competencies",
+      "skills": [
+        {
+          "id": "social-worker-infant-birth-1-year",
+          "label": "Infant (Birth - 1 year)"
+        },
+        {
+          "id": "social-worker-preschooler-ages-2-5-years",
+          "label": "Preschooler (ages 2-5 years)"
+        },
+        {
+          "id": "social-worker-childhood-ages-6-12-years",
+          "label": "Childhood (ages 6-12 years)"
+        },
+        {
+          "id": "social-worker-adolescents-ages-13-21-years",
+          "label": "Adolescents (ages 13-21 years)"
+        },
+        {
+          "id": "social-worker-young-adults-ages-22-39-years",
+          "label": "Young Adults (ages 22-39 years)"
+        },
+        {
+          "id": "social-worker-adults-ages-40-64-years",
+          "label": "Adults (ages 40-64 years)"
+        },
+        {
+          "id": "social-worker-older-adults-ages-65-79-years",
+          "label": "Older Adults (ages 65-79 years)"
+        },
+        {
+          "id": "social-worker-elderly-ages-80-years",
+          "label": "Elderly (ages 80+ years)"
+        }
+      ]
+    }
+  ]
+}

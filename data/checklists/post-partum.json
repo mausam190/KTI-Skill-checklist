@@ -1,0 +1,423 @@
+{
+  "id": "post-partum",
+  "slug": "post-partum",
+  "title": "Post Partum Nursery",
+  "category": "Nurse",
+  "description": "Skills checklist covering Post Partum Nursery.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "WORK SETTINGS",
+      "skills": [
+        {
+          "id": "post-partum-couplet-care",
+          "label": "Couplet Care"
+        },
+        {
+          "id": "post-partum-antepartum",
+          "label": "Antepartum"
+        },
+        {
+          "id": "post-partum-postpartum",
+          "label": "Postpartum"
+        },
+        {
+          "id": "post-partum-newborn-nursery",
+          "label": "Newborn Nursery"
+        },
+        {
+          "id": "post-partum-ldrp",
+          "label": "LDRP"
+        }
+      ]
+    },
+    {
+      "title": "POST PARTUM",
+      "skills": [
+        {
+          "id": "post-partum-vaginal-deliver",
+          "label": "Vaginal Deliver"
+        },
+        {
+          "id": "post-partum-cesarian-section",
+          "label": "Cesarian Section"
+        },
+        {
+          "id": "post-partum-anesthesia-general",
+          "label": "Anesthesia - General"
+        },
+        {
+          "id": "post-partum-anesthesia-local",
+          "label": "Anesthesia - Local"
+        },
+        {
+          "id": "post-partum-anesthesia-spinal",
+          "label": "Anesthesia - Spinal"
+        },
+        {
+          "id": "post-partum-bladder-distention",
+          "label": "Bladder Distention"
+        },
+        {
+          "id": "post-partum-breast-milk-collection-and-storage",
+          "label": "Breast Milk Collection and Storage"
+        },
+        {
+          "id": "post-partum-breast-pump",
+          "label": "Breast Pump"
+        },
+        {
+          "id": "post-partum-breastfeeding-latch-score",
+          "label": "Breastfeeding - Latch Score"
+        },
+        {
+          "id": "post-partum-breastfeeding-supplemental-feeding",
+          "label": "Breastfeeding - Supplemental Feeding"
+        },
+        {
+          "id": "post-partum-breastfeeding-support",
+          "label": "Breastfeeding Support"
+        },
+        {
+          "id": "post-partum-contraceptive-education",
+          "label": "Contraceptive Education"
+        },
+        {
+          "id": "post-partum-epidural-pca",
+          "label": "Epidural/PCA"
+        },
+        {
+          "id": "post-partum-homan-s-sign",
+          "label": "Homan's Sign"
+        },
+        {
+          "id": "post-partum-multiple-births",
+          "label": "Multiple Births"
+        },
+        {
+          "id": "post-partum-parent-infant-interaction-attachment",
+          "label": "Parent/Infant Interaction/Attachment"
+        },
+        {
+          "id": "post-partum-post-partum-hemorrhage",
+          "label": "Post Partum Hemorrhage"
+        },
+        {
+          "id": "post-partum-pregnancy-induced-hypertension",
+          "label": "Pregnancy Induced Hypertension"
+        },
+        {
+          "id": "post-partum-tubal-ligation",
+          "label": "Tubal Ligation"
+        }
+      ]
+    },
+    {
+      "title": "ANTEPARTUM",
+      "skills": [
+        {
+          "id": "post-partum-amniocentesis",
+          "label": "Amniocentesis"
+        },
+        {
+          "id": "post-partum-cardiac-disorders",
+          "label": "Cardiac Disorders"
+        },
+        {
+          "id": "post-partum-diabetes",
+          "label": "Diabetes"
+        },
+        {
+          "id": "post-partum-hyperemesis",
+          "label": "Hyperemesis"
+        },
+        {
+          "id": "post-partum-multiple-gestation",
+          "label": "Multiple Gestation"
+        },
+        {
+          "id": "post-partum-non-stress-test",
+          "label": "Non-Stress Test"
+        },
+        {
+          "id": "post-partum-pih-hellp",
+          "label": "PIH/HELLP"
+        },
+        {
+          "id": "post-partum-placenta-previa-abruptio",
+          "label": "Placenta Previa/Abruptio"
+        },
+        {
+          "id": "post-partum-post-trauma",
+          "label": "Post- Trauma"
+        },
+        {
+          "id": "post-partum-pre-term-labor-premature-rupture-of-membranes",
+          "label": "Pre-Term Labor/Premature Rupture of Membranes"
+        },
+        {
+          "id": "post-partum-substance-abuse",
+          "label": "Substance Abuse"
+        },
+        {
+          "id": "post-partum-fhm-interpretaton-and-management",
+          "label": "FHM Interpretaton and Management"
+        },
+        {
+          "id": "post-partum-fetal-assessment",
+          "label": "Fetal Assessment"
+        },
+        {
+          "id": "post-partum-labor-assessment",
+          "label": "Labor Assessment"
+        },
+        {
+          "id": "post-partum-assist-with-ultrasound",
+          "label": "Assist with Ultrasound"
+        }
+      ]
+    },
+    {
+      "title": "MEDICATIONS",
+      "skills": [
+        {
+          "id": "post-partum-antibiotics-antivirals",
+          "label": "Antibiotics/Antivirals"
+        },
+        {
+          "id": "post-partum-antihypertensives",
+          "label": "Antihypertensives"
+        },
+        {
+          "id": "post-partum-antiseizure",
+          "label": "Antiseizure"
+        },
+        {
+          "id": "post-partum-cervical-ripening-agents",
+          "label": "Cervical Ripening Agents"
+        },
+        {
+          "id": "post-partum-immunizations-mother",
+          "label": "Immunizations - Mother"
+        },
+        {
+          "id": "post-partum-insulin",
+          "label": "Insulin"
+        },
+        {
+          "id": "post-partum-magnesium-sulfate",
+          "label": "Magnesium Sulfate"
+        },
+        {
+          "id": "post-partum-methergine",
+          "label": "Methergine"
+        },
+        {
+          "id": "post-partum-opioids-and-reversal-agents",
+          "label": "Opioids and Reversal Agents"
+        },
+        {
+          "id": "post-partum-pitocin",
+          "label": "Pitocin"
+        },
+        {
+          "id": "post-partum-terbutaline",
+          "label": "Terbutaline"
+        }
+      ]
+    },
+    {
+      "title": "IV THERAPY",
+      "skills": [
+        {
+          "id": "post-partum-starting-ivs",
+          "label": "Starting Ivs"
+        },
+        {
+          "id": "post-partum-iv-management",
+          "label": "IV Management"
+        },
+        {
+          "id": "post-partum-blood-product-administration",
+          "label": "Blood Product Administration"
+        }
+      ]
+    },
+    {
+      "title": "NEWBORN CARE",
+      "skills": [
+        {
+          "id": "post-partum-newborn-assessment",
+          "label": "Newborn Assessment"
+        },
+        {
+          "id": "post-partum-ballard-scale-dubowitz",
+          "label": "Ballard Scale/Dubowitz"
+        },
+        {
+          "id": "post-partum-car-seat-education",
+          "label": "Car Seat Education"
+        },
+        {
+          "id": "post-partum-circumcision-care-teach-to-parents",
+          "label": "Circumcision Care/Teach to Parents"
+        },
+        {
+          "id": "post-partum-cord-care-teach-to-parents",
+          "label": "Cord Care/Teach to Parents"
+        },
+        {
+          "id": "post-partum-immunizations-infant",
+          "label": "Immunizations - Infant"
+        },
+        {
+          "id": "post-partum-infant-caretaking-skills",
+          "label": "Infant Caretaking Skills"
+        },
+        {
+          "id": "post-partum-infant-identification-and-security",
+          "label": "Infant Identification and Security"
+        },
+        {
+          "id": "post-partum-metabolic-screen",
+          "label": "Metabolic Screen"
+        },
+        {
+          "id": "post-partum-phototherapy",
+          "label": "Phototherapy"
+        },
+        {
+          "id": "post-partum-thermoregulation",
+          "label": "Thermoregulation"
+        }
+      ]
+    },
+    {
+      "title": "PROFESSIONAL KNOWLEDGE AND SKILLS",
+      "skills": [
+        {
+          "id": "post-partum-national-patient-safety-goals-core-measures",
+          "label": "National Patient Safety Goals/Core Measures"
+        },
+        {
+          "id": "post-partum-experience-in-a-baby-friendly-facility",
+          "label": "Experience in a \"Baby Friendly\" Facility"
+        },
+        {
+          "id": "post-partum-fall-risk-assessment-prevention",
+          "label": "Fall Risk Assessment/Prevention"
+        },
+        {
+          "id": "post-partum-pressure-ulcer-risk-assessment-prevention",
+          "label": "Pressure Ulcer Risk Assessment/Prevention"
+        },
+        {
+          "id": "post-partum-restraints-use-of-least-restrictive-device",
+          "label": "Restraints/Use of Least Restrictive Device"
+        },
+        {
+          "id": "post-partum-parent-family-teaching",
+          "label": "Parent/Family Teaching"
+        },
+        {
+          "id": "post-partum-age-specific-population-based-care",
+          "label": "Age Specific/Population-Based Care"
+        },
+        {
+          "id": "post-partum-isolation-precautions",
+          "label": "Isolation Precautions"
+        },
+        {
+          "id": "post-partum-infection-prevention",
+          "label": "Infection Prevention"
+        },
+        {
+          "id": "post-partum-pain-assessment-management-adult",
+          "label": "Pain Assessment & Management - Adult"
+        },
+        {
+          "id": "post-partum-pain-assessment-management-neonate",
+          "label": "Pain Assessment & Management - Neonate"
+        },
+        {
+          "id": "post-partum-charge-experience",
+          "label": "Charge Experience"
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Competencies",
+      "skills": [
+        {
+          "id": "post-partum-infant-birth-1-year",
+          "label": "Infant (Birth - 1 year)"
+        },
+        {
+          "id": "post-partum-preschooler-ages-2-5-years",
+          "label": "Preschooler (ages 2-5 years)"
+        },
+        {
+          "id": "post-partum-childhood-ages-6-12-years",
+          "label": "Childhood (ages 6-12 years)"
+        },
+        {
+          "id": "post-partum-adolescents-ages-13-21-years",
+          "label": "Adolescents (ages 13-21 years)"
+        },
+        {
+          "id": "post-partum-young-adults-ages-22-39-years",
+          "label": "Young Adults (ages 22-39 years)"
+        },
+        {
+          "id": "post-partum-adults-ages-40-64-years",
+          "label": "Adults (ages 40-64 years)"
+        },
+        {
+          "id": "post-partum-older-adults-ages-65-79-years",
+          "label": "Older Adults (ages 65-79 years)"
+        },
+        {
+          "id": "post-partum-elderly-ages-80-years",
+          "label": "Elderly (ages 80+ years)"
+        }
+      ]
+    },
+    {
+      "title": "EMR",
+      "skills": [
+        {
+          "id": "post-partum-epic",
+          "label": "Epic"
+        },
+        {
+          "id": "post-partum-cerner",
+          "label": "Cerner"
+        },
+        {
+          "id": "post-partum-eclipsys",
+          "label": "Eclipsys"
+        },
+        {
+          "id": "post-partum-mckesson",
+          "label": "McKesson"
+        },
+        {
+          "id": "post-partum-meditech",
+          "label": "Meditech"
+        },
+        {
+          "id": "post-partum-other-computerized-system",
+          "label": "Other Computerized System"
+        },
+        {
+          "id": "post-partum-computerized-physician-order-entry",
+          "label": "Computerized Physician Order Entry"
+        },
+        {
+          "id": "post-partum-bar-coding-for-medication-administration",
+          "label": "Bar Coding for Medication Administration"
+        }
+      ]
+    }
+  ]
+}

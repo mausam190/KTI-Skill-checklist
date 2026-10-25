@@ -1,0 +1,452 @@
+{
+  "id": "neonatal-icu-nicu",
+  "slug": "neonatal-icu-nicu",
+  "title": "NICU",
+  "category": "Nurse",
+  "description": "Skills checklist covering NICU.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "PATIENT TYPES",
+      "skills": [
+        {
+          "id": "neonatal-icu-nicu-neonates-28-weeks",
+          "label": "Neonates < 28 Weeks"
+        },
+        {
+          "id": "neonatal-icu-nicu-neonates-29-34-weeks",
+          "label": "Neonates 29 - 34 Weeks"
+        },
+        {
+          "id": "neonatal-icu-nicu-neonates-34-weeks",
+          "label": "Neonates > 34 Weeks"
+        }
+      ]
+    },
+    {
+      "title": "WORK SETTINGS",
+      "skills": [
+        {
+          "id": "neonatal-icu-nicu-level-ii-nicu",
+          "label": "Level II NICU"
+        },
+        {
+          "id": "neonatal-icu-nicu-level-iii-nicu",
+          "label": "Level III NICU"
+        },
+        {
+          "id": "neonatal-icu-nicu-level-iv-nicu",
+          "label": "Level IV NICU"
+        }
+      ]
+    },
+    {
+      "title": "CARDIOVASCULAR",
+      "skills": [
+        {
+          "id": "neonatal-icu-nicu-cardiac-surgery-pre-op",
+          "label": "Cardiac Surgery - Pre-op"
+        },
+        {
+          "id": "neonatal-icu-nicu-cardiac-surgery-immediate-post-op",
+          "label": "Cardiac Surgery - Immediate Post-op"
+        },
+        {
+          "id": "neonatal-icu-nicu-congenital-heart-disease-defects",
+          "label": "Congenital Heart Disease/Defects"
+        },
+        {
+          "id": "neonatal-icu-nicu-chf-pulmonary-edema",
+          "label": "CHF/Pulmonary Edema"
+        },
+        {
+          "id": "neonatal-icu-nicu-hemodynamic-instability",
+          "label": "Hemodynamic Instability"
+        }
+      ]
+    },
+    {
+      "title": "PULMONARY",
+      "skills": [
+        {
+          "id": "neonatal-icu-nicu-bronchopulmonary-dysplasia",
+          "label": "Bronchopulmonary Dysplasia"
+        },
+        {
+          "id": "neonatal-icu-nicu-diaphragmatic-hernia",
+          "label": "Diaphragmatic Hernia"
+        },
+        {
+          "id": "neonatal-icu-nicu-fresh-tracheostomy",
+          "label": "Fresh Tracheostomy"
+        },
+        {
+          "id": "neonatal-icu-nicu-meconium-aspiration",
+          "label": "Meconium Aspiration"
+        },
+        {
+          "id": "neonatal-icu-nicu-persistent-pulmonary-hypertension",
+          "label": "Persistent Pulmonary Hypertension"
+        },
+        {
+          "id": "neonatal-icu-nicu-pneumonia",
+          "label": "Pneumonia"
+        },
+        {
+          "id": "neonatal-icu-nicu-respiratory-distress-syndrome-failure",
+          "label": "Respiratory Distress Syndrome/Failure"
+        },
+        {
+          "id": "neonatal-icu-nicu-interpretation-of-abgs",
+          "label": "Interpretation of ABGs"
+        },
+        {
+          "id": "neonatal-icu-nicu-assist-with-intubation-extubation",
+          "label": "Assist with Intubation/Extubation"
+        },
+        {
+          "id": "neonatal-icu-nicu-endotracheal-suctioning",
+          "label": "Endotracheal Suctioning"
+        },
+        {
+          "id": "neonatal-icu-nicu-chest-tube-placement-and-management",
+          "label": "Chest Tube Placement and Management"
+        },
+        {
+          "id": "neonatal-icu-nicu-modes-of-ventilation-ac-pc-simv-cpap-bipap",
+          "label": "Modes of Ventilation (AC/PC/SIMV/CPAP/BiPAP)"
+        },
+        {
+          "id": "neonatal-icu-nicu-high-frequency-ventilation",
+          "label": "High Frequency Ventilation"
+        },
+        {
+          "id": "neonatal-icu-nicu-inhaled-no",
+          "label": "Inhaled NO"
+        },
+        {
+          "id": "neonatal-icu-nicu-ecmo",
+          "label": "ECMO"
+        }
+      ]
+    },
+    {
+      "title": "NEUROLOGIC",
+      "skills": [
+        {
+          "id": "neonatal-icu-nicu-ballard-dubowitz",
+          "label": "Ballard/Dubowitz"
+        },
+        {
+          "id": "neonatal-icu-nicu-reflexes-based-on-gestational-age",
+          "label": "Reflexes Based on Gestational Age"
+        },
+        {
+          "id": "neonatal-icu-nicu-hydrocephalus",
+          "label": "Hydrocephalus"
+        },
+        {
+          "id": "neonatal-icu-nicu-intraventricular-hemorrhage",
+          "label": "Intraventricular Hemorrhage"
+        },
+        {
+          "id": "neonatal-icu-nicu-meningocele-myelomeningocele",
+          "label": "Meningocele/Myelomeningocele"
+        },
+        {
+          "id": "neonatal-icu-nicu-neonatal-abstinence-score-syndrome",
+          "label": "Neonatal Abstinence Score/Syndrome"
+        },
+        {
+          "id": "neonatal-icu-nicu-seizures",
+          "label": "Seizures"
+        }
+      ]
+    },
+    {
+      "title": "GASTROINTESTINAL",
+      "skills": [
+        {
+          "id": "neonatal-icu-nicu-colostomy-ileostomy",
+          "label": "Colostomy/Ileostomy"
+        },
+        {
+          "id": "neonatal-icu-nicu-gastroschisis-omphalocele",
+          "label": "Gastroschisis/Omphalocele"
+        },
+        {
+          "id": "neonatal-icu-nicu-gi-bleeding",
+          "label": "GI Bleeding"
+        },
+        {
+          "id": "neonatal-icu-nicu-necrotizing-enterocolitis",
+          "label": "Necrotizing Enterocolitis"
+        },
+        {
+          "id": "neonatal-icu-nicu-post-abdominal-procedure",
+          "label": "Post Abdominal Procedure"
+        }
+      ]
+    },
+    {
+      "title": "FEEDINGS",
+      "skills": [
+        {
+          "id": "neonatal-icu-nicu-breast-milk-handling-storage",
+          "label": "Breast Milk Handling/Storage"
+        },
+        {
+          "id": "neonatal-icu-nicu-breast-pump",
+          "label": "Breast Pump"
+        },
+        {
+          "id": "neonatal-icu-nicu-gavage-feedings",
+          "label": "Gavage Feedings"
+        },
+        {
+          "id": "neonatal-icu-nicu-ng-og-nj-tube-placement-and-management",
+          "label": "NG/OG/NJ Tube Placement and Management"
+        }
+      ]
+    },
+    {
+      "title": "RENAL/ENDOCRINE/GENETIC",
+      "skills": [
+        {
+          "id": "neonatal-icu-nicu-circumcision-care",
+          "label": "Circumcision Care"
+        },
+        {
+          "id": "neonatal-icu-nicu-genetic-disorders",
+          "label": "Genetic Disorders"
+        },
+        {
+          "id": "neonatal-icu-nicu-hypo-hyperglycemia",
+          "label": "Hypo/Hyperglycemia"
+        },
+        {
+          "id": "neonatal-icu-nicu-infant-of-diabetic-mother",
+          "label": "Infant of Diabetic Mother"
+        },
+        {
+          "id": "neonatal-icu-nicu-malformations-of-the-gu-tract-kidney",
+          "label": "Malformations of the GU Tract/Kidney"
+        },
+        {
+          "id": "neonatal-icu-nicu-phototherapy",
+          "label": "Phototherapy"
+        },
+        {
+          "id": "neonatal-icu-nicu-renal-failure",
+          "label": "Renal Failure"
+        }
+      ]
+    },
+    {
+      "title": "INFECTIOUS DISEASES",
+      "skills": [
+        {
+          "id": "neonatal-icu-nicu-neonatal-sepsis",
+          "label": "Neonatal Sepsis"
+        },
+        {
+          "id": "neonatal-icu-nicu-septic-work-up",
+          "label": "Septic Work Up"
+        },
+        {
+          "id": "neonatal-icu-nicu-assist-with-lumbar-puncture",
+          "label": "Assist with Lumbar Puncture"
+        }
+      ]
+    },
+    {
+      "title": "MEDICATIONS",
+      "skills": [
+        {
+          "id": "neonatal-icu-nicu-calculation-of-neonatal-dosages",
+          "label": "Calculation of Neonatal Dosages"
+        },
+        {
+          "id": "neonatal-icu-nicu-antibiotics-antivirals",
+          "label": "Antibiotics/Antivirals"
+        },
+        {
+          "id": "neonatal-icu-nicu-anticonvulsants",
+          "label": "Anticonvulsants"
+        },
+        {
+          "id": "neonatal-icu-nicu-immunizations",
+          "label": "Immunizations"
+        },
+        {
+          "id": "neonatal-icu-nicu-digoxin",
+          "label": "Digoxin"
+        },
+        {
+          "id": "neonatal-icu-nicu-iv-vasopressors",
+          "label": "IV Vasopressors"
+        },
+        {
+          "id": "neonatal-icu-nicu-prostaglandin",
+          "label": "Prostaglandin"
+        },
+        {
+          "id": "neonatal-icu-nicu-bronchodilators",
+          "label": "Bronchodilators"
+        },
+        {
+          "id": "neonatal-icu-nicu-steroids",
+          "label": "Steroids"
+        },
+        {
+          "id": "neonatal-icu-nicu-caffeine",
+          "label": "Caffeine"
+        },
+        {
+          "id": "neonatal-icu-nicu-surfactant",
+          "label": "Surfactant"
+        },
+        {
+          "id": "neonatal-icu-nicu-automated-medication-dispensing-i-e-pyxis-omnicell",
+          "label": "Automated Medication Dispensing (i.e. Pyxis, Omnicell)"
+        }
+      ]
+    },
+    {
+      "title": "IV THERAPY",
+      "skills": [
+        {
+          "id": "neonatal-icu-nicu-administration-of-blood-blood-products",
+          "label": "Administration of Blood/Blood Products"
+        },
+        {
+          "id": "neonatal-icu-nicu-central-line-catheter-dressings",
+          "label": "Central Line Catheter/Dressings"
+        },
+        {
+          "id": "neonatal-icu-nicu-management-of-uac-uvc-lines",
+          "label": "Management of UAC/UVC Lines"
+        },
+        {
+          "id": "neonatal-icu-nicu-radial-arterial-lines",
+          "label": "Radial Arterial Lines"
+        },
+        {
+          "id": "neonatal-icu-nicu-start-ivs",
+          "label": "Start IVs"
+        }
+      ]
+    },
+    {
+      "title": "CARDIAC MONITORING & EMERG. RESPONSE",
+      "skills": [
+        {
+          "id": "neonatal-icu-nicu-attend-high-risk-deliveries",
+          "label": "Attend High Risk Deliveries"
+        },
+        {
+          "id": "neonatal-icu-nicu-preparation-for-transport",
+          "label": "Preparation for Transport"
+        },
+        {
+          "id": "neonatal-icu-nicu-transport-neonate",
+          "label": "Transport Neonate"
+        },
+        {
+          "id": "neonatal-icu-nicu-rhythm-interpretation",
+          "label": "Rhythm Interpretation"
+        },
+        {
+          "id": "neonatal-icu-nicu-dysrhythmia-management",
+          "label": "Dysrhythmia Management"
+        }
+      ]
+    },
+    {
+      "title": "PROFESSIONAL KNOWLEDGE AND SKILLS",
+      "skills": [
+        {
+          "id": "neonatal-icu-nicu-national-patient-safety-goals-core-measures",
+          "label": "National Patient Safety Goals/Core Measures"
+        },
+        {
+          "id": "neonatal-icu-nicu-bereavement-postmortem-care",
+          "label": "Bereavement/Postmortem Care"
+        },
+        {
+          "id": "neonatal-icu-nicu-neonatal-skin-care",
+          "label": "Neonatal Skin Care"
+        },
+        {
+          "id": "neonatal-icu-nicu-pressure-ulcer-risk-assessment-prevention",
+          "label": "Pressure Ulcer Risk Assessment/Prevention"
+        },
+        {
+          "id": "neonatal-icu-nicu-restraints-use-of-least-restrictive-device",
+          "label": "Restraints/Use of Least Restrictive Device"
+        },
+        {
+          "id": "neonatal-icu-nicu-patient-family-teaching",
+          "label": "Patient/Family Teaching"
+        },
+        {
+          "id": "neonatal-icu-nicu-age-specific-population-based-care",
+          "label": "Age Specific/Population-Based Care"
+        },
+        {
+          "id": "neonatal-icu-nicu-isolation-precautions",
+          "label": "Isolation Precautions"
+        },
+        {
+          "id": "neonatal-icu-nicu-infection-prevention",
+          "label": "Infection Prevention"
+        },
+        {
+          "id": "neonatal-icu-nicu-pain-assessment-management",
+          "label": "Pain Assessment & Management"
+        },
+        {
+          "id": "neonatal-icu-nicu-charge-experience",
+          "label": "Charge Experience"
+        }
+      ]
+    },
+    {
+      "title": "EMR",
+      "skills": [
+        {
+          "id": "neonatal-icu-nicu-epic",
+          "label": "Epic"
+        },
+        {
+          "id": "neonatal-icu-nicu-cerner",
+          "label": "Cerner"
+        },
+        {
+          "id": "neonatal-icu-nicu-eclipsys",
+          "label": "Eclipsys"
+        },
+        {
+          "id": "neonatal-icu-nicu-mckesson",
+          "label": "McKesson"
+        },
+        {
+          "id": "neonatal-icu-nicu-meditech",
+          "label": "Meditech"
+        },
+        {
+          "id": "neonatal-icu-nicu-other-computerized-system",
+          "label": "Other Computerized System"
+        },
+        {
+          "id": "neonatal-icu-nicu-computerized-physician-order-entry",
+          "label": "Computerized Physician Order Entry"
+        },
+        {
+          "id": "neonatal-icu-nicu-bar-coding-for-medication-administration",
+          "label": "Bar Coding for Medication Administration"
+        }
+      ]
+    }
+  ]
+}

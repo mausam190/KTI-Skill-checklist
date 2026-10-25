@@ -1,0 +1,452 @@
+{
+  "method": "Generate the existing PDF with each affected source label and compare extracted text with whitespace normalized; no production code changes.",
+  "checklists": [
+    {
+      "slug": "acute-rehab",
+      "count": 1,
+      "characters": [
+        {
+          "character": "’",
+          "code": "U+2019"
+        }
+      ],
+      "labels": [
+        "Parkinson’s Disease"
+      ],
+      "pdfMissingLabels": []
+    },
+    {
+      "slug": "adon-don",
+      "count": 4,
+      "characters": [
+        {
+          "character": "“",
+          "code": "U+201C"
+        },
+        {
+          "character": "’",
+          "code": "U+2019"
+        },
+        {
+          "character": "‘",
+          "code": "U+2018"
+        }
+      ],
+      "labels": [
+        "Coordinates resident care to the multidisciplinary team via “at risk meetings, QA and A, rehab meetings, etc.",
+        "Demonstrates basic working knowledge of Computer i.e. ADT, PO’s, MDS modules and management reports",
+        "Utilizes the nursing process to structure care to individual resident ‘s needs",
+        "Demonstrates the ability to assess and interpret data about the resident’s status and ensure timely interventions are executed"
+      ],
+      "pdfMissingLabels": []
+    },
+    {
+      "slug": "ambulatory",
+      "count": 2,
+      "characters": [
+        {
+          "character": "–",
+          "code": "U+2013"
+        },
+        {
+          "character": "“",
+          "code": "U+201C"
+        },
+        {
+          "character": "”",
+          "code": "U+201D"
+        }
+      ],
+      "labels": [
+        "Prosthondontics – Restorative Dentistry",
+        "“Do Not Use” Abbreviations and Terms"
+      ],
+      "pdfMissingLabels": []
+    },
+    {
+      "slug": "cardiac-echocardiography",
+      "count": 2,
+      "characters": [
+        {
+          "character": "’",
+          "code": "U+2019"
+        }
+      ],
+      "labels": [
+        "Simpson’s Rule",
+        "Simpson’s Rule"
+      ],
+      "pdfMissingLabels": []
+    },
+    {
+      "slug": "critical-care",
+      "count": 3,
+      "characters": [
+        {
+          "character": "’",
+          "code": "U+2019"
+        },
+        {
+          "character": "“",
+          "code": "U+201C"
+        },
+        {
+          "character": "”",
+          "code": "U+201D"
+        }
+      ],
+      "labels": [
+        "Performing 12 lead EKG’s",
+        "Berdow Formula/ “Rule of Nines”",
+        "Starting peripheral IV’s"
+      ],
+      "pdfMissingLabels": []
+    },
+    {
+      "slug": "ct-technologist",
+      "count": 1,
+      "characters": [
+        {
+          "character": "’",
+          "code": "U+2019"
+        }
+      ],
+      "labels": [
+        "CT guided Thoracic drainage’s, abdominal drainages."
+      ],
+      "pdfMissingLabels": []
+    },
+    {
+      "slug": "endoscopy",
+      "count": 3,
+      "characters": [
+        {
+          "character": "’",
+          "code": "U+2019"
+        }
+      ],
+      "labels": [
+        "Assist with EGD’s",
+        "Assist with ERCP’s",
+        "Assist with collection of hot & cold BX’s"
+      ],
+      "pdfMissingLabels": []
+    },
+    {
+      "slug": "icu",
+      "count": 11,
+      "characters": [
+        {
+          "character": "‐",
+          "code": "U+2010"
+        }
+      ],
+      "labels": [
+        "Pacemakers‐External",
+        "A‐Line (Transducer setup‐D/C)",
+        "Swan Ganz (Transducer setup‐D/C)",
+        "Drawing ABG Blood Sample from A‐Line",
+        "Assessment of Sensory‐Motor Function",
+        "Heparin Drip ‐ Precautions and Maintenance",
+        "MA‐I",
+        "MA‐II",
+        "Pressure Pre‐Set",
+        "Hewlett‐Packard",
+        "Nihon‐Koder"
+      ],
+      "pdfMissingLabels": [
+        "Pacemakers‐External",
+        "A‐Line (Transducer setup‐D/C)",
+        "Swan Ganz (Transducer setup‐D/C)",
+        "Drawing ABG Blood Sample from A‐Line",
+        "Assessment of Sensory‐Motor Function",
+        "Heparin Drip ‐ Precautions and Maintenance",
+        "MA‐I",
+        "MA‐II",
+        "Pressure Pre‐Set",
+        "Hewlett‐Packard",
+        "Nihon‐Koder"
+      ]
+    },
+    {
+      "slug": "interventional-radiology",
+      "count": 31,
+      "characters": [
+        {
+          "character": "–",
+          "code": "U+2013"
+        }
+      ],
+      "labels": [
+        "Cerebral Angiogram – Prepare",
+        "Cerebral Angiogram – Assist",
+        "Lower Extremity Angiogram – Prepare",
+        "Lower Extremity Angiogram – Assist",
+        "Upper Extremity Angiogram – Prepare",
+        "Upper Extremity Angiogram – Assist",
+        "Ultrasound Guided Biopsy – Prepare",
+        "Ultrasound Guided Biopsy – Assist",
+        "CT Scan Guided Biopsy – Prepare",
+        "CT Scan Guided Biopsy – Assist",
+        "Liver Biopsy and Embolization – Prepare",
+        "Liver Biopsy and Embolization – Assist",
+        "Prepare and Assist with Line Placement – Broviac",
+        "Prepare and Assist with Line Placement – Groshong",
+        "Prepare and Assist with Line Placement – Hickman",
+        "Prepare and Assist with Line Placement – PICC",
+        "Prepare and Assist with Line Placement – PortaCath",
+        "Uterine Fibroid Embolization – Prepare",
+        "Uterine Fibroid Embolization – Assist",
+        "Temporary Hemodialysis Shunt Placement– Prepare",
+        "Temporary Hemodialysis Shunt Placement– Assist",
+        "Permanent Hemodialysis Shunt Placement– Prepare",
+        "Permanent Hemodialysis Shunt Placement– Assist",
+        "AV Fistula/Shunt Declotting – Prepare",
+        "AV Fistula/Shunt Declotting – Assist",
+        "Vertebroplasty – Prepare",
+        "Vertebroplasty – Assist",
+        "Lumbar Puncture – Prepare",
+        "Lumbar Puncture – Assist",
+        "Myelogram – Prepare",
+        "Myelogram – Assist"
+      ],
+      "pdfMissingLabels": []
+    },
+    {
+      "slug": "long-term-care",
+      "count": 2,
+      "characters": [
+        {
+          "character": "’",
+          "code": "U+2019"
+        }
+      ],
+      "labels": [
+        "Starting IV’s",
+        "Care of a patient with Alzheimer’s"
+      ],
+      "pdfMissingLabels": []
+    },
+    {
+      "slug": "nurse-practitioner",
+      "count": 5,
+      "characters": [
+        {
+          "character": "–",
+          "code": "U+2013"
+        },
+        {
+          "character": "’",
+          "code": "U+2019"
+        }
+      ],
+      "labels": [
+        "Disorders – Emergencies",
+        "Interpreting 12 lead EKG’s",
+        "Parkinson’s",
+        "Alzheimer’s",
+        "Bell’s Palsy"
+      ],
+      "pdfMissingLabels": []
+    },
+    {
+      "slug": "occupational-therapist",
+      "count": 2,
+      "characters": [
+        {
+          "character": "’",
+          "code": "U+2019"
+        }
+      ],
+      "labels": [
+        "Children’s hospital",
+        "Parkinson’s disease"
+      ],
+      "pdfMissingLabels": []
+    },
+    {
+      "slug": "oncology",
+      "count": 1,
+      "characters": [
+        {
+          "character": "’",
+          "code": "U+2019"
+        }
+      ],
+      "labels": [
+        "Packed RBC’s"
+      ],
+      "pdfMissingLabels": []
+    },
+    {
+      "slug": "pharmacist",
+      "count": 27,
+      "characters": [
+        {
+          "character": "–",
+          "code": "U+2013"
+        }
+      ],
+      "labels": [
+        "Hospital– Inpatient",
+        "Hospital– Outpatient",
+        "Retail– Chain",
+        "Retail– Independent",
+        "McKesson– 3PM",
+        "McKesson– Pharmserv",
+        "OPUS– ISM",
+        "Rescot– Omni-DX",
+        "BAXA– Rapid-Fill (ASF)",
+        "BAXA– Repeater Pump",
+        "Baxter– AUTOMIX Compounder",
+        "Baxter– MICROMIX Compounder",
+        "McKesson– AcuDose-Rx",
+        "McKesson– Baker Scale",
+        "McKesson– IntelliShelf-Rx",
+        "McKesson– MedCarousel",
+        "McKesson– ROBOT– Rx",
+        "McKesson– PACMED",
+        "MTS– Automated Sealers",
+        "MTS– Prepackaging",
+        "Parata– PACMED",
+        "Parata– RDS",
+        "Parata– APM",
+        "PharmASSIST– RDS ROBOTx",
+        "PharmASSIST– ROBOTx",
+        "PharmASSIST– SmartCabinet",
+        "PharmASSIST– SmartScale"
+      ],
+      "pdfMissingLabels": []
+    },
+    {
+      "slug": "pharmacy-technician",
+      "count": 2,
+      "characters": [
+        {
+          "character": "’",
+          "code": "U+2019"
+        }
+      ],
+      "labels": [
+        "Anticipates Doctor’s / Co-worker needs",
+        "Know the facets of patient consultation a technician can/can’t perform"
+      ],
+      "pdfMissingLabels": []
+    },
+    {
+      "slug": "pt-self-assessment",
+      "count": 1,
+      "characters": [
+        {
+          "character": "’",
+          "code": "U+2019"
+        }
+      ],
+      "labels": [
+        "Children’s hospital"
+      ],
+      "pdfMissingLabels": []
+    },
+    {
+      "slug": "radiology-technologist",
+      "count": 1,
+      "characters": [
+        {
+          "character": "’",
+          "code": "U+2019"
+        }
+      ],
+      "labels": [
+        "Thoracic Spine-Swimmer’s View"
+      ],
+      "pdfMissingLabels": []
+    },
+    {
+      "slug": "respiratory-therapist",
+      "count": 8,
+      "characters": [
+        {
+          "character": "–",
+          "code": "U+2013"
+        }
+      ],
+      "labels": [
+        "Newborn (birth – 30 days)",
+        "Infant (30 days – 1 year)",
+        "Toddler (1 – 3 years)",
+        "Preschooler (3 – 5 years)",
+        "School Age (5 – 12 years)",
+        "Adolescents (12 – 18 years)",
+        "Young Adults (18 – 39 years)",
+        "Middle Adults (39 – 64 years)"
+      ],
+      "pdfMissingLabels": []
+    },
+    {
+      "slug": "rn-endoscopy",
+      "count": 3,
+      "characters": [
+        {
+          "character": "’",
+          "code": "U+2019"
+        }
+      ],
+      "labels": [
+        "Assist with EGD’s",
+        "Assist with ERCP’s",
+        "Assist with collection of hot & cold BX’s"
+      ],
+      "pdfMissingLabels": []
+    },
+    {
+      "slug": "skilled-nursing",
+      "count": 3,
+      "characters": [
+        {
+          "character": "’",
+          "code": "U+2019"
+        }
+      ],
+      "labels": [
+        "Pacemakers/AID’s",
+        "Alzheimer’s disease",
+        "Parkinson’s disease"
+      ],
+      "pdfMissingLabels": []
+    },
+    {
+      "slug": "speech-language-pathologist",
+      "count": 1,
+      "characters": [
+        {
+          "character": "’",
+          "code": "U+2019"
+        }
+      ],
+      "labels": [
+        "Children’s hospital"
+      ],
+      "pdfMissingLabels": []
+    },
+    {
+      "slug": "wound-care",
+      "count": 7,
+      "characters": [
+        {
+          "character": "–",
+          "code": "U+2013"
+        }
+      ],
+      "labels": [
+        "Acute Care – Adult",
+        "Clinic – Adult",
+        "Acute/Long Term Care – Pediatrics",
+        "Clinic – Pediatrics",
+        "Prevention/ Risk Assessment Tools – Adult",
+        "Fistulae – Pouching / Skin Care",
+        "Catheters –Mgmt & Self Care Teaching"
+      ],
+      "pdfMissingLabels": []
+    }
+  ]
+}

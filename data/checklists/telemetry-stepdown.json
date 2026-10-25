@@ -1,0 +1,508 @@
+{
+  "id": "telemetry-stepdown",
+  "slug": "telemetry-stepdown",
+  "title": "Telemetry/Stepdown",
+  "category": "Nurse",
+  "description": "Skills checklist covering Telemetry/Stepdown.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "CARDIOVASCULAR Care of Patient with",
+      "skills": [
+        {
+          "id": "telemetry-stepdown-acute-mi",
+          "label": "Acute MI"
+        },
+        {
+          "id": "telemetry-stepdown-chf",
+          "label": "CHF"
+        },
+        {
+          "id": "telemetry-stepdown-angina-hypertension",
+          "label": "Angina Hypertension"
+        },
+        {
+          "id": "telemetry-stepdown-cardiomyopathy-cardiopulmonary-arrest",
+          "label": "Cardiomyopathy Cardiopulmonary Arrest"
+        },
+        {
+          "id": "telemetry-stepdown-abdominal-aortic-aneurysm",
+          "label": "Abdominal Aortic Aneurysm"
+        },
+        {
+          "id": "telemetry-stepdown-carotid-endarterectomy",
+          "label": "Carotid Endarterectomy"
+        },
+        {
+          "id": "telemetry-stepdown-femoral-popliteal-bypass",
+          "label": "Femoral Popliteal Bypass"
+        },
+        {
+          "id": "telemetry-stepdown-pre-post-cardiac-surgery",
+          "label": "Pre & Post Cardiac Surgery"
+        },
+        {
+          "id": "telemetry-stepdown-pre-post-cardiac-cath",
+          "label": "Pre & Post Cardiac Cath"
+        },
+        {
+          "id": "telemetry-stepdown-pre-post-ptca",
+          "label": "Pre & Post PTCA"
+        },
+        {
+          "id": "telemetry-stepdown-permanent-pacemaker-temporary-pacemakerexternal-pacemaker",
+          "label": "Permanent Pacemaker Temporary PacemakerExternal Pacemaker"
+        },
+        {
+          "id": "telemetry-stepdown-cardiac-lab-interpretation",
+          "label": "Cardiac Lab Interpretation"
+        },
+        {
+          "id": "telemetry-stepdown-cardiac-patient-family-teaching",
+          "label": "Cardiac Patient/Family Teaching"
+        }
+      ]
+    },
+    {
+      "title": "RESPIRATORY",
+      "skills": [
+        {
+          "id": "telemetry-stepdown-respiratory-assessment",
+          "label": "Respiratory assessment"
+        },
+        {
+          "id": "telemetry-stepdown-assess-lung-sounds",
+          "label": "Assess Lung sounds"
+        },
+        {
+          "id": "telemetry-stepdown-chest-percussion",
+          "label": "Chest percussion"
+        },
+        {
+          "id": "telemetry-stepdown-establish-protect-airway",
+          "label": "Establish/Protect Airway"
+        },
+        {
+          "id": "telemetry-stepdown-chest-tubes-pleurevac",
+          "label": "Chest tubes/Pleurevac"
+        },
+        {
+          "id": "telemetry-stepdown-oxygen-therapy",
+          "label": "Oxygen therapy"
+        },
+        {
+          "id": "telemetry-stepdown-drawing-abgs",
+          "label": "Drawing ABGs"
+        },
+        {
+          "id": "telemetry-stepdown-interpretation-of-abgs",
+          "label": "Interpretation of ABGs"
+        },
+        {
+          "id": "telemetry-stepdown-incentive-spirometry",
+          "label": "Incentive Spirometry"
+        },
+        {
+          "id": "telemetry-stepdown-suctioning-oral-nasotracheal-endotracheal-tube-tracheostomy-tube",
+          "label": "Suctioning: oral nasotracheal endotracheal tube tracheostomy tube"
+        },
+        {
+          "id": "telemetry-stepdown-oxygen-equipment-set-up-and-maintenance-nasal-canula-non-rebreather-mask-venti-mask-et",
+          "label": "Oxygen Equipment Set Up and Maintenance: nasal canula non-rebreather mask venti-mask ET"
+        },
+        {
+          "id": "telemetry-stepdown-inturbation-extubationambu-bag-pulse-oximetry",
+          "label": "Inturbation/extubationambu bag pulse oximetry"
+        },
+        {
+          "id": "telemetry-stepdown-care-of-patient-with-copd-tracheostomy-pulmonary-edema-ards-ventilator-a-c-imv-peep-pre-post-op-thoracis-surgery-pneumonia-chest-tubes-asthma-emphysema",
+          "label": "Care of patient with: COPD tracheostomy pulmonary edema ARDS ventilator (A/C, IMV, PEEP) pre/post-op thoracis surgery pneumonia chest tubes asthma emphysema"
+        }
+      ]
+    },
+    {
+      "title": "NEUROLOGY",
+      "skills": [
+        {
+          "id": "telemetry-stepdown-neurological-assessment",
+          "label": "Neurological assessment"
+        },
+        {
+          "id": "telemetry-stepdown-seizure-precautions",
+          "label": "Seizure precautions"
+        },
+        {
+          "id": "telemetry-stepdown-assessment-and-management-of-seizure-activity",
+          "label": "Assessment and Management of Seizure Activity"
+        },
+        {
+          "id": "telemetry-stepdown-assisting-with-lumbar-puncture",
+          "label": "Assisting with lumbar puncture"
+        },
+        {
+          "id": "telemetry-stepdown-signs-symptoms-of-increasing-icp",
+          "label": "Signs/Symptoms of increasing ICP"
+        },
+        {
+          "id": "telemetry-stepdown-glascow-coma-scale",
+          "label": "Glascow Coma Scale"
+        },
+        {
+          "id": "telemetry-stepdown-crutchfield-tongs",
+          "label": "Crutchfield tongs"
+        },
+        {
+          "id": "telemetry-stepdown-circo-electric-bed-halo-traction",
+          "label": "Circo-electric bed Halo traction"
+        },
+        {
+          "id": "telemetry-stepdown-stryker-frame",
+          "label": "Stryker frame"
+        },
+        {
+          "id": "telemetry-stepdown-care-of-patient-with-seizures-cns-infection-overdose-dts-spinal-cord-injury-acute-head-injury-cva-tia-neuromuscular-disease-pre-post-neuro-surgery",
+          "label": "Care of patient with: seizures CNS infection overdose DTs spinal cord injury acute head injury CVA/TIA neuromuscular disease pre/post neuro surgery"
+        }
+      ]
+    },
+    {
+      "title": "GASTROINTESTINAL",
+      "skills": [
+        {
+          "id": "telemetry-stepdown-g-i-assessment",
+          "label": "G.I. assessment"
+        },
+        {
+          "id": "telemetry-stepdown-bowel-sounds",
+          "label": "Bowel sounds"
+        },
+        {
+          "id": "telemetry-stepdown-inserting-n-g-tubes",
+          "label": "Inserting N-G tubes"
+        },
+        {
+          "id": "telemetry-stepdown-colostomy-care",
+          "label": "Colostomy care"
+        },
+        {
+          "id": "telemetry-stepdown-measurement-of-i-o",
+          "label": "Measurement of I & O"
+        },
+        {
+          "id": "telemetry-stepdown-administration-of-tube-feedings",
+          "label": "Administration of tube feedings"
+        },
+        {
+          "id": "telemetry-stepdown-care-of-patients-with-gi-bleed-ng-tube-g-tube-j-tube-abdominal-wounds-surgeries-inflammatory-bowel-disease-bowel-obstruction",
+          "label": "Care of patients with: GI bleed NG tube G-tube J-tube abdominal wounds/surgeries inflammatory bowel disease bowel obstruction"
+        }
+      ]
+    },
+    {
+      "title": "RENAL/GENITOURINARY",
+      "skills": [
+        {
+          "id": "telemetry-stepdown-insertion-and-care-of-straight-cath-indwelling-urinary-cath-male-female-3-way",
+          "label": "Insertion and care of: straight cath Indwelling urinary cath: male female 3-way"
+        },
+        {
+          "id": "telemetry-stepdown-care-of-patient-with-bladder-irrigation-suprapubic-tube-nephrostomy-tube-renal-transplant-nephrectomy-renal-transplant-bph-pre-post-turp",
+          "label": "Care of Patient with: Bladder Irrigation Suprapubic Tube Nephrostomy Tube Renal Transplant Nephrectomy Renal Transplant BPH Pre/post Turp"
+        }
+      ]
+    },
+    {
+      "title": "ORTHOPEDIC",
+      "skills": [
+        {
+          "id": "telemetry-stepdown-total-knee-replacement",
+          "label": "Total Knee Replacement"
+        },
+        {
+          "id": "telemetry-stepdown-bucks-extension",
+          "label": "Bucks Extension"
+        },
+        {
+          "id": "telemetry-stepdown-cast-care",
+          "label": "Cast Care"
+        },
+        {
+          "id": "telemetry-stepdown-crutch-walking",
+          "label": "Crutch Walking"
+        },
+        {
+          "id": "telemetry-stepdown-k-wires",
+          "label": "K-Wires"
+        },
+        {
+          "id": "telemetry-stepdown-spica-casts",
+          "label": "Spica Casts"
+        },
+        {
+          "id": "telemetry-stepdown-balanced-suspension-traction",
+          "label": "Balanced Suspension Traction"
+        },
+        {
+          "id": "telemetry-stepdown-circulation-checks",
+          "label": "Circulation Checks"
+        },
+        {
+          "id": "telemetry-stepdown-care-of-patient-with-amputation-rheumatic-arthritic-disease-multiple-trauma-paraplegia-external-fixation-post-arthroplasty",
+          "label": "Care of Patient with: Amputation Rheumatic/Arthritic Disease Multiple Trauma Paraplegia External Fixation Post Arthroplasty"
+        }
+      ]
+    },
+    {
+      "title": "GENERAL",
+      "skills": [
+        {
+          "id": "telemetry-stepdown-blood-glucose-monitoring",
+          "label": "Blood Glucose Monitoring"
+        },
+        {
+          "id": "telemetry-stepdown-dressing-changes",
+          "label": "Dressing Changes"
+        },
+        {
+          "id": "telemetry-stepdown-universal-precautions",
+          "label": "Universal Precautions"
+        },
+        {
+          "id": "telemetry-stepdown-isolation",
+          "label": "Isolation"
+        },
+        {
+          "id": "telemetry-stepdown-discharge-planning",
+          "label": "Discharge Planning"
+        },
+        {
+          "id": "telemetry-stepdown-care-of-patient-with-diabetes-pressure-sores-sickle-cell-anemia-cancer-alzheimer-s-disease-hiv-aids",
+          "label": "Care of Patient with: Diabetes Pressure Sores Sickle Cell Anemia Cancer Alzheimer's Disease HIV/AIDS"
+        }
+      ]
+    },
+    {
+      "title": "MEDICATIONS",
+      "skills": [
+        {
+          "id": "telemetry-stepdown-unit-dose",
+          "label": "Unit Dose"
+        },
+        {
+          "id": "telemetry-stepdown-dosage-calculation",
+          "label": "Dosage Calculation"
+        },
+        {
+          "id": "telemetry-stepdown-pouring-from-stock-medication",
+          "label": "Pouring from stock medication"
+        },
+        {
+          "id": "telemetry-stepdown-administration-of-code-cart-emergency-drugs",
+          "label": "Administration of Code Cart Emergency Drugs"
+        },
+        {
+          "id": "telemetry-stepdown-aminophylline",
+          "label": "Aminophylline"
+        },
+        {
+          "id": "telemetry-stepdown-ativan",
+          "label": "Ativan"
+        },
+        {
+          "id": "telemetry-stepdown-atropine",
+          "label": "Atropine"
+        },
+        {
+          "id": "telemetry-stepdown-chemotherapy-agents",
+          "label": "Chemotherapy Agents"
+        },
+        {
+          "id": "telemetry-stepdown-corticosteroids",
+          "label": "Corticosteroids"
+        },
+        {
+          "id": "telemetry-stepdown-decadron",
+          "label": "Decadron"
+        },
+        {
+          "id": "telemetry-stepdown-digoxin",
+          "label": "Digoxin"
+        },
+        {
+          "id": "telemetry-stepdown-dilantin",
+          "label": "Dilantin"
+        },
+        {
+          "id": "telemetry-stepdown-dobutamine",
+          "label": "Dobutamine"
+        },
+        {
+          "id": "telemetry-stepdown-dopamine",
+          "label": "Dopamine"
+        },
+        {
+          "id": "telemetry-stepdown-heparin-inhalers",
+          "label": "Heparin Inhalers"
+        },
+        {
+          "id": "telemetry-stepdown-lidocaine",
+          "label": "Lidocaine"
+        },
+        {
+          "id": "telemetry-stepdown-lopressor",
+          "label": "Lopressor"
+        },
+        {
+          "id": "telemetry-stepdown-magenesium-sulfate",
+          "label": "Magenesium Sulfate"
+        },
+        {
+          "id": "telemetry-stepdown-nipride-nitroglycerin",
+          "label": "Nipride Nitroglycerin"
+        },
+        {
+          "id": "telemetry-stepdown-phenobarbital",
+          "label": "Phenobarbital"
+        },
+        {
+          "id": "telemetry-stepdown-thrombolytic-agents",
+          "label": "Thrombolytic Agents"
+        },
+        {
+          "id": "telemetry-stepdown-valium",
+          "label": "Valium"
+        },
+        {
+          "id": "telemetry-stepdown-verapamil",
+          "label": "Verapamil"
+        }
+      ]
+    },
+    {
+      "title": "IV THERAPY",
+      "skills": [
+        {
+          "id": "telemetry-stepdown-inserting-ivs-mixing-iv-solutions",
+          "label": "Inserting IVs Mixing IV solutions"
+        },
+        {
+          "id": "telemetry-stepdown-heparin-locks",
+          "label": "Heparin locks"
+        },
+        {
+          "id": "telemetry-stepdown-tpn-hyperalimentation",
+          "label": "TPN/Hyperalimentation"
+        },
+        {
+          "id": "telemetry-stepdown-iv-push-iv-drip-infusion-pumps-syringe-pumps",
+          "label": "IV push IV drip Infusion pumps Syringe pumps"
+        },
+        {
+          "id": "telemetry-stepdown-continuous-subcutaneous-infusion-pumps",
+          "label": "Continuous Subcutaneous Infusion Pumps"
+        },
+        {
+          "id": "telemetry-stepdown-pca-pumps",
+          "label": "PCA Pumps"
+        },
+        {
+          "id": "telemetry-stepdown-ultrasonic-doppler",
+          "label": "Ultrasonic Doppler"
+        },
+        {
+          "id": "telemetry-stepdown-cvp-lines-measurement-of-cvp",
+          "label": "CVP lines/measurement of CVP"
+        },
+        {
+          "id": "telemetry-stepdown-central-line-dressing-change",
+          "label": "Central line dressing change"
+        },
+        {
+          "id": "telemetry-stepdown-blood-blood-products-administration-ordering-obtaining-from-blood-bank-identification-intercession-for-adverse-reaction",
+          "label": "Blood/Blood products administration ordering/obtaining from blood bank identification/intercession for adverse reaction"
+        },
+        {
+          "id": "telemetry-stepdown-multi-lumen-central-venous-catheters-implanted-cvc-port-a-cath",
+          "label": "Multi-lumen central venous catheters Implanted CVC (port-a-cath)"
+        },
+        {
+          "id": "telemetry-stepdown-assessment-of-iv-insertion-site",
+          "label": "Assessment of IV insertion site"
+        },
+        {
+          "id": "telemetry-stepdown-assist-with-insertion-of-central-line",
+          "label": "Assist with insertion of central line"
+        },
+        {
+          "id": "telemetry-stepdown-x-ray-assessment-after-insertion",
+          "label": "X-ray/assessment after insertion"
+        },
+        {
+          "id": "telemetry-stepdown-care-of-patient-with-central-line",
+          "label": "Care of patient with Central Line"
+        },
+        {
+          "id": "telemetry-stepdown-charge-nurse-experience",
+          "label": "Charge Nurse Experience?"
+        },
+        {
+          "id": "telemetry-stepdown-cpr-certified",
+          "label": "CPR certified?"
+        },
+        {
+          "id": "telemetry-stepdown-bcls-certified",
+          "label": "BCLS certified?"
+        },
+        {
+          "id": "telemetry-stepdown-acls-certified",
+          "label": "ACLS certified?"
+        },
+        {
+          "id": "telemetry-stepdown-knowledge-of-normal-values",
+          "label": "Knowledge of normal values?"
+        },
+        {
+          "id": "telemetry-stepdown-have-you-had-a-dysrhythmia-course",
+          "label": "Have you had a dysrhythmia course?"
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Competencies",
+      "skills": [
+        {
+          "id": "telemetry-stepdown-infant-birth-1-year",
+          "label": "Infant (Birth - 1 year)"
+        },
+        {
+          "id": "telemetry-stepdown-preschooler-ages-2-5-years",
+          "label": "Preschooler (ages 2-5 years)"
+        },
+        {
+          "id": "telemetry-stepdown-childhood-ages-6-12-years",
+          "label": "Childhood (ages 6-12 years)"
+        },
+        {
+          "id": "telemetry-stepdown-adolescents-ages-13-21-years",
+          "label": "Adolescents (ages 13-21 years)"
+        },
+        {
+          "id": "telemetry-stepdown-young-adults-ages-22-39-years",
+          "label": "Young Adults (ages 22-39 years)"
+        },
+        {
+          "id": "telemetry-stepdown-adults-ages-40-64-years",
+          "label": "Adults (ages 40-64 years)"
+        },
+        {
+          "id": "telemetry-stepdown-older-adults-ages-65-79-years",
+          "label": "Older Adults (ages 65-79 years)"
+        },
+        {
+          "id": "telemetry-stepdown-elderly-ages-80-years",
+          "label": "Elderly (ages 80+ years)"
+        }
+      ]
+    }
+  ]
+}

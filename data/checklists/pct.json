@@ -1,0 +1,589 @@
+{
+  "id": "pct",
+  "slug": "pct",
+  "title": "PCT",
+  "category": "Nurse",
+  "description": "Skills checklist covering PCT.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "Patient Rights",
+      "skills": [
+        {
+          "id": "pct-communicates-and-obtains-information-while-respecting-the-rights-and-privacy-and-confidentiality-of-information-in-accordance-with-the-health-insurance-portabili-e789bf9b66fe",
+          "label": "Communicates and obtains information while respecting the rights and privacy and confidentiality of information in accordance with the Health Insurance Portability and Accountability Act of 1996 (HIPAA)"
+        },
+        {
+          "id": "pct-involves-the-patient-and-family-and-respects-their-role-in-determining-the-nature-of-care-to-be-provided-including-advance-directives",
+          "label": "Involves the patient and family and respects their role in determining the nature of care to be provided, including Advance Directives."
+        },
+        {
+          "id": "pct-complies-with-nursing-staff-responsibility-included-in-the-hospital-policy-related-to-organ-donation",
+          "label": "Complies with nursing staff responsibility included in the hospital policy related to Organ Donation."
+        },
+        {
+          "id": "pct-provides-accurate-information-to-patient-and-families-in-a-timely-manner",
+          "label": "Provides accurate information to patient and families in a timely manner."
+        }
+      ]
+    },
+    {
+      "title": "Vital Signs and Weights",
+      "skills": [
+        {
+          "id": "pct-bp-including-orthostatic",
+          "label": "BP, including Orthostatic"
+        },
+        {
+          "id": "pct-pulse-radia",
+          "label": "Pulse, Radia"
+        },
+        {
+          "id": "pct-temperature-oral",
+          "label": "Temperature, Oral"
+        },
+        {
+          "id": "pct-temperature-rectal",
+          "label": "Temperature, Rectal"
+        },
+        {
+          "id": "pct-temperature-axillary",
+          "label": "Temperature, Axillary"
+        },
+        {
+          "id": "pct-temperature-tympanic",
+          "label": "Temperature, Tympanic"
+        },
+        {
+          "id": "pct-respirations",
+          "label": "Respirations"
+        },
+        {
+          "id": "pct-weight-pounds-and-kilograms",
+          "label": "Weight, Pounds and Kilograms"
+        },
+        {
+          "id": "pct-recognizing-cardiac-arrest",
+          "label": "Recognizing Cardiac Arrest"
+        },
+        {
+          "id": "pct-activating-code-team",
+          "label": "Activating Code Team"
+        },
+        {
+          "id": "pct-bringing-emergency-equipment-to-room",
+          "label": "Bringing Emergency Equipment to Room"
+        },
+        {
+          "id": "pct-providing-appropriate-code-support",
+          "label": "Providing Appropriate Code Support"
+        },
+        {
+          "id": "pct-automatic-bp-machine-dynamap",
+          "label": "Automatic BP machine (Dynamap)"
+        },
+        {
+          "id": "pct-electronic-thermometer",
+          "label": "Electronic Thermometer"
+        },
+        {
+          "id": "pct-applying-oximeter",
+          "label": "Applying Oximeter"
+        },
+        {
+          "id": "pct-standing",
+          "label": "Standing"
+        },
+        {
+          "id": "pct-chair",
+          "label": "Chair"
+        },
+        {
+          "id": "pct-bed",
+          "label": "Bed"
+        },
+        {
+          "id": "pct-report-abnormal-findings",
+          "label": "Report Abnormal Findings"
+        },
+        {
+          "id": "pct-bowel-function",
+          "label": "Bowel Function"
+        },
+        {
+          "id": "pct-bladder-function",
+          "label": "Bladder Function"
+        },
+        {
+          "id": "pct-tap-water",
+          "label": "Tap Water"
+        },
+        {
+          "id": "pct-fleets",
+          "label": "Fleets"
+        },
+        {
+          "id": "pct-return-flow",
+          "label": "Return Flow"
+        }
+      ]
+    },
+    {
+      "title": "Vital Signs and Weights",
+      "skills": [
+        {
+          "id": "pct-placing-and-removing-bed-pan",
+          "label": "Placing and Removing Bed Pan"
+        },
+        {
+          "id": "pct-clamping-catheter",
+          "label": "Clamping Catheter"
+        },
+        {
+          "id": "pct-emptying-foley-bag",
+          "label": "Emptying Foley Bag"
+        },
+        {
+          "id": "pct-placing-condom-catheter",
+          "label": "Placing Condom Catheter"
+        },
+        {
+          "id": "pct-emptying-and-replacing-ostomy-bag-established-ostomy",
+          "label": "Emptying and Replacing Ostomy Bag (Established Ostomy)"
+        }
+      ]
+    },
+    {
+      "title": "Nutrition",
+      "skills": [
+        {
+          "id": "pct-estimating-intake",
+          "label": "Estimating Intake"
+        },
+        {
+          "id": "pct-setting-up-for-meals",
+          "label": "Setting up for Meals"
+        },
+        {
+          "id": "pct-feeding-patients",
+          "label": "Feeding Patients"
+        },
+        {
+          "id": "pct-aspiration-precautions",
+          "label": "Aspiration Precautions"
+        },
+        {
+          "id": "pct-nourishments",
+          "label": "Nourishments"
+        },
+        {
+          "id": "pct-counting-calories",
+          "label": "Counting Calories"
+        },
+        {
+          "id": "pct-fluid-restriction",
+          "label": "Fluid Restriction"
+        },
+        {
+          "id": "pct-npo",
+          "label": "NPO"
+        }
+      ]
+    },
+    {
+      "title": "Specimens",
+      "skills": [
+        {
+          "id": "pct-collecting-stool",
+          "label": "Collecting Stool"
+        },
+        {
+          "id": "pct-collecting-sputum",
+          "label": "Collecting Sputum"
+        },
+        {
+          "id": "pct-labeling-specimens-and-preparing-for-transport",
+          "label": "Labeling Specimens and Preparing for Transport"
+        },
+        {
+          "id": "pct-clean-catch",
+          "label": "Clean Catch"
+        },
+        {
+          "id": "pct-24-hour",
+          "label": "24 Hour"
+        }
+      ]
+    },
+    {
+      "title": "Hygiene /Skin",
+      "skills": [
+        {
+          "id": "pct-risk-factorsfor-skin-breakdown",
+          "label": "Risk Factorsfor Skin Breakdown"
+        },
+        {
+          "id": "pct-observing-pressure-points-for-redness-or-breakdown",
+          "label": "Observing Pressure Points for Redness or Breakdown"
+        },
+        {
+          "id": "pct-bathing-shower-tub-arjo",
+          "label": "Bathing (Shower /Tub /Arjo)"
+        },
+        {
+          "id": "pct-oral-care-including-patients-who-are-npo-comatose-patients-with",
+          "label": "Oral Care, Including Patients who are NPO,Comatose, Patients with"
+        },
+        {
+          "id": "pct-pen-care",
+          "label": "Pen Care"
+        },
+        {
+          "id": "pct-foot-care-for-patients-with-impaired-circulation-or-sensation",
+          "label": "Foot Care for Patients with Impaired Circulation or Sensation"
+        },
+        {
+          "id": "pct-incontinence-care",
+          "label": "Incontinence Care"
+        },
+        {
+          "id": "pct-shaving-and-precautions",
+          "label": "Shaving and Precautions"
+        },
+        {
+          "id": "pct-reducing-pressure-and-friction",
+          "label": "Reducing Pressure and Friction"
+        },
+        {
+          "id": "pct-special-beds-mattresses",
+          "label": "Special Beds/Mattresses"
+        },
+        {
+          "id": "pct-heels-and-elbow-protection",
+          "label": "Heels and Elbow Protection"
+        },
+        {
+          "id": "pct-foot-cradles",
+          "label": "Foot Cradles"
+        },
+        {
+          "id": "pct-use-of-shower-chair",
+          "label": "Use of Shower Chair"
+        },
+        {
+          "id": "pct-use-of-bath-shower-boat",
+          "label": "Use of Bath/Shower Boat"
+        }
+      ]
+    },
+    {
+      "title": "Infection Control",
+      "skills": [
+        {
+          "id": "pct-reverse-isolation",
+          "label": "Reverse Isolation"
+        },
+        {
+          "id": "pct-body-substance-isolation",
+          "label": "Body Substance isolation"
+        },
+        {
+          "id": "pct-tb-precautions",
+          "label": "TB Precautions"
+        },
+        {
+          "id": "pct-mrsa-precautions",
+          "label": "MRSA Precautions"
+        },
+        {
+          "id": "pct-hand-washing",
+          "label": "Hand Washing"
+        },
+        {
+          "id": "pct-infectious-hazardous-waste-disposal",
+          "label": "Infectious/Hazardous Waste Disposal"
+        },
+        {
+          "id": "pct-supply-equipment-disposal",
+          "label": "Supply/Equipment Disposal"
+        },
+        {
+          "id": "pct-use-of-disposable-therrnomete",
+          "label": "Use of Disposable Therrnomete"
+        },
+        {
+          "id": "pct-use-of-cpr-mask-bag",
+          "label": "Use of CPR Mask/Bag"
+        },
+        {
+          "id": "pct-gloves",
+          "label": "Gloves"
+        },
+        {
+          "id": "pct-gown",
+          "label": "Gown"
+        },
+        {
+          "id": "pct-mask-goggles",
+          "label": "Mask / Goggles"
+        }
+      ]
+    },
+    {
+      "title": "Safety and Activity",
+      "skills": [
+        {
+          "id": "pct-determining-patient-id",
+          "label": "Determining Patient ID"
+        },
+        {
+          "id": "pct-identifying-safety-hazards",
+          "label": "Identifying Safety Hazards"
+        },
+        {
+          "id": "pct-determining-need-for-additional-help",
+          "label": "Determining Need for Additional Help"
+        },
+        {
+          "id": "pct-assessing-safety-and-adl-needs",
+          "label": "Assessing Safety and ADL Needs"
+        },
+        {
+          "id": "pct-assessing-safety-and-adl-needs-3eb067ad16",
+          "label": "Assessing Safety and ADL Needs"
+        },
+        {
+          "id": "pct-recognizing-abuse-substance-physical-emotional-etc",
+          "label": "Recognizing Abuse: Substance, Physical, Emotional, etc"
+        },
+        {
+          "id": "pct-maintainingclean-orderly-work-area",
+          "label": "MaintainingClean, Orderly Work Area"
+        },
+        {
+          "id": "pct-disposing-of-sharps",
+          "label": "Disposing of Sharps"
+        },
+        {
+          "id": "pct-handling-hazardous-materials",
+          "label": "Handling Hazardous Materials"
+        },
+        {
+          "id": "pct-proper-body-mechanics",
+          "label": "Proper Body Mechanics"
+        },
+        {
+          "id": "pct-rom-exercises",
+          "label": "ROM Exercises"
+        },
+        {
+          "id": "pct-transferring-to-bed-wc-commode-etc",
+          "label": "Transferring to Bed,WC, Commode, etc"
+        },
+        {
+          "id": "pct-turning-and-positioning",
+          "label": "Turning and Positioning"
+        },
+        {
+          "id": "pct-patient-safety-module",
+          "label": "Patient Safety Module"
+        },
+        {
+          "id": "pct-reporting-broken-equipment",
+          "label": "Reporting Broken Equipment"
+        },
+        {
+          "id": "pct-responding-to-safety-hazards",
+          "label": "Responding to Safety Hazards"
+        },
+        {
+          "id": "pct-use-of-hoyerlift-dextra-maxi",
+          "label": "Use of HoyerLift (Dextra /Maxi)"
+        },
+        {
+          "id": "pct-bed-operation",
+          "label": "Bed Operation"
+        },
+        {
+          "id": "pct-use-of-wheel-locks",
+          "label": "Use of Wheel Locks"
+        },
+        {
+          "id": "pct-use-of-alarms-bed-patient-unit",
+          "label": "Use of Alarms: Bed, Patient, Unit"
+        },
+        {
+          "id": "pct-use-of-cail-light",
+          "label": "Use of CaIl Light"
+        },
+        {
+          "id": "pct-documenting-use-of-restraints",
+          "label": "Documenting Use of Restraints"
+        },
+        {
+          "id": "pct-use-of-transfer-belt",
+          "label": "Use of Transfer Belt"
+        },
+        {
+          "id": "pct-use-of-gait-belt-for-ambulation",
+          "label": "Use of Gait Belt for Ambulation"
+        },
+        {
+          "id": "pct-use-of-seizure-pads",
+          "label": "Use of Seizure Pads"
+        },
+        {
+          "id": "pct-belt-including-seat-belt",
+          "label": "Belt Including Seat Belt"
+        },
+        {
+          "id": "pct-wrist-ankle",
+          "label": "Wrist/Ankle"
+        },
+        {
+          "id": "pct-vest",
+          "label": "Vest"
+        }
+      ]
+    },
+    {
+      "title": "Care Routines",
+      "skills": [
+        {
+          "id": "pct-inventory-anddispositionof-belongings-useof-checklist",
+          "label": "Inventory andDispositionof Belongings, Useof Checklist"
+        },
+        {
+          "id": "pct-room-orientation-call-bell",
+          "label": "Room Orientation, Call Bell"
+        },
+        {
+          "id": "pct-transferring-into-bed",
+          "label": "Transferring into Bed"
+        },
+        {
+          "id": "pct-call-bell",
+          "label": "Call Bell"
+        },
+        {
+          "id": "pct-assist-with-turns",
+          "label": "Assist with Turns"
+        },
+        {
+          "id": "pct-rom-exercises-336bf5ceba",
+          "label": "ROM Exercises"
+        },
+        {
+          "id": "pct-replacing-mask-or-nasal-caunula-if-needed",
+          "label": "Replacing Mask or Nasal Caunula if Needed"
+        },
+        {
+          "id": "pct-notifying-nurse-of-problems",
+          "label": "Notifying Nurse of Problems"
+        },
+        {
+          "id": "pct-basic-comfort-measures",
+          "label": "Basic Comfort Measures"
+        },
+        {
+          "id": "pct-early-bath",
+          "label": "Early Bath"
+        },
+        {
+          "id": "pct-preparing-belongings",
+          "label": "Preparing Belongings"
+        },
+        {
+          "id": "pct-preparingfor-and-explaining-routinesto-patient",
+          "label": "Preparingfor and Explaining Routinesto Patient"
+        },
+        {
+          "id": "pct-post-mortem-care",
+          "label": "Post Mortem Care"
+        },
+        {
+          "id": "pct-use-ofincentive-spirometer",
+          "label": "Use ofIncentive Spirometer"
+        },
+        {
+          "id": "pct-antiembolic-stockings",
+          "label": "Antiembolic Stockings"
+        },
+        {
+          "id": "pct-sequential-stockings",
+          "label": "Sequential Stockings"
+        }
+      ]
+    },
+    {
+      "title": "Unit Activity",
+      "skills": [
+        {
+          "id": "pct-identifying-unusual-incidents-on-the-unit-that-require-reporting",
+          "label": "Identifying Unusual Incidents on the Unit that Require Reporting"
+        },
+        {
+          "id": "pct-locating-and-using-appropriate-reference-materials-hospital-patient-care-and",
+          "label": "Locating and Using Appropriate Reference Materials: Hospital, Patient Care and"
+        },
+        {
+          "id": "pct-charging-for-patient-care-items",
+          "label": "Charging for Patient Care Items"
+        },
+        {
+          "id": "pct-completing-risk-management-reports-as-needed",
+          "label": "Completing Risk Management Reports as Needed"
+        },
+        {
+          "id": "pct-obtaining-needed-supplies-and-equipment",
+          "label": "Obtaining Needed Supplies and Equipment"
+        },
+        {
+          "id": "pct-reporting-and-following-up-on-faulty-equipment-and-supplies",
+          "label": "Reporting and Following up on Faulty Equipment and Supplies"
+        },
+        {
+          "id": "pct-using-telephone-system",
+          "label": "Using Telephone System"
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Competencies",
+      "skills": [
+        {
+          "id": "pct-infant-birth-1-year",
+          "label": "Infant (Birth - 1 year)"
+        },
+        {
+          "id": "pct-preschooler-ages-2-5-years",
+          "label": "Preschooler (ages 2-5 years)"
+        },
+        {
+          "id": "pct-childhood-ages-6-12-years",
+          "label": "Childhood (ages 6-12 years)"
+        },
+        {
+          "id": "pct-adolescents-ages-13-21-years",
+          "label": "Adolescents (ages 13-21 years)"
+        },
+        {
+          "id": "pct-young-adults-ages-22-39-years",
+          "label": "Young Adults (ages 22-39 years)"
+        },
+        {
+          "id": "pct-adults-ages-40-64-years",
+          "label": "Adults (ages 40-64 years)"
+        },
+        {
+          "id": "pct-older-adults-ages-65-79-years",
+          "label": "Older Adults (ages 65-79 years)"
+        },
+        {
+          "id": "pct-elderly-ages-80-years",
+          "label": "Elderly (ages 80+ years)"
+        }
+      ]
+    }
+  ]
+}

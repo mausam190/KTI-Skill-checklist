@@ -1,0 +1,570 @@
+{
+  "id": "pediatric-emergency-department",
+  "slug": "pediatric-emergency-department",
+  "title": "Pediatric Emergency Department",
+  "category": "Nurse",
+  "description": "Skills checklist covering Pediatric Emergency Department.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "CARDIOVASCULAR",
+      "skills": [
+        {
+          "id": "pediatric-emergency-department-cardiac-anomalies",
+          "label": "Cardiac Anomalies"
+        },
+        {
+          "id": "pediatric-emergency-department-chf-pulmonary-edema",
+          "label": "CHF/Pulmonary Edema"
+        },
+        {
+          "id": "pediatric-emergency-department-cardiogenic-shock",
+          "label": "Cardiogenic Shock"
+        },
+        {
+          "id": "pediatric-emergency-department-cardioversion",
+          "label": "Cardioversion"
+        },
+        {
+          "id": "pediatric-emergency-department-heart-sounds",
+          "label": "Heart Sounds"
+        }
+      ]
+    },
+    {
+      "title": "PULMONARY",
+      "skills": [
+        {
+          "id": "pediatric-emergency-department-reactive-airway-disease",
+          "label": "Reactive Airway Disease"
+        },
+        {
+          "id": "pediatric-emergency-department-croup",
+          "label": "Croup"
+        },
+        {
+          "id": "pediatric-emergency-department-pneumonia",
+          "label": "Pneumonia"
+        },
+        {
+          "id": "pediatric-emergency-department-epiglottitis",
+          "label": "Epiglottitis"
+        },
+        {
+          "id": "pediatric-emergency-department-aspiration",
+          "label": "Aspiration"
+        },
+        {
+          "id": "pediatric-emergency-department-airway-obstruction",
+          "label": "Airway Obstruction"
+        },
+        {
+          "id": "pediatric-emergency-department-hemo-pneumothorax",
+          "label": "Hemo/Pneumothorax"
+        },
+        {
+          "id": "pediatric-emergency-department-chest-tube-placement-management",
+          "label": "Chest Tube Placement/Management"
+        },
+        {
+          "id": "pediatric-emergency-department-abg-interpretation",
+          "label": "ABG Interpretation"
+        }
+      ]
+    },
+    {
+      "title": "NEUROLOGICAL",
+      "skills": [
+        {
+          "id": "pediatric-emergency-department-meningitis-encephalitis",
+          "label": "Meningitis/Encephalitis"
+        },
+        {
+          "id": "pediatric-emergency-department-seizures-febrile-epileptic",
+          "label": "Seizures-Febrile/Epileptic"
+        },
+        {
+          "id": "pediatric-emergency-department-lumbar-puncture",
+          "label": "Lumbar Puncture"
+        },
+        {
+          "id": "pediatric-emergency-department-migraine",
+          "label": "Migraine"
+        }
+      ]
+    },
+    {
+      "title": "ORTHOPEDIC",
+      "skills": [
+        {
+          "id": "pediatric-emergency-department-fractures-casting",
+          "label": "Fractures/Casting"
+        },
+        {
+          "id": "pediatric-emergency-department-open-complex-fractures",
+          "label": "Open/Complex Fractures"
+        },
+        {
+          "id": "pediatric-emergency-department-nursemaid-s-elbow",
+          "label": "Nursemaid's Elbow"
+        },
+        {
+          "id": "pediatric-emergency-department-apply-manage-splints",
+          "label": "Apply/Manage Splints"
+        },
+        {
+          "id": "pediatric-emergency-department-circulation-checks",
+          "label": "Circulation Checks"
+        },
+        {
+          "id": "pediatric-emergency-department-crutch-walking",
+          "label": "Crutch Walking"
+        },
+        {
+          "id": "pediatric-emergency-department-car-seat-instruction-for-casted-patient",
+          "label": "Car Seat Instruction for Casted Patient"
+        }
+      ]
+    },
+    {
+      "title": "GASTROINTESTINAL",
+      "skills": [
+        {
+          "id": "pediatric-emergency-department-abdominal-trauma-peritoneal-lavage",
+          "label": "Abdominal Trauma/Peritoneal Lavage"
+        },
+        {
+          "id": "pediatric-emergency-department-abdominal-pain",
+          "label": "Abdominal Pain"
+        },
+        {
+          "id": "pediatric-emergency-department-constipation",
+          "label": "Constipation"
+        },
+        {
+          "id": "pediatric-emergency-department-gi-bleeding",
+          "label": "GI Bleeding"
+        },
+        {
+          "id": "pediatric-emergency-department-hepatitis-liver-failure",
+          "label": "Hepatitis/Liver Failure"
+        },
+        {
+          "id": "pediatric-emergency-department-poison-ingestion",
+          "label": "Poison Ingestion"
+        }
+      ]
+    },
+    {
+      "title": "ENDOCRINE/METABOLIC",
+      "skills": [
+        {
+          "id": "pediatric-emergency-department-hypoglycemia",
+          "label": "Hypoglycemia"
+        },
+        {
+          "id": "pediatric-emergency-department-hyperglycemia",
+          "label": "Hyperglycemia"
+        },
+        {
+          "id": "pediatric-emergency-department-dka",
+          "label": "DKA"
+        }
+      ]
+    },
+    {
+      "title": "GENITOURINARY",
+      "skills": [
+        {
+          "id": "pediatric-emergency-department-acute-renal-failure",
+          "label": "Acute Renal Failure"
+        },
+        {
+          "id": "pediatric-emergency-department-uti-pyelonephritis",
+          "label": "UTI/Pyelonephritis"
+        },
+        {
+          "id": "pediatric-emergency-department-renal-trauma",
+          "label": "Renal Trauma"
+        },
+        {
+          "id": "pediatric-emergency-department-testicular-torsion",
+          "label": "Testicular Torsion"
+        }
+      ]
+    },
+    {
+      "title": "OB/GYN",
+      "skills": [
+        {
+          "id": "pediatric-emergency-department-menstrual-pain",
+          "label": "Menstrual Pain"
+        },
+        {
+          "id": "pediatric-emergency-department-ovarian-cyst",
+          "label": "Ovarian Cyst"
+        },
+        {
+          "id": "pediatric-emergency-department-ectopic-pregnancy",
+          "label": "Ectopic Pregnancy"
+        },
+        {
+          "id": "pediatric-emergency-department-pelvic-inflammatory-disease-std",
+          "label": "Pelvic Inflammatory Disease/STD"
+        },
+        {
+          "id": "pediatric-emergency-department-sexual-assault",
+          "label": "Sexual Assault"
+        },
+        {
+          "id": "pediatric-emergency-department-reporting-acts-of-violence",
+          "label": "Reporting Acts of Violence"
+        }
+      ]
+    },
+    {
+      "title": "EENT",
+      "skills": [
+        {
+          "id": "pediatric-emergency-department-foreign-body-eye",
+          "label": "Foreign Body - Eye"
+        },
+        {
+          "id": "pediatric-emergency-department-foreign-body-ear",
+          "label": "Foreign Body - Ear"
+        },
+        {
+          "id": "pediatric-emergency-department-foreign-body-nose",
+          "label": "Foreign Body - Nose"
+        },
+        {
+          "id": "pediatric-emergency-department-epistaxis",
+          "label": "Epistaxis"
+        }
+      ]
+    },
+    {
+      "title": "TRAUMA",
+      "skills": [
+        {
+          "id": "pediatric-emergency-department-glasgow-coma-pediatric-trauma-scale",
+          "label": "Glasgow Coma/Pediatric Trauma Scale"
+        },
+        {
+          "id": "pediatric-emergency-department-trauma-code",
+          "label": "Trauma Code"
+        },
+        {
+          "id": "pediatric-emergency-department-trauma-team-member",
+          "label": "Trauma Team Member"
+        },
+        {
+          "id": "pediatric-emergency-department-brain-injury",
+          "label": "Brain Injury"
+        },
+        {
+          "id": "pediatric-emergency-department-spinal-cord-injury",
+          "label": "Spinal Cord Injury"
+        },
+        {
+          "id": "pediatric-emergency-department-spinal-precautions",
+          "label": "Spinal Precautions"
+        },
+        {
+          "id": "pediatric-emergency-department-facial-dental-trauma",
+          "label": "Facial/Dental Trauma"
+        },
+        {
+          "id": "pediatric-emergency-department-penetrating-trauma",
+          "label": "Penetrating Trauma"
+        },
+        {
+          "id": "pediatric-emergency-department-blunt-trauma",
+          "label": "Blunt Trauma"
+        },
+        {
+          "id": "pediatric-emergency-department-traumatic-amputation",
+          "label": "Traumatic Amputation"
+        },
+        {
+          "id": "pediatric-emergency-department-hypovolemic-shock",
+          "label": "Hypovolemic Shock"
+        },
+        {
+          "id": "pediatric-emergency-department-neurogenic-shock",
+          "label": "Neurogenic Shock"
+        },
+        {
+          "id": "pediatric-emergency-department-anaphylactic-shock",
+          "label": "Anaphylactic Shock"
+        },
+        {
+          "id": "pediatric-emergency-department-septic-shock",
+          "label": "Septic Shock"
+        },
+        {
+          "id": "pediatric-emergency-department-burns-2nd-degree",
+          "label": "Burns - 2nd Degree"
+        },
+        {
+          "id": "pediatric-emergency-department-burns-3rd-degree",
+          "label": "Burns - 3rd Degree"
+        }
+      ]
+    },
+    {
+      "title": "INFECTIOUS DISEASE/IMMUNOSUPPRESSION",
+      "skills": [
+        {
+          "id": "pediatric-emergency-department-contagious-infectious-patients",
+          "label": "Contagious/Infectious Patients"
+        },
+        {
+          "id": "pediatric-emergency-department-isolation",
+          "label": "Isolation"
+        },
+        {
+          "id": "pediatric-emergency-department-reporting-communicable-disease",
+          "label": "Reporting Communicable Disease"
+        },
+        {
+          "id": "pediatric-emergency-department-neutropenia-reverse-isolation",
+          "label": "Neutropenia/Reverse Isolation"
+        }
+      ]
+    },
+    {
+      "title": "PSYCHIATRIC",
+      "skills": [
+        {
+          "id": "pediatric-emergency-department-drug-etoh-overdose-withdrawal",
+          "label": "Drug /ETOH Overdose/Withdrawal"
+        },
+        {
+          "id": "pediatric-emergency-department-psychiatric-hold",
+          "label": "Psychiatric Hold"
+        },
+        {
+          "id": "pediatric-emergency-department-suicidal-patient",
+          "label": "Suicidal Patient"
+        }
+      ]
+    },
+    {
+      "title": "MEDICATIONS",
+      "skills": [
+        {
+          "id": "pediatric-emergency-department-pediatric-dosage-calculations",
+          "label": "Pediatric Dosage Calculations"
+        },
+        {
+          "id": "pediatric-emergency-department-anti-arrhythmics",
+          "label": "Anti-Arrhythmics"
+        },
+        {
+          "id": "pediatric-emergency-department-anticoagulants-iv-oral-injection",
+          "label": "Anticoagulants (IV, Oral & Injection)"
+        },
+        {
+          "id": "pediatric-emergency-department-anti-hypertensives",
+          "label": "Anti-Hypertensives"
+        },
+        {
+          "id": "pediatric-emergency-department-anti-psychotics",
+          "label": "Anti-Psychotics"
+        },
+        {
+          "id": "pediatric-emergency-department-anti-seizure-medications",
+          "label": "Anti-Seizure Medications"
+        },
+        {
+          "id": "pediatric-emergency-department-benzodiazepines",
+          "label": "Benzodiazepines"
+        },
+        {
+          "id": "pediatric-emergency-department-continuous-iv-paralytics",
+          "label": "Continuous IV Paralytics"
+        },
+        {
+          "id": "pediatric-emergency-department-continuous-iv-sedation",
+          "label": "Continuous IV Sedation"
+        },
+        {
+          "id": "pediatric-emergency-department-procedural-sedation-administration",
+          "label": "Procedural Sedation - Administration"
+        },
+        {
+          "id": "pediatric-emergency-department-ketamine",
+          "label": "Ketamine"
+        },
+        {
+          "id": "pediatric-emergency-department-emergency-medications",
+          "label": "Emergency Medications"
+        },
+        {
+          "id": "pediatric-emergency-department-inhaled-medications",
+          "label": "Inhaled Medications"
+        },
+        {
+          "id": "pediatric-emergency-department-insulin",
+          "label": "Insulin"
+        },
+        {
+          "id": "pediatric-emergency-department-iv-vasopressors",
+          "label": "IV Vasopressors"
+        },
+        {
+          "id": "pediatric-emergency-department-narcotics-opioid-analgesics-iv-oral-injection",
+          "label": "Narcotics/Opioid Analgesics (IV, Oral & Injection)"
+        },
+        {
+          "id": "pediatric-emergency-department-reversal-agents",
+          "label": "Reversal Agents"
+        },
+        {
+          "id": "pediatric-emergency-department-steroids-iv-oral-inhaled",
+          "label": "Steroids (IV, Oral & Inhaled)"
+        },
+        {
+          "id": "pediatric-emergency-department-automated-medication-dispensing-i-e-pyxis-omnicell",
+          "label": "Automated Medication Dispensing (i.e. Pyxis, Omnicell)"
+        }
+      ]
+    },
+    {
+      "title": "PROFESSIONAL KNOWLEDGE AND SKILLS",
+      "skills": [
+        {
+          "id": "pediatric-emergency-department-recognizing-reporting-abuse",
+          "label": "Recognizing/Reporting Abuse"
+        },
+        {
+          "id": "pediatric-emergency-department-triage",
+          "label": "Triage"
+        },
+        {
+          "id": "pediatric-emergency-department-ambulance-paramedic-radio",
+          "label": "Ambulance/Paramedic Radio"
+        },
+        {
+          "id": "pediatric-emergency-department-charge-experience",
+          "label": "Charge Experience"
+        },
+        {
+          "id": "pediatric-emergency-department-emtala",
+          "label": "EMTALA"
+        },
+        {
+          "id": "pediatric-emergency-department-national-patient-safety-goals-core-measures",
+          "label": "National Patient Safety Goals/Core Measures"
+        },
+        {
+          "id": "pediatric-emergency-department-fall-risk-assessment-prevention",
+          "label": "Fall Risk Assessment/Prevention"
+        },
+        {
+          "id": "pediatric-emergency-department-pressure-ulcer-risk-assessment-prevention",
+          "label": "Pressure Ulcer Risk Assessment/Prevention"
+        },
+        {
+          "id": "pediatric-emergency-department-restraints-use-of-least-restrictive-device",
+          "label": "Restraints/Use of Least Restrictive Device"
+        },
+        {
+          "id": "pediatric-emergency-department-patient-family-teaching",
+          "label": "Patient Family Teaching"
+        },
+        {
+          "id": "pediatric-emergency-department-car-seat-specific-standards-teaching",
+          "label": "Car Seat Specific Standards/Teaching"
+        },
+        {
+          "id": "pediatric-emergency-department-age-developmentally-specific-population-based-care",
+          "label": "Age/Developmentally Specific/Population Based Care"
+        },
+        {
+          "id": "pediatric-emergency-department-pain-assessment-and-management-verbal-non-verbal",
+          "label": "Pain Assessment and Management - Verbal/Non-Verbal"
+        }
+      ]
+    },
+    {
+      "title": "EMR",
+      "skills": [
+        {
+          "id": "pediatric-emergency-department-epic",
+          "label": "Epic"
+        },
+        {
+          "id": "pediatric-emergency-department-cerner",
+          "label": "Cerner"
+        },
+        {
+          "id": "pediatric-emergency-department-eclipsys",
+          "label": "Eclipsys"
+        },
+        {
+          "id": "pediatric-emergency-department-mckesson",
+          "label": "McKesson"
+        },
+        {
+          "id": "pediatric-emergency-department-meditech",
+          "label": "Meditech"
+        },
+        {
+          "id": "pediatric-emergency-department-allscripts",
+          "label": "Allscripts"
+        },
+        {
+          "id": "pediatric-emergency-department-other-computerized-system",
+          "label": "Other Computerized System"
+        },
+        {
+          "id": "pediatric-emergency-department-computerized-physician-order-entry",
+          "label": "Computerized Physician Order Entry"
+        },
+        {
+          "id": "pediatric-emergency-department-bar-coding-for-medication-administration",
+          "label": "Bar Coding for Medication Administration"
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Competencies",
+      "skills": [
+        {
+          "id": "pediatric-emergency-department-infant-birth-1-year",
+          "label": "Infant (Birth - 1 year)"
+        },
+        {
+          "id": "pediatric-emergency-department-preschooler-ages-2-5-years",
+          "label": "Preschooler (ages 2-5 years)"
+        },
+        {
+          "id": "pediatric-emergency-department-childhood-ages-6-12-years",
+          "label": "Childhood (ages 6-12 years)"
+        },
+        {
+          "id": "pediatric-emergency-department-adolescents-ages-13-21-years",
+          "label": "Adolescents (ages 13-21 years)"
+        },
+        {
+          "id": "pediatric-emergency-department-young-adults-ages-22-39-years",
+          "label": "Young Adults (ages 22-39 years)"
+        },
+        {
+          "id": "pediatric-emergency-department-adults-ages-40-64-years",
+          "label": "Adults (ages 40-64 years)"
+        },
+        {
+          "id": "pediatric-emergency-department-older-adults-ages-65-79-years",
+          "label": "Older Adults (ages 65-79 years)"
+        },
+        {
+          "id": "pediatric-emergency-department-elderly-ages-80-years",
+          "label": "Elderly (ages 80+ years)"
+        }
+      ]
+    }
+  ]
+}

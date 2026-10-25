@@ -1,0 +1,932 @@
+SOURCE SNAPSHOT
+URL: https://www.rehabilitycare.com/checklists/Nurse_Practitioner.html
+Index group: Nurse Skills Checklists
+Index title: Nurse Practitioner
+Document title: Nurse Practitioner Skills Checklist
+Fetched: 2026-10-25T00:42:33.690Z
+Rating panel count: 273
+Rendered widget count: 273
+Rated row count: 273
+Scrolled to bottom: true
+
+--- Rendered page text ---
+	 	Nurse Practitioner Skills Checklist
+   NAME		 	 
+
+	
+	
+	
+
+   LAST 4 OF SSN		 	 	 
+
+	
+	
+	
+
+   DATE	
+	 	 
+
+	
+	
+	
+
+	I hereby certify that ALL information I have provided to FILL IN THE BLANK on this skills checklist and all other documentation, is true and accurate. I understand and acknowledge that any misrepresentation or omission may result in disqualification from employment and/or immediate termination.	 
+
+	
+
+Instructions: This checklist is meant to serve as a general guideline for our client facilities as to the level of your skills within your nursing specialty. Please use the scale below to describe your experience/expertise in each area listed below.	 
+Proficiency Scale:	1 = No Experience
+2 = Need Training
+3 = Able to perform with supervision
+4 = Able to perform independently
+
+	 
+ 	 	 	 
+Rating Stars (Click)	Areas Worked	1	2	3	4	 
+
+	Emergency					 
+
+	Urgent Care					 
+
+	Private Practice					 
+
+	HMO					 
+
+	MD Office					 
+
+	Schools					 
+
+	Health Department					 
+
+	Ambulatory Clinic					 
+
+	Rural Health Clinic					 
+
+	Psychiatric Facility					 
+
+	Correctional Facility					 
+
+	Mobile Medical Unit					 
+
+	Corporate Worksite					 
+
+	Occupational Health					 
+
+	Rehabilitation					 
+
+	Nursing Home/ Long-term Care Facility					 
+
+	Women's Health Clinic					 
+
+	Government Health Agency					 
+
+	Hospice/Palliative Care 					 
+Rating Stars (Click)	Experience With	1	2	3	4	 
+
+	Diabetes					 
+
+	Contractures					 
+
+	Bedridden residents					 
+
+	Splinting of extremities					 
+
+	Local infiltration					 
+
+	Comprehensive physical assessment					 
+
+	Acute disease condition					 
+
+	Differential diagnosis					 
+
+	Order, may perform, & interpret screening & diagnostic test					 
+
+	Central line management					 
+Rating Stars (Click)	Disorders – Emergencies	1	2	3	4	 
+
+	Anaphylaxis					 
+
+	Cardiac arrest					 
+
+	Seizures					 
+
+	Minor head injuries					 
+
+	Animal bites					 
+
+	Ingestions and poisonings					 
+
+	Overdose of sedative, hypnotics, opiates					 
+
+	Snake bites					 
+
+	Minor burns					 
+
+	Shock					 
+
+	Open wounds					 
+Rating Stars (Click)	Collaboration	1	2	3	4	 
+
+	Family, support system, community resources					 
+
+	Consulting with Physicians					 
+
+	Consulting with Pharmacists					 
+
+	Consulting with Speech Therapist					 
+
+	Consulting with Dietician and Diet Aide					 
+
+	Consulting with Occupational Therapist					 
+
+	Referral to Pastoral Services					 
+Rating Stars (Click)	Respiratory	1	2	3	4	 
+
+	Croup					 
+
+	Influenza					 
+
+	Tracheobronchitis					 
+
+	Bronchitis					 
+
+	COPD (chronic obstructive pulmonary disease)					 
+
+	Asthma					 
+
+	URI (upper respiratory infection)					 
+
+	Obstructive Sleep Apnea					 
+ 	Pneumonia:	 
+
+	Viral					 
+
+	Bacterial					 
+ 	Sinusitis:	 
+
+	Bacterial					 
+
+	Nonbacteria					 
+
+	Oxygen administration					 
+
+	Liquid oxygen					 
+
+	IPPB machine use					 
+
+	Tracheotomies					 
+
+	Interpret ABG (blood gases)					 
+
+	Intubations					 
+
+	Sputum Collection					 
+Rating Stars (Click)	Cardiovascular System	1	2	3	4	 
+
+	Congestive heart failure					 
+
+	Chronic obstructive pulmonary disease					 
+
+	Stasis ulcer of lower extremities					 
+
+	Angina					 
+
+	Pericarditis					 
+
+	Coronary artery disease					 
+
+	Functional murmurs					 
+
+	Congenital heart disease					 
+
+	Hypertension					 
+
+	ASHD (arteriosclerotic heart disease)					 
+
+	Dyslipidemia					 
+
+	PVD (peripheral vascular disease)					 
+
+	Peripheral neuropathy					 
+
+	Interpreting 12 lead EKG’s					 
+Rating Stars (Click)	OB/GYN	1	2	3	4	 
+
+	Candida vaginitis					 
+
+	Dysmenorrhea					 
+
+	Abnormal pap smear findings					 
+
+	Pap smears					 
+
+	Trichomonal vaginitis					 
+
+	Atrophic vaginitis					 
+
+	Fibrocystic breast disease					 
+
+	Menopause					 
+
+	Intrapartum medications					 
+
+	Bartholin's cyst/abscess					 
+
+	Preparation for childbirth					 
+
+	Pregnancy - diagnosis and referral					 
+
+	Pain relief in active phase of labor					 
+
+	Medications in the third stage					 
+
+	Dysfunctional uterine bleeding					 
+
+	Medications in the postpartum phase					 
+
+	Rh blood factor					 
+
+	Mastitis					 
+
+	Birth control methods					 
+
+	Prenatal care					 
+
+	Fetal well-being					 
+
+	Nausea and vomiting with pregnancy					 
+
+	Pap smears					 
+
+	Pregnancy test kits					 
+Rating Stars (Click)	GI System	1	2	3	4	 
+
+	Constipation					 
+
+	Diarrhea (simple)					 
+
+	Acute gastroenteritis					 
+
+	Cholecystitis					 
+
+	Pyloric stenosis					 
+
+	Colic					 
+
+	Appendicitis					 
+
+	Naso-gastric tubes					 
+
+	Gastrostomy Care					 
+Rating Stars (Click)	Skin	1	2	3	4	 
+
+	Warts					 
+
+	Basal cell carcinoma					 
+
+	Scabies					 
+
+	Impetigo					 
+
+	Diaper dermatitis					 
+
+	Acne					 
+
+	Folliculitis					 
+
+	Furuncles					 
+
+	Carbuncles					 
+
+	Herpes Simplex					 
+
+	Herpes Zoster					 
+
+	Malignant melanoma					 
+
+	Pityriasis Rosea					 
+
+	Contact dermatitis					 
+
+	Tinea corporis					 
+
+	Tinea pedis					 
+
+	Staph infections					 
+
+	Wound care					 
+
+	Single layer wound closure					 
+
+	Incision and drainage					 
+
+	Excisions					 
+Rating Stars (Click)	Ears, Nose and Throat	1	2	3	4	 
+
+	Epistaxis					 
+
+	Otitis externa					 
+
+	Serous otitis media					 
+
+	Acute purulent otitis media					 
+
+	Allergic rhinitis					 
+
+	Pharyngitis					 
+
+	Oral candidiasis					 
+Rating Stars (Click)	Eye	1	2	3	4	 
+
+	Conjunctivitis					 
+
+	Strabismus					 
+
+	Chalazion					 
+
+	Stye					 
+
+	Visual acuity					 
+
+	Fluorescein staining of eyes					 
+
+	Audiometry					 
+
+	Tympanometry					 
+Rating Stars (Click)	Musculoskeletal	1	2	3	4	 
+
+	Osteoporosis					 
+
+	Osteomyelitis					 
+
+	Rheumatoid arthritis					 
+
+	Juvenile diabetes					 
+
+	Gout					 
+
+	Minor sprains and strains					 
+
+	Osteoarthritis					 
+
+	Carpal tunnel syndrome					 
+
+	Scoliosis					 
+
+	Tendonitis					 
+
+	Bursitis					 
+
+	Muscular dystrophy					 
+Rating Stars (Click)	Parasitic Infections	1	2	3	4	 
+
+	Pinworms					 
+
+	Ascariasis					 
+
+	Pediculosis					 
+Rating Stars (Click)	Genitourinary System	1	2	3	4	 
+
+	Syphilis					 
+
+	Chlamydia					 
+
+	Herpes					 
+
+	Cystitis					 
+
+	Pyelonephritis					 
+
+	Urinary tract infection					 
+
+	Benign prostatic hypertrophy					 
+
+	Vulvovaginitis					 
+
+	Hypospadias					 
+
+	Hydrocele					 
+
+	Gonococcal infections					 
+
+	Prostatitis					 
+
+	Catheter Care					 
+
+	Incontinence care-bowel					 
+
+	Dermal ulcers					 
+
+	Enemas/ Suppositories/ Fecal					 
+
+	Urine collection					 
+Rating Stars (Click)	Nervous System	1	2	3	4	 
+
+	Vasovagal syncope					 
+
+	Migraine headaches					 
+
+	Multiple sclerosis					 
+
+	Headaches					 
+
+	Head injury					 
+
+	Tension					 
+
+	Anxiety					 
+
+	Parkinson’s					 
+
+	Alzheimer’s					 
+
+	Bell’s Palsy					 
+
+	TIA (transient ischemic attacks)					 
+
+	Trigeminal neuralgia					 
+Rating Stars (Click)	Endocrine	1	2	3	4	 
+
+	Type I diabetes mellitus					 
+
+	Type II diabetes mellitus					 
+
+	Graves disease					 
+
+	Addison's disease					 
+
+	Juvenile diabetes					 
+
+	Hypoglycemia					 
+
+	Hypothyroidism					 
+Rating Stars (Click)	Hematological	1	2	3	4	 
+
+	Folic acid deficiency anemia					 
+
+	Aplastic anemia					 
+
+	Iron deficiency					 
+
+	Sickle cell anemia					 
+
+	Pernicious anemia					 
+
+	Hemoglobinmeter					 
+Rating Stars (Click)	Psychosocial	1	2	3	4	 
+
+	Depression					 
+
+	Suicide					 
+
+	Obesity					 
+
+	Grief					 
+
+	Anxiety					 
+
+	Anorexia					 
+
+	Bulimia					 
+Rating Stars (Click)	Drug Therapy	1	2	3	4	 
+
+	Prescription					 
+
+	Over the counter (OTC)					 
+
+	Herbal drugs					 
+
+	Knowledge of pharmacology					 
+
+	Knowledge of pharmacokinetics					 
+
+	Knowledge of drug interactions					 
+
+	Knowledge of side effects					 
+ 	Knowledge of potential adverse reactions:	 
+
+	Allergic reactions					 
+
+	Anaphylaxis reaction					 
+
+	TPN/Lipid Management					 
+
+	Management/Titration of IV Therapies					 
+
+	IV/PO Antibiotic Therapy and understanding of cultures					 
+Rating Stars (Click)	Dispensing Medication	1	2	3	4	 
+
+	Monitoring drug therapy					 
+
+	Management of controlled substances					 
+
+	Injections					 
+Rating Stars (Click)	Non-Pharmacologic Interventions	1	2	3	4	 
+
+	Medical nutrition therapy					 
+
+	Exercise					 
+
+	Cessation of substance abuse (alcohol, tobacco)					 
+
+	Mental health issues (stress management, depression)					 
+
+	Obesity management					 
+
+	Tube Feeding Management					 
+Rating Stars (Click)	Miscellaneous	1	2	3	4	 
+
+	Public health and health promotion 					 
+
+	Research					 
+
+	Quality assurance					 
+
+	Leadership and teaching skills					 
+
+	Legal and ethical issues					 
+
+	Confidentiality					 
+
+	Cultural awareness					 
+
+	Self evaluation to improve patient care					 
+
+	Continuing education					 
+
+	Working within scope of practice					 
+
+	Discharge planning / collaboration					 
+
+	Suturing					 
+
+	Cell biopsy					 
+
+	Starting IV					 
+
+	Casting and splinting					 
+
+	Radiographic interpretation (initial)					 
+
+	Informed consent					 
+
+	Explanation to patient/family					 
+
+	Documentation					 
+
+	Venipuncture					 
+
+	Ultrasounds					 
+Rating Stars (Click)	Programs	1	2	3	4	 
+
+	OSHA (Occupational Safety and Health Administration)					 
+
+	Medicare and Medicaid					 
+
+	CLIA waiver (Clinical Laboratory Improvement Amendments)					 
+
+	TJC (The Joint Commission)					 
+
+	HEDIS (Health Plan Employer Data and Information Set)					 
+
+	DQIP (Diabetes Quality Improvement Program)					 
+
+	HIPAA (Health Insurance Portability & Accountability Act)					 
+
+	HCAHPS					 
+Rating Stars (Click)	Age Specific Competencies	1	2	3	4	 
+
+	Newborn/neonate (birth-30 days)					 
+
+	Infant (31 days-1 year)					 
+
+	Toddler (ages 2-3 years)					 
+
+	Preschool (ages 4-5 years)					 
+
+	School age (ages 6-12 years)					 
+
+	Adolescents (ages 13-21 years)					 
+
+	Young adult (ages 22-39 years)					 
+
+	Adults (ages 40-64 years)					 
+
+	Older adult (ages 65-79 years)					 
+
+	Elderly (ages 80+ years)					 
+ 	Please list any Additional Skills:	 
+1		 
+2		 
+3		 
+4		 
+ 	Additional training:	 
+1		 
+2		 
+3		 
+4		 
+ 	Additional equipment:	 
+1		 
+2		 
+3		 
+4		 
+Reset	Print	Submit
+
+--- Counted proficiency content (rendered whitespace normalized) ---
+SECTION	Areas Worked
+SKILL	Emergency
+SKILL	Urgent Care
+SKILL	Private Practice
+SKILL	HMO
+SKILL	MD Office
+SKILL	Schools
+SKILL	Health Department
+SKILL	Ambulatory Clinic
+SKILL	Rural Health Clinic
+SKILL	Psychiatric Facility
+SKILL	Correctional Facility
+SKILL	Mobile Medical Unit
+SKILL	Corporate Worksite
+SKILL	Occupational Health
+SKILL	Rehabilitation
+SKILL	Nursing Home/ Long-term Care Facility
+SKILL	Women's Health Clinic
+SKILL	Government Health Agency
+SKILL	Hospice/Palliative Care
+SECTION	Experience With
+SKILL	Diabetes
+SKILL	Contractures
+SKILL	Bedridden residents
+SKILL	Splinting of extremities
+SKILL	Local infiltration
+SKILL	Comprehensive physical assessment
+SKILL	Acute disease condition
+SKILL	Differential diagnosis
+SKILL	Order, may perform, & interpret screening & diagnostic test
+SKILL	Central line management
+SECTION	Disorders – Emergencies
+SKILL	Anaphylaxis
+SKILL	Cardiac arrest
+SKILL	Seizures
+SKILL	Minor head injuries
+SKILL	Animal bites
+SKILL	Ingestions and poisonings
+SKILL	Overdose of sedative, hypnotics, opiates
+SKILL	Snake bites
+SKILL	Minor burns
+SKILL	Shock
+SKILL	Open wounds
+SECTION	Collaboration
+SKILL	Family, support system, community resources
+SKILL	Consulting with Physicians
+SKILL	Consulting with Pharmacists
+SKILL	Consulting with Speech Therapist
+SKILL	Consulting with Dietician and Diet Aide
+SKILL	Consulting with Occupational Therapist
+SKILL	Referral to Pastoral Services
+SECTION	Respiratory
+SKILL	Croup
+SKILL	Influenza
+SKILL	Tracheobronchitis
+SKILL	Bronchitis
+SKILL	COPD (chronic obstructive pulmonary disease)
+SKILL	Asthma
+SKILL	URI (upper respiratory infection)
+SKILL	Obstructive Sleep Apnea
+SKILL	Viral
+SKILL	Bacterial
+SKILL	Bacterial
+SKILL	Nonbacteria
+SKILL	Oxygen administration
+SKILL	Liquid oxygen
+SKILL	IPPB machine use
+SKILL	Tracheotomies
+SKILL	Interpret ABG (blood gases)
+SKILL	Intubations
+SKILL	Sputum Collection
+SECTION	Cardiovascular System
+SKILL	Congestive heart failure
+SKILL	Chronic obstructive pulmonary disease
+SKILL	Stasis ulcer of lower extremities
+SKILL	Angina
+SKILL	Pericarditis
+SKILL	Coronary artery disease
+SKILL	Functional murmurs
+SKILL	Congenital heart disease
+SKILL	Hypertension
+SKILL	ASHD (arteriosclerotic heart disease)
+SKILL	Dyslipidemia
+SKILL	PVD (peripheral vascular disease)
+SKILL	Peripheral neuropathy
+SKILL	Interpreting 12 lead EKG’s
+SECTION	OB/GYN
+SKILL	Candida vaginitis
+SKILL	Dysmenorrhea
+SKILL	Abnormal pap smear findings
+SKILL	Pap smears
+SKILL	Trichomonal vaginitis
+SKILL	Atrophic vaginitis
+SKILL	Fibrocystic breast disease
+SKILL	Menopause
+SKILL	Intrapartum medications
+SKILL	Bartholin's cyst/abscess
+SKILL	Preparation for childbirth
+SKILL	Pregnancy - diagnosis and referral
+SKILL	Pain relief in active phase of labor
+SKILL	Medications in the third stage
+SKILL	Dysfunctional uterine bleeding
+SKILL	Medications in the postpartum phase
+SKILL	Rh blood factor
+SKILL	Mastitis
+SKILL	Birth control methods
+SKILL	Prenatal care
+SKILL	Fetal well-being
+SKILL	Nausea and vomiting with pregnancy
+SKILL	Pap smears
+SKILL	Pregnancy test kits
+SECTION	GI System
+SKILL	Constipation
+SKILL	Diarrhea (simple)
+SKILL	Acute gastroenteritis
+SKILL	Cholecystitis
+SKILL	Pyloric stenosis
+SKILL	Colic
+SKILL	Appendicitis
+SKILL	Naso-gastric tubes
+SKILL	Gastrostomy Care
+SECTION	Skin
+SKILL	Warts
+SKILL	Basal cell carcinoma
+SKILL	Scabies
+SKILL	Impetigo
+SKILL	Diaper dermatitis
+SKILL	Acne
+SKILL	Folliculitis
+SKILL	Furuncles
+SKILL	Carbuncles
+SKILL	Herpes Simplex
+SKILL	Herpes Zoster
+SKILL	Malignant melanoma
+SKILL	Pityriasis Rosea
+SKILL	Contact dermatitis
+SKILL	Tinea corporis
+SKILL	Tinea pedis
+SKILL	Staph infections
+SKILL	Wound care
+SKILL	Single layer wound closure
+SKILL	Incision and drainage
+SKILL	Excisions
+SECTION	Ears, Nose and Throat
+SKILL	Epistaxis
+SKILL	Otitis externa
+SKILL	Serous otitis media
+SKILL	Acute purulent otitis media
+SKILL	Allergic rhinitis
+SKILL	Pharyngitis
+SKILL	Oral candidiasis
+SECTION	Eye
+SKILL	Conjunctivitis
+SKILL	Strabismus
+SKILL	Chalazion
+SKILL	Stye
+SKILL	Visual acuity
+SKILL	Fluorescein staining of eyes
+SKILL	Audiometry
+SKILL	Tympanometry
+SECTION	Musculoskeletal
+SKILL	Osteoporosis
+SKILL	Osteomyelitis
+SKILL	Rheumatoid arthritis
+SKILL	Juvenile diabetes
+SKILL	Gout
+SKILL	Minor sprains and strains
+SKILL	Osteoarthritis
+SKILL	Carpal tunnel syndrome
+SKILL	Scoliosis
+SKILL	Tendonitis
+SKILL	Bursitis
+SKILL	Muscular dystrophy
+SECTION	Parasitic Infections
+SKILL	Pinworms
+SKILL	Ascariasis
+SKILL	Pediculosis
+SECTION	Genitourinary System
+SKILL	Syphilis
+SKILL	Chlamydia
+SKILL	Herpes
+SKILL	Cystitis
+SKILL	Pyelonephritis
+SKILL	Urinary tract infection
+SKILL	Benign prostatic hypertrophy
+SKILL	Vulvovaginitis
+SKILL	Hypospadias
+SKILL	Hydrocele
+SKILL	Gonococcal infections
+SKILL	Prostatitis
+SKILL	Catheter Care
+SKILL	Incontinence care-bowel
+SKILL	Dermal ulcers
+SKILL	Enemas/ Suppositories/ Fecal
+SKILL	Urine collection
+SECTION	Nervous System
+SKILL	Vasovagal syncope
+SKILL	Migraine headaches
+SKILL	Multiple sclerosis
+SKILL	Headaches
+SKILL	Head injury
+SKILL	Tension
+SKILL	Anxiety
+SKILL	Parkinson’s
+SKILL	Alzheimer’s
+SKILL	Bell’s Palsy
+SKILL	TIA (transient ischemic attacks)
+SKILL	Trigeminal neuralgia
+SECTION	Endocrine
+SKILL	Type I diabetes mellitus
+SKILL	Type II diabetes mellitus
+SKILL	Graves disease
+SKILL	Addison's disease
+SKILL	Juvenile diabetes
+SKILL	Hypoglycemia
+SKILL	Hypothyroidism
+SECTION	Hematological
+SKILL	Folic acid deficiency anemia
+SKILL	Aplastic anemia
+SKILL	Iron deficiency
+SKILL	Sickle cell anemia
+SKILL	Pernicious anemia
+SKILL	Hemoglobinmeter
+SECTION	Psychosocial
+SKILL	Depression
+SKILL	Suicide
+SKILL	Obesity
+SKILL	Grief
+SKILL	Anxiety
+SKILL	Anorexia
+SKILL	Bulimia
+SECTION	Drug Therapy
+SKILL	Prescription
+SKILL	Over the counter (OTC)
+SKILL	Herbal drugs
+SKILL	Knowledge of pharmacology
+SKILL	Knowledge of pharmacokinetics
+SKILL	Knowledge of drug interactions
+SKILL	Knowledge of side effects
+SKILL	Allergic reactions
+SKILL	Anaphylaxis reaction
+SKILL	TPN/Lipid Management
+SKILL	Management/Titration of IV Therapies
+SKILL	IV/PO Antibiotic Therapy and understanding of cultures
+SECTION	Dispensing Medication
+SKILL	Monitoring drug therapy
+SKILL	Management of controlled substances
+SKILL	Injections
+SECTION	Non-Pharmacologic Interventions
+SKILL	Medical nutrition therapy
+SKILL	Exercise
+SKILL	Cessation of substance abuse (alcohol, tobacco)
+SKILL	Mental health issues (stress management, depression)
+SKILL	Obesity management
+SKILL	Tube Feeding Management
+SECTION	Miscellaneous
+SKILL	Public health and health promotion
+SKILL	Research
+SKILL	Quality assurance
+SKILL	Leadership and teaching skills
+SKILL	Legal and ethical issues
+SKILL	Confidentiality
+SKILL	Cultural awareness
+SKILL	Self evaluation to improve patient care
+SKILL	Continuing education
+SKILL	Working within scope of practice
+SKILL	Discharge planning / collaboration
+SKILL	Suturing
+SKILL	Cell biopsy
+SKILL	Starting IV
+SKILL	Casting and splinting
+SKILL	Radiographic interpretation (initial)
+SKILL	Informed consent
+SKILL	Explanation to patient/family
+SKILL	Documentation
+SKILL	Venipuncture
+SKILL	Ultrasounds
+SECTION	Programs
+SKILL	OSHA (Occupational Safety and Health Administration)
+SKILL	Medicare and Medicaid
+SKILL	CLIA waiver (Clinical Laboratory Improvement Amendments)
+SKILL	TJC (The Joint Commission)
+SKILL	HEDIS (Health Plan Employer Data and Information Set)
+SKILL	DQIP (Diabetes Quality Improvement Program)
+SKILL	HIPAA (Health Insurance Portability & Accountability Act)
+SKILL	HCAHPS
+SECTION	Age Specific Competencies
+SKILL	Newborn/neonate (birth-30 days)
+SKILL	Infant (31 days-1 year)
+SKILL	Toddler (ages 2-3 years)
+SKILL	Preschool (ages 4-5 years)
+SKILL	School age (ages 6-12 years)
+SKILL	Adolescents (ages 13-21 years)
+SKILL	Young adult (ages 22-39 years)
+SKILL	Adults (ages 40-64 years)
+SKILL	Older adult (ages 65-79 years)
+SKILL	Elderly (ages 80+ years)

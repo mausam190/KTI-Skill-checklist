@@ -1,0 +1,372 @@
+{
+  "id": "lpn",
+  "slug": "lpn",
+  "title": "LPN",
+  "category": "Allied/Other",
+  "description": "Skills checklist covering LPN.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "Skills",
+      "skills": [
+        {
+          "id": "lpn-activities-of-daily-living",
+          "label": "Activities of daily living"
+        },
+        {
+          "id": "lpn-admission-of-patient",
+          "label": "Admission of patient"
+        },
+        {
+          "id": "lpn-administration-of-medication",
+          "label": "Administration of medication"
+        },
+        {
+          "id": "lpn-ambulation",
+          "label": "Ambulation"
+        },
+        {
+          "id": "lpn-application-of-heat-and-cold",
+          "label": "Application of heat and cold"
+        },
+        {
+          "id": "lpn-aseptic-technique",
+          "label": "Aseptic Technique"
+        },
+        {
+          "id": "lpn-assist-with-medical-examination",
+          "label": "Assist with medical examination"
+        },
+        {
+          "id": "lpn-bathing-sitz-tub-bed-shower",
+          "label": "Bathing: Sitz, tub, bed, shower"
+        },
+        {
+          "id": "lpn-bandaging",
+          "label": "Bandaging"
+        },
+        {
+          "id": "lpn-binders",
+          "label": "Binders"
+        },
+        {
+          "id": "lpn-body-alignment",
+          "label": "Body Alignment"
+        },
+        {
+          "id": "lpn-body-systems-review-head-to-toe-data-collection",
+          "label": "Body Systems Review (Head to Toe data collection)"
+        },
+        {
+          "id": "lpn-cast-care",
+          "label": "Cast care"
+        },
+        {
+          "id": "lpn-catheterization-foley-catheter-care",
+          "label": "Catheterization / Foley catheter care"
+        },
+        {
+          "id": "lpn-charting",
+          "label": "Charting"
+        },
+        {
+          "id": "lpn-colostomy-care-and-irrigation",
+          "label": "Colostomy Care and irrigation"
+        },
+        {
+          "id": "lpn-cpr",
+          "label": "CPR"
+        },
+        {
+          "id": "lpn-crutch-walking",
+          "label": "Crutch walking"
+        },
+        {
+          "id": "lpn-decubitus-care",
+          "label": "Decubitus Care"
+        },
+        {
+          "id": "lpn-diabetic-tests-and-preparation-forms",
+          "label": "Diabetic tests and preparation forms"
+        },
+        {
+          "id": "lpn-diabetic-blood-glucose-testing",
+          "label": "Diabetic blood glucose testing"
+        },
+        {
+          "id": "lpn-discharge-patients",
+          "label": "Discharge patients"
+        },
+        {
+          "id": "lpn-dosage-computation",
+          "label": "Dosage computation"
+        },
+        {
+          "id": "lpn-draping",
+          "label": "Draping"
+        },
+        {
+          "id": "lpn-dressing-sterile",
+          "label": "Dressing (sterile)"
+        },
+        {
+          "id": "lpn-ear-drops",
+          "label": "Ear drops"
+        },
+        {
+          "id": "lpn-elimination-needs",
+          "label": "Elimination needs"
+        },
+        {
+          "id": "lpn-enemas-cleansing-retention-harris-flush",
+          "label": "Enemas, cleansing, retention, Harris flush"
+        },
+        {
+          "id": "lpn-restraints",
+          "label": "Restraints"
+        },
+        {
+          "id": "lpn-infection-control-standard-universal-precautions",
+          "label": "Infection Control: Standard Universal Precautions"
+        },
+        {
+          "id": "lpn-infection-control-reverse-isolation",
+          "label": "Infection Control: Reverse Isolation"
+        },
+        {
+          "id": "lpn-infection-control-tb-airborne-precautions",
+          "label": "Infection Control: TB/ Airborne Precautions"
+        },
+        {
+          "id": "lpn-infections-control-mrsa-vre-precautions",
+          "label": "Infections Control: MRSA/ VRE Precautions"
+        },
+        {
+          "id": "lpn-isolation-procedure-for-specimen-collection",
+          "label": "Isolation procedure for specimen collection"
+        },
+        {
+          "id": "lpn-ivs-monitor-rate-and-infusion-site",
+          "label": "IVs: Monitor rate and infusion site"
+        },
+        {
+          "id": "lpn-medications-oral-im-sq",
+          "label": "Medications: Oral, IM, SQ"
+        },
+        {
+          "id": "lpn-mouth-care",
+          "label": "Mouth care"
+        },
+        {
+          "id": "lpn-nail-care",
+          "label": "Nail Care"
+        },
+        {
+          "id": "lpn-neurological-check",
+          "label": "Neurological Check"
+        },
+        {
+          "id": "lpn-nutritional-check",
+          "label": "Nutritional check"
+        },
+        {
+          "id": "lpn-observations-response-to-treatments-meds",
+          "label": "Observations: Response to treatments/ meds"
+        },
+        {
+          "id": "lpn-observations-signs-of-significant-body-system-changes",
+          "label": "Observations: Signs of significant body system changes"
+        },
+        {
+          "id": "lpn-observations-signs-of-shock",
+          "label": "Observations: Signs of shock"
+        },
+        {
+          "id": "lpn-observations-signs-of-pain",
+          "label": "Observations: Signs of pain"
+        },
+        {
+          "id": "lpn-observes-safety-procedures",
+          "label": "Observes safety procedures"
+        },
+        {
+          "id": "lpn-o2-administration",
+          "label": "O2 administration"
+        },
+        {
+          "id": "lpn-pain-assessment",
+          "label": "Pain assessment"
+        },
+        {
+          "id": "lpn-patient-care-plans-revise-and-update",
+          "label": "Patient care plans (revise and update)"
+        },
+        {
+          "id": "lpn-patient-safety-standards-precautions",
+          "label": "Patient safety standards/ precautions"
+        },
+        {
+          "id": "lpn-positioning-patient",
+          "label": "Positioning patient"
+        },
+        {
+          "id": "lpn-postural-drainage",
+          "label": "Postural drainage"
+        },
+        {
+          "id": "lpn-pre-op-and-post-op-care",
+          "label": "Pre-op and post-op care"
+        },
+        {
+          "id": "lpn-provide-comfort-safety-and-privacy",
+          "label": "Provide comfort, safety and privacy"
+        },
+        {
+          "id": "lpn-pulse-oxymetry",
+          "label": "Pulse oxymetry"
+        },
+        {
+          "id": "lpn-range-of-motion",
+          "label": "Range of motion"
+        },
+        {
+          "id": "lpn-report-observations-changes",
+          "label": "Report observations/ changes"
+        },
+        {
+          "id": "lpn-hand-hygiene",
+          "label": "Hand hygiene"
+        },
+        {
+          "id": "lpn-skin-care",
+          "label": "Skin care"
+        },
+        {
+          "id": "lpn-specimen-collection-routine-urine",
+          "label": "Specimen collection: routine urine"
+        },
+        {
+          "id": "lpn-specimen-collection-clean-catch",
+          "label": "Specimen collection: clean catch"
+        },
+        {
+          "id": "lpn-specimen-collection-12-24-hour-specimen",
+          "label": "Specimen collection: 12 & 24 hour specimen"
+        },
+        {
+          "id": "lpn-specimen-collection-stool",
+          "label": "Specimen collection: stool"
+        },
+        {
+          "id": "lpn-specimen-collection-culture",
+          "label": "Specimen collection: culture"
+        },
+        {
+          "id": "lpn-specimen-collection-sputum",
+          "label": "Specimen collection: sputum"
+        },
+        {
+          "id": "lpn-specimen-collection-from-foley-catheter",
+          "label": "Specimen collection: from foley catheter"
+        },
+        {
+          "id": "lpn-suppositories",
+          "label": "Suppositories"
+        },
+        {
+          "id": "lpn-suction-oral",
+          "label": "Suction-oral"
+        },
+        {
+          "id": "lpn-surgical-preps",
+          "label": "Surgical Preps"
+        },
+        {
+          "id": "lpn-computerized-charting",
+          "label": "Computerized charting"
+        },
+        {
+          "id": "lpn-trach-care-suctioning",
+          "label": "Trach care/suctioning"
+        },
+        {
+          "id": "lpn-telephone-manners",
+          "label": "Telephone manners"
+        },
+        {
+          "id": "lpn-topical-medication-application",
+          "label": "Topical Medication Application"
+        },
+        {
+          "id": "lpn-traction",
+          "label": "Traction"
+        },
+        {
+          "id": "lpn-transfer-transport-patients-wheelchair",
+          "label": "Transfer/ transport patients: wheelchair"
+        },
+        {
+          "id": "lpn-transfer-transport-patients-gurney",
+          "label": "Transfer/ transport patients: gurney"
+        },
+        {
+          "id": "lpn-transfer-transport-patients-to-chair",
+          "label": "Transfer/ transport patients: to chair"
+        },
+        {
+          "id": "lpn-urine-test-for-glucose-acetone",
+          "label": "Urine test for glucose/ acetone"
+        },
+        {
+          "id": "lpn-vital-signs",
+          "label": "Vital Signs"
+        },
+        {
+          "id": "lpn-weight-bed-scales-and-standing-scales",
+          "label": "Weight: Bed scales and standing scales"
+        },
+        {
+          "id": "lpn-iv-therapy-certified",
+          "label": "IV therapy certified"
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Competencies",
+      "skills": [
+        {
+          "id": "lpn-infant-birth-1-year",
+          "label": "Infant (Birth - 1 year)"
+        },
+        {
+          "id": "lpn-preschooler-ages-2-5-years",
+          "label": "Preschooler (ages 2-5 years)"
+        },
+        {
+          "id": "lpn-childhood-ages-6-12-years",
+          "label": "Childhood (ages 6-12 years)"
+        },
+        {
+          "id": "lpn-adolescents-ages-13-21-years",
+          "label": "Adolescents (ages 13-21 years)"
+        },
+        {
+          "id": "lpn-young-adults-ages-22-39-years",
+          "label": "Young Adults (ages 22-39 years)"
+        },
+        {
+          "id": "lpn-adults-ages-40-64-years",
+          "label": "Adults (ages 40-64 years)"
+        },
+        {
+          "id": "lpn-older-adults-ages-65-79-years",
+          "label": "Older Adults (ages 65-79 years)"
+        },
+        {
+          "id": "lpn-elderly-ages-80-years",
+          "label": "Elderly (ages 80+ years)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,605 @@
+{
+  "id": "picu",
+  "slug": "picu",
+  "title": "PICU",
+  "category": "Nurse",
+  "description": "Skills checklist covering PICU.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "WORK SETTINGS",
+      "skills": [
+        {
+          "id": "picu-picu",
+          "label": "PICU"
+        },
+        {
+          "id": "picu-pediatric-cvicu",
+          "label": "Pediatric CVICU"
+        },
+        {
+          "id": "picu-pediatric-step-down",
+          "label": "Pediatric Step Down"
+        },
+        {
+          "id": "picu-pediatric-pacu",
+          "label": "Pediatric PACU"
+        }
+      ]
+    },
+    {
+      "title": "CARDIOVASCULAR",
+      "skills": [
+        {
+          "id": "picu-congenital-heart-disease-repair",
+          "label": "Congenital Heart Disease/Repair"
+        },
+        {
+          "id": "picu-post-cardiac-surgery-directly-from-or",
+          "label": "Post Cardiac Surgery (Directly from OR)"
+        },
+        {
+          "id": "picu-post-cardiac-surgery-not-directly-from-or",
+          "label": "Post Cardiac Surgery (NOT Directly from OR)"
+        },
+        {
+          "id": "picu-post-diagnostic-interventional-cardiac-cath",
+          "label": "Post Diagnostic/Interventional Cardiac Cath"
+        },
+        {
+          "id": "picu-heart-failure-cardiogenic-shock",
+          "label": "Heart Failure/Cardiogenic Shock"
+        },
+        {
+          "id": "picu-cardiac-transplant",
+          "label": "Cardiac Transplant"
+        },
+        {
+          "id": "picu-hemodynamic-monitoring",
+          "label": "Hemodynamic Monitoring"
+        },
+        {
+          "id": "picu-arrhythmia-interpretation",
+          "label": "Arrhythmia Interpretation"
+        },
+        {
+          "id": "picu-pacemaker-temporary-permanent",
+          "label": "Pacemaker - Temporary/Permanent"
+        },
+        {
+          "id": "picu-svo2-monitoring",
+          "label": "SVO2 Monitoring"
+        },
+        {
+          "id": "picu-intra-aortic-balloon-pump",
+          "label": "Intra-Aortic Balloon Pump"
+        },
+        {
+          "id": "picu-ventricular-assist-device",
+          "label": "Ventricular Assist Device"
+        },
+        {
+          "id": "picu-ecmo",
+          "label": "ECMO"
+        }
+      ]
+    },
+    {
+      "title": "PULMONARY",
+      "skills": [
+        {
+          "id": "picu-respiratory-distress-syndrome-resp-failure",
+          "label": "Respiratory Distress Syndrome/Resp. Failure"
+        },
+        {
+          "id": "picu-reactive-airway-disease",
+          "label": "Reactive Airway Disease"
+        },
+        {
+          "id": "picu-ent-surgery",
+          "label": "ENT Surgery"
+        },
+        {
+          "id": "picu-epiglottis",
+          "label": "Epiglottis"
+        },
+        {
+          "id": "picu-cystic-fibrosis",
+          "label": "Cystic Fibrosis"
+        },
+        {
+          "id": "picu-tuberculosis",
+          "label": "Tuberculosis"
+        },
+        {
+          "id": "picu-intubation-extubation",
+          "label": "Intubation/Extubation"
+        },
+        {
+          "id": "picu-endotracheal-tube-management",
+          "label": "Endotracheal Tube Management"
+        },
+        {
+          "id": "picu-tracheostomy-management",
+          "label": "Tracheostomy Management"
+        },
+        {
+          "id": "picu-modes-of-ventilation-ac-pc-simv-cpap",
+          "label": "Modes of Ventilation: AC/PC/SIMV/CPAP"
+        },
+        {
+          "id": "picu-modes-of-ventilation-jet-oscillator",
+          "label": "Modes of Ventilation: Jet/Oscillator"
+        },
+        {
+          "id": "picu-nitric-oxide",
+          "label": "Nitric Oxide"
+        },
+        {
+          "id": "picu-hemo-pneumothorax",
+          "label": "Hemo/Pneumothorax"
+        }
+      ]
+    },
+    {
+      "title": "NEUROLOGIC/ORTHOPEDIC",
+      "skills": [
+        {
+          "id": "picu-brain-injury",
+          "label": "Brain Injury"
+        },
+        {
+          "id": "picu-craniotomy",
+          "label": "Craniotomy"
+        },
+        {
+          "id": "picu-spinal-cord-injury",
+          "label": "Spinal Cord Injury"
+        },
+        {
+          "id": "picu-seizure-disorders",
+          "label": "Seizure Disorders"
+        },
+        {
+          "id": "picu-icp-monitoring",
+          "label": "ICP Monitoring"
+        },
+        {
+          "id": "picu-vp-shunt",
+          "label": "VP Shunt"
+        },
+        {
+          "id": "picu-meningitis",
+          "label": "Meningitis"
+        },
+        {
+          "id": "picu-neuromuscular-disease",
+          "label": "Neuromuscular Disease"
+        },
+        {
+          "id": "picu-post-vertebral-surgery",
+          "label": "Post Vertebral Surgery"
+        },
+        {
+          "id": "picu-traction-general",
+          "label": "Traction - General"
+        },
+        {
+          "id": "picu-traction-halo",
+          "label": "Traction - Halo"
+        }
+      ]
+    },
+    {
+      "title": "GASTROINTESTINAL",
+      "skills": [
+        {
+          "id": "picu-acute-surgical-abdomen",
+          "label": "Acute Surgical Abdomen"
+        },
+        {
+          "id": "picu-gi-bleeding",
+          "label": "GI Bleeding"
+        },
+        {
+          "id": "picu-pancreatitis",
+          "label": "Pancreatitis"
+        },
+        {
+          "id": "picu-hepatic-failure",
+          "label": "Hepatic Failure"
+        },
+        {
+          "id": "picu-ostomy-management",
+          "label": "Ostomy Management"
+        },
+        {
+          "id": "picu-management-of-gastric-tubes",
+          "label": "Management of Gastric Tubes"
+        },
+        {
+          "id": "picu-breast-milk-handling-storage",
+          "label": "Breast Milk Handling/Storage"
+        }
+      ]
+    },
+    {
+      "title": "RENAL/GENITOURINARY",
+      "skills": [
+        {
+          "id": "picu-nephrotic-syndrome",
+          "label": "Nephrotic Syndrome"
+        },
+        {
+          "id": "picu-renal-transplant",
+          "label": "Renal Transplant"
+        },
+        {
+          "id": "picu-renal-replacement-therapy",
+          "label": "Renal Replacement Therapy"
+        },
+        {
+          "id": "picu-peritoneal-dialysis",
+          "label": "Peritoneal Dialysis"
+        }
+      ]
+    },
+    {
+      "title": "ENDOCRINE/METABOLIC",
+      "skills": [
+        {
+          "id": "picu-diabetes-hypo-hyperglycemic-crisis",
+          "label": "Diabetes - Hypo/Hyperglycemic Crisis"
+        },
+        {
+          "id": "picu-diabetic-ketoacidosis",
+          "label": "Diabetic Ketoacidosis"
+        },
+        {
+          "id": "picu-iv-insulin-pumps",
+          "label": "IV Insulin Pumps"
+        },
+        {
+          "id": "picu-indwelling-insulin-pumps",
+          "label": "Indwelling Insulin Pumps"
+        }
+      ]
+    },
+    {
+      "title": "TRAUMA/OTHER",
+      "skills": [
+        {
+          "id": "picu-blunt-penetrating-trauma",
+          "label": "Blunt/Penetrating Trauma"
+        },
+        {
+          "id": "picu-burns",
+          "label": "Burns"
+        },
+        {
+          "id": "picu-craniofacial-reconstruction",
+          "label": "Craniofacial Reconstruction"
+        },
+        {
+          "id": "picu-near-drowning",
+          "label": "Near Drowning"
+        },
+        {
+          "id": "picu-poison-ingestion-overdose",
+          "label": "Poison Ingestion/Overdose"
+        },
+        {
+          "id": "picu-bites-animal-snake-human",
+          "label": "Bites-Animal/Snake/Human"
+        },
+        {
+          "id": "picu-suicide-precautions",
+          "label": "Suicide Precautions"
+        },
+        {
+          "id": "picu-wound-management-vac",
+          "label": "Wound Management/VAC"
+        },
+        {
+          "id": "picu-specialty-beds",
+          "label": "Specialty Beds"
+        }
+      ]
+    },
+    {
+      "title": "ONCOLOGY",
+      "skills": [
+        {
+          "id": "picu-bone-marrow-transplant",
+          "label": "Bone Marrow Transplant"
+        },
+        {
+          "id": "picu-immunosuppressive-disorder",
+          "label": "Immunosuppressive Disorder"
+        },
+        {
+          "id": "picu-hemophilia-crisis",
+          "label": "Hemophilia Crisis"
+        },
+        {
+          "id": "picu-sickle-cell-crisis",
+          "label": "Sickle Cell Crisis"
+        }
+      ]
+    },
+    {
+      "title": "MEDICATIONS",
+      "skills": [
+        {
+          "id": "picu-pediatric-dosage-calculations",
+          "label": "Pediatric Dosage Calculations"
+        },
+        {
+          "id": "picu-anti-arrhythmics",
+          "label": "Anti-Arrhythmics"
+        },
+        {
+          "id": "picu-anticoagulants-iv-oral-injection",
+          "label": "Anticoagulants (IV, Oral & Injection)"
+        },
+        {
+          "id": "picu-anti-hypertensives",
+          "label": "Anti-Hypertensives"
+        },
+        {
+          "id": "picu-anti-seizure-medications",
+          "label": "Anti-Seizure Medications"
+        },
+        {
+          "id": "picu-benzodiazepines",
+          "label": "Benzodiazepines"
+        },
+        {
+          "id": "picu-continuous-iv-paralytics",
+          "label": "Continuous IV Paralytics"
+        },
+        {
+          "id": "picu-continuous-iv-sedation",
+          "label": "Continuous IV Sedation"
+        },
+        {
+          "id": "picu-procedural-sedation-administration",
+          "label": "Procedural Sedation - Administration"
+        },
+        {
+          "id": "picu-diuretics",
+          "label": "Diuretics"
+        },
+        {
+          "id": "picu-emergency-medication",
+          "label": "Emergency Medication"
+        },
+        {
+          "id": "picu-inhaled-medications",
+          "label": "Inhaled Medications"
+        },
+        {
+          "id": "picu-insulin",
+          "label": "Insulin"
+        },
+        {
+          "id": "picu-iv-vasopressors",
+          "label": "IV Vasopressors"
+        },
+        {
+          "id": "picu-narcotics-opioid-analgesics-iv-oral-injection",
+          "label": "Narcotics/Opioid Analgesics (IV, Oral & Injection)"
+        },
+        {
+          "id": "picu-non-opioid-analgesics-iv-oral-injection",
+          "label": "Non-Opioid Analgesics (IV, Oral & Injection)"
+        },
+        {
+          "id": "picu-reversal-agents",
+          "label": "Reversal Agents"
+        },
+        {
+          "id": "picu-steroids-iv-oral-inhaled",
+          "label": "Steroids (IV, Oral, Inhaled)"
+        },
+        {
+          "id": "picu-automated-medication-dispensing-i-e-pyxis-omnicell",
+          "label": "Automated Medication Dispensing (i.e. Pyxis, Omnicell)"
+        }
+      ]
+    },
+    {
+      "title": "IV THERAPY",
+      "skills": [
+        {
+          "id": "picu-starting-ivs",
+          "label": "Starting Ivs"
+        },
+        {
+          "id": "picu-central-line-blood-draw",
+          "label": "Central Line Blood Draw"
+        },
+        {
+          "id": "picu-central-line-implanted-line-care",
+          "label": "Central Line/Implanted Line Care"
+        },
+        {
+          "id": "picu-tpn-lipids",
+          "label": "TPN/Lipids"
+        },
+        {
+          "id": "picu-blood-product-administration",
+          "label": "Blood Product Administration"
+        },
+        {
+          "id": "picu-administration-of-chemotherapy",
+          "label": "Administration of Chemotherapy"
+        }
+      ]
+    },
+    {
+      "title": "CARDIAC MONITORING & EMERG. RESPONSE",
+      "skills": [
+        {
+          "id": "picu-dysrhythmia-interpretation",
+          "label": "Dysrhythmia Interpretation"
+        },
+        {
+          "id": "picu-dysrhythmia-management",
+          "label": "Dysrhythmia Management"
+        },
+        {
+          "id": "picu-management-of-cardiac-arrest",
+          "label": "Management of Cardiac Arrest"
+        },
+        {
+          "id": "picu-shock-management",
+          "label": "Shock Management"
+        },
+        {
+          "id": "picu-malignant-hyperthermia",
+          "label": "Malignant Hyperthermia"
+        },
+        {
+          "id": "picu-multisystem-organ-failure",
+          "label": "Multisystem Organ Failure"
+        }
+      ]
+    },
+    {
+      "title": "PROFESSIONAL KNOWLEDGE AND SKILLS",
+      "skills": [
+        {
+          "id": "picu-national-patient-safety-goals-core-measures",
+          "label": "National Patient Safety Goals/Core Measures"
+        },
+        {
+          "id": "picu-recognize-report-signs-of-abuse",
+          "label": "Recognize/Report Signs of Abuse"
+        },
+        {
+          "id": "picu-emtala",
+          "label": "EMTALA"
+        },
+        {
+          "id": "picu-fall-risk-assessment-prevention",
+          "label": "Fall Risk Assessment/Prevention"
+        },
+        {
+          "id": "picu-pressure-ulcer-risk-assessment-prevention",
+          "label": "Pressure Ulcer Risk Assessment/Prevention"
+        },
+        {
+          "id": "picu-restraints-use-of-least-restrictive-device",
+          "label": "Restraints/Use of Least Restrictive Device"
+        },
+        {
+          "id": "picu-normal-growth-and-development",
+          "label": "Normal Growth and Development"
+        },
+        {
+          "id": "picu-age-specific-population-based-care",
+          "label": "Age Specific/Population Based Care"
+        },
+        {
+          "id": "picu-patient-family-teaching",
+          "label": "Patient Family Teaching"
+        },
+        {
+          "id": "picu-isolation-precautions",
+          "label": "Isolation Precautions"
+        },
+        {
+          "id": "picu-infection-prevention",
+          "label": "Infection Prevention"
+        },
+        {
+          "id": "picu-reporting-communicable-diseases",
+          "label": "Reporting Communicable Diseases"
+        },
+        {
+          "id": "picu-pain-assessment-management",
+          "label": "Pain Assessment & Management"
+        },
+        {
+          "id": "picu-charge-experience",
+          "label": "Charge Experience"
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Competencies",
+      "skills": [
+        {
+          "id": "picu-infant-birth-1-year",
+          "label": "Infant (Birth - 1 year"
+        },
+        {
+          "id": "picu-preschooler-ages-2-5-years",
+          "label": "Preschooler (ages 2-5 years)"
+        },
+        {
+          "id": "picu-childhood-ages-6-12-years",
+          "label": "Childhood (ages 6-12 years)"
+        },
+        {
+          "id": "picu-adolescents-ages-13-21-years",
+          "label": "Adolescents (ages 13-21 years)"
+        },
+        {
+          "id": "picu-young-adults-ages-22-39-years",
+          "label": "Young Adults (ages 22-39 years)"
+        },
+        {
+          "id": "picu-adults-ages-40-64-years",
+          "label": "Adults (ages 40-64 years)"
+        },
+        {
+          "id": "picu-older-adults-ages-65-79-years",
+          "label": "Older Adults (ages 65-79 years)"
+        },
+        {
+          "id": "picu-elderly-ages-80-years",
+          "label": "Elderly (ages 80+ years)"
+        }
+      ]
+    },
+    {
+      "title": "EMR",
+      "skills": [
+        {
+          "id": "picu-epic",
+          "label": "Epic"
+        },
+        {
+          "id": "picu-cerner",
+          "label": "Cerner"
+        },
+        {
+          "id": "picu-eclipsys",
+          "label": "Eclipsys"
+        },
+        {
+          "id": "picu-mckesson",
+          "label": "McKesson"
+        },
+        {
+          "id": "picu-meditech",
+          "label": "Meditech"
+        },
+        {
+          "id": "picu-other-computerized-system",
+          "label": "Other Computerized System"
+        },
+        {
+          "id": "picu-computerized-physician-order-entry",
+          "label": "Computerized Physician Order Entry"
+        },
+        {
+          "id": "picu-bar-coding-for-medication-administration",
+          "label": "Bar Coding for Medication Administration"
+        }
+      ]
+    }
+  ]
+}

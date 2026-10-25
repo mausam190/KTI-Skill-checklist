@@ -1,0 +1,673 @@
+{
+  "id": "ambulatory",
+  "slug": "ambulatory",
+  "title": "AMBULATORY",
+  "category": "Nurse",
+  "description": "Skills checklist covering AMBULATORY.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "General Patient Care",
+      "skills": [
+        {
+          "id": "ambulatory-admit-and-assess-patients",
+          "label": "Admit and Assess Patients"
+        },
+        {
+          "id": "ambulatory-advance-directives",
+          "label": "Advance Directives"
+        },
+        {
+          "id": "ambulatory-collect-appropriate-data",
+          "label": "Collect Appropriate Data"
+        },
+        {
+          "id": "ambulatory-discharge-teaching",
+          "label": "Discharge Teaching"
+        },
+        {
+          "id": "ambulatory-preoperative-teaching",
+          "label": "Preoperative Teaching"
+        },
+        {
+          "id": "ambulatory-patient-prep",
+          "label": "Patient Prep"
+        },
+        {
+          "id": "ambulatory-computerized-documentation",
+          "label": "Computerized Documentation"
+        }
+      ]
+    },
+    {
+      "title": "Cardiovascular",
+      "skills": [
+        {
+          "id": "ambulatory-assess-heart-tones",
+          "label": "Assess Heart Tones"
+        },
+        {
+          "id": "ambulatory-bedside-tele-monitoring",
+          "label": "Bedside Tele Monitoring"
+        },
+        {
+          "id": "ambulatory-interpretation-of-coagulation-studies",
+          "label": "Interpretation of Coagulation Studies"
+        },
+        {
+          "id": "ambulatory-perform-pulses-circulation-checks",
+          "label": "Perform Pulses/Circulation Checks"
+        },
+        {
+          "id": "ambulatory-pre-post-op-care-pacemaker",
+          "label": "Pre/Post Op Care Pacemaker"
+        }
+      ]
+    },
+    {
+      "title": "Pulmonary",
+      "skills": [
+        {
+          "id": "ambulatory-assess-breath-sounds",
+          "label": "Assess Breath Sounds"
+        },
+        {
+          "id": "ambulatory-apply-oxygen",
+          "label": "Apply Oxygen"
+        },
+        {
+          "id": "ambulatory-interpret-abgs",
+          "label": "Interpret ABGs"
+        },
+        {
+          "id": "ambulatory-thoracentesis",
+          "label": "Thoracentesis"
+        },
+        {
+          "id": "ambulatory-oximetry",
+          "label": "Oximetry"
+        }
+      ]
+    },
+    {
+      "title": "Neurology",
+      "skills": [
+        {
+          "id": "ambulatory-assess-neurological-signs",
+          "label": "Assess Neurological Signs"
+        },
+        {
+          "id": "ambulatory-epidurals",
+          "label": "Epidurals"
+        },
+        {
+          "id": "ambulatory-selective-nerve-root-blocks",
+          "label": "Selective Nerve Root Blocks"
+        },
+        {
+          "id": "ambulatory-level-of-consciousness",
+          "label": "Level of Consciousness"
+        }
+      ]
+    },
+    {
+      "title": "GI",
+      "skills": [
+        {
+          "id": "ambulatory-insertion-monitoring-ng-tubes",
+          "label": "Insertion/Monitoring NG Tubes"
+        },
+        {
+          "id": "ambulatory-assessment-patient-care-continued",
+          "label": "Assessment/Patient Care Continued"
+        },
+        {
+          "id": "ambulatory-flexible-sigmoidoscopy",
+          "label": "Flexible Sigmoidoscopy"
+        },
+        {
+          "id": "ambulatory-hemorrhoid-banding",
+          "label": "Hemorrhoid Banding"
+        },
+        {
+          "id": "ambulatory-liver-biopsy",
+          "label": "Liver Biopsy"
+        },
+        {
+          "id": "ambulatory-paracentesis",
+          "label": "Paracentesis"
+        },
+        {
+          "id": "ambulatory-lap-band-surgery",
+          "label": "Lap Band Surgery"
+        }
+      ]
+    },
+    {
+      "title": "GU",
+      "skills": [
+        {
+          "id": "ambulatory-bladder-biopsy",
+          "label": "Bladder Biopsy"
+        },
+        {
+          "id": "ambulatory-cystoscopy",
+          "label": "Cystoscopy"
+        },
+        {
+          "id": "ambulatory-urethral-dilation",
+          "label": "Urethral Dilation"
+        },
+        {
+          "id": "ambulatory-nephrostomy",
+          "label": "Nephrostomy"
+        },
+        {
+          "id": "ambulatory-kidney-biopsy",
+          "label": "Kidney Biopsy"
+        },
+        {
+          "id": "ambulatory-suprapubic-catheter",
+          "label": "Suprapubic Catheter"
+        },
+        {
+          "id": "ambulatory-prostate-biopsy",
+          "label": "Prostate Biopsy"
+        }
+      ]
+    },
+    {
+      "title": "Endocrine",
+      "skills": [
+        {
+          "id": "ambulatory-care-of-diabetic-patient",
+          "label": "Care of Diabetic Patient"
+        },
+        {
+          "id": "ambulatory-diabetic-teaching",
+          "label": "Diabetic Teaching"
+        }
+      ]
+    },
+    {
+      "title": "ENT and Mouth",
+      "skills": [
+        {
+          "id": "ambulatory-prosthondontics-restorative-dentistry",
+          "label": "Prosthondontics – Restorative Dentistry"
+        },
+        {
+          "id": "ambulatory-mouth-biopsy",
+          "label": "Mouth Biopsy"
+        },
+        {
+          "id": "ambulatory-myringotomy",
+          "label": "Myringotomy"
+        },
+        {
+          "id": "ambulatory-maxillofacial-prosthetics",
+          "label": "Maxillofacial Prosthetics"
+        },
+        {
+          "id": "ambulatory-nose-biopsy",
+          "label": "Nose Biopsy"
+        },
+        {
+          "id": "ambulatory-thyroid-aspirate-biopsy",
+          "label": "Thyroid Aspirate Biopsy"
+        },
+        {
+          "id": "ambulatory-fiberoptic-laryngoscopy",
+          "label": "Fiberoptic Laryngoscopy"
+        },
+        {
+          "id": "ambulatory-tonsilectomy",
+          "label": "Tonsilectomy"
+        },
+        {
+          "id": "ambulatory-rhinoplasty",
+          "label": "Rhinoplasty"
+        }
+      ]
+    },
+    {
+      "title": "Wounds/Integument",
+      "skills": [
+        {
+          "id": "ambulatory-application-of-burn-dressings",
+          "label": "Application of Burn Dressings"
+        },
+        {
+          "id": "ambulatory-application-of-dressing",
+          "label": "Application of Dressing"
+        },
+        {
+          "id": "ambulatory-debridement-of-wound",
+          "label": "Debridement of Wound"
+        },
+        {
+          "id": "ambulatory-wound-care",
+          "label": "Wound Care"
+        }
+      ]
+    },
+    {
+      "title": "OB/GYN",
+      "skills": [
+        {
+          "id": "ambulatory-electrodesiccation-and-curettage-ed-c",
+          "label": "Electrodesiccation and Curettage (ED&C)"
+        },
+        {
+          "id": "ambulatory-nipple-reconstruction",
+          "label": "Nipple Reconstruction"
+        }
+      ]
+    },
+    {
+      "title": "Musculoskeletal",
+      "skills": [
+        {
+          "id": "ambulatory-arthrocentesis",
+          "label": "Arthrocentesis"
+        },
+        {
+          "id": "ambulatory-external-hardware-and-pin-care",
+          "label": "External Hardware and Pin Care"
+        },
+        {
+          "id": "ambulatory-arthroscopy",
+          "label": "Arthroscopy"
+        },
+        {
+          "id": "ambulatory-open-reduction-and-internal-fixation",
+          "label": "Open Reduction and Internal Fixation"
+        },
+        {
+          "id": "ambulatory-closed-reduction-and-internal-fixation",
+          "label": "Closed Reduction and Internal Fixation"
+        },
+        {
+          "id": "ambulatory-trigger-point-injections",
+          "label": "Trigger Point Injections"
+        }
+      ]
+    },
+    {
+      "title": "Plastics",
+      "skills": [
+        {
+          "id": "ambulatory-liposuction",
+          "label": "Liposuction"
+        },
+        {
+          "id": "ambulatory-plastic-surgery",
+          "label": "Plastic Surgery"
+        },
+        {
+          "id": "ambulatory-cosmetic",
+          "label": "Cosmetic"
+        }
+      ]
+    },
+    {
+      "title": "General Medications/Therapeutic Interventions",
+      "skills": [
+        {
+          "id": "ambulatory-administer-im-and-sq-meds",
+          "label": "Administer IM and SQ Meds"
+        },
+        {
+          "id": "ambulatory-administer-inhalation-medications",
+          "label": "Administer Inhalation Medications"
+        },
+        {
+          "id": "ambulatory-administer-po-medications",
+          "label": "Administer PO Medications"
+        },
+        {
+          "id": "ambulatory-bladder-irrigation-and-instillation",
+          "label": "Bladder Irrigation and Instillation"
+        },
+        {
+          "id": "ambulatory-needleless-systems",
+          "label": "Needleless Systems"
+        },
+        {
+          "id": "ambulatory-chemotherapy",
+          "label": "Chemotherapy"
+        }
+      ]
+    },
+    {
+      "title": "IV Therapy",
+      "skills": [
+        {
+          "id": "ambulatory-infusion-pumps",
+          "label": "Infusion Pumps"
+        },
+        {
+          "id": "ambulatory-peipheral-iv-insertion",
+          "label": "Peipheral IV Insertion"
+        },
+        {
+          "id": "ambulatory-syringe-pumps",
+          "label": "Syringe Pumps"
+        },
+        {
+          "id": "ambulatory-vascular-access-devices-care-maintenance",
+          "label": "Vascular Access Devices Care/Maintenance"
+        },
+        {
+          "id": "ambulatory-administer-iv-medications",
+          "label": "Administer IV Medications"
+        }
+      ]
+    },
+    {
+      "title": "Oxygen Administration",
+      "skills": [
+        {
+          "id": "ambulatory-ambu-bug",
+          "label": "Ambu-Bug"
+        },
+        {
+          "id": "ambulatory-nasal-cannula",
+          "label": "Nasal Cannula"
+        },
+        {
+          "id": "ambulatory-non-rebreather-mask",
+          "label": "Non-ReBreather Mask"
+        },
+        {
+          "id": "ambulatory-pulse-oximetry",
+          "label": "Pulse Oximetry"
+        },
+        {
+          "id": "ambulatory-venti-mask",
+          "label": "Venti Mask"
+        },
+        {
+          "id": "ambulatory-face-mask",
+          "label": "Face Mask"
+        }
+      ]
+    },
+    {
+      "title": "Nutritional Therapy",
+      "skills": [
+        {
+          "id": "ambulatory-lipids",
+          "label": "Lipids"
+        },
+        {
+          "id": "ambulatory-tpn",
+          "label": "TPN"
+        },
+        {
+          "id": "ambulatory-procalamine",
+          "label": "Procalamine"
+        },
+        {
+          "id": "ambulatory-enteral-administration",
+          "label": "Enteral Administration"
+        }
+      ]
+    },
+    {
+      "title": "Pain Management/Anesthesia",
+      "skills": [
+        {
+          "id": "ambulatory-inplantable-narcotic-pump-re-ll",
+          "label": "Inplantable Narcotic Pump Re ll"
+        },
+        {
+          "id": "ambulatory-moderate-sedation",
+          "label": "Moderate Sedation"
+        },
+        {
+          "id": "ambulatory-epidural",
+          "label": "Epidural"
+        },
+        {
+          "id": "ambulatory-spinal",
+          "label": "Spinal"
+        },
+        {
+          "id": "ambulatory-local",
+          "label": "Local"
+        },
+        {
+          "id": "ambulatory-general",
+          "label": "General"
+        },
+        {
+          "id": "ambulatory-axillary-block",
+          "label": "Axillary Block"
+        },
+        {
+          "id": "ambulatory-bier-block",
+          "label": "Bier Block"
+        }
+      ]
+    },
+    {
+      "title": "Blood",
+      "skills": [
+        {
+          "id": "ambulatory-blood-and-blood-products",
+          "label": "Blood and Blood Products"
+        },
+        {
+          "id": "ambulatory-albumin",
+          "label": "Albumin"
+        }
+      ]
+    },
+    {
+      "title": "General Procedures/Equipment",
+      "skills": [
+        {
+          "id": "ambulatory-apply-immobilizers-clavicle-knee-etc",
+          "label": "Apply Immobilizers (clavicle, knee, etc.)"
+        },
+        {
+          "id": "ambulatory-assist-with-code-resuscitation",
+          "label": "Assist with Code Resuscitation"
+        },
+        {
+          "id": "ambulatory-assist-with-lumbar-puncture",
+          "label": "Assist with Lumbar Puncture"
+        },
+        {
+          "id": "ambulatory-laser",
+          "label": "Laser"
+        },
+        {
+          "id": "ambulatory-dermabrasion",
+          "label": "Dermabrasion"
+        },
+        {
+          "id": "ambulatory-drain-removal",
+          "label": "Drain Removal"
+        },
+        {
+          "id": "ambulatory-incision-and-drainage",
+          "label": "Incision and Drainage"
+        },
+        {
+          "id": "ambulatory-ngt-insertion",
+          "label": "NGT Insertion"
+        },
+        {
+          "id": "ambulatory-patch-test",
+          "label": "Patch Test"
+        },
+        {
+          "id": "ambulatory-punch-biopsy",
+          "label": "Punch Biopsy"
+        },
+        {
+          "id": "ambulatory-procedure-set-up",
+          "label": "Procedure Set Up"
+        },
+        {
+          "id": "ambulatory-procedures-equipment-continued",
+          "label": "Procedures/Equipment Continued"
+        },
+        {
+          "id": "ambulatory-remove-external-fixators-with-pin",
+          "label": "Remove External Fixators With Pin"
+        },
+        {
+          "id": "ambulatory-scissor-biopsy",
+          "label": "Scissor Biopsy"
+        },
+        {
+          "id": "ambulatory-scrub",
+          "label": "Scrub"
+        },
+        {
+          "id": "ambulatory-screw-hardware-removal",
+          "label": "Screw-Hardware Removal"
+        },
+        {
+          "id": "ambulatory-set-up-assist-suturing",
+          "label": "Set-up Assist Suturing"
+        },
+        {
+          "id": "ambulatory-staple-removal",
+          "label": "Staple Removal"
+        },
+        {
+          "id": "ambulatory-straight-foley-cath-female",
+          "label": "Straight/Foley Cath Female"
+        },
+        {
+          "id": "ambulatory-straight-foley-cath-male",
+          "label": "Straight/Foley Cath Male"
+        },
+        {
+          "id": "ambulatory-suture-removal",
+          "label": "Suture Removal"
+        },
+        {
+          "id": "ambulatory-tens-transcutaneous-elec-nerve-stimulator",
+          "label": "TENS (Transcutaneous Elec. Nerve Stimulator)"
+        },
+        {
+          "id": "ambulatory-use-of-doppler",
+          "label": "Use of Doppler"
+        }
+      ]
+    },
+    {
+      "title": "Specimen Collections",
+      "skills": [
+        {
+          "id": "ambulatory-venipuncture",
+          "label": "Venipuncture"
+        },
+        {
+          "id": "ambulatory-clean-catch-urine",
+          "label": "Clean Catch Urine"
+        },
+        {
+          "id": "ambulatory-sterile-urine-collection",
+          "label": "Sterile Urine Collection"
+        },
+        {
+          "id": "ambulatory-stool",
+          "label": "Stool"
+        },
+        {
+          "id": "ambulatory-sputum",
+          "label": "Sputum"
+        },
+        {
+          "id": "ambulatory-butter-y-stick",
+          "label": "Butter y Stick"
+        },
+        {
+          "id": "ambulatory-central-line-draw",
+          "label": "Central Line Draw"
+        }
+      ]
+    },
+    {
+      "title": "Clinical Settings",
+      "skills": [
+        {
+          "id": "ambulatory-surgi-center",
+          "label": "Surgi-Center"
+        },
+        {
+          "id": "ambulatory-out-patient-clinic",
+          "label": "Out Patient Clinic"
+        },
+        {
+          "id": "ambulatory-age-group-experience-continued",
+          "label": "Age Group Experience Continued"
+        },
+        {
+          "id": "ambulatory-physician-o-ce",
+          "label": "Physician O ce"
+        },
+        {
+          "id": "ambulatory-ambulatory-surgery-clinic",
+          "label": "Ambulatory Surgery Clinic"
+        }
+      ]
+    },
+    {
+      "title": "Joint Commission",
+      "skills": [
+        {
+          "id": "ambulatory-national-safety-goals",
+          "label": "National Safety Goals"
+        },
+        {
+          "id": "ambulatory-do-not-use-abbreviations-and-terms",
+          "label": "“Do Not Use” Abbreviations and Terms"
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Competencies",
+      "skills": [
+        {
+          "id": "ambulatory-infant-birth-1-year",
+          "label": "Infant (Birth - 1 year)"
+        },
+        {
+          "id": "ambulatory-preschooler-ages-2-5-years",
+          "label": "Preschooler (ages 2-5 years)"
+        },
+        {
+          "id": "ambulatory-childhood-ages-6-12-years",
+          "label": "Childhood (ages 6-12 years)"
+        },
+        {
+          "id": "ambulatory-adolescents-ages-13-21-years",
+          "label": "Adolescents (ages 13-21 years)"
+        },
+        {
+          "id": "ambulatory-young-adults-ages-22-39-years",
+          "label": "Young Adults (ages 22-39 years)"
+        },
+        {
+          "id": "ambulatory-adults-ages-40-64-years",
+          "label": "Adults (ages 40-64 years)"
+        },
+        {
+          "id": "ambulatory-older-adults-ages-65-79-years",
+          "label": "Older Adults (ages 65-79 years)"
+        },
+        {
+          "id": "ambulatory-elderly-ages-80-years",
+          "label": "Elderly (ages 80+ years)"
+        }
+      ]
+    }
+  ]
+}

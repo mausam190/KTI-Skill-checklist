@@ -1,0 +1,296 @@
+{
+  "id": "endoscopy",
+  "slug": "endoscopy",
+  "title": "Endoscopy",
+  "category": "Nurse",
+  "description": "Skills checklist covering Endoscopy.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "Procedures",
+      "skills": [
+        {
+          "id": "endoscopy-assist-with-egd-s",
+          "label": "Assist with EGD’s"
+        },
+        {
+          "id": "endoscopy-assist-with-endoscopic-ultrasound",
+          "label": "Assist with endoscopic ultrasound"
+        },
+        {
+          "id": "endoscopy-assist-with-active-gi-bleed",
+          "label": "Assist with active GI bleed"
+        },
+        {
+          "id": "endoscopy-cautery-devices",
+          "label": "Cautery devices"
+        },
+        {
+          "id": "endoscopy-assist-with-manometry-studies",
+          "label": "Assist with manometry studies"
+        },
+        {
+          "id": "endoscopy-assist-with-variceal-banding",
+          "label": "Assist with variceal banding"
+        },
+        {
+          "id": "endoscopy-assist-with-esophageal-dilatations",
+          "label": "Assist with esophageal dilatations"
+        },
+        {
+          "id": "endoscopy-assist-with-esophageal-ballooning",
+          "label": "Assist with esophageal ballooning"
+        },
+        {
+          "id": "endoscopy-assist-with-scelrotherapy",
+          "label": "Assist with scelrotherapy"
+        },
+        {
+          "id": "endoscopy-assist-with-tee",
+          "label": "Assist with TEE"
+        },
+        {
+          "id": "endoscopy-assist-with-bronchoscopy",
+          "label": "Assist with bronchoscopy"
+        },
+        {
+          "id": "endoscopy-assist-with-colonoscopy",
+          "label": "Assist with colonoscopy"
+        },
+        {
+          "id": "endoscopy-assist-with-polypectomy",
+          "label": "Assist with polypectomy"
+        },
+        {
+          "id": "endoscopy-assist-with-ercp-s",
+          "label": "Assist with ERCP’s"
+        },
+        {
+          "id": "endoscopy-assist-with-peg-placements",
+          "label": "Assist with PEG placements"
+        },
+        {
+          "id": "endoscopy-assist-with-liver-bx",
+          "label": "Assist with liver BX"
+        },
+        {
+          "id": "endoscopy-assist-with-collection-of-hot-cold-bx-s",
+          "label": "Assist with collection of hot & cold BX’s"
+        },
+        {
+          "id": "endoscopy-specimen-collection-labeling",
+          "label": "Specimen collection & labeling"
+        },
+        {
+          "id": "endoscopy-set-up-of-scopes-video-equipment",
+          "label": "Set up of scopes & video equipment"
+        },
+        {
+          "id": "endoscopy-apply-external-abdominal-pressure-to-assist-with-scope-movement",
+          "label": "Apply external abdominal pressure to assist with scope movement"
+        },
+        {
+          "id": "endoscopy-scope-cleaning",
+          "label": "Scope cleaning"
+        },
+        {
+          "id": "endoscopy-assist-with-mobile-cases-icu-er-etc",
+          "label": "Assist with mobile cases, ICU, ER, etc."
+        },
+        {
+          "id": "endoscopy-radiation-safety",
+          "label": "Radiation safety"
+        },
+        {
+          "id": "endoscopy-automated-medication-dispensing-system-pyxis-omnicell-or-other",
+          "label": "Automated Medication Dispensing System, Pyxis, Omnicell, or other"
+        },
+        {
+          "id": "endoscopy-takes-call-for-emergency-cases",
+          "label": "Takes call for emergency cases"
+        },
+        {
+          "id": "endoscopy-national-patient-safety-goals",
+          "label": "National Patient Safety Goals"
+        },
+        {
+          "id": "endoscopy-awareness-of-hcahps",
+          "label": "Awareness of HCAHPS"
+        },
+        {
+          "id": "endoscopy-accurate-patient-identification",
+          "label": "Accurate patient identification"
+        },
+        {
+          "id": "endoscopy-medication-administration",
+          "label": "Medication administration"
+        },
+        {
+          "id": "endoscopy-anticoagulation-therapy",
+          "label": "Anticoagulation therapy"
+        },
+        {
+          "id": "endoscopy-monitoring-conscious-sedation",
+          "label": "Monitoring conscious sedation"
+        },
+        {
+          "id": "endoscopy-pain-assessment-management",
+          "label": "Pain assessment & management"
+        },
+        {
+          "id": "endoscopy-infection-control",
+          "label": "Infection control"
+        },
+        {
+          "id": "endoscopy-universal-precautions",
+          "label": "Universal precautions"
+        },
+        {
+          "id": "endoscopy-isolation",
+          "label": "Isolation"
+        },
+        {
+          "id": "endoscopy-minimize-risk-for-falls",
+          "label": "Minimize risk for falls"
+        },
+        {
+          "id": "endoscopy-prevention-of-pressure-ulcers",
+          "label": "Prevention of pressure ulcers"
+        },
+        {
+          "id": "endoscopy-use-of-rapid-response-teams",
+          "label": "Use of rapid response teams"
+        },
+        {
+          "id": "endoscopy-fentanyl",
+          "label": "Fentanyl"
+        },
+        {
+          "id": "endoscopy-propofol",
+          "label": "Propofol"
+        },
+        {
+          "id": "endoscopy-demerol",
+          "label": "Demerol"
+        },
+        {
+          "id": "endoscopy-presedex",
+          "label": "Presedex"
+        },
+        {
+          "id": "endoscopy-versed",
+          "label": "Versed"
+        },
+        {
+          "id": "endoscopy-reversal-agents",
+          "label": "Reversal agents"
+        },
+        {
+          "id": "endoscopy-pre-procedure-phone-calls",
+          "label": "Pre procedure phone calls"
+        },
+        {
+          "id": "endoscopy-electronic-documentation",
+          "label": "Electronic documentation"
+        },
+        {
+          "id": "endoscopy-patient-assessment",
+          "label": "Patient assessment"
+        },
+        {
+          "id": "endoscopy-colon-prep-or-re-prep",
+          "label": "Colon prep or re-prep"
+        },
+        {
+          "id": "endoscopy-pre-procedure-checklist-consent",
+          "label": "Pre procedure checklist/consent"
+        },
+        {
+          "id": "endoscopy-iv-start-med-admin",
+          "label": "IV start, med admin"
+        },
+        {
+          "id": "endoscopy-assess-for-air-movement-post-colonoscopy",
+          "label": "Assess for air movement post colonoscopy"
+        },
+        {
+          "id": "endoscopy-assess-for-pain",
+          "label": "Assess for pain"
+        },
+        {
+          "id": "endoscopy-assess-for-bowel-sounds",
+          "label": "Assess for bowel sounds"
+        },
+        {
+          "id": "endoscopy-assess-for-gag-reflex-post-egd",
+          "label": "Assess for gag reflex post EGD"
+        },
+        {
+          "id": "endoscopy-assess-for-gag-reflex-post-bronchoscopy",
+          "label": "Assess for gag reflex post bronchoscopy"
+        },
+        {
+          "id": "endoscopy-recover-from-mac",
+          "label": "Recover from MAC"
+        },
+        {
+          "id": "endoscopy-recover-from-moderate-conscious-sedation",
+          "label": "Recover from (moderate) conscious sedation"
+        },
+        {
+          "id": "endoscopy-discharge-outpatients-to-home",
+          "label": "Discharge outpatients to home"
+        },
+        {
+          "id": "endoscopy-post-procedure-phone-calls",
+          "label": "Post procedure phone calls"
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Competencies",
+      "skills": [
+        {
+          "id": "endoscopy-newborn-neonate-birth-30-days",
+          "label": "Newborn/neonate (birth-30 days)"
+        },
+        {
+          "id": "endoscopy-infant-31-days-1-year",
+          "label": "Infant (31 days-1 year)"
+        },
+        {
+          "id": "endoscopy-toddler-ages-2-3-years",
+          "label": "Toddler (ages 2-3 years)"
+        },
+        {
+          "id": "endoscopy-preschool-ages-4-5-years",
+          "label": "Preschool (ages 4-5 years)"
+        },
+        {
+          "id": "endoscopy-school-age-ages-6-12-years",
+          "label": "School age (ages 6-12 years)"
+        },
+        {
+          "id": "endoscopy-adolescent-ages-13-21-years",
+          "label": "Adolescent (ages 13-21 years)"
+        },
+        {
+          "id": "endoscopy-young-adult-ages-22-39-years",
+          "label": "Young adult (ages 22-39 years)"
+        },
+        {
+          "id": "endoscopy-adult-ages-40-64-years",
+          "label": "Adult (ages 40-64 years)"
+        },
+        {
+          "id": "endoscopy-older-adult-ages-65-79-years",
+          "label": "Older adult (ages 65-79 years)"
+        },
+        {
+          "id": "endoscopy-elderly-ages-80-years",
+          "label": "Elderly (ages 80+ years)"
+        }
+      ]
+    }
+  ]
+}

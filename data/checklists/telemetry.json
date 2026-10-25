@@ -1,0 +1,449 @@
+{
+  "id": "telemetry",
+  "slug": "telemetry",
+  "title": "Telemetry",
+  "category": "Nurse",
+  "description": "Skills checklist covering Telemetry.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "CARDIAC",
+      "skills": [
+        {
+          "id": "telemetry-acute-coronary-syndrome",
+          "label": "Acute Coronary Syndrome"
+        },
+        {
+          "id": "telemetry-congestive-heart-failure",
+          "label": "Congestive Heart Failure"
+        },
+        {
+          "id": "telemetry-post-open-heart-12-24-hours",
+          "label": "Post Open Heart (12-24 hours)"
+        },
+        {
+          "id": "telemetry-carotid-endarterectomy",
+          "label": "Carotid Endarterectomy"
+        },
+        {
+          "id": "telemetry-post-vascular-surgery",
+          "label": "Post Vascular Surgery"
+        },
+        {
+          "id": "telemetry-heart-transplant",
+          "label": "Heart Transplant"
+        },
+        {
+          "id": "telemetry-pacemaker-temporary-permanent",
+          "label": "Pacemaker - Temporary/Permanent"
+        },
+        {
+          "id": "telemetry-pacemaker-epicardial",
+          "label": "Pacemaker - Epicardial"
+        },
+        {
+          "id": "telemetry-sheath-removal",
+          "label": "Sheath Removal"
+        },
+        {
+          "id": "telemetry-heart-sounds",
+          "label": "Heart Sounds"
+        }
+      ]
+    },
+    {
+      "title": "PULMONARY",
+      "skills": [
+        {
+          "id": "telemetry-pneumonia",
+          "label": "Pneumonia"
+        },
+        {
+          "id": "telemetry-respiratory-distress",
+          "label": "Respiratory Distress"
+        },
+        {
+          "id": "telemetry-copd",
+          "label": "COPD"
+        },
+        {
+          "id": "telemetry-breath-sounds",
+          "label": "Breath Sounds"
+        },
+        {
+          "id": "telemetry-post-thoracic-surgery",
+          "label": "Post Thoracic Surgery"
+        },
+        {
+          "id": "telemetry-chest-tube-placement-management",
+          "label": "Chest Tube Placement & Management"
+        },
+        {
+          "id": "telemetry-trach-management",
+          "label": "Trach Management"
+        },
+        {
+          "id": "telemetry-modes-of-ventilation-ac-pc-simv-cpap",
+          "label": "Modes of Ventilation (AC/PC/SIMV/CPAP)"
+        },
+        {
+          "id": "telemetry-intubation-extubation",
+          "label": "Intubation/Extubation"
+        },
+        {
+          "id": "telemetry-external-cpap-bipap",
+          "label": "External CPAP/BiPAP"
+        },
+        {
+          "id": "telemetry-interpretation-of-arterial-blood-gases",
+          "label": "Interpretation of Arterial Blood Gases"
+        }
+      ]
+    },
+    {
+      "title": "NEUROLOGIC & PSYCHIATRIC",
+      "skills": [
+        {
+          "id": "telemetry-stroke-scale-assessment",
+          "label": "Stroke Scale Assessment"
+        },
+        {
+          "id": "telemetry-cva",
+          "label": "CVA"
+        },
+        {
+          "id": "telemetry-brain-injury",
+          "label": "Brain Injury"
+        },
+        {
+          "id": "telemetry-post-craniotomy",
+          "label": "Post Craniotomy"
+        },
+        {
+          "id": "telemetry-spinal-cord-injury",
+          "label": "Spinal Cord Injury"
+        },
+        {
+          "id": "telemetry-seizure-disorders",
+          "label": "Seizure Disorders"
+        },
+        {
+          "id": "telemetry-etoh-drug-withdrawal",
+          "label": "ETOH/Drug Withdrawal"
+        }
+      ]
+    },
+    {
+      "title": "GASTROINTESTINAL",
+      "skills": [
+        {
+          "id": "telemetry-gi-bleeding",
+          "label": "GI Bleeding"
+        },
+        {
+          "id": "telemetry-gi-surgery",
+          "label": "GI Surgery"
+        },
+        {
+          "id": "telemetry-liver-failure",
+          "label": "Liver Failure"
+        },
+        {
+          "id": "telemetry-pancreatitis",
+          "label": "Pancreatitis"
+        },
+        {
+          "id": "telemetry-liver-transplant",
+          "label": "Liver Transplant"
+        },
+        {
+          "id": "telemetry-pancreas-transplant",
+          "label": "Pancreas Transplant"
+        }
+      ]
+    },
+    {
+      "title": "RENAL/GENITOURINARY",
+      "skills": [
+        {
+          "id": "telemetry-renal-failure",
+          "label": "Renal Failure"
+        },
+        {
+          "id": "telemetry-renal-surgery",
+          "label": "Renal Surgery"
+        },
+        {
+          "id": "telemetry-renal-transplant",
+          "label": "Renal Transplant"
+        },
+        {
+          "id": "telemetry-arteriovenous-fistula-shunt",
+          "label": "Arteriovenous Fistula/Shunt"
+        },
+        {
+          "id": "telemetry-nephrostomy-tubes",
+          "label": "Nephrostomy Tubes"
+        },
+        {
+          "id": "telemetry-peritoneal-dialysis",
+          "label": "Peritoneal Dialysis"
+        }
+      ]
+    },
+    {
+      "title": "ENDOCRINE METABOLIC",
+      "skills": [
+        {
+          "id": "telemetry-diabetes-hypo-hyperglycemic-crisis",
+          "label": "Diabetes - Hypo/Hyperglycemic Crisis"
+        },
+        {
+          "id": "telemetry-pituitary-disorders",
+          "label": "Pituitary Disorders"
+        },
+        {
+          "id": "telemetry-iv-insulin-protocols",
+          "label": "IV Insulin Protocols"
+        },
+        {
+          "id": "telemetry-indwelling-insulin-pumps",
+          "label": "Indwelling Insulin Pumps"
+        }
+      ]
+    },
+    {
+      "title": "MEDICATIONS",
+      "skills": [
+        {
+          "id": "telemetry-anti-arrhythmics",
+          "label": "Anti-Arrhythmics"
+        },
+        {
+          "id": "telemetry-anticoagulants-iv-oral-injection",
+          "label": "Anticoagulants (IV, oral, & injection)"
+        },
+        {
+          "id": "telemetry-anti-hypertensives",
+          "label": "Anti-Hypertensives"
+        },
+        {
+          "id": "telemetry-anti-psychotics",
+          "label": "Anti-Psychotics"
+        },
+        {
+          "id": "telemetry-anti-seizure-medications",
+          "label": "Anti-Seizure Medications"
+        },
+        {
+          "id": "telemetry-benzodiazepines",
+          "label": "Benzodiazepines"
+        },
+        {
+          "id": "telemetry-procedural-sedation",
+          "label": "Procedural Sedation"
+        },
+        {
+          "id": "telemetry-diuretics",
+          "label": "Diuretics"
+        },
+        {
+          "id": "telemetry-emergency-medications",
+          "label": "Emergency Medications"
+        },
+        {
+          "id": "telemetry-inhaled-medications",
+          "label": "Inhaled Medications"
+        },
+        {
+          "id": "telemetry-insulin",
+          "label": "Insulin"
+        },
+        {
+          "id": "telemetry-titrate-vasoactive-drips",
+          "label": "Titrate Vasoactive Drips"
+        },
+        {
+          "id": "telemetry-manage-vasoactive-drips-no-titration",
+          "label": "Manage Vasoactive Drips - No Titration"
+        },
+        {
+          "id": "telemetry-narcotics-opioid-analgesics-iv-oral-injection",
+          "label": "Narcotics/Opioid Analgesics (IV, oral, & injection)"
+        },
+        {
+          "id": "telemetry-nitrates-oral-topical",
+          "label": "Nitrates (Oral & Topical)"
+        },
+        {
+          "id": "telemetry-non-opioid-analgesics-iv-oral-injection",
+          "label": "Non-Opioid Analgesics (IV, Oral, & Injection)"
+        },
+        {
+          "id": "telemetry-reversal-agents",
+          "label": "Reversal Agents"
+        },
+        {
+          "id": "telemetry-steroids-iv-oral-inhaled",
+          "label": "Steroids (IV, Oral, Inhaled)"
+        },
+        {
+          "id": "telemetry-automated-medication-dispensing-i-e-pyxis-omnicell",
+          "label": "Automated Medication Dispensing (i.e. Pyxis, Omnicell)"
+        }
+      ]
+    },
+    {
+      "title": "IV THERAPY",
+      "skills": [
+        {
+          "id": "telemetry-starting-ivs",
+          "label": "Starting Ivs"
+        },
+        {
+          "id": "telemetry-central-line-blood-draws",
+          "label": "Central Line Blood Draws"
+        },
+        {
+          "id": "telemetry-central-line-implanted-line-care",
+          "label": "Central Line/Implanted Line Care"
+        },
+        {
+          "id": "telemetry-arterial-line-management",
+          "label": "Arterial Line Management"
+        },
+        {
+          "id": "telemetry-tpn-lipids",
+          "label": "TPN & Lipids"
+        },
+        {
+          "id": "telemetry-blood-product-administration",
+          "label": "Blood Product Administration"
+        },
+        {
+          "id": "telemetry-administration-of-chemotherapy",
+          "label": "Administration of Chemotherapy"
+        }
+      ]
+    },
+    {
+      "title": "CARDIAC MONITORING & EMERG. RESPONSE",
+      "skills": [
+        {
+          "id": "telemetry-dysrhythmia-interpretation",
+          "label": "Dysrhythmia Interpretation"
+        },
+        {
+          "id": "telemetry-dysrhythmia-management",
+          "label": "Dysrhythmia Management"
+        },
+        {
+          "id": "telemetry-obtain-12-lead-ekg",
+          "label": "Obtain 12 Lead EKG"
+        },
+        {
+          "id": "telemetry-interpret-12-lead-ekg",
+          "label": "Interpret 12 Lead EKG"
+        },
+        {
+          "id": "telemetry-cardioversion",
+          "label": "Cardioversion"
+        },
+        {
+          "id": "telemetry-defibrillation",
+          "label": "Defibrillation"
+        },
+        {
+          "id": "telemetry-malignant-hyperthermia",
+          "label": "Malignant Hyperthermia"
+        }
+      ]
+    },
+    {
+      "title": "PROFESSIONAL KNOWLEDGE AND SKILLS",
+      "skills": [
+        {
+          "id": "telemetry-national-patient-safety-goals-core-measures",
+          "label": "National Patient Safety Goals/Core Measures"
+        },
+        {
+          "id": "telemetry-fall-risk-assessment-prevention",
+          "label": "Fall Risk Assessment/Prevention"
+        },
+        {
+          "id": "telemetry-pressure-ulcer-risk-assessment-prevention",
+          "label": "Pressure Ulcer Risk Assessment/Prevention"
+        },
+        {
+          "id": "telemetry-restraints-use-of-least-restrictive-device",
+          "label": "Restraints/Use of Least Restrictive Device"
+        },
+        {
+          "id": "telemetry-patient-family-teaching",
+          "label": "Patient/Family Teaching"
+        },
+        {
+          "id": "telemetry-age-specific-population-based-care",
+          "label": "Age Specific/Population-Based Care"
+        },
+        {
+          "id": "telemetry-isolation-precautions",
+          "label": "Isolation Precautions"
+        },
+        {
+          "id": "telemetry-infection-prevention",
+          "label": "Infection Prevention"
+        },
+        {
+          "id": "telemetry-pain-assessment-management",
+          "label": "Pain Assessment & Management"
+        },
+        {
+          "id": "telemetry-charge-experience",
+          "label": "Charge Experience"
+        },
+        {
+          "id": "telemetry-specialty-beds",
+          "label": "Specialty Beds"
+        }
+      ]
+    },
+    {
+      "title": "EMR",
+      "skills": [
+        {
+          "id": "telemetry-epic",
+          "label": "Epic"
+        },
+        {
+          "id": "telemetry-cerner",
+          "label": "Cerner"
+        },
+        {
+          "id": "telemetry-eclipsys",
+          "label": "Eclipsys"
+        },
+        {
+          "id": "telemetry-mckesson",
+          "label": "McKesson"
+        },
+        {
+          "id": "telemetry-meditech",
+          "label": "Meditech"
+        },
+        {
+          "id": "telemetry-other-computerized-system",
+          "label": "Other Computerized System"
+        },
+        {
+          "id": "telemetry-computerized-physician-order-entry",
+          "label": "Computerized Physician Order Entry"
+        },
+        {
+          "id": "telemetry-bar-coding-for-medication-administration",
+          "label": "Bar Coding for Medication Administration"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "id": "interventional-radiology",
+  "slug": "interventional-radiology",
+  "title": "Interventional Radiology RN",
+  "category": "Nurse",
+  "description": "Skills checklist covering Interventional Radiology RN.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "GENERAL",
+      "skills": [
+        {
+          "id": "interventional-radiology-admit-patient-to-pre-procedure-holding",
+          "label": "Admit patient to pre-procedure holding"
+        },
+        {
+          "id": "interventional-radiology-complete-assessments-obtain-family-history-risk-factors",
+          "label": "Complete assessments, obtain family history & risk factors"
+        },
+        {
+          "id": "interventional-radiology-start-peripheral-iv",
+          "label": "Start peripheral IV"
+        },
+        {
+          "id": "interventional-radiology-complete-pre-procedure-checklist",
+          "label": "Complete pre-procedure checklist"
+        },
+        {
+          "id": "interventional-radiology-transport-pre-procedure-patient-to-the-lab",
+          "label": "Transport pre-procedure patient to the Lab."
+        },
+        {
+          "id": "interventional-radiology-transport-post-procedure-patient-to-in-hospital-units",
+          "label": "Transport post-procedure patient to in-hospital units"
+        }
+      ]
+    },
+    {
+      "title": "PROCEDURES",
+      "skills": [
+        {
+          "id": "interventional-radiology-cerebral-angiogram-prepare",
+          "label": "Cerebral Angiogram – Prepare"
+        },
+        {
+          "id": "interventional-radiology-cerebral-angiogram-assist",
+          "label": "Cerebral Angiogram – Assist"
+        },
+        {
+          "id": "interventional-radiology-lower-extremity-angiogram-prepare",
+          "label": "Lower Extremity Angiogram – Prepare"
+        },
+        {
+          "id": "interventional-radiology-lower-extremity-angiogram-assist",
+          "label": "Lower Extremity Angiogram – Assist"
+        },
+        {
+          "id": "interventional-radiology-upper-extremity-angiogram-prepare",
+          "label": "Upper Extremity Angiogram – Prepare"
+        },
+        {
+          "id": "interventional-radiology-upper-extremity-angiogram-assist",
+          "label": "Upper Extremity Angiogram – Assist"
+        },
+        {
+          "id": "interventional-radiology-ultrasound-guided-biopsy-prepare",
+          "label": "Ultrasound Guided Biopsy – Prepare"
+        },
+        {
+          "id": "interventional-radiology-ultrasound-guided-biopsy-assist",
+          "label": "Ultrasound Guided Biopsy – Assist"
+        },
+        {
+          "id": "interventional-radiology-ct-scan-guided-biopsy-prepare",
+          "label": "CT Scan Guided Biopsy – Prepare"
+        },
+        {
+          "id": "interventional-radiology-ct-scan-guided-biopsy-assist",
+          "label": "CT Scan Guided Biopsy – Assist"
+        },
+        {
+          "id": "interventional-radiology-liver-biopsy-and-embolization-prepare",
+          "label": "Liver Biopsy and Embolization – Prepare"
+        },
+        {
+          "id": "interventional-radiology-liver-biopsy-and-embolization-assist",
+          "label": "Liver Biopsy and Embolization – Assist"
+        },
+        {
+          "id": "interventional-radiology-prepare-and-assist-with-line-placement-broviac",
+          "label": "Prepare and Assist with Line Placement – Broviac"
+        },
+        {
+          "id": "interventional-radiology-prepare-and-assist-with-line-placement-groshong",
+          "label": "Prepare and Assist with Line Placement – Groshong"
+        },
+        {
+          "id": "interventional-radiology-prepare-and-assist-with-line-placement-hickman",
+          "label": "Prepare and Assist with Line Placement – Hickman"
+        },
+        {
+          "id": "interventional-radiology-prepare-and-assist-with-line-placement-picc",
+          "label": "Prepare and Assist with Line Placement – PICC"
+        },
+        {
+          "id": "interventional-radiology-prepare-and-assist-with-line-placement-portacath",
+          "label": "Prepare and Assist with Line Placement – PortaCath"
+        },
+        {
+          "id": "interventional-radiology-uterine-fibroid-embolization-prepare",
+          "label": "Uterine Fibroid Embolization – Prepare"
+        },
+        {
+          "id": "interventional-radiology-uterine-fibroid-embolization-assist",
+          "label": "Uterine Fibroid Embolization – Assist"
+        },
+        {
+          "id": "interventional-radiology-temporary-hemodialysis-shunt-placement-prepare",
+          "label": "Temporary Hemodialysis Shunt Placement– Prepare"
+        },
+        {
+          "id": "interventional-radiology-temporary-hemodialysis-shunt-placement-assist",
+          "label": "Temporary Hemodialysis Shunt Placement– Assist"
+        },
+        {
+          "id": "interventional-radiology-permanent-hemodialysis-shunt-placement-prepare",
+          "label": "Permanent Hemodialysis Shunt Placement– Prepare"
+        },
+        {
+          "id": "interventional-radiology-permanent-hemodialysis-shunt-placement-assist",
+          "label": "Permanent Hemodialysis Shunt Placement– Assist"
+        },
+        {
+          "id": "interventional-radiology-av-fistula-shunt-declotting-prepare",
+          "label": "AV Fistula/Shunt Declotting – Prepare"
+        },
+        {
+          "id": "interventional-radiology-av-fistula-shunt-declotting-assist",
+          "label": "AV Fistula/Shunt Declotting – Assist"
+        },
+        {
+          "id": "interventional-radiology-vertebroplasty-prepare",
+          "label": "Vertebroplasty – Prepare"
+        },
+        {
+          "id": "interventional-radiology-vertebroplasty-assist",
+          "label": "Vertebroplasty – Assist"
+        },
+        {
+          "id": "interventional-radiology-lumbar-puncture-prepare",
+          "label": "Lumbar Puncture – Prepare"
+        },
+        {
+          "id": "interventional-radiology-lumbar-puncture-assist",
+          "label": "Lumbar Puncture – Assist"
+        },
+        {
+          "id": "interventional-radiology-myelogram-prepare",
+          "label": "Myelogram – Prepare"
+        },
+        {
+          "id": "interventional-radiology-myelogram-assist",
+          "label": "Myelogram – Assist"
+        },
+        {
+          "id": "interventional-radiology-other-procedures-please-list",
+          "label": "Other Procedures (please list):"
+        },
+        {
+          "id": "interventional-radiology-provide-care-for-the-post-procedure-patient",
+          "label": "Provide care for the post-procedure patient"
+        }
+      ]
+    },
+    {
+      "title": "CARDIOVASCULAR",
+      "skills": [
+        {
+          "id": "interventional-radiology-assess-heart-sounds-and-peripheral-pulses",
+          "label": "Assess heart sounds and peripheral pulses"
+        },
+        {
+          "id": "interventional-radiology-interpret-arrhythmias",
+          "label": "Interpret arrhythmias"
+        },
+        {
+          "id": "interventional-radiology-perform-cpr",
+          "label": "Perform CPR"
+        },
+        {
+          "id": "interventional-radiology-perform-defibrillation",
+          "label": "Perform defibrillation"
+        },
+        {
+          "id": "interventional-radiology-participate-as-a-team-member-in-resuscitation",
+          "label": "Participate as a team member in resuscitation"
+        }
+      ]
+    },
+    {
+      "title": "PULMONARY",
+      "skills": [
+        {
+          "id": "interventional-radiology-assess-lung-sounds",
+          "label": "Assess lung sounds"
+        },
+        {
+          "id": "interventional-radiology-set-up-oxygen-devices",
+          "label": "Set up oxygen devices"
+        },
+        {
+          "id": "interventional-radiology-obtain-pulse-oximetry-reading",
+          "label": "Obtain pulse oximetry reading"
+        },
+        {
+          "id": "interventional-radiology-interpret-abg",
+          "label": "Interpret ABG"
+        },
+        {
+          "id": "interventional-radiology-use-ambu-bag",
+          "label": "Use Ambu bag"
+        },
+        {
+          "id": "interventional-radiology-assist-with-intubation",
+          "label": "Assist with intubation"
+        },
+        {
+          "id": "interventional-radiology-assist-with-chest-tube-insertion",
+          "label": "Assist with chest tube insertion"
+        },
+        {
+          "id": "interventional-radiology-provide-care-for-the-patient-with-mechanical-ventilation",
+          "label": "Provide care for the patient with mechanical ventilation"
+        }
+      ]
+    },
+    {
+      "title": "MEDICATIONS",
+      "skills": [
+        {
+          "id": "interventional-radiology-titrate-vasoactive-drugs",
+          "label": "Titrate vasoactive drugs"
+        },
+        {
+          "id": "interventional-radiology-calculate-mcg-min-and-mcg-kg-min",
+          "label": "Calculate mcg/min and mcg/kg/min"
+        },
+        {
+          "id": "interventional-radiology-use-iv-infusion-pump-to-calculate-drug-doses",
+          "label": "Use IV infusion pump to calculate drug doses"
+        },
+        {
+          "id": "interventional-radiology-administer-iv-dopamine",
+          "label": "Administer IV dopamine"
+        },
+        {
+          "id": "interventional-radiology-administer-iv-nitroglycerine",
+          "label": "Administer IV nitroglycerine"
+        },
+        {
+          "id": "interventional-radiology-administer-iv-dobutamine-dobutrex",
+          "label": "Administer IV dobutamine (Dobutrex)"
+        },
+        {
+          "id": "interventional-radiology-administer-iv-lidocaine",
+          "label": "Administer IV lidocaine"
+        },
+        {
+          "id": "interventional-radiology-administer-iv-diltiazem-cardizem",
+          "label": "Administer IV diltiazem (Cardizem)"
+        },
+        {
+          "id": "interventional-radiology-administer-iv-epinephrine",
+          "label": "Administer IV epinephrine"
+        },
+        {
+          "id": "interventional-radiology-administer-iv-atropine",
+          "label": "Administer IV atropine"
+        },
+        {
+          "id": "interventional-radiology-administer-iv-heparin",
+          "label": "Administer IV heparin"
+        },
+        {
+          "id": "interventional-radiology-administer-iv-benzodiazepines-valium-versed-ativan",
+          "label": "Administer IV benzodiazepines (Valium, Versed, Ativan)"
+        },
+        {
+          "id": "interventional-radiology-administer-iv-propofol-diprivan",
+          "label": "Administer IV propofol (Diprivan)"
+        },
+        {
+          "id": "interventional-radiology-administer-iv-neuromuscular-blocking-agents-pavulon-norcuron",
+          "label": "Administer IV neuromuscular blocking agents (Pavulon, Norcuron)"
+        },
+        {
+          "id": "interventional-radiology-administer-iv-narcotics-morphine-fentanyl",
+          "label": "Administer IV narcotics (morphine, fentanyl)"
+        }
+      ]
+    },
+    {
+      "title": "PAIN/WOUND MANAGEMENT",
+      "skills": [
+        {
+          "id": "interventional-radiology-assess-pain-level-tolerance",
+          "label": "Assess pain level/tolerance"
+        },
+        {
+          "id": "interventional-radiology-care-of-patient-with-anesthesia-analgesia",
+          "label": "Care of patient with anesthesia/analgesia"
+        },
+        {
+          "id": "interventional-radiology-care-of-patient-with-iv-conscious-sedation",
+          "label": "Care of patient with IV conscious sedation"
+        },
+        {
+          "id": "interventional-radiology-care-of-patient-with-narcotic-analgesia",
+          "label": "Care of patient with narcotic analgesia"
+        },
+        {
+          "id": "interventional-radiology-care-of-patient-with-patient-controlled-analgesia-pca-pump",
+          "label": "Care of patient with patient controlled analgesia (PCA pump)"
+        },
+        {
+          "id": "interventional-radiology-assess-surgical-wound-status-with-without-drain-s",
+          "label": "Assess surgical wound status with/without drain(s)"
+        },
+        {
+          "id": "interventional-radiology-care-of-patient-with-sterile-dressing-changes",
+          "label": "Care of patient with sterile dressing changes"
+        },
+        {
+          "id": "interventional-radiology-care-of-patient-with-femostop-device",
+          "label": "Care of patient with FemoStop device"
+        },
+        {
+          "id": "interventional-radiology-assessment-of-vasoseal-angioseal-perclose-success",
+          "label": "Assessment of VasoSeal, AngioSeal, PerClose success"
+        }
+      ]
+    },
+    {
+      "title": "AGE SPECIFIC PRACTICE CRITERIA",
+      "skills": [
+        {
+          "id": "interventional-radiology-pediatric-1-18years",
+          "label": "Pediatric (1-18years)"
+        },
+        {
+          "id": "interventional-radiology-adolescents-12-18-years",
+          "label": "Adolescents (12 - 18 years)"
+        },
+        {
+          "id": "interventional-radiology-adult-19-65-years",
+          "label": "Adult (19 - 65 years)"
+        },
+        {
+          "id": "interventional-radiology-older-adults-older-than-65years",
+          "label": "Older adults (Older than 65years)"
+        }
+      ]
+    },
+    {
+      "title": "EXPERIENCE WITH AGE GROUPS",
+      "skills": [
+        {
+          "id": "interventional-radiology-calculate-body-weight-to-verify-correct-dosing-of-medication",
+          "label": "Calculate body weight to verify correct dosing of medication"
+        },
+        {
+          "id": "interventional-radiology-assess-immunization-status-for-pediatric-and-adolescent",
+          "label": "Assess immunization status for pediatric, and adolescent"
+        },
+        {
+          "id": "interventional-radiology-set-age-appropriate-short-term-and-long-term-goals-in-care-planning",
+          "label": "Set age-appropriate short-term and long-term goals in care planning"
+        },
+        {
+          "id": "interventional-radiology-provide-age-appropriate-education-considering-possible-vision-and-hearing-impairment-for-older-than-65years",
+          "label": "Provide age-appropriate education, considering possible vision and hearing impairment for Older than 65years"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,539 @@
+{
+  "id": "med-surg",
+  "slug": "med-surg",
+  "title": "Medical Surgical RN",
+  "category": "Nurse",
+  "description": "Skills checklist covering Medical Surgical RN.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "CARDIAC",
+      "skills": [
+        {
+          "id": "med-surg-angina",
+          "label": "Angina"
+        },
+        {
+          "id": "med-surg-post-acute-mi",
+          "label": "Post Acute MI"
+        },
+        {
+          "id": "med-surg-congestive-heart-failure",
+          "label": "Congestive Heart Failure"
+        },
+        {
+          "id": "med-surg-post-cardiac-cath",
+          "label": "Post Cardiac Cath"
+        },
+        {
+          "id": "med-surg-post-cardiac-surgery",
+          "label": "Post Cardiac Surgery"
+        },
+        {
+          "id": "med-surg-aneurysm",
+          "label": "Aneurysm"
+        },
+        {
+          "id": "med-surg-carotid-endarterectomy",
+          "label": "Carotid Endarterectomy"
+        },
+        {
+          "id": "med-surg-post-vascular-surgery",
+          "label": "Post Vascular Surgery"
+        },
+        {
+          "id": "med-surg-post-cardiac-transplant",
+          "label": "Post Cardiac Transplant"
+        }
+      ]
+    },
+    {
+      "title": "PULMONARY",
+      "skills": [
+        {
+          "id": "med-surg-pneumonia",
+          "label": "Pneumonia"
+        },
+        {
+          "id": "med-surg-copd",
+          "label": "COPD"
+        },
+        {
+          "id": "med-surg-tuberculosis",
+          "label": "Tuberculosis"
+        },
+        {
+          "id": "med-surg-pulmonary-embolism",
+          "label": "Pulmonary Embolism"
+        },
+        {
+          "id": "med-surg-tracheostomy-management",
+          "label": "Tracheostomy Management"
+        },
+        {
+          "id": "med-surg-cpap-bipap",
+          "label": "CPAP/BiPAP"
+        },
+        {
+          "id": "med-surg-interpretation-of-arterial-blood-gases",
+          "label": "Interpretation of Arterial Blood Gases"
+        },
+        {
+          "id": "med-surg-post-lung-transplant",
+          "label": "Post Lung Transplant"
+        }
+      ]
+    },
+    {
+      "title": "NEUROLOGICAL & PSYCHIATRIC",
+      "skills": [
+        {
+          "id": "med-surg-stroke-scale-assessment",
+          "label": "Stroke Scale Assessment"
+        },
+        {
+          "id": "med-surg-traumatic-brain-injury",
+          "label": "Traumatic Brain Injury"
+        },
+        {
+          "id": "med-surg-cva",
+          "label": "CVA"
+        },
+        {
+          "id": "med-surg-post-craniotomy",
+          "label": "Post Craniotomy"
+        },
+        {
+          "id": "med-surg-seizure-disorders",
+          "label": "Seizure Disorders"
+        },
+        {
+          "id": "med-surg-spinal-cord-injuries",
+          "label": "Spinal Cord Injuries"
+        },
+        {
+          "id": "med-surg-mood-disorders",
+          "label": "Mood Disorders"
+        },
+        {
+          "id": "med-surg-substance-withdrawal",
+          "label": "Substance Withdrawal"
+        }
+      ]
+    },
+    {
+      "title": "ORTHOPEDICS",
+      "skills": [
+        {
+          "id": "med-surg-circulation-skin-checks",
+          "label": "Circulation/Skin Checks"
+        },
+        {
+          "id": "med-surg-continuous-passive-motion-devices",
+          "label": "Continuous Passive Motion Devices"
+        },
+        {
+          "id": "med-surg-ambulation-assistive-devices",
+          "label": "Ambulation Assistive Devices"
+        },
+        {
+          "id": "med-surg-prosthetics",
+          "label": "Prosthetics"
+        },
+        {
+          "id": "med-surg-cast-care",
+          "label": "Cast Care"
+        },
+        {
+          "id": "med-surg-pin-care",
+          "label": "Pin Care"
+        },
+        {
+          "id": "med-surg-traction",
+          "label": "Traction"
+        },
+        {
+          "id": "med-surg-total-joint-replacement",
+          "label": "Total Joint Replacement"
+        },
+        {
+          "id": "med-surg-amputation",
+          "label": "Amputation"
+        }
+      ]
+    },
+    {
+      "title": "GASTROINTESTINAL",
+      "skills": [
+        {
+          "id": "med-surg-bariatrics",
+          "label": "Bariatrics"
+        },
+        {
+          "id": "med-surg-feeding-tubes",
+          "label": "Feeding Tubes"
+        },
+        {
+          "id": "med-surg-gi-bleeding",
+          "label": "GI Bleeding"
+        },
+        {
+          "id": "med-surg-bowel-obstruction",
+          "label": "Bowel Obstruction"
+        },
+        {
+          "id": "med-surg-gi-surgery",
+          "label": "GI Surgery"
+        },
+        {
+          "id": "med-surg-liver-disease",
+          "label": "Liver Disease"
+        },
+        {
+          "id": "med-surg-pancreatitis",
+          "label": "Pancreatitis"
+        },
+        {
+          "id": "med-surg-post-liver-transplant",
+          "label": "Post Liver Transplant"
+        },
+        {
+          "id": "med-surg-post-pancreas-transplant",
+          "label": "Post Pancreas Transplant"
+        }
+      ]
+    },
+    {
+      "title": "RENAL/GENITOURINARY",
+      "skills": [
+        {
+          "id": "med-surg-arteriovenous-fistula-shunt",
+          "label": "Arteriovenous Fistula/Shunt"
+        },
+        {
+          "id": "med-surg-3-way-catheter-bladder-irrigation",
+          "label": "3 Way Catheter & Bladder Irrigation"
+        },
+        {
+          "id": "med-surg-suprapubic-catheter",
+          "label": "Suprapubic Catheter"
+        },
+        {
+          "id": "med-surg-renal-failure",
+          "label": "Renal Failure"
+        },
+        {
+          "id": "med-surg-peritoneal-dialysis",
+          "label": "Peritoneal Dialysis"
+        },
+        {
+          "id": "med-surg-gu-surgery",
+          "label": "GU Surgery"
+        },
+        {
+          "id": "med-surg-nephrostomy-tubes",
+          "label": "Nephrostomy Tubes"
+        },
+        {
+          "id": "med-surg-renal-transplant",
+          "label": "Renal Transplant"
+        },
+        {
+          "id": "med-surg-management-pre-post-hemodialysis",
+          "label": "Management Pre/Post Hemodialysis"
+        },
+        {
+          "id": "med-surg-gyn-surgery",
+          "label": "Gyn Surgery"
+        }
+      ]
+    },
+    {
+      "title": "ENDOCRINE METABOLIC",
+      "skills": [
+        {
+          "id": "med-surg-diabetes-type-i",
+          "label": "Diabetes Type I"
+        },
+        {
+          "id": "med-surg-diabetes-type-ii",
+          "label": "Diabetes Type II"
+        },
+        {
+          "id": "med-surg-blood-glucose-monitoring",
+          "label": "Blood Glucose Monitoring"
+        },
+        {
+          "id": "med-surg-iv-insulin-protocols",
+          "label": "IV Insulin Protocols"
+        },
+        {
+          "id": "med-surg-management-of-hypoglycemia",
+          "label": "Management of Hypoglycemia"
+        },
+        {
+          "id": "med-surg-indwelling-insulin-pumps",
+          "label": "Indwelling Insulin Pumps"
+        },
+        {
+          "id": "med-surg-pituitary-disorders",
+          "label": "Pituitary Disorders"
+        }
+      ]
+    },
+    {
+      "title": "ONCOLOGY",
+      "skills": [
+        {
+          "id": "med-surg-chemotherapy-administration",
+          "label": "Chemotherapy Administration"
+        },
+        {
+          "id": "med-surg-radiation-therapy",
+          "label": "Radiation Therapy"
+        },
+        {
+          "id": "med-surg-medical-oncology",
+          "label": "Medical Oncology"
+        },
+        {
+          "id": "med-surg-surgical-oncology",
+          "label": "Surgical Oncology"
+        },
+        {
+          "id": "med-surg-radiation-implants",
+          "label": "Radiation Implants"
+        },
+        {
+          "id": "med-surg-bone-marrow-transplant",
+          "label": "Bone Marrow Transplant"
+        }
+      ]
+    },
+    {
+      "title": "MEDICATIONS",
+      "skills": [
+        {
+          "id": "med-surg-antiarrhythmics",
+          "label": "Antiarrhythmics"
+        },
+        {
+          "id": "med-surg-anticoagulants-iv-oral-injection",
+          "label": "Anticoagulants (IV, oral, & injection)"
+        },
+        {
+          "id": "med-surg-anti-depressants",
+          "label": "Anti-Depressants"
+        },
+        {
+          "id": "med-surg-anti-hypertensives",
+          "label": "Anti-Hypertensives"
+        },
+        {
+          "id": "med-surg-anti-psychotics",
+          "label": "Anti-Psychotics"
+        },
+        {
+          "id": "med-surg-benzodiazepines",
+          "label": "Benzodiazepines"
+        },
+        {
+          "id": "med-surg-emergency-medications",
+          "label": "Emergency Medications"
+        },
+        {
+          "id": "med-surg-epidural-analgesia",
+          "label": "Epidural Analgesia"
+        },
+        {
+          "id": "med-surg-inhaled-medications",
+          "label": "Inhaled Medications"
+        },
+        {
+          "id": "med-surg-insulin",
+          "label": "Insulin"
+        },
+        {
+          "id": "med-surg-narcotics-opioid-analgesics-iv-oral-injection",
+          "label": "Narcotics/Opioid Analgesics (IV, oral, & injection)"
+        },
+        {
+          "id": "med-surg-nitrates-oral-topical",
+          "label": "Nitrates (Oral & Topical)"
+        },
+        {
+          "id": "med-surg-non-opioid-analgesics-iv-oral-injection",
+          "label": "Non-Opioid Analgesics (IV, Oral, & Injection)"
+        },
+        {
+          "id": "med-surg-oral-hypoglycemics",
+          "label": "Oral Hypoglycemics"
+        },
+        {
+          "id": "med-surg-patient-controlled-analgesia",
+          "label": "Patient Controlled Analgesia"
+        },
+        {
+          "id": "med-surg-procedural-sedation-administration",
+          "label": "Procedural Sedation Administration"
+        },
+        {
+          "id": "med-surg-reversal-agents",
+          "label": "Reversal Agents"
+        },
+        {
+          "id": "med-surg-steroids-iv-oral-inhaled",
+          "label": "Steroids (IV, Oral, Inhaled)"
+        },
+        {
+          "id": "med-surg-automated-medication-dispensing-i-e-pyxis-omnicell",
+          "label": "Automated Medication Dispensing (i.e. Pyxis, Omnicell)"
+        }
+      ]
+    },
+    {
+      "title": "IV THERAPY",
+      "skills": [
+        {
+          "id": "med-surg-starting-ivs",
+          "label": "Starting IVs"
+        },
+        {
+          "id": "med-surg-central-line-blood-draws",
+          "label": "Central Line Blood Draws"
+        },
+        {
+          "id": "med-surg-central-line-implanted-line-care",
+          "label": "Central Line/Implanted Line Care"
+        },
+        {
+          "id": "med-surg-tpn-lipids",
+          "label": "TPN & Lipids"
+        },
+        {
+          "id": "med-surg-blood-product-administration",
+          "label": "Blood Product Administration"
+        },
+        {
+          "id": "med-surg-monitoring-of-chemotherapy",
+          "label": "Monitoring of Chemotherapy"
+        }
+      ]
+    },
+    {
+      "title": "CARDIAC MONITORING & EMERG. RESPONSE",
+      "skills": [
+        {
+          "id": "med-surg-placement-of-telemetry-leads",
+          "label": "Placement of Telemetry Leads"
+        },
+        {
+          "id": "med-surg-rhythm-interpretation",
+          "label": "Rhythm Interpretation"
+        },
+        {
+          "id": "med-surg-dysrhythmia-management",
+          "label": "Dysrhythmia Management"
+        },
+        {
+          "id": "med-surg-obtain-12-lead-ekg",
+          "label": "Obtain 12 Lead EKG"
+        },
+        {
+          "id": "med-surg-use-of-rapid-response-teams",
+          "label": "Use of Rapid Response Teams"
+        }
+      ]
+    },
+    {
+      "title": "PROFESSIONAL KNOWLEDGE AND SKILLS",
+      "skills": [
+        {
+          "id": "med-surg-national-patient-safety-goals-core-measures",
+          "label": "National Patient Safety Goals/Core Measures"
+        },
+        {
+          "id": "med-surg-fall-risk-assessment-prevention",
+          "label": "Fall Risk Assessment/Prevention"
+        },
+        {
+          "id": "med-surg-pressure-ulcer-risk-assessment-prevention",
+          "label": "Pressure Ulcer Risk Assessment/Prevention"
+        },
+        {
+          "id": "med-surg-restraints-use-of-least-restrictive-device",
+          "label": "Restraints/Use of Least Restrictive Device"
+        },
+        {
+          "id": "med-surg-patient-family-teaching",
+          "label": "Patient/Family Teaching"
+        },
+        {
+          "id": "med-surg-age-specific-population-based-care",
+          "label": "Age Specific/Population-Based Care"
+        },
+        {
+          "id": "med-surg-isolation-precautions",
+          "label": "Isolation Precautions"
+        },
+        {
+          "id": "med-surg-infection-prevention",
+          "label": "Infection Prevention"
+        },
+        {
+          "id": "med-surg-pain-assessment-management",
+          "label": "Pain Assessment & Management"
+        },
+        {
+          "id": "med-surg-charge-experience",
+          "label": "Charge Experience"
+        },
+        {
+          "id": "med-surg-wound-care-wound-vac",
+          "label": "Wound Care /Wound Vac"
+        },
+        {
+          "id": "med-surg-specialty-beds",
+          "label": "Specialty Beds"
+        }
+      ]
+    },
+    {
+      "title": "EMR",
+      "skills": [
+        {
+          "id": "med-surg-epic",
+          "label": "Epic"
+        },
+        {
+          "id": "med-surg-cerner",
+          "label": "Cerner"
+        },
+        {
+          "id": "med-surg-eclipsys",
+          "label": "Eclipsys"
+        },
+        {
+          "id": "med-surg-mckesson",
+          "label": "McKesson"
+        },
+        {
+          "id": "med-surg-meditech",
+          "label": "Meditech"
+        },
+        {
+          "id": "med-surg-other-computerized-system",
+          "label": "Other Computerized System"
+        },
+        {
+          "id": "med-surg-computerized-physician-order-entry",
+          "label": "Computerized Physician Order Entry"
+        },
+        {
+          "id": "med-surg-bar-coding-for-medication-administration",
+          "label": "Bar Coding for Medication Administration"
+        }
+      ]
+    }
+  ]
+}

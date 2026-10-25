@@ -1,0 +1,618 @@
+{
+  "id": "labor-and-delivery",
+  "slug": "labor-and-delivery",
+  "title": "Labor and Delivery",
+  "category": "Nurse",
+  "description": "Skills checklist covering Labor and Delivery.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "WORK SETTINGS",
+      "skills": [
+        {
+          "id": "labor-and-delivery-l-and-d",
+          "label": "L and D"
+        },
+        {
+          "id": "labor-and-delivery-ldrp",
+          "label": "LDRP"
+        },
+        {
+          "id": "labor-and-delivery-antepartum",
+          "label": "Antepartum"
+        },
+        {
+          "id": "labor-and-delivery-mother-baby",
+          "label": "Mother Baby"
+        }
+      ]
+    },
+    {
+      "title": "ANTEPARTUM",
+      "skills": [
+        {
+          "id": "labor-and-delivery-diabetes",
+          "label": "Diabetes"
+        },
+        {
+          "id": "labor-and-delivery-fetal-demise",
+          "label": "Fetal Demise"
+        },
+        {
+          "id": "labor-and-delivery-hellp-syndrome",
+          "label": "HELLP Syndrome"
+        },
+        {
+          "id": "labor-and-delivery-hyperemesis",
+          "label": "Hyperemesis"
+        },
+        {
+          "id": "labor-and-delivery-immunologic-disorder",
+          "label": "Immunologic Disorder"
+        },
+        {
+          "id": "labor-and-delivery-infectious-disease",
+          "label": "Infectious Disease"
+        },
+        {
+          "id": "labor-and-delivery-multiple-gestation",
+          "label": "Multiple Gestation"
+        },
+        {
+          "id": "labor-and-delivery-placenta-previa-abruptio",
+          "label": "Placenta Previa/Abruptio"
+        },
+        {
+          "id": "labor-and-delivery-pre-term-labor",
+          "label": "Pre-Term Labor"
+        },
+        {
+          "id": "labor-and-delivery-premature-rupture-of-membranes",
+          "label": "Premature Rupture of Membranes"
+        }
+      ]
+    },
+    {
+      "title": "SPECIAL PROCEDURES",
+      "skills": [
+        {
+          "id": "labor-and-delivery-conduct-stress-test",
+          "label": "Conduct Stress Test"
+        },
+        {
+          "id": "labor-and-delivery-conduct-non-stress-test",
+          "label": "Conduct Non-Stress Test"
+        },
+        {
+          "id": "labor-and-delivery-assist-with-external-version",
+          "label": "Assist with External Version"
+        },
+        {
+          "id": "labor-and-delivery-assist-with-umbilical-blood-sampling",
+          "label": "Assist with Umbilical Blood Sampling"
+        },
+        {
+          "id": "labor-and-delivery-use-of-nitrazine-fern-test",
+          "label": "Use of Nitrazine/Fern Test"
+        }
+      ]
+    },
+    {
+      "title": "PAIN MANAGEMENT",
+      "skills": [
+        {
+          "id": "labor-and-delivery-epidural-anesthesia",
+          "label": "Epidural Anesthesia"
+        },
+        {
+          "id": "labor-and-delivery-general-anesthesia",
+          "label": "General Anesthesia"
+        },
+        {
+          "id": "labor-and-delivery-spinal-anesthesia",
+          "label": "Spinal Anesthesia"
+        },
+        {
+          "id": "labor-and-delivery-response-to-pain-management",
+          "label": "Response to Pain Management"
+        }
+      ]
+    },
+    {
+      "title": "FETAL MONITORING",
+      "skills": [
+        {
+          "id": "labor-and-delivery-external",
+          "label": "External"
+        },
+        {
+          "id": "labor-and-delivery-iupc-placement-monitoring",
+          "label": "IUPC Placement/Monitoring"
+        },
+        {
+          "id": "labor-and-delivery-spiral-electrode-placement",
+          "label": "Spiral Electrode Placement"
+        },
+        {
+          "id": "labor-and-delivery-identify-document-treat-abnormal-fhr-patterns",
+          "label": "Identify, Document & Treat Abnormal FHR Patterns"
+        }
+      ]
+    },
+    {
+      "title": "LABOR MANAGEMENT",
+      "skills": [
+        {
+          "id": "labor-and-delivery-auscultate-fetal-heart-tones",
+          "label": "Auscultate Fetal Heart Tones"
+        },
+        {
+          "id": "labor-and-delivery-determine-fetal-position",
+          "label": "Determine Fetal Position"
+        },
+        {
+          "id": "labor-and-delivery-assess-contraction-characteristics",
+          "label": "Assess Contraction Characteristics"
+        },
+        {
+          "id": "labor-and-delivery-assess-status-of-membranes",
+          "label": "Assess Status of Membranes"
+        },
+        {
+          "id": "labor-and-delivery-assess-station-dilation-effacement",
+          "label": "Assess Station/Dilation/Effacement"
+        },
+        {
+          "id": "labor-and-delivery-positioning",
+          "label": "Positioning"
+        },
+        {
+          "id": "labor-and-delivery-leopold-s-maneuver",
+          "label": "Leopold's Maneuver"
+        },
+        {
+          "id": "labor-and-delivery-assess-for-reflexes-clonus",
+          "label": "Assess for Reflexes/Clonus"
+        },
+        {
+          "id": "labor-and-delivery-bladder-catheterization",
+          "label": "Bladder Catheterization"
+        },
+        {
+          "id": "labor-and-delivery-amnioinfusion-assist-or-perform",
+          "label": "Amnioinfusion (Assist or Perform)"
+        },
+        {
+          "id": "labor-and-delivery-recognize-complications-of-arom",
+          "label": "Recognize Complications of AROM"
+        }
+      ]
+    },
+    {
+      "title": "DELIVERY MANAGEMENT",
+      "skills": [
+        {
+          "id": "labor-and-delivery-delivery-table-set-up",
+          "label": "Delivery Table Set Up"
+        },
+        {
+          "id": "labor-and-delivery-circulate-vaginal-delivery",
+          "label": "Circulate Vaginal Delivery"
+        },
+        {
+          "id": "labor-and-delivery-circulate-c-section",
+          "label": "Circulate C - Section"
+        },
+        {
+          "id": "labor-and-delivery-scrub-c-section",
+          "label": "Scrub C - Section"
+        }
+      ]
+    },
+    {
+      "title": "NEONATAL MANAGEMENT",
+      "skills": [
+        {
+          "id": "labor-and-delivery-radiant-warmer",
+          "label": "Radiant Warmer"
+        },
+        {
+          "id": "labor-and-delivery-apgar-scores",
+          "label": "APGAR Scores"
+        },
+        {
+          "id": "labor-and-delivery-neonatal-vital-signs",
+          "label": "Neonatal Vital Signs"
+        },
+        {
+          "id": "labor-and-delivery-neonatal-resuscitation",
+          "label": "Neonatal Resuscitation"
+        },
+        {
+          "id": "labor-and-delivery-naso-oropharyngeal-suctioning",
+          "label": "Naso/Oropharyngeal Suctioning"
+        },
+        {
+          "id": "labor-and-delivery-bulb-syringe-suction",
+          "label": "Bulb Syringe Suction"
+        }
+      ]
+    },
+    {
+      "title": "COMPLICATIONS",
+      "skills": [
+        {
+          "id": "labor-and-delivery-placenta-previa-abruptio-fdeb9b5022",
+          "label": "Placenta Previa/Abruptio"
+        },
+        {
+          "id": "labor-and-delivery-asthma",
+          "label": "Asthma"
+        },
+        {
+          "id": "labor-and-delivery-cardiac-disease",
+          "label": "Cardiac Disease"
+        },
+        {
+          "id": "labor-and-delivery-chorioamnionitis",
+          "label": "Chorioamnionitis"
+        },
+        {
+          "id": "labor-and-delivery-diabetes-90ddc37380",
+          "label": "Diabetes"
+        },
+        {
+          "id": "labor-and-delivery-pregnancy-induced-hypertension",
+          "label": "Pregnancy Induced Hypertension"
+        },
+        {
+          "id": "labor-and-delivery-hellp",
+          "label": "HELLP"
+        },
+        {
+          "id": "labor-and-delivery-hemolytic-anemia",
+          "label": "Hemolytic Anemia"
+        },
+        {
+          "id": "labor-and-delivery-hemorrhage",
+          "label": "Hemorrhage"
+        },
+        {
+          "id": "labor-and-delivery-hiv-positive",
+          "label": "HIV Positive"
+        },
+        {
+          "id": "labor-and-delivery-hbv-disease",
+          "label": "HBV Disease"
+        },
+        {
+          "id": "labor-and-delivery-malpresentations",
+          "label": "Malpresentations"
+        },
+        {
+          "id": "labor-and-delivery-multiple-gestation-7ccd40f749",
+          "label": "Multiple Gestation"
+        },
+        {
+          "id": "labor-and-delivery-pre-term-labo",
+          "label": "Pre-Term Labo"
+        },
+        {
+          "id": "labor-and-delivery-fetal-demise-6fae2c25ef",
+          "label": "Fetal Demise"
+        },
+        {
+          "id": "labor-and-delivery-rh-disease",
+          "label": "Rh Disease"
+        }
+      ]
+    },
+    {
+      "title": "POST PARTUM CARE",
+      "skills": [
+        {
+          "id": "labor-and-delivery-vaginal-delivery",
+          "label": "Vaginal Delivery"
+        },
+        {
+          "id": "labor-and-delivery-cesarean-section",
+          "label": "Cesarean Section"
+        },
+        {
+          "id": "labor-and-delivery-anesthesia-general",
+          "label": "Anesthesia - General"
+        },
+        {
+          "id": "labor-and-delivery-anesthesia-spinal",
+          "label": "Anesthesia - Spinal"
+        },
+        {
+          "id": "labor-and-delivery-bladder-distention",
+          "label": "Bladder Distention"
+        },
+        {
+          "id": "labor-and-delivery-breast-milk-collection-and-storage",
+          "label": "Breast Milk Collection and Storage"
+        },
+        {
+          "id": "labor-and-delivery-breast-pump",
+          "label": "Breast Pump"
+        },
+        {
+          "id": "labor-and-delivery-breastfeeding-latch-score",
+          "label": "Breastfeeding - Latch Score"
+        },
+        {
+          "id": "labor-and-delivery-breastfeeding-supplemental-feeding",
+          "label": "Breastfeeding - Supplemental Feeding"
+        },
+        {
+          "id": "labor-and-delivery-breastfeeding-support",
+          "label": "Breastfeeding Support"
+        },
+        {
+          "id": "labor-and-delivery-contraceptive-education",
+          "label": "Contraceptive Education"
+        },
+        {
+          "id": "labor-and-delivery-epidural-pca",
+          "label": "Epidural/PCA"
+        },
+        {
+          "id": "labor-and-delivery-homan-s-sign",
+          "label": "Homan's Sign"
+        },
+        {
+          "id": "labor-and-delivery-multiple-births",
+          "label": "Multiple Births"
+        },
+        {
+          "id": "labor-and-delivery-parent-infant-interaction-attachment",
+          "label": "Parent/Infant Interaction/Attachment"
+        },
+        {
+          "id": "labor-and-delivery-post-partum-hemorrhage",
+          "label": "Post Partum Hemorrhage"
+        },
+        {
+          "id": "labor-and-delivery-pregnancy-induced-hypertension-6f55ca2801",
+          "label": "Pregnancy Induced Hypertension"
+        }
+      ]
+    },
+    {
+      "title": "MEDICATIONS",
+      "skills": [
+        {
+          "id": "labor-and-delivery-antibiotics-antivirals",
+          "label": "Antibiotics/Antivirals"
+        },
+        {
+          "id": "labor-and-delivery-antihypertensives",
+          "label": "Antihypertensives"
+        },
+        {
+          "id": "labor-and-delivery-antiseizure",
+          "label": "Antiseizure"
+        },
+        {
+          "id": "labor-and-delivery-betamethasone",
+          "label": "Betamethasone"
+        },
+        {
+          "id": "labor-and-delivery-insulin",
+          "label": "Insulin"
+        },
+        {
+          "id": "labor-and-delivery-magnesium-sulfate",
+          "label": "Magnesium Sulfate"
+        },
+        {
+          "id": "labor-and-delivery-methergine",
+          "label": "Methergine"
+        },
+        {
+          "id": "labor-and-delivery-opioids-and-reversal-agents",
+          "label": "Opioids and Reversal Agents"
+        },
+        {
+          "id": "labor-and-delivery-pitocin",
+          "label": "Pitocin"
+        },
+        {
+          "id": "labor-and-delivery-terbutaline",
+          "label": "Terbutaline"
+        }
+      ]
+    },
+    {
+      "title": "IV THERAPY",
+      "skills": [
+        {
+          "id": "labor-and-delivery-start-ivs",
+          "label": "Start Ivs"
+        },
+        {
+          "id": "labor-and-delivery-iv-management",
+          "label": "IV Management"
+        },
+        {
+          "id": "labor-and-delivery-blood-product-administration",
+          "label": "Blood Product Administration"
+        }
+      ]
+    },
+    {
+      "title": "NEWBORN CARE",
+      "skills": [
+        {
+          "id": "labor-and-delivery-newborn-assessment",
+          "label": "Newborn Assessment"
+        },
+        {
+          "id": "labor-and-delivery-infant-vital-signs",
+          "label": "Infant Vital Signs"
+        },
+        {
+          "id": "labor-and-delivery-ballard-scale-dubowitz",
+          "label": "Ballard Scale/Dubowitz"
+        },
+        {
+          "id": "labor-and-delivery-car-seat-education",
+          "label": "Car Seat Education"
+        },
+        {
+          "id": "labor-and-delivery-circumcision-care-teach-to-parents",
+          "label": "Circumcision Care/Teach to Parents"
+        },
+        {
+          "id": "labor-and-delivery-cord-care-teach-to-parents",
+          "label": "Cord Care/Teach to Parents"
+        },
+        {
+          "id": "labor-and-delivery-immunizations-infant",
+          "label": "Immunizations - Infant"
+        },
+        {
+          "id": "labor-and-delivery-infant-caretaking-skills",
+          "label": "Infant Caretaking Skills"
+        },
+        {
+          "id": "labor-and-delivery-infant-identification-and-security",
+          "label": "Infant Identification and Security"
+        },
+        {
+          "id": "labor-and-delivery-metabolic-screen",
+          "label": "Metabolic Screen"
+        },
+        {
+          "id": "labor-and-delivery-jaundice-bilirubin",
+          "label": "Jaundice/Bilirubin"
+        },
+        {
+          "id": "labor-and-delivery-phototherapy",
+          "label": "Phototherapy"
+        },
+        {
+          "id": "labor-and-delivery-thermoregulation",
+          "label": "Thermoregulation"
+        }
+      ]
+    },
+    {
+      "title": "PROFESSIONAL KNOWLEDGE AND SKILLS",
+      "skills": [
+        {
+          "id": "labor-and-delivery-national-patient-safety-goals-core-measures",
+          "label": "National Patient Safety Goals/Core Measures"
+        },
+        {
+          "id": "labor-and-delivery-experience-in-a-baby-friendly-facility",
+          "label": "Experience in a \"Baby Friendly\" Facility"
+        },
+        {
+          "id": "labor-and-delivery-fall-risk-assessment-prevention",
+          "label": "Fall Risk Assessment/Prevention"
+        },
+        {
+          "id": "labor-and-delivery-restraints-use-of-least-restrictive-device",
+          "label": "Restraints/Use of Least Restrictive Device"
+        },
+        {
+          "id": "labor-and-delivery-parent-family-teaching",
+          "label": "Parent/Family Teaching"
+        },
+        {
+          "id": "labor-and-delivery-age-specific-population-based-care",
+          "label": "Age Specific/Population-Based Care"
+        },
+        {
+          "id": "labor-and-delivery-isolation-precautions",
+          "label": "Isolation Precautions"
+        },
+        {
+          "id": "labor-and-delivery-infection-prevention",
+          "label": "Infection Prevention"
+        },
+        {
+          "id": "labor-and-delivery-charge-experience",
+          "label": "Charge Experience"
+        }
+      ]
+    },
+    {
+      "title": "EMR",
+      "skills": [
+        {
+          "id": "labor-and-delivery-epic",
+          "label": "Epic"
+        },
+        {
+          "id": "labor-and-delivery-cerner",
+          "label": "Cerner"
+        },
+        {
+          "id": "labor-and-delivery-eclipsys",
+          "label": "Eclipsys"
+        },
+        {
+          "id": "labor-and-delivery-mckesson",
+          "label": "McKesson"
+        },
+        {
+          "id": "labor-and-delivery-meditech",
+          "label": "Meditech"
+        },
+        {
+          "id": "labor-and-delivery-other-computerized-system",
+          "label": "Other Computerized System"
+        },
+        {
+          "id": "labor-and-delivery-computerized-physician-order-entry",
+          "label": "Computerized Physician Order Entry"
+        },
+        {
+          "id": "labor-and-delivery-bar-coding-for-medication-administration",
+          "label": "Bar Coding for Medication Administration"
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Competencies",
+      "skills": [
+        {
+          "id": "labor-and-delivery-infant-birth-1-year",
+          "label": "Infant (Birth - 1 year)"
+        },
+        {
+          "id": "labor-and-delivery-preschooler-ages-2-5-years",
+          "label": "Preschooler (ages 2-5 years)"
+        },
+        {
+          "id": "labor-and-delivery-childhood-ages-6-12-years",
+          "label": "Childhood (ages 6-12 years)"
+        },
+        {
+          "id": "labor-and-delivery-adolescents-ages-13-21-years",
+          "label": "Adolescents (ages 13-21 years)"
+        },
+        {
+          "id": "labor-and-delivery-young-adults-ages-22-39-years",
+          "label": "Young Adults (ages 22-39 years)"
+        },
+        {
+          "id": "labor-and-delivery-adults-ages-40-64-years",
+          "label": "Adults (ages 40-64 years)"
+        },
+        {
+          "id": "labor-and-delivery-older-adults-ages-65-79-years",
+          "label": "Older Adults (ages 65-79 years)"
+        },
+        {
+          "id": "labor-and-delivery-elderly-ages-80-years",
+          "label": "Elderly (ages 80+ years)"
+        }
+      ]
+    }
+  ]
+}

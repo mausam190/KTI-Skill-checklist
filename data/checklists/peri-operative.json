@@ -1,0 +1,1822 @@
+{
+  "id": "peri-operative",
+  "slug": "peri-operative",
+  "title": "Peri-Operative RN",
+  "category": "Nurse",
+  "description": "Skills checklist covering Peri-Operative RN.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "IV Therapy",
+      "skills": [
+        {
+          "id": "peri-operative-start-peripheral-iv-angio-cath",
+          "label": "Start peripheral IV - angio cath"
+        }
+      ]
+    },
+    {
+      "title": "IV Therapy - Assist with:",
+      "skills": [
+        {
+          "id": "peri-operative-insertion-of-a-lines",
+          "label": "Insertion of A-lines"
+        },
+        {
+          "id": "peri-operative-insertion-of-cvp-jugular",
+          "label": "Insertion of CVP - jugular"
+        },
+        {
+          "id": "peri-operative-insertion-of-cvp-sublavian",
+          "label": "Insertion of CVP - sublavian"
+        },
+        {
+          "id": "peri-operative-insertion-of-swan-ganz",
+          "label": "Insertion of Swan-Ganz"
+        },
+        {
+          "id": "peri-operative-drawing-blood-from-central-line",
+          "label": "Drawing blood from central line"
+        },
+        {
+          "id": "peri-operative-drawing-venous-blood",
+          "label": "Drawing venous blood"
+        }
+      ]
+    },
+    {
+      "title": "Administration of blood and products",
+      "skills": [
+        {
+          "id": "peri-operative-packed-red-blood-cells",
+          "label": "Packed red blood cells"
+        },
+        {
+          "id": "peri-operative-plasma-albumin",
+          "label": "Plasma/Albumin"
+        },
+        {
+          "id": "peri-operative-whole-blood",
+          "label": "Whole blood"
+        }
+      ]
+    },
+    {
+      "title": "General Surgery",
+      "skills": [
+        {
+          "id": "peri-operative-abdominal-perineal-resection",
+          "label": "Abdominal perineal resection"
+        },
+        {
+          "id": "peri-operative-adrenalectomy",
+          "label": "Adrenalectomy"
+        },
+        {
+          "id": "peri-operative-anal-fissurectomy",
+          "label": "Anal fissurectomy"
+        },
+        {
+          "id": "peri-operative-appendectomy",
+          "label": "Appendectomy"
+        },
+        {
+          "id": "peri-operative-bowel-resection",
+          "label": "Bowel resection"
+        },
+        {
+          "id": "peri-operative-breast-biopsy",
+          "label": "Breast biopsy"
+        },
+        {
+          "id": "peri-operative-cholecystectomy-open",
+          "label": "Cholecystectomy (open)"
+        },
+        {
+          "id": "peri-operative-colectomy",
+          "label": "Colectomy"
+        },
+        {
+          "id": "peri-operative-colostomy-ileostomy",
+          "label": "Colostomy/ileostomy"
+        },
+        {
+          "id": "peri-operative-esophogeal-resection",
+          "label": "Esophogeal resection"
+        },
+        {
+          "id": "peri-operative-exploratory-laparotomy",
+          "label": "Exploratory laparotomy"
+        },
+        {
+          "id": "peri-operative-gastrectomy",
+          "label": "Gastrectomy"
+        },
+        {
+          "id": "peri-operative-gastroplasty",
+          "label": "Gastroplasty"
+        },
+        {
+          "id": "peri-operative-hemorrhoidectomy",
+          "label": "Hemorrhoidectomy"
+        },
+        {
+          "id": "peri-operative-hemicolectomy",
+          "label": "Hemicolectomy"
+        },
+        {
+          "id": "peri-operative-hepatic-resection",
+          "label": "Hepatic resection"
+        },
+        {
+          "id": "peri-operative-herniorrhaphy-femora",
+          "label": "Herniorrhaphy - femora"
+        },
+        {
+          "id": "peri-operative-herniorrhaphy-inguina",
+          "label": "Herniorrhaphy - inguina"
+        },
+        {
+          "id": "peri-operative-herniorrhaphy-umbilical",
+          "label": "Herniorrhaphy - umbilical"
+        },
+        {
+          "id": "peri-operative-herniorrhaphyhiatal-transabdominal-transthoracic",
+          "label": "Herniorrhaphyhiatal transabdominal/transthoracic"
+        },
+        {
+          "id": "peri-operative-hiatal-hernia-repair",
+          "label": "Hiatal hernia repair"
+        },
+        {
+          "id": "peri-operative-hepatic-resection-2dd0376028",
+          "label": "Hepatic resection"
+        },
+        {
+          "id": "peri-operative-insertion-hickman",
+          "label": "Insertion - Hickman"
+        },
+        {
+          "id": "peri-operative-insertion-groshong",
+          "label": "Insertion - Groshong"
+        },
+        {
+          "id": "peri-operative-insertion-portacath",
+          "label": "Insertion - Portacath"
+        },
+        {
+          "id": "peri-operative-hydroceletomy",
+          "label": "Hydroceletomy"
+        },
+        {
+          "id": "peri-operative-imperforate-anus-reconstruction",
+          "label": "Imperforate anus reconstruction"
+        },
+        {
+          "id": "peri-operative-lumbar-sympathectomy",
+          "label": "Lumbar sympathectomy"
+        },
+        {
+          "id": "peri-operative-omphalocele-repair",
+          "label": "Omphalocele repair"
+        },
+        {
+          "id": "peri-operative-pancreatectomy-pancreatogram",
+          "label": "Pancreatectomy / pancreatogram"
+        },
+        {
+          "id": "peri-operative-pilonidal-cystectomy",
+          "label": "Pilonidal cystectomy"
+        },
+        {
+          "id": "peri-operative-portal-caval-shunt",
+          "label": "Portal caval shunt"
+        },
+        {
+          "id": "peri-operative-pyloric-stenosis",
+          "label": "Pyloric stenosis"
+        },
+        {
+          "id": "peri-operative-radical-mastectomy",
+          "label": "Radical mastectomy"
+        },
+        {
+          "id": "peri-operative-saphenous-vein-ligation-and-stripping",
+          "label": "Saphenous vein ligation and stripping"
+        },
+        {
+          "id": "peri-operative-sentinel-node-biopsy",
+          "label": "Sentinel node biopsy"
+        },
+        {
+          "id": "peri-operative-splenectomy",
+          "label": "Splenectomy"
+        },
+        {
+          "id": "peri-operative-tenchknoff-duct-cyst-excision",
+          "label": "Tenchknoff duct cyst excision"
+        },
+        {
+          "id": "peri-operative-thyroglossal-duct-cyst-excision",
+          "label": "Thyroglossal duct cyst excision"
+        },
+        {
+          "id": "peri-operative-thryoidectomy",
+          "label": "Thryoidectomy"
+        },
+        {
+          "id": "peri-operative-vagotomy",
+          "label": "Vagotomy"
+        }
+      ]
+    },
+    {
+      "title": "Thoracic and Open Heart",
+      "skills": [
+        {
+          "id": "peri-operative-cervical-rib-excision",
+          "label": "Cervical rib excision"
+        },
+        {
+          "id": "peri-operative-chamberlain-procedure",
+          "label": "Chamberlain procedure"
+        },
+        {
+          "id": "peri-operative-closed-thoracotomy",
+          "label": "Closed thoracotomy"
+        },
+        {
+          "id": "peri-operative-correction-pectus-excavatum",
+          "label": "Correction pectus excavatum"
+        },
+        {
+          "id": "peri-operative-esophagectomy",
+          "label": "Esophagectomy"
+        },
+        {
+          "id": "peri-operative-heller-procedure",
+          "label": "Heller procedure"
+        },
+        {
+          "id": "peri-operative-mitral-commissurotomy",
+          "label": "Mitral commissurotomy"
+        },
+        {
+          "id": "peri-operative-mitral-or-aortic-valve-replacement",
+          "label": "Mitral or aortic valve replacement"
+        },
+        {
+          "id": "peri-operative-iapb-insertion",
+          "label": "IAPB insertion"
+        },
+        {
+          "id": "peri-operative-cabg",
+          "label": "CABG"
+        },
+        {
+          "id": "peri-operative-cardiac-valve-replacement",
+          "label": "Cardiac valve replacement"
+        },
+        {
+          "id": "peri-operative-patent-ductus-arteriosus-repair",
+          "label": "Patent ductus arteriosus repair"
+        },
+        {
+          "id": "peri-operative-septal-defect-repairs",
+          "label": "Septal defect repairs"
+        },
+        {
+          "id": "peri-operative-pacemaker-implanation-endocardial",
+          "label": "Pacemaker implanation - endocardial"
+        },
+        {
+          "id": "peri-operative-pacemaker-implanation-myocardia",
+          "label": "Pacemaker implanation - myocardia"
+        },
+        {
+          "id": "peri-operative-pacemaker-temporary",
+          "label": "Pacemaker - temporary"
+        },
+        {
+          "id": "peri-operative-pericardiectomy",
+          "label": "Pericardiectomy"
+        },
+        {
+          "id": "peri-operative-pericardial-window",
+          "label": "Pericardial window"
+        },
+        {
+          "id": "peri-operative-resection-coarctation-aorta",
+          "label": "Resection coarctation aorta"
+        },
+        {
+          "id": "peri-operative-portocaval-shunt",
+          "label": "Portocaval shunt"
+        },
+        {
+          "id": "peri-operative-tetrology-of-fallot",
+          "label": "Tetrology of fallot"
+        },
+        {
+          "id": "peri-operative-thoracoplasty",
+          "label": "Thoracoplasty"
+        },
+        {
+          "id": "peri-operative-tracheal-resection",
+          "label": "Tracheal resection"
+        },
+        {
+          "id": "peri-operative-transthoracic-diaphragmatic-heniorrhaphy",
+          "label": "Transthoracic diaphragmatic heniorrhaphy"
+        }
+      ]
+    },
+    {
+      "title": "Vascular",
+      "skills": [
+        {
+          "id": "peri-operative-a-v-access-graft",
+          "label": "A-V access graft"
+        },
+        {
+          "id": "peri-operative-aortic-aneurysm-with-graft-replacement",
+          "label": "Aortic aneurysm with graft replacement"
+        },
+        {
+          "id": "peri-operative-endarterectomy-carotid-femoral",
+          "label": "Endarterectomy/carotid - femoral"
+        },
+        {
+          "id": "peri-operative-fem-pop-bypass",
+          "label": "Fem-pop bypass"
+        },
+        {
+          "id": "peri-operative-peripheral-vascular-bypass-procedures",
+          "label": "Peripheral vascular bypass procedures"
+        },
+        {
+          "id": "peri-operative-resection-carotid-aneurysm-with-graft",
+          "label": "Resection carotid aneurysm with graft"
+        },
+        {
+          "id": "peri-operative-thrombectomy-embolectomy",
+          "label": "Thrombectomy/embolectomy"
+        },
+        {
+          "id": "peri-operative-vena-cava-filter-umbrella",
+          "label": "Vena cava filter/umbrella"
+        },
+        {
+          "id": "peri-operative-vena-cava-ligation",
+          "label": "Vena cava ligation"
+        }
+      ]
+    },
+    {
+      "title": "Neurology",
+      "skills": [
+        {
+          "id": "peri-operative-a-v-malformation",
+          "label": "A-V malformation"
+        },
+        {
+          "id": "peri-operative-anterior-cervical-fusion",
+          "label": "Anterior cervical fusion"
+        },
+        {
+          "id": "peri-operative-anterior-laparoscopic-spine-procedures",
+          "label": "Anterior laparoscopic spine procedures"
+        },
+        {
+          "id": "peri-operative-anterior-lumbar-interbody-fusion-alif",
+          "label": "Anterior lumbar interbody fusion (ALIF)"
+        },
+        {
+          "id": "peri-operative-burr-holes-for-subdural-hematoma",
+          "label": "Burr holes for subdural hematoma"
+        },
+        {
+          "id": "peri-operative-carotid-ligation",
+          "label": "Carotid ligation"
+        },
+        {
+          "id": "peri-operative-cervical-sympathectomy",
+          "label": "Cervical sympathectomy"
+        },
+        {
+          "id": "peri-operative-craniectomy-for-decompression-fracture",
+          "label": "Craniectomy for decompression fracture"
+        },
+        {
+          "id": "peri-operative-discetomy",
+          "label": "Discetomy"
+        },
+        {
+          "id": "peri-operative-hypophysectomy",
+          "label": "Hypophysectomy"
+        },
+        {
+          "id": "peri-operative-insertion-nerve-stimulators",
+          "label": "Insertion nerve stimulators"
+        },
+        {
+          "id": "peri-operative-insertion-medication-pumps",
+          "label": "Insertion medication pumps"
+        },
+        {
+          "id": "peri-operative-laminectomy",
+          "label": "Laminectomy"
+        },
+        {
+          "id": "peri-operative-myelomeningocele-repair",
+          "label": "Myelomeningocele repair"
+        },
+        {
+          "id": "peri-operative-pedicle-screw-insertion",
+          "label": "Pedicle screw insertion"
+        },
+        {
+          "id": "peri-operative-posterior-lumbar-interbody-fusion-plif",
+          "label": "Posterior lumbar interbody fusion (PLIF)"
+        },
+        {
+          "id": "peri-operative-shunt-procedure-vp-va-lp",
+          "label": "Shunt procedure/VP, VA/LP"
+        },
+        {
+          "id": "peri-operative-spine-fusion",
+          "label": "Spine fusion"
+        },
+        {
+          "id": "peri-operative-ulnar-nerve-transfer",
+          "label": "Ulnar nerve transfer"
+        },
+        {
+          "id": "peri-operative-ventriculography-ventriculoscopy",
+          "label": "Ventriculography / ventriculoscopy"
+        },
+        {
+          "id": "peri-operative-ventriculostomy",
+          "label": "Ventriculostomy"
+        }
+      ]
+    },
+    {
+      "title": "Neurology - Cranioplasty/craniotomy",
+      "skills": [
+        {
+          "id": "peri-operative-clipping-of-aneurysm",
+          "label": "Clipping of aneurysm"
+        },
+        {
+          "id": "peri-operative-tumor-excision",
+          "label": "Tumor excision"
+        },
+        {
+          "id": "peri-operative-stealth-crainiotomy",
+          "label": "Stealth crainiotomy"
+        }
+      ]
+    },
+    {
+      "title": "Urology",
+      "skills": [
+        {
+          "id": "peri-operative-adult-circumcision",
+          "label": "Adult circumcision"
+        },
+        {
+          "id": "peri-operative-cystectomy",
+          "label": "Cystectomy"
+        },
+        {
+          "id": "peri-operative-cystoscopy-ureteroscopy",
+          "label": "Cystoscopy/ureteroscopy"
+        },
+        {
+          "id": "peri-operative-hypospadias-repair",
+          "label": "Hypospadias repair"
+        },
+        {
+          "id": "peri-operative-ileal-loop",
+          "label": "Ileal loop"
+        },
+        {
+          "id": "peri-operative-implants-penile-and-testicular",
+          "label": "Implants - penile and testicular"
+        },
+        {
+          "id": "peri-operative-lithotripsy",
+          "label": "Lithotripsy"
+        },
+        {
+          "id": "peri-operative-nephrectomy",
+          "label": "Nephrectomy"
+        },
+        {
+          "id": "peri-operative-nephrolithotomy",
+          "label": "Nephrolithotomy"
+        },
+        {
+          "id": "peri-operative-orchiopexy",
+          "label": "Orchiopexy"
+        },
+        {
+          "id": "peri-operative-prostatectomy-perineal",
+          "label": "Prostatectomy - perineal"
+        },
+        {
+          "id": "peri-operative-prostatectomy-supra-pubic",
+          "label": "Prostatectomy - supra-pubic"
+        },
+        {
+          "id": "peri-operative-pyleoplasty",
+          "label": "Pyleoplasty"
+        },
+        {
+          "id": "peri-operative-radical-node-dissection",
+          "label": "Radical node dissection"
+        },
+        {
+          "id": "peri-operative-scott-incontinence-device",
+          "label": "Scott incontinence device"
+        },
+        {
+          "id": "peri-operative-turp",
+          "label": "TURP"
+        },
+        {
+          "id": "peri-operative-ureterolithotomy",
+          "label": "Ureterolithotomy"
+        },
+        {
+          "id": "peri-operative-vasectomy",
+          "label": "Vasectomy"
+        },
+        {
+          "id": "peri-operative-vasovasostomy",
+          "label": "Vasovasostomy"
+        },
+        {
+          "id": "peri-operative-waterhouse-procedure",
+          "label": "Waterhouse procedure"
+        }
+      ]
+    },
+    {
+      "title": "Gynecology",
+      "skills": [
+        {
+          "id": "peri-operative-cesarean-section",
+          "label": "Cesarean section"
+        },
+        {
+          "id": "peri-operative-colpotomy",
+          "label": "Colpotomy"
+        },
+        {
+          "id": "peri-operative-dilation-and-curettage-dandc",
+          "label": "Dilation and curettage (DandC)"
+        },
+        {
+          "id": "peri-operative-hysterectomy-abdominal",
+          "label": "Hysterectomy - abdominal"
+        },
+        {
+          "id": "peri-operative-hysterectomy-vaginal",
+          "label": "Hysterectomy - vaginal"
+        },
+        {
+          "id": "peri-operative-marshall-marchetti",
+          "label": "Marshall - Marchetti"
+        },
+        {
+          "id": "peri-operative-marsupialization-bartholin-cyst",
+          "label": "Marsupialization, Bartholin cyst"
+        },
+        {
+          "id": "peri-operative-ovarian-cystectomy",
+          "label": "Ovarian cystectomy"
+        },
+        {
+          "id": "peri-operative-radium-insertion",
+          "label": "Radium insertion"
+        },
+        {
+          "id": "peri-operative-salpingo-oophorectomy",
+          "label": "Salpingo-oophorectomy"
+        },
+        {
+          "id": "peri-operative-sacral-spinus-fixation",
+          "label": "Sacral spinus fixation"
+        },
+        {
+          "id": "peri-operative-shirodkar-procedure",
+          "label": "Shirodkar procedure"
+        },
+        {
+          "id": "peri-operative-suction-curettage",
+          "label": "Suction curettage"
+        },
+        {
+          "id": "peri-operative-termination-of-pregnancy",
+          "label": "Termination of pregnancy"
+        },
+        {
+          "id": "peri-operative-tubal-ligation",
+          "label": "Tubal ligation"
+        },
+        {
+          "id": "peri-operative-vaginal-recontruction",
+          "label": "Vaginal recontruction"
+        },
+        {
+          "id": "peri-operative-vaginectomy-vulvectomy",
+          "label": "Vaginectomy/vulvectomy"
+        }
+      ]
+    },
+    {
+      "title": "Orthopedics",
+      "skills": [
+        {
+          "id": "peri-operative-acetabular-pelvic-orif",
+          "label": "Acetabular/pelvic ORIF"
+        },
+        {
+          "id": "peri-operative-achilles-tendon-repair",
+          "label": "Achilles tendon repair"
+        },
+        {
+          "id": "peri-operative-amputation-leg-arm",
+          "label": "Amputation- leg, arm"
+        },
+        {
+          "id": "peri-operative-anterior-cruciate-ligament-repair",
+          "label": "Anterior cruciate ligament repair"
+        },
+        {
+          "id": "peri-operative-application-of-external-fixators-extremeties",
+          "label": "Application of external fixators - extremeties"
+        },
+        {
+          "id": "peri-operative-application-of-external-fixators-pelvis",
+          "label": "Application of external fixators - pelvis"
+        },
+        {
+          "id": "peri-operative-application-of-halo-traction",
+          "label": "Application of halo traction"
+        },
+        {
+          "id": "peri-operative-arthrotomy",
+          "label": "Arthrotomy"
+        },
+        {
+          "id": "peri-operative-bipolar-unipolar-hips",
+          "label": "Bipolar/unipolar hips"
+        },
+        {
+          "id": "peri-operative-bunionectomy",
+          "label": "Bunionectomy"
+        },
+        {
+          "id": "peri-operative-calcanel-reconstruction",
+          "label": "Calcanel reconstruction"
+        },
+        {
+          "id": "peri-operative-capsulorrhaphy",
+          "label": "Capsulorrhaphy"
+        },
+        {
+          "id": "peri-operative-carpal-tunnel-release",
+          "label": "Carpal tunnel release"
+        },
+        {
+          "id": "peri-operative-closed-reduction-fracture",
+          "label": "Closed reduction fracture"
+        },
+        {
+          "id": "peri-operative-hand-surgery-with-implants",
+          "label": "Hand surgery with implants"
+        },
+        {
+          "id": "peri-operative-harrington-rod-instrumentation-and-or-dwyer-procedure",
+          "label": "Harrington rod instrumentation and / or Dwyer procedure"
+        },
+        {
+          "id": "peri-operative-heel-cord-lengthening",
+          "label": "Heel cord lengthening"
+        },
+        {
+          "id": "peri-operative-laminectomy-1513aaaa7b",
+          "label": "Laminectomy"
+        },
+        {
+          "id": "peri-operative-olecranon-bursa-excision-of",
+          "label": "Olecranon bursa, excision of"
+        },
+        {
+          "id": "peri-operative-orif-internal-fixation-with-compression-set",
+          "label": "ORIF, internal fixation with compression set"
+        },
+        {
+          "id": "peri-operative-patellectomy",
+          "label": "Patellectomy"
+        },
+        {
+          "id": "peri-operative-puttiplatt-bankart-procedure-rotator-cuff-repair",
+          "label": "PuttiPlatt/Bankart procedure/rotator cuff repair"
+        },
+        {
+          "id": "peri-operative-reduction-with-compression-sets",
+          "label": "Reduction with compression sets"
+        },
+        {
+          "id": "peri-operative-reimplanation-of-digits",
+          "label": "Reimplanation of digits"
+        },
+        {
+          "id": "peri-operative-repair-hammer-toes",
+          "label": "Repair hammer toes"
+        },
+        {
+          "id": "peri-operative-sacro-iliac-si-joint-screws",
+          "label": "Sacro-iliac (SI) joint screws"
+        },
+        {
+          "id": "peri-operative-sharrard-procedure",
+          "label": "Sharrard procedure"
+        },
+        {
+          "id": "peri-operative-spica-cast-application",
+          "label": "Spica cast, application"
+        },
+        {
+          "id": "peri-operative-spinal-fusion",
+          "label": "Spinal fusion"
+        },
+        {
+          "id": "peri-operative-tendon-transplants-hand-and-foot",
+          "label": "Tendon transplants (hand and foot)"
+        }
+      ]
+    },
+    {
+      "title": "Orthopedics - Arthroscopy",
+      "skills": [
+        {
+          "id": "peri-operative-ankle",
+          "label": "Ankle"
+        },
+        {
+          "id": "peri-operative-elbow",
+          "label": "Elbow"
+        },
+        {
+          "id": "peri-operative-knee",
+          "label": "Knee"
+        },
+        {
+          "id": "peri-operative-shoulder",
+          "label": "Shoulder"
+        }
+      ]
+    },
+    {
+      "title": "Orthopedics - Hip compression nails and lag screws",
+      "skills": [
+        {
+          "id": "peri-operative-jewett",
+          "label": "Jewett"
+        },
+        {
+          "id": "peri-operative-kuntscher-rod",
+          "label": "Kuntscher rod"
+        },
+        {
+          "id": "peri-operative-lottes",
+          "label": "Lottes"
+        },
+        {
+          "id": "peri-operative-rush",
+          "label": "Rush"
+        },
+        {
+          "id": "peri-operative-schneider",
+          "label": "Schneider"
+        },
+        {
+          "id": "peri-operative-zimmer",
+          "label": "Zimmer"
+        },
+        {
+          "id": "peri-operative-iliac-crest-bone-graft",
+          "label": "Iliac crest bone graft"
+        },
+        {
+          "id": "peri-operative-insertion-austin-moore-hip-prosthesis",
+          "label": "Insertion Austin Moore hip prosthesis"
+        }
+      ]
+    },
+    {
+      "title": "Orthopedics - Intramedullary rods",
+      "skills": [
+        {
+          "id": "peri-operative-extraction",
+          "label": "Extraction"
+        },
+        {
+          "id": "peri-operative-femoral",
+          "label": "Femoral"
+        },
+        {
+          "id": "peri-operative-humeral",
+          "label": "Humeral"
+        },
+        {
+          "id": "peri-operative-insertion",
+          "label": "Insertion"
+        },
+        {
+          "id": "peri-operative-supracondylar",
+          "label": "Supracondylar"
+        },
+        {
+          "id": "peri-operative-tibal",
+          "label": "Tibal"
+        }
+      ]
+    },
+    {
+      "title": "Orthopedics - Total joint replacements/revisions",
+      "skills": [
+        {
+          "id": "peri-operative-hip",
+          "label": "Hip"
+        },
+        {
+          "id": "peri-operative-knee-14420c9a1e",
+          "label": "Knee"
+        },
+        {
+          "id": "peri-operative-shoulder-d03a0af2e6",
+          "label": "Shoulder"
+        }
+      ]
+    },
+    {
+      "title": "Plastics",
+      "skills": [
+        {
+          "id": "peri-operative-abdominal-lipectomy",
+          "label": "Abdominal lipectomy"
+        },
+        {
+          "id": "peri-operative-abdominalplasty",
+          "label": "Abdominalplasty"
+        },
+        {
+          "id": "peri-operative-blepharoplasty",
+          "label": "Blepharoplasty"
+        },
+        {
+          "id": "peri-operative-cleft-lip-repair",
+          "label": "Cleft lip repair"
+        },
+        {
+          "id": "peri-operative-dermabrasion",
+          "label": "Dermabrasion"
+        },
+        {
+          "id": "peri-operative-face-lift",
+          "label": "Face lift"
+        },
+        {
+          "id": "peri-operative-mentoplasty",
+          "label": "Mentoplasty"
+        },
+        {
+          "id": "peri-operative-otoplasty",
+          "label": "Otoplasty"
+        },
+        {
+          "id": "peri-operative-pedicle-grafts",
+          "label": "Pedicle grafts"
+        },
+        {
+          "id": "peri-operative-rhytidectomy",
+          "label": "Rhytidectomy"
+        },
+        {
+          "id": "peri-operative-scar-revisions",
+          "label": "Scar revisions"
+        },
+        {
+          "id": "peri-operative-split-thickness-skin-grafting",
+          "label": "Split thickness skin grafting"
+        },
+        {
+          "id": "peri-operative-tissue-expanders",
+          "label": "Tissue expanders"
+        }
+      ]
+    },
+    {
+      "title": "Plastics - Mammoplasty",
+      "skills": [
+        {
+          "id": "peri-operative-augmentation",
+          "label": "Augmentation"
+        },
+        {
+          "id": "peri-operative-reduction",
+          "label": "Reduction"
+        },
+        {
+          "id": "peri-operative-tramflaps-with-reconstructive-mammoplasty",
+          "label": "Tramflaps with reconstructive mammoplasty"
+        }
+      ]
+    },
+    {
+      "title": "Ear, Nose and Throat",
+      "skills": [
+        {
+          "id": "peri-operative-adenoidectomy",
+          "label": "Adenoidectomy"
+        },
+        {
+          "id": "peri-operative-caldwell-luc",
+          "label": "Caldwell - Luc"
+        },
+        {
+          "id": "peri-operative-cleft-lip-palate-repair",
+          "label": "Cleft lip/palate repair"
+        },
+        {
+          "id": "peri-operative-closed-reduction-nasal-fx",
+          "label": "Closed reduction nasal fx"
+        },
+        {
+          "id": "peri-operative-ethmoidectomy",
+          "label": "Ethmoidectomy"
+        },
+        {
+          "id": "peri-operative-excision-of-salivary-gland-tumor",
+          "label": "Excision of salivary gland tumor"
+        },
+        {
+          "id": "peri-operative-fenestration-procedure",
+          "label": "Fenestration procedure"
+        },
+        {
+          "id": "peri-operative-frontal-flap-sinus-procedure",
+          "label": "Frontal flap sinus procedure"
+        },
+        {
+          "id": "peri-operative-glossectomy",
+          "label": "Glossectomy"
+        },
+        {
+          "id": "peri-operative-laryngectomy",
+          "label": "Laryngectomy"
+        },
+        {
+          "id": "peri-operative-mandibulectomy",
+          "label": "Mandibulectomy"
+        },
+        {
+          "id": "peri-operative-mastoidectomy",
+          "label": "Mastoidectomy"
+        },
+        {
+          "id": "peri-operative-maxillary-advancement-with-graft",
+          "label": "Maxillary advancement with graft"
+        },
+        {
+          "id": "peri-operative-maxillectomy",
+          "label": "Maxillectomy"
+        },
+        {
+          "id": "peri-operative-myringoplasty",
+          "label": "Myringoplasty"
+        },
+        {
+          "id": "peri-operative-myringotomy-with-pe-tube-insertion",
+          "label": "Myringotomy with PE tube insertion"
+        },
+        {
+          "id": "peri-operative-nasal-polypectomy",
+          "label": "Nasal polypectomy"
+        },
+        {
+          "id": "peri-operative-open-reducation-facial-fx",
+          "label": "Open reducation facial fx"
+        },
+        {
+          "id": "peri-operative-open-reducation-nasal-fx",
+          "label": "Open reducation nasal fx"
+        },
+        {
+          "id": "peri-operative-parotidectomy",
+          "label": "Parotidectomy"
+        },
+        {
+          "id": "peri-operative-pharyngeal-flap-procedure",
+          "label": "Pharyngeal flap procedure"
+        },
+        {
+          "id": "peri-operative-radical-neck-dissection",
+          "label": "Radical neck dissection"
+        },
+        {
+          "id": "peri-operative-ranulectomy",
+          "label": "Ranulectomy"
+        },
+        {
+          "id": "peri-operative-rhinoplasty-septoplasty",
+          "label": "Rhinoplasty/septoplasty"
+        },
+        {
+          "id": "peri-operative-selective-osteotomy-of-maxilla-mandible",
+          "label": "Selective osteotomy of maxilla/mandible"
+        },
+        {
+          "id": "peri-operative-sinus-endoscopy",
+          "label": "Sinus endoscopy"
+        },
+        {
+          "id": "peri-operative-sinusotomy",
+          "label": "Sinusotomy"
+        },
+        {
+          "id": "peri-operative-stapedectomy",
+          "label": "Stapedectomy"
+        },
+        {
+          "id": "peri-operative-submucous-resection",
+          "label": "Submucous resection"
+        },
+        {
+          "id": "peri-operative-tonsillectomy",
+          "label": "Tonsillectomy"
+        },
+        {
+          "id": "peri-operative-tracheostomy",
+          "label": "Tracheostomy"
+        },
+        {
+          "id": "peri-operative-tympanoplasty",
+          "label": "Tympanoplasty"
+        }
+      ]
+    },
+    {
+      "title": "Oral",
+      "skills": [
+        {
+          "id": "peri-operative-closed-reducation-facial-fractures-wiring",
+          "label": "Closed reducation facial fractures/wiring"
+        },
+        {
+          "id": "peri-operative-excision-odontoma",
+          "label": "Excision odontoma"
+        },
+        {
+          "id": "peri-operative-excision-of-deciduous-teeth",
+          "label": "Excision of deciduous teeth"
+        },
+        {
+          "id": "peri-operative-extraction-of-impacted-molars",
+          "label": "Extraction of impacted molars"
+        },
+        {
+          "id": "peri-operative-fractured-jaws-mandibular-and-zagomatic",
+          "label": "Fractured jaws, mandibular and zagomatic"
+        },
+        {
+          "id": "peri-operative-ginivectomy",
+          "label": "Ginivectomy"
+        },
+        {
+          "id": "peri-operative-lefort-osteotomies",
+          "label": "LeFort osteotomies"
+        },
+        {
+          "id": "peri-operative-maxillary-procedure-with-graft",
+          "label": "Maxillary procedure with graft"
+        },
+        {
+          "id": "peri-operative-pediatric-dentistry",
+          "label": "Pediatric dentistry"
+        },
+        {
+          "id": "peri-operative-sagittal-osteotomy",
+          "label": "Sagittal osteotomy"
+        },
+        {
+          "id": "peri-operative-temporomandibular-tmj-with-arthroplasty",
+          "label": "Temporomandibular (TMJ) with arthroplasty"
+        },
+        {
+          "id": "peri-operative-tmj-exploration",
+          "label": "TMJ exploration"
+        }
+      ]
+    },
+    {
+      "title": "Ophthalmology",
+      "skills": [
+        {
+          "id": "peri-operative-cataract-extraction-with-iol",
+          "label": "Cataract extraction with IOL"
+        },
+        {
+          "id": "peri-operative-corneal-transplant",
+          "label": "Corneal transplant"
+        },
+        {
+          "id": "peri-operative-dacryocystectomy",
+          "label": "Dacryocystectomy"
+        },
+        {
+          "id": "peri-operative-eye-enucleation",
+          "label": "Eye enucleation"
+        },
+        {
+          "id": "peri-operative-exicison-of-chalazion",
+          "label": "Exicison of chalazion"
+        },
+        {
+          "id": "peri-operative-canthotomy",
+          "label": "Canthotomy"
+        },
+        {
+          "id": "peri-operative-correction-of-ectropian-entropian",
+          "label": "Correction of ectropian/entropian"
+        },
+        {
+          "id": "peri-operative-enucleation",
+          "label": "Enucleation"
+        },
+        {
+          "id": "peri-operative-eye-transplant",
+          "label": "Eye transplant"
+        },
+        {
+          "id": "peri-operative-iridectomy",
+          "label": "Iridectomy"
+        },
+        {
+          "id": "peri-operative-lacrimal-duct-probing",
+          "label": "Lacrimal duct probing"
+        },
+        {
+          "id": "peri-operative-lid-and-muscle-procedures",
+          "label": "Lid and muscle procedures"
+        },
+        {
+          "id": "peri-operative-orbital-implant",
+          "label": "Orbital implant"
+        },
+        {
+          "id": "peri-operative-phaco-emulsification",
+          "label": "Phaco emulsification"
+        },
+        {
+          "id": "peri-operative-ptergium-repair",
+          "label": "Ptergium repair"
+        },
+        {
+          "id": "peri-operative-recession-resection",
+          "label": "Recession resection"
+        },
+        {
+          "id": "peri-operative-refractive-keratoplasty",
+          "label": "Refractive keratoplasty"
+        },
+        {
+          "id": "peri-operative-repair-orbital-blowout-fracture",
+          "label": "Repair orbital blowout fracture"
+        },
+        {
+          "id": "peri-operative-repair-of-retinal-detachment",
+          "label": "Repair of retinal detachment"
+        },
+        {
+          "id": "peri-operative-scleral-buckle",
+          "label": "Scleral buckle"
+        },
+        {
+          "id": "peri-operative-vitrectomy",
+          "label": "Vitrectomy"
+        }
+      ]
+    },
+    {
+      "title": "Endoscopic Procedures",
+      "skills": [
+        {
+          "id": "peri-operative-bronchoscopy",
+          "label": "Bronchoscopy"
+        },
+        {
+          "id": "peri-operative-colonscopy",
+          "label": "Colonscopy"
+        },
+        {
+          "id": "peri-operative-culdoscopy",
+          "label": "Culdoscopy"
+        },
+        {
+          "id": "peri-operative-esophagoscopy",
+          "label": "Esophagoscopy"
+        },
+        {
+          "id": "peri-operative-gastroscopy",
+          "label": "Gastroscopy"
+        },
+        {
+          "id": "peri-operative-hysteroscopy",
+          "label": "Hysteroscopy"
+        }
+      ]
+    },
+    {
+      "title": "Laparoscopic procedures",
+      "skills": [
+        {
+          "id": "peri-operative-appendectomy-9cfc46c2a2",
+          "label": "Appendectomy"
+        },
+        {
+          "id": "peri-operative-cholecystectomy-cholangiogram",
+          "label": "Cholecystectomy / cholangiogram"
+        },
+        {
+          "id": "peri-operative-colon-resection",
+          "label": "Colon resection"
+        },
+        {
+          "id": "peri-operative-diagnostic",
+          "label": "Diagnostic"
+        },
+        {
+          "id": "peri-operative-hernia-repair",
+          "label": "Hernia repair"
+        },
+        {
+          "id": "peri-operative-nissen-fundoplication",
+          "label": "Nissen fundoplication"
+        },
+        {
+          "id": "peri-operative-salpingo-oophorectomy-da1cab7039",
+          "label": "Salpingo-oophorectomy"
+        },
+        {
+          "id": "peri-operative-tubal-ligation-88a4b88e44",
+          "label": "Tubal ligation"
+        },
+        {
+          "id": "peri-operative-vaginal-hysterectomy",
+          "label": "Vaginal hysterectomy"
+        },
+        {
+          "id": "peri-operative-larynoscpy-and-microlaryngoscopy",
+          "label": "Larynoscpy and microlaryngoscopy"
+        },
+        {
+          "id": "peri-operative-mediastinoscopy",
+          "label": "Mediastinoscopy"
+        },
+        {
+          "id": "peri-operative-pelviscopy",
+          "label": "Pelviscopy"
+        },
+        {
+          "id": "peri-operative-sigmoidoscopy",
+          "label": "Sigmoidoscopy"
+        },
+        {
+          "id": "peri-operative-thoracoscopy",
+          "label": "Thoracoscopy"
+        }
+      ]
+    },
+    {
+      "title": "Transplant",
+      "skills": [
+        {
+          "id": "peri-operative-bone",
+          "label": "Bone"
+        },
+        {
+          "id": "peri-operative-bone-marrow",
+          "label": "Bone marrow"
+        },
+        {
+          "id": "peri-operative-corneal-transplant-d482fa697e",
+          "label": "Corneal transplant"
+        },
+        {
+          "id": "peri-operative-harvesting",
+          "label": "Harvesting"
+        },
+        {
+          "id": "peri-operative-heart",
+          "label": "Heart"
+        },
+        {
+          "id": "peri-operative-kidney",
+          "label": "Kidney"
+        },
+        {
+          "id": "peri-operative-liver",
+          "label": "Liver"
+        },
+        {
+          "id": "peri-operative-lung",
+          "label": "Lung"
+        },
+        {
+          "id": "peri-operative-multi-organ",
+          "label": "Multi-organ"
+        },
+        {
+          "id": "peri-operative-pancreas",
+          "label": "Pancreas"
+        },
+        {
+          "id": "peri-operative-skin",
+          "label": "Skin"
+        }
+      ]
+    },
+    {
+      "title": "Trauma",
+      "skills": [
+        {
+          "id": "peri-operative-burns",
+          "label": "Burns"
+        },
+        {
+          "id": "peri-operative-motor-vehile-accidents-multiple-injuries",
+          "label": "Motor vehile accidents (multiple injuries)"
+        },
+        {
+          "id": "peri-operative-traumatic-amputations",
+          "label": "Traumatic amputations"
+        }
+      ]
+    },
+    {
+      "title": "Trauma - Gunshot/stab wounds",
+      "skills": [
+        {
+          "id": "peri-operative-abdomen",
+          "label": "Abdomen"
+        },
+        {
+          "id": "peri-operative-chest",
+          "label": "Chest"
+        },
+        {
+          "id": "peri-operative-head",
+          "label": "Head"
+        }
+      ]
+    },
+    {
+      "title": "Equipment",
+      "skills": [
+        {
+          "id": "peri-operative-argon-beam-coagulator",
+          "label": "Argon beam coagulator"
+        },
+        {
+          "id": "peri-operative-bair-hugger",
+          "label": "Bair hugger"
+        },
+        {
+          "id": "peri-operative-blood-fluid-warmer",
+          "label": "Blood/fluid warmer"
+        },
+        {
+          "id": "peri-operative-cardiac-monitor-and-pacemaker",
+          "label": "Cardiac monitor and pacemaker"
+        },
+        {
+          "id": "peri-operative-cell-saver",
+          "label": "Cell saver"
+        },
+        {
+          "id": "peri-operative-cidex-soak",
+          "label": "Cidex soak"
+        },
+        {
+          "id": "peri-operative-cry-opthalmic-unit",
+          "label": "Cry-opthalmic unit"
+        },
+        {
+          "id": "peri-operative-defibrillator-pacer",
+          "label": "Defibrillator/pacer"
+        },
+        {
+          "id": "peri-operative-electrosurgical-unit",
+          "label": "Electrosurgical unit"
+        },
+        {
+          "id": "peri-operative-emerson-thoracic-pump",
+          "label": "Emerson thoracic pump"
+        },
+        {
+          "id": "peri-operative-eto-sterilizer",
+          "label": "ETO sterilizer"
+        },
+        {
+          "id": "peri-operative-eye-magnet",
+          "label": "Eye magnet"
+        },
+        {
+          "id": "peri-operative-fiber-optic-luminator",
+          "label": "Fiber optic luminator"
+        },
+        {
+          "id": "peri-operative-flash-autoclave",
+          "label": "Flash autoclave"
+        },
+        {
+          "id": "peri-operative-hypo-hyperthemia-units",
+          "label": "Hypo/hyperthemia units"
+        },
+        {
+          "id": "peri-operative-kreiselman-resuscitor",
+          "label": "Kreiselman resuscitor"
+        },
+        {
+          "id": "peri-operative-mesh-graft",
+          "label": "Mesh graft"
+        },
+        {
+          "id": "peri-operative-microscopesnerve-stimulatornitrous-oxide-bank",
+          "label": "MicroscopesNerve stimulatorNitrous oxide bank"
+        },
+        {
+          "id": "peri-operative-nitrous-oxide-bank",
+          "label": "Nitrous oxide bank"
+        },
+        {
+          "id": "peri-operative-ohio-suction-units",
+          "label": "Ohio suction units"
+        },
+        {
+          "id": "peri-operative-orthopedic-arm-board-with-drain",
+          "label": "Orthopedic arm board with drain"
+        },
+        {
+          "id": "peri-operative-pleurevac-disp-chest-drainage",
+          "label": "Pleurevac disp. chest drainage"
+        },
+        {
+          "id": "peri-operative-pneumatic-tourniquet",
+          "label": "Pneumatic tourniquet"
+        },
+        {
+          "id": "peri-operative-sterad-machine",
+          "label": "Sterad machine"
+        },
+        {
+          "id": "peri-operative-steri-vac-aeratopm-cabinet",
+          "label": "Steri-vac aeratopm cabinet"
+        },
+        {
+          "id": "peri-operative-steris-unit",
+          "label": "Steris unit"
+        },
+        {
+          "id": "peri-operative-tele-therometer",
+          "label": "Tele therometer"
+        },
+        {
+          "id": "peri-operative-ultrasonic-cleaner",
+          "label": "Ultrasonic cleaner"
+        },
+        {
+          "id": "peri-operative-vac-pac-positioner",
+          "label": "Vac-pac positioner"
+        },
+        {
+          "id": "peri-operative-vacuum-curettage",
+          "label": "Vacuum curettage"
+        },
+        {
+          "id": "peri-operative-washer-sanitizer",
+          "label": "Washer sanitizer"
+        },
+        {
+          "id": "peri-operative-washer-sterilizer",
+          "label": "Washer sterilizer"
+        }
+      ]
+    },
+    {
+      "title": "Equipment - Fracture tables",
+      "skills": [
+        {
+          "id": "peri-operative-chick-marquet-tables",
+          "label": "Chick/Marquet tables"
+        },
+        {
+          "id": "peri-operative-jackson-table",
+          "label": "Jackson table"
+        },
+        {
+          "id": "peri-operative-rush-skytron-tables",
+          "label": "Rush/Skytron tables"
+        }
+      ]
+    },
+    {
+      "title": "Equipment - Intestinal stapling devices",
+      "skills": [
+        {
+          "id": "peri-operative-eea",
+          "label": "EEA"
+        },
+        {
+          "id": "peri-operative-gia",
+          "label": "GIA"
+        },
+        {
+          "id": "peri-operative-lds",
+          "label": "LDS"
+        },
+        {
+          "id": "peri-operative-ta",
+          "label": "TA"
+        }
+      ]
+    },
+    {
+      "title": "Equipment - Laser",
+      "skills": [
+        {
+          "id": "peri-operative-co2",
+          "label": "CO2"
+        },
+        {
+          "id": "peri-operative-eye-magnet-27d38c5ced",
+          "label": "Eye magnet"
+        },
+        {
+          "id": "peri-operative-yag",
+          "label": "Yag"
+        },
+        {
+          "id": "peri-operative-other",
+          "label": "Other"
+        }
+      ]
+    },
+    {
+      "title": "Camera/video systems",
+      "skills": [
+        {
+          "id": "peri-operative-camera-controller",
+          "label": "Camera controller"
+        },
+        {
+          "id": "peri-operative-light-source",
+          "label": "Light source"
+        },
+        {
+          "id": "peri-operative-printers",
+          "label": "Printers"
+        },
+        {
+          "id": "peri-operative-vcrs",
+          "label": "VCRs"
+        }
+      ]
+    },
+    {
+      "title": "Dermatome",
+      "skills": [
+        {
+          "id": "peri-operative-brown",
+          "label": "Brown"
+        },
+        {
+          "id": "peri-operative-padgett",
+          "label": "Padgett"
+        },
+        {
+          "id": "peri-operative-zimmer-ce610f9066",
+          "label": "Zimmer"
+        },
+        {
+          "id": "peri-operative-disposable-grounding-pads",
+          "label": "Disposable grounding pads"
+        }
+      ]
+    },
+    {
+      "title": "Drills",
+      "skills": [
+        {
+          "id": "peri-operative-3-m-maxi-driver",
+          "label": "3-M maxi driver"
+        },
+        {
+          "id": "peri-operative-codman-craniotome",
+          "label": "Codman craniotome"
+        },
+        {
+          "id": "peri-operative-hall-air-driver",
+          "label": "Hall air-driver"
+        },
+        {
+          "id": "peri-operative-hall-dental",
+          "label": "Hall dental"
+        },
+        {
+          "id": "peri-operative-hall-neurotome",
+          "label": "Hall neurotome"
+        },
+        {
+          "id": "peri-operative-midax-rex-anspach",
+          "label": "Midax Rex/Anspach"
+        },
+        {
+          "id": "peri-operative-minidriver",
+          "label": "Minidriver"
+        },
+        {
+          "id": "peri-operative-stryker-drills-large-battery",
+          "label": "Stryker drills - large battery"
+        },
+        {
+          "id": "peri-operative-stryker-drills-small-battery",
+          "label": "Stryker drills - small battery"
+        },
+        {
+          "id": "peri-operative-surgairtome",
+          "label": "Surgairtome"
+        },
+        {
+          "id": "peri-operative-synthes-a-o-drill",
+          "label": "Synthes A-O drill"
+        },
+        {
+          "id": "peri-operative-electrosurgical-unit-a3486614e7",
+          "label": "Electrosurgical unit"
+        }
+      ]
+    },
+    {
+      "title": "Miscellaneous",
+      "skills": [
+        {
+          "id": "peri-operative-assist-with-intubation",
+          "label": "Assist with intubation"
+        },
+        {
+          "id": "peri-operative-conscious-sediation-administration",
+          "label": "Conscious sediation administration"
+        },
+        {
+          "id": "peri-operative-conscious-sediation-monitoring",
+          "label": "Conscious sediation monitoring"
+        },
+        {
+          "id": "peri-operative-management-of-malignant-hypertensive-crisis",
+          "label": "Management of malignant hypertensive crisis"
+        }
+      ]
+    },
+    {
+      "title": "Able to assure a safe environment for the specific needs of various age groups",
+      "skills": [
+        {
+          "id": "peri-operative-a-newborn-neonate-birth-30-days",
+          "label": "A.Newborn/Neonate (birth - 30 days)"
+        },
+        {
+          "id": "peri-operative-b-infant-30-days-1-year",
+          "label": "B.Infant (30 days - 1 year)"
+        },
+        {
+          "id": "peri-operative-c-toddler-1-3-years",
+          "label": "C.Toddler (1 - 3 years)"
+        },
+        {
+          "id": "peri-operative-d-preschooler-3-5-years",
+          "label": "D.Preschooler (3 - 5 years)"
+        },
+        {
+          "id": "peri-operative-e-school-age-children-5-12-years",
+          "label": "E.School age children (5 - 12 years)"
+        },
+        {
+          "id": "peri-operative-f-adolescents-12-18-years",
+          "label": "F.Adolescents (12 - 18 years)"
+        },
+        {
+          "id": "peri-operative-g-young-adults-18-39-years",
+          "label": "G.Young adults (18 - 39 years)"
+        },
+        {
+          "id": "peri-operative-h-middle-adults-39-64-years",
+          "label": "H.Middle adults (39 - 64 years)"
+        },
+        {
+          "id": "peri-operative-i-older-adults-64",
+          "label": "I.Older adults (64+)"
+        }
+      ]
+    },
+    {
+      "title": "Able to communicate and/or instruct patients according to their age, maturity, comprehension",
+      "skills": [
+        {
+          "id": "peri-operative-a-newborn-neonate-birth-30-days-284b7db7ca",
+          "label": "A.Newborn/Neonate (birth - 30 days)"
+        },
+        {
+          "id": "peri-operative-b-infant-30-days-1-year-53be868e8a",
+          "label": "B.Infant (30 days - 1 year)"
+        },
+        {
+          "id": "peri-operative-c-toddler-1-3-years-c5224aebe6",
+          "label": "C.Toddler (1 - 3 years)"
+        },
+        {
+          "id": "peri-operative-d-preschooler-3-5-years-2e500ceead",
+          "label": "D.Preschooler (3 - 5 years)"
+        },
+        {
+          "id": "peri-operative-e-school-age-children-5-12-years-812b2adedb",
+          "label": "E.School age children (5 - 12 years)"
+        },
+        {
+          "id": "peri-operative-f-adolescents-12-18-years-ab377959c6",
+          "label": "F.Adolescents (12 - 18 years)"
+        },
+        {
+          "id": "peri-operative-g-young-adults-18-39-years-d0bbda2f83",
+          "label": "G.Young adults (18 - 39 years)"
+        },
+        {
+          "id": "peri-operative-h-middle-adults-39-64-years-a2df634162",
+          "label": "H.Middle adults (39 - 64 years)"
+        },
+        {
+          "id": "peri-operative-i-older-adults-64-668b059cc7",
+          "label": "I.Older adults (64+)"
+        }
+      ]
+    },
+    {
+      "title": "Evaluate age-appropriate behavior, motor skills and physiological norms",
+      "skills": [
+        {
+          "id": "peri-operative-a-newborn-neonate-birth-30-days-7f2d14cefb",
+          "label": "A.Newborn/Neonate (birth - 30 days)"
+        },
+        {
+          "id": "peri-operative-b-infant-30-days-1-year-642db0a12b",
+          "label": "B.Infant (30 days - 1 year)"
+        },
+        {
+          "id": "peri-operative-c-toddler-1-3-years-47567c43f8",
+          "label": "C.Toddler (1 - 3 years)"
+        },
+        {
+          "id": "peri-operative-d-preschooler-3-5-years-d8ae9229ae",
+          "label": "D.Preschooler (3 - 5 years)"
+        },
+        {
+          "id": "peri-operative-e-school-age-children-5-12-years-e20639097f",
+          "label": "E.School age children (5 - 12 years)"
+        },
+        {
+          "id": "peri-operative-f-adolescents-12-18-years-b93795a29a",
+          "label": "F.Adolescents (12 - 18 years)"
+        },
+        {
+          "id": "peri-operative-g-young-adults-18-39-years-6bb99713f7",
+          "label": "G.Young adults (18 - 39 years)"
+        },
+        {
+          "id": "peri-operative-h-middle-adults-39-64-years-f2388918cc",
+          "label": "H.Middle adults (39 - 64 years"
+        },
+        {
+          "id": "peri-operative-i-older-adults-64-799b500ac0",
+          "label": "I.Older adults (64+)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,593 @@
+{
+  "id": "cna",
+  "slug": "cna",
+  "title": "CNA",
+  "category": "Allied/Other",
+  "description": "Skills checklist covering CNA.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "Patient Rights",
+      "skills": [
+        {
+          "id": "cna-communicates-and-obtains-information-while-respecting-the-rights-and-privacy-and-confidentiality-of-information-in-accordance-with-the-health-insurance-portabili-be0099c8f48b",
+          "label": "\"Communicates and obtains information while respecting the rights and privacy and confidentiality of information in accordance with the Health Insurance Portability and Accountability Act of 1996 (HIPAA)\""
+        },
+        {
+          "id": "cna-involves-the-patient-and-family-and-respects-their-role-in-determining-the-nature-of-care-to-be-provided-including-advance-directives",
+          "label": "\"Involves the patient and family and respects their role in determining the nature of care to be provided, including Advance Directives.\""
+        },
+        {
+          "id": "cna-complies-with-nursing-staff-responsibility-included-in-the-hospital-policy-related-to-organ-donation",
+          "label": "\"Complies with nursing staff responsibility included in the hospital policy related to Organ Donation.\""
+        },
+        {
+          "id": "cna-provides-accurate-information-to-patient-and-families-in-a-timely-manner",
+          "label": "Provides accurate information to patient and families in a timely manner."
+        }
+      ]
+    },
+    {
+      "title": "Vital Signs and Weights",
+      "skills": [
+        {
+          "id": "cna-obtaining-and-recording",
+          "label": "Obtaining and Recording"
+        },
+        {
+          "id": "cna-bp-including-orthostatic",
+          "label": "BP, including Orthostatic"
+        },
+        {
+          "id": "cna-pulse-radia",
+          "label": "Pulse, Radia"
+        },
+        {
+          "id": "cna-temperature-oral",
+          "label": "Temperature, Oral"
+        },
+        {
+          "id": "cna-temperature-rectal",
+          "label": "Temperature, Rectal"
+        },
+        {
+          "id": "cna-temperature-axillary",
+          "label": "Temperature, Axillary"
+        },
+        {
+          "id": "cna-temperature-tympanic",
+          "label": "Temperature, Tympanic"
+        },
+        {
+          "id": "cna-respirations",
+          "label": "Respirations"
+        },
+        {
+          "id": "cna-weight-pounds-and-kilograms",
+          "label": "Weight, Pounds and Kilograms"
+        },
+        {
+          "id": "cna-recognizing-cardiac-arrest",
+          "label": "Recognizing Cardiac Arrest"
+        },
+        {
+          "id": "cna-activating-code-team",
+          "label": "Activating Code Team"
+        },
+        {
+          "id": "cna-bringing-emergency-equipment-to-room",
+          "label": "Bringing Emergency Equipment to Room"
+        },
+        {
+          "id": "cna-providing-appropriate-code-support",
+          "label": "Providing Appropriate Code Support"
+        },
+        {
+          "id": "cna-automatic-bp-machine-dynamap",
+          "label": "Automatic BP machine (Dynamap)"
+        },
+        {
+          "id": "cna-electronic-thermometer",
+          "label": "Electronic Thermometer"
+        },
+        {
+          "id": "cna-applying-oximeter",
+          "label": "Applying Oximeter"
+        },
+        {
+          "id": "cna-standing",
+          "label": "Standing"
+        },
+        {
+          "id": "cna-chair",
+          "label": "Chair"
+        },
+        {
+          "id": "cna-bed",
+          "label": "Bed"
+        },
+        {
+          "id": "cna-report-abnormal-findings",
+          "label": "Report Abnormal Findings"
+        },
+        {
+          "id": "cna-bowel-function",
+          "label": "Bowel Function"
+        },
+        {
+          "id": "cna-bladder-function",
+          "label": "Bladder Function"
+        },
+        {
+          "id": "cna-tap-water",
+          "label": "Tap Water"
+        },
+        {
+          "id": "cna-fleets",
+          "label": "Fleets"
+        },
+        {
+          "id": "cna-return-flow",
+          "label": "Return Flow"
+        }
+      ]
+    },
+    {
+      "title": "Vital Signs and Weights",
+      "skills": [
+        {
+          "id": "cna-placing-and-removing-bed-pan",
+          "label": "Placing and Removing Bed Pan"
+        },
+        {
+          "id": "cna-clamping-catheter",
+          "label": "Clamping Catheter"
+        },
+        {
+          "id": "cna-emptying-foley-bag",
+          "label": "Emptying Foley Bag"
+        },
+        {
+          "id": "cna-placing-condom-catheter",
+          "label": "Placing Condom Catheter"
+        },
+        {
+          "id": "cna-emptying-and-replacing-ostomy-bag-established-ostomy",
+          "label": "Emptying and Replacing Ostomy Bag (Established Ostomy)"
+        }
+      ]
+    },
+    {
+      "title": "Nutrition",
+      "skills": [
+        {
+          "id": "cna-estimating-intake",
+          "label": "Estimating Intake"
+        },
+        {
+          "id": "cna-setting-up-for-meals",
+          "label": "Setting up for Meals"
+        },
+        {
+          "id": "cna-feeding-patients",
+          "label": "Feeding Patients"
+        },
+        {
+          "id": "cna-aspiration-precautions",
+          "label": "Aspiration Precautions"
+        },
+        {
+          "id": "cna-nourishments",
+          "label": "Nourishments"
+        },
+        {
+          "id": "cna-counting-calories",
+          "label": "Counting Calories"
+        },
+        {
+          "id": "cna-fluid-restriction",
+          "label": "Fluid Restriction"
+        },
+        {
+          "id": "cna-npo",
+          "label": "NPO"
+        }
+      ]
+    },
+    {
+      "title": "Specimens",
+      "skills": [
+        {
+          "id": "cna-collecting-stool",
+          "label": "Collecting Stool"
+        },
+        {
+          "id": "cna-collecting-sputum",
+          "label": "Collecting Sputum"
+        },
+        {
+          "id": "cna-labeling-specimens-and-preparing-for-transport",
+          "label": "Labeling Specimens and Preparing for Transport"
+        },
+        {
+          "id": "cna-clean-catch",
+          "label": "Clean Catch"
+        },
+        {
+          "id": "cna-24-hour",
+          "label": "24 Hour"
+        }
+      ]
+    },
+    {
+      "title": "Hygiene /Skin",
+      "skills": [
+        {
+          "id": "cna-risk-factorsfor-skin-breakdown",
+          "label": "Risk Factorsfor Skin Breakdown"
+        },
+        {
+          "id": "cna-observing-pressure-points-for-redness-or-breakdown",
+          "label": "Observing Pressure Points for Redness or Breakdown"
+        },
+        {
+          "id": "cna-bathing-shower-tub-arjo",
+          "label": "Bathing (Shower /Tub /Arjo)"
+        },
+        {
+          "id": "cna-oral-care-including-patients-who-are-npo-comatose-patients-with",
+          "label": "Oral Care, Including Patients who are NPO,Comatose, Patients with"
+        },
+        {
+          "id": "cna-pen-care",
+          "label": "Pen Care"
+        },
+        {
+          "id": "cna-foot-care-for-patients-with-impaired-circulation-or-sensation",
+          "label": "Foot Care for Patients with Impaired Circulation or Sensation"
+        },
+        {
+          "id": "cna-incontinence-care",
+          "label": "Incontinence Care"
+        },
+        {
+          "id": "cna-shaving-and-precautions",
+          "label": "Shaving and Precautions"
+        },
+        {
+          "id": "cna-reducing-pressure-and-friction",
+          "label": "Reducing Pressure and Friction"
+        },
+        {
+          "id": "cna-special-beds-mattresses",
+          "label": "Special Beds/Mattresses"
+        },
+        {
+          "id": "cna-heels-and-elbow-protection",
+          "label": "Heels and Elbow Protection"
+        },
+        {
+          "id": "cna-foot-cradles",
+          "label": "Foot Cradles"
+        },
+        {
+          "id": "cna-use-of-shower-chair",
+          "label": "Use of Shower Chair"
+        },
+        {
+          "id": "cna-use-of-bath-shower-boat",
+          "label": "Use of Bath/Shower Boat"
+        }
+      ]
+    },
+    {
+      "title": "Infection Control",
+      "skills": [
+        {
+          "id": "cna-reverse-isolation",
+          "label": "Reverse Isolation"
+        },
+        {
+          "id": "cna-body-substance-isolation",
+          "label": "Body Substance isolation"
+        },
+        {
+          "id": "cna-tb-precautions",
+          "label": "TB Precautions"
+        },
+        {
+          "id": "cna-mrsa-precautions",
+          "label": "MRSA Precautions"
+        },
+        {
+          "id": "cna-hand-washing",
+          "label": "Hand Washing"
+        },
+        {
+          "id": "cna-infectious-hazardous-waste-disposal",
+          "label": "Infectious/Hazardous Waste Disposal"
+        },
+        {
+          "id": "cna-supply-equipment-disposal",
+          "label": "Supply/Equipment Disposal"
+        },
+        {
+          "id": "cna-use-of-disposable-therrnomete",
+          "label": "Use of Disposable Therrnomete"
+        },
+        {
+          "id": "cna-use-of-cpr-mask-bag",
+          "label": "Use of CPR Mask/Bag"
+        },
+        {
+          "id": "cna-gloves",
+          "label": "Gloves"
+        },
+        {
+          "id": "cna-gown",
+          "label": "Gown"
+        },
+        {
+          "id": "cna-mask-goggles",
+          "label": "Mask / Goggles"
+        }
+      ]
+    },
+    {
+      "title": "Safety and Activity",
+      "skills": [
+        {
+          "id": "cna-determining-patient-id",
+          "label": "Determining Patient ID"
+        },
+        {
+          "id": "cna-identifying-safety-hazards",
+          "label": "Identifying Safety Hazards"
+        },
+        {
+          "id": "cna-determining-need-for-additional-help",
+          "label": "Determining Need for Additional Help"
+        },
+        {
+          "id": "cna-assessing-safety-and-adl-needs",
+          "label": "Assessing Safety and ADL Needs"
+        },
+        {
+          "id": "cna-assessing-safety-and-adl-needs-3eb067ad16",
+          "label": "Assessing Safety and ADL Needs"
+        },
+        {
+          "id": "cna-recognizing-abuse-substance-physical-emotional-etc",
+          "label": "Recognizing Abuse: Substance, Physical, Emotional, etc"
+        },
+        {
+          "id": "cna-maintainingclean-orderly-work-area",
+          "label": "MaintainingClean, Orderly Work Area"
+        },
+        {
+          "id": "cna-disposing-of-sharps",
+          "label": "Disposing of Sharps"
+        },
+        {
+          "id": "cna-handling-hazardous-materials",
+          "label": "Handling Hazardous Materials"
+        },
+        {
+          "id": "cna-proper-body-mechanics",
+          "label": "Proper Body Mechanics"
+        },
+        {
+          "id": "cna-rom-exercises",
+          "label": "ROM Exercises"
+        },
+        {
+          "id": "cna-transferring-to-bed-wc-commode-etc",
+          "label": "Transferring to Bed,WC, Commode, etc"
+        },
+        {
+          "id": "cna-turning-and-positioning",
+          "label": "Turning and Positioning"
+        },
+        {
+          "id": "cna-patient-safety-module",
+          "label": "Patient Safety Module"
+        },
+        {
+          "id": "cna-reporting-broken-equipment",
+          "label": "Reporting Broken Equipment"
+        },
+        {
+          "id": "cna-responding-to-safety-hazards",
+          "label": "Responding to Safety Hazards"
+        },
+        {
+          "id": "cna-use-of-hoyerlift-dextra-maxi",
+          "label": "Use of HoyerLift (Dextra /Maxi)"
+        },
+        {
+          "id": "cna-bed-operation",
+          "label": "Bed Operation"
+        },
+        {
+          "id": "cna-use-of-wheel-locks",
+          "label": "Use of Wheel Locks"
+        },
+        {
+          "id": "cna-use-of-alarms-bed-patient-unit",
+          "label": "Use of Alarms: Bed, Patient, Unit"
+        },
+        {
+          "id": "cna-use-of-cail-light",
+          "label": "Use of CaIl Light"
+        },
+        {
+          "id": "cna-documenting-use-of-restraints",
+          "label": "Documenting Use of Restraints"
+        },
+        {
+          "id": "cna-use-of-transfer-belt",
+          "label": "Use of Transfer Belt"
+        },
+        {
+          "id": "cna-use-of-gait-belt-for-ambulation",
+          "label": "Use of Gait Belt for Ambulation"
+        },
+        {
+          "id": "cna-use-of-seizure-pads",
+          "label": "Use of Seizure Pads"
+        },
+        {
+          "id": "cna-belt-including-seat-belt",
+          "label": "Belt Including Seat Belt"
+        },
+        {
+          "id": "cna-wrist-ankle",
+          "label": "Wrist/Ankle"
+        },
+        {
+          "id": "cna-vest",
+          "label": "Vest"
+        }
+      ]
+    },
+    {
+      "title": "Care Routines",
+      "skills": [
+        {
+          "id": "cna-inventory-anddispositionof-belongings-useof-checklist",
+          "label": "Inventory andDispositionof Belongings, Useof Checklist"
+        },
+        {
+          "id": "cna-room-orientation-call-bell",
+          "label": "Room Orientation, Call Bell"
+        },
+        {
+          "id": "cna-transferring-into-bed",
+          "label": "Transferring into Bed"
+        },
+        {
+          "id": "cna-call-bell",
+          "label": "Call Bell"
+        },
+        {
+          "id": "cna-assist-with-turns",
+          "label": "Assist with Turns"
+        },
+        {
+          "id": "cna-rom-exercises-336bf5ceba",
+          "label": "ROM Exercises"
+        },
+        {
+          "id": "cna-replacing-mask-or-nasal-caunula-if-needed",
+          "label": "Replacing Mask or Nasal Caunula if Needed"
+        },
+        {
+          "id": "cna-notifying-nurse-of-problems",
+          "label": "Notifying Nurse of Problems"
+        },
+        {
+          "id": "cna-basic-comfort-measures",
+          "label": "Basic Comfort Measures"
+        },
+        {
+          "id": "cna-early-bath",
+          "label": "Early Bath"
+        },
+        {
+          "id": "cna-preparing-belongings",
+          "label": "Preparing Belongings"
+        },
+        {
+          "id": "cna-preparingfor-and-explaining-routinesto-patient",
+          "label": "Preparingfor and Explaining Routinesto Patient"
+        },
+        {
+          "id": "cna-post-mortem-care",
+          "label": "Post Mortem Care"
+        },
+        {
+          "id": "cna-use-ofincentive-spirometer",
+          "label": "Use ofIncentive Spirometer"
+        },
+        {
+          "id": "cna-antiembolic-stockings",
+          "label": "Antiembolic Stockings"
+        },
+        {
+          "id": "cna-sequential-stockings",
+          "label": "Sequential Stockings"
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Competencies",
+      "skills": [
+        {
+          "id": "cna-infant-birth-1-year",
+          "label": "Infant (Birth - 1 year)"
+        },
+        {
+          "id": "cna-preschooler-ages-2-5-years",
+          "label": "Preschooler (ages 2-5 years)"
+        },
+        {
+          "id": "cna-childhood-ages-6-12-years",
+          "label": "Childhood (ages 6-12 years)"
+        },
+        {
+          "id": "cna-adolescents-ages-13-21-years",
+          "label": "Adolescents (ages 13-21 years)"
+        },
+        {
+          "id": "cna-young-adults-ages-22-39-years",
+          "label": "Young Adults (ages 22-39 years)"
+        },
+        {
+          "id": "cna-older-adults-ages-65-79-years",
+          "label": "Older Adults (ages 65-79 years)"
+        },
+        {
+          "id": "cna-adults-ages-40-64-years",
+          "label": "Adults (ages 40-64 years)"
+        },
+        {
+          "id": "cna-elderly-ages-80-years",
+          "label": "Elderly (ages 80+ years)"
+        }
+      ]
+    },
+    {
+      "title": "Unit Activity",
+      "skills": [
+        {
+          "id": "cna-identifying-unusual-incidents-on-the-unit-that-require-reporting",
+          "label": "Identifying Unusual Incidents on the Unit that Require Reporting"
+        },
+        {
+          "id": "cna-locating-and-using-appropriate-reference-materials-hospital-patient-care-and",
+          "label": "\"Locating and Using Appropriate Reference Materials: Hospital, Patient Care and\""
+        },
+        {
+          "id": "cna-charging-for-patient-care-items",
+          "label": "Charging for Patient Care Items"
+        },
+        {
+          "id": "cna-completing-risk-management-reports-as-needed",
+          "label": "Completing Risk Management Reports as Needed"
+        },
+        {
+          "id": "cna-obtaining-needed-supplies-and-equipment",
+          "label": "Obtaining Needed Supplies and Equipment"
+        },
+        {
+          "id": "cna-reporting-and-following-up-on-faulty-equipment-and-supplies",
+          "label": "Reporting and Following up on Faulty Equipment and Supplies"
+        },
+        {
+          "id": "cna-using-telephone-system",
+          "label": "Using Telephone System"
+        }
+      ]
+    }
+  ]
+}

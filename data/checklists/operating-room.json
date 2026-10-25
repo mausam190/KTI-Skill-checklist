@@ -1,0 +1,1099 @@
+{
+  "id": "operating-room",
+  "slug": "operating-room",
+  "title": "Operating Room Nursing",
+  "category": "Nurse",
+  "description": "Skills checklist covering Operating Room Nursing.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "WORKSETTING",
+      "skills": [
+        {
+          "id": "operating-room-general-or",
+          "label": "General OR"
+        },
+        {
+          "id": "operating-room-cvor",
+          "label": "CVOR"
+        },
+        {
+          "id": "operating-room-outpatient",
+          "label": "Outpatient"
+        },
+        {
+          "id": "operating-room-trauma",
+          "label": "Trauma"
+        },
+        {
+          "id": "operating-room-peds-general-or",
+          "label": "Peds-General OR"
+        },
+        {
+          "id": "operating-room-peds-cvor",
+          "label": "Peds-CVOR"
+        },
+        {
+          "id": "operating-room-first-assist",
+          "label": "First Assist"
+        },
+        {
+          "id": "operating-room-scrub-experience",
+          "label": "Scrub Experience"
+        }
+      ]
+    },
+    {
+      "title": "GENERAL SURGERY",
+      "skills": [
+        {
+          "id": "operating-room-abdominal-perineal-resection",
+          "label": "Abdominal Perineal Resection"
+        },
+        {
+          "id": "operating-room-appendectomy-cholescystectomy",
+          "label": "Appendectomy/Cholescystectomy"
+        },
+        {
+          "id": "operating-room-breast-biopsy",
+          "label": "Breast Biopsy"
+        },
+        {
+          "id": "operating-room-colon-resection-surgery",
+          "label": "Colon Resection/Surgery"
+        },
+        {
+          "id": "operating-room-gastrectomy",
+          "label": "Gastrectomy"
+        },
+        {
+          "id": "operating-room-gastric-bypass-roux-en-y",
+          "label": "Gastric Bypass/Roux-en-Y"
+        },
+        {
+          "id": "operating-room-hemorrhoidectomy",
+          "label": "Hemorrhoidectomy"
+        },
+        {
+          "id": "operating-room-herniorrhaphy-inguinal-ventral-femoral-umbilical",
+          "label": "Herniorrhaphy - Inguinal, Ventral, Femoral, Umbilical"
+        },
+        {
+          "id": "operating-room-laparoscopic-general-surgeries",
+          "label": "Laparoscopic General Surgeries"
+        },
+        {
+          "id": "operating-room-laparoscopic-nissen-fundoplication",
+          "label": "Laparoscopic Nissen Fundoplication"
+        },
+        {
+          "id": "operating-room-mastectomy",
+          "label": "Mastectomy"
+        },
+        {
+          "id": "operating-room-splenectomy",
+          "label": "Splenectomy"
+        },
+        {
+          "id": "operating-room-thyroidectomy",
+          "label": "Thyroidectomy"
+        },
+        {
+          "id": "operating-room-scrub-general-surgery",
+          "label": "Scrub General Surgery"
+        }
+      ]
+    },
+    {
+      "title": "CARDIOVASCULAR",
+      "skills": [
+        {
+          "id": "operating-room-aorta-repair",
+          "label": "Aorta Repair"
+        },
+        {
+          "id": "operating-room-aorto-bifemoral-femoral-pop-bypass-graft",
+          "label": "Aorto-Bifemoral/Femoral-Pop Bypass Graft"
+        },
+        {
+          "id": "operating-room-cardiac-bypass-surgery",
+          "label": "Cardiac Bypass Surgery"
+        },
+        {
+          "id": "operating-room-carotid-endarterectomy",
+          "label": "Carotid Endarterectomy"
+        },
+        {
+          "id": "operating-room-endoscopic-vascular-procedures",
+          "label": "Endoscopic Vascular Procedures"
+        },
+        {
+          "id": "operating-room-femoral-popliteal-bypass-graft",
+          "label": "Femoral Popliteal Bypass Graft"
+        },
+        {
+          "id": "operating-room-laparascopic-cardiac-surgery",
+          "label": "Laparascopic Cardiac Surgery"
+        },
+        {
+          "id": "operating-room-robotic-assisted-cardiac-surgery",
+          "label": "Robotic Assisted Cardiac Surgery"
+        },
+        {
+          "id": "operating-room-valve-replacement-repair",
+          "label": "Valve Replacement/Repair"
+        },
+        {
+          "id": "operating-room-ventricular-assist-device",
+          "label": "Ventricular Assist Device"
+        },
+        {
+          "id": "operating-room-scrub-cv-surgery",
+          "label": "Scrub CV Surgery"
+        }
+      ]
+    },
+    {
+      "title": "THORACIC",
+      "skills": [
+        {
+          "id": "operating-room-endoscopic-thoracic-procedures",
+          "label": "Endoscopic Thoracic Procedures"
+        },
+        {
+          "id": "operating-room-esophagoogastrectomy",
+          "label": "Esophagoogastrectomy"
+        },
+        {
+          "id": "operating-room-mediastinotomy-sternotomy",
+          "label": "Mediastinotomy/Sternotomy"
+        },
+        {
+          "id": "operating-room-thoracoscopy-nuss-procedure",
+          "label": "Thoracoscopy/Nuss Procedure"
+        },
+        {
+          "id": "operating-room-thoracotomy",
+          "label": "Thoracotomy"
+        },
+        {
+          "id": "operating-room-scrub-thoracic-surgery",
+          "label": "Scrub Thoracic Surgery"
+        }
+      ]
+    },
+    {
+      "title": "ORTHOPEDIC",
+      "skills": [
+        {
+          "id": "operating-room-total-joint-replacement",
+          "label": "Total Joint Replacement"
+        },
+        {
+          "id": "operating-room-closed-reduction-of-fracture",
+          "label": "Closed Reduction of Fracture"
+        },
+        {
+          "id": "operating-room-external-fixator",
+          "label": "External Fixator"
+        },
+        {
+          "id": "operating-room-cannulated-hip-screws",
+          "label": "Cannulated Hip Screws"
+        },
+        {
+          "id": "operating-room-bankhart-procedure",
+          "label": "Bankhart Procedure"
+        },
+        {
+          "id": "operating-room-birmingham-procedure",
+          "label": "Birmingham Procedure"
+        },
+        {
+          "id": "operating-room-carpal-tunnel-release",
+          "label": "Carpal Tunnel Release"
+        },
+        {
+          "id": "operating-room-arthroscopy",
+          "label": "Arthroscopy"
+        },
+        {
+          "id": "operating-room-anterior-cruciate-ligament-reconstruction",
+          "label": "Anterior Cruciate Ligament Reconstruction"
+        },
+        {
+          "id": "operating-room-open-reduction-internal-fixation",
+          "label": "Open Reduction Internal Fixation"
+        },
+        {
+          "id": "operating-room-scrub-orthopedics",
+          "label": "Scrub Orthopedics"
+        }
+      ]
+    },
+    {
+      "title": "NEUROLOGICAL",
+      "skills": [
+        {
+          "id": "operating-room-craniotomy",
+          "label": "Craniotomy"
+        },
+        {
+          "id": "operating-room-steriotactic-guided-brain-biopsy",
+          "label": "Steriotactic Guided Brain Biopsy"
+        },
+        {
+          "id": "operating-room-laminectomy",
+          "label": "Laminectomy"
+        },
+        {
+          "id": "operating-room-laparoscopic-anterior-laminectomy",
+          "label": "Laparoscopic Anterior Laminectomy"
+        },
+        {
+          "id": "operating-room-insertion-of-vagal-nerve-stimulator",
+          "label": "Insertion of Vagal Nerve Stimulator"
+        },
+        {
+          "id": "operating-room-insertion-of-vp-shunt",
+          "label": "Insertion of VP Shunt"
+        },
+        {
+          "id": "operating-room-spinal-fusion",
+          "label": "Spinal Fusion"
+        },
+        {
+          "id": "operating-room-anterior-cervical-discectomy-with-fusion",
+          "label": "Anterior Cervical Discectomy with Fusion"
+        },
+        {
+          "id": "operating-room-posterior-cervical-laminectomy",
+          "label": "Posterior Cervical Laminectomy"
+        },
+        {
+          "id": "operating-room-scrub-neurological-surgery",
+          "label": "Scrub Neurological Surgery"
+        }
+      ]
+    },
+    {
+      "title": "GENITOURINARY",
+      "skills": [
+        {
+          "id": "operating-room-vasicaurethropexy",
+          "label": "Vasicaurethropexy"
+        },
+        {
+          "id": "operating-room-marshall-marchetti",
+          "label": "Marshall Marchetti"
+        },
+        {
+          "id": "operating-room-circumcision",
+          "label": "Circumcision"
+        },
+        {
+          "id": "operating-room-cystoscopy-cystogram-pyelogram",
+          "label": "Cystoscopy/Cystogram/Pyelogram"
+        },
+        {
+          "id": "operating-room-prostatectomy",
+          "label": "Prostatectomy"
+        },
+        {
+          "id": "operating-room-nephrectomy",
+          "label": "Nephrectomy"
+        },
+        {
+          "id": "operating-room-orchidectomy-orchidopexy",
+          "label": "Orchidectomy/Orchidopexy"
+        },
+        {
+          "id": "operating-room-ureterostomy",
+          "label": "Ureterostomy"
+        },
+        {
+          "id": "operating-room-laparoscopic-assisted-gu-procedures",
+          "label": "Laparoscopic Assisted GU Procedures"
+        },
+        {
+          "id": "operating-room-robotic-assisted-gu-procedures",
+          "label": "Robotic Assisted GU Procedures"
+        },
+        {
+          "id": "operating-room-scrub-gu-surgery",
+          "label": "Scrub GU Surgery"
+        }
+      ]
+    },
+    {
+      "title": "GYNECOLOGICAL",
+      "skills": [
+        {
+          "id": "operating-room-abdominal-hysterectomy",
+          "label": "Abdominal Hysterectomy"
+        },
+        {
+          "id": "operating-room-anterior-posterior-repair",
+          "label": "Anterior Posterior Repair"
+        },
+        {
+          "id": "operating-room-c-section",
+          "label": "C-Section"
+        },
+        {
+          "id": "operating-room-d-c",
+          "label": "D & C"
+        },
+        {
+          "id": "operating-room-laparoscopic-assisted-hysterectomy",
+          "label": "Laparoscopic Assisted Hysterectomy"
+        },
+        {
+          "id": "operating-room-laparotomy-with-microtuboplasty",
+          "label": "Laparotomy with Microtuboplasty"
+        },
+        {
+          "id": "operating-room-robotic-assisted-gyn-procedures",
+          "label": "Robotic Assisted GYN Procedures"
+        },
+        {
+          "id": "operating-room-vaginal-delivery",
+          "label": "Vaginal Delivery"
+        },
+        {
+          "id": "operating-room-vaginal-hysterectomy",
+          "label": "Vaginal Hysterectomy"
+        },
+        {
+          "id": "operating-room-scrub-gyn-surgery",
+          "label": "Scrub Gyn Surgery"
+        }
+      ]
+    },
+    {
+      "title": "EAR/NOSE/THROAT",
+      "skills": [
+        {
+          "id": "operating-room-endoscopic-ent-procedures",
+          "label": "Endoscopic ENT Procedures"
+        },
+        {
+          "id": "operating-room-laryngectomy",
+          "label": "Laryngectomy"
+        },
+        {
+          "id": "operating-room-mastoidectomy",
+          "label": "Mastoidectomy"
+        },
+        {
+          "id": "operating-room-myringotomy-with-insertion-of-tubes",
+          "label": "Myringotomy with Insertion of Tubes"
+        },
+        {
+          "id": "operating-room-radical-neck",
+          "label": "Radical Neck"
+        },
+        {
+          "id": "operating-room-septoplasty",
+          "label": "Septoplasty"
+        },
+        {
+          "id": "operating-room-tonsillectomy-adenoidectomy",
+          "label": "Tonsillectomy & Adenoidectomy"
+        },
+        {
+          "id": "operating-room-tracheostomy",
+          "label": "Tracheostomy"
+        },
+        {
+          "id": "operating-room-tympanoplasty",
+          "label": "Tympanoplasty"
+        },
+        {
+          "id": "operating-room-scrub-ent-surgery",
+          "label": "Scrub ENT Surgery"
+        }
+      ]
+    },
+    {
+      "title": "CRANIOFACIAL/ORAL",
+      "skills": [
+        {
+          "id": "operating-room-craniectomy",
+          "label": "Craniectomy"
+        },
+        {
+          "id": "operating-room-craniofacial-reconstruction",
+          "label": "Craniofacial Reconstruction"
+        },
+        {
+          "id": "operating-room-dental-surgery",
+          "label": "Dental Surgery"
+        },
+        {
+          "id": "operating-room-leforte-1-maxillary-sagittal-osteotomy",
+          "label": "Leforte 1 Maxillary/Sagittal Osteotomy"
+        },
+        {
+          "id": "operating-room-orif-mandibular-fracture",
+          "label": "ORIF Mandibular Fracture"
+        },
+        {
+          "id": "operating-room-otoplasty",
+          "label": "Otoplasty"
+        },
+        {
+          "id": "operating-room-reconstruction-of-ear",
+          "label": "Reconstruction of Ear"
+        },
+        {
+          "id": "operating-room-removal-of-arch-bars",
+          "label": "Removal of Arch Bars"
+        },
+        {
+          "id": "operating-room-repair-of-cleft-lip-nose-palate",
+          "label": "Repair of Cleft Lip, Nose, Palate"
+        },
+        {
+          "id": "operating-room-rhinoplasty",
+          "label": "Rhinoplasty"
+        },
+        {
+          "id": "operating-room-scrub-craniofacial-oral",
+          "label": "Scrub Craniofacial/Oral"
+        }
+      ]
+    },
+    {
+      "title": "PLASTIC",
+      "skills": [
+        {
+          "id": "operating-room-blephoroplasty",
+          "label": "Blephoroplasty"
+        },
+        {
+          "id": "operating-room-breast-reconstruction-with-implant",
+          "label": "Breast Reconstruction with Implant"
+        },
+        {
+          "id": "operating-room-breast-reduction-mammoplasty",
+          "label": "Breast Reduction Mammoplasty"
+        },
+        {
+          "id": "operating-room-face-lift",
+          "label": "Face Lift"
+        },
+        {
+          "id": "operating-room-mastectomy-with-tram-flap-reconstruction",
+          "label": "Mastectomy with Tram Flap Reconstruction"
+        },
+        {
+          "id": "operating-room-split-thickness-skin-graft",
+          "label": "Split Thickness Skin Graft"
+        },
+        {
+          "id": "operating-room-suction-lipectomy",
+          "label": "Suction Lipectomy"
+        },
+        {
+          "id": "operating-room-scrub-plastics",
+          "label": "Scrub Plastics"
+        }
+      ]
+    },
+    {
+      "title": "TRANSPLANTS",
+      "skills": [
+        {
+          "id": "operating-room-heart",
+          "label": "Heart"
+        },
+        {
+          "id": "operating-room-lung",
+          "label": "Lung"
+        },
+        {
+          "id": "operating-room-liver",
+          "label": "Liver"
+        },
+        {
+          "id": "operating-room-pancreas",
+          "label": "Pancreas"
+        },
+        {
+          "id": "operating-room-eye",
+          "label": "Eye"
+        },
+        {
+          "id": "operating-room-organ-donation",
+          "label": "Organ Donation"
+        },
+        {
+          "id": "operating-room-scrub-transplants",
+          "label": "Scrub Transplants"
+        }
+      ]
+    },
+    {
+      "title": "OPHTHALMOLOGY",
+      "skills": [
+        {
+          "id": "operating-room-cataract-extraction-with-implant",
+          "label": "Cataract Extraction with Implant"
+        },
+        {
+          "id": "operating-room-vitrectomy",
+          "label": "Vitrectomy"
+        },
+        {
+          "id": "operating-room-scleral-buckle",
+          "label": "Scleral Buckle"
+        },
+        {
+          "id": "operating-room-cataract-aspiration-anterior-vitrectomy",
+          "label": "Cataract Aspiration; Anterior Vitrectomy"
+        },
+        {
+          "id": "operating-room-corneal-transplant",
+          "label": "Corneal Transplant"
+        },
+        {
+          "id": "operating-room-scrub-ophthalmology",
+          "label": "Scrub Ophthalmology"
+        }
+      ]
+    },
+    {
+      "title": "GENERAL SURGERY",
+      "skills": [
+        {
+          "id": "operating-room-anal-fistulectomy-anoplasty",
+          "label": "Anal Fistulectomy/Anoplasty"
+        },
+        {
+          "id": "operating-room-appendectomy-cholecystectomy",
+          "label": "Appendectomy/Cholecystectomy"
+        },
+        {
+          "id": "operating-room-biopsy-mass-muscle-lymph-node",
+          "label": "Biopsy (Mass, Muscle, Lymph Node)"
+        },
+        {
+          "id": "operating-room-bronchoscopy",
+          "label": "Bronchoscopy"
+        },
+        {
+          "id": "operating-room-colostomy",
+          "label": "Colostomy"
+        },
+        {
+          "id": "operating-room-esophagogastroduodenoscopy-w-biopsy",
+          "label": "Esophagogastroduodenoscopy w/ Biopsy"
+        },
+        {
+          "id": "operating-room-esophagoscopy",
+          "label": "Esophagoscopy"
+        },
+        {
+          "id": "operating-room-exploratory-laparotomy",
+          "label": "Exploratory Laparotomy"
+        },
+        {
+          "id": "operating-room-flexible-sigmoidoscopy",
+          "label": "Flexible Sigmoidoscopy"
+        },
+        {
+          "id": "operating-room-fundoplication",
+          "label": "Fundoplication"
+        },
+        {
+          "id": "operating-room-gastrostomy",
+          "label": "Gastrostomy"
+        },
+        {
+          "id": "operating-room-herniorrhaphy",
+          "label": "Herniorrhaphy"
+        },
+        {
+          "id": "operating-room-insertion-of-port-a-cath-hickman-broviac",
+          "label": "Insertion of Port-a-Cath, Hickman, Broviac"
+        },
+        {
+          "id": "operating-room-laparascopic-general-surgery-procedures",
+          "label": "Laparascopic General Surgery Procedures"
+        },
+        {
+          "id": "operating-room-liver-biopsy",
+          "label": "Liver Biopsy"
+        },
+        {
+          "id": "operating-room-percutaneous-endoscopic-gastrostomy",
+          "label": "Percutaneous Endoscopic Gastrostomy"
+        },
+        {
+          "id": "operating-room-thoracoscopy-nuss-procedure-f08b69039d",
+          "label": "Thoracoscopy/Nuss Procedure"
+        },
+        {
+          "id": "operating-room-scrub-peds-general-surgery",
+          "label": "Scrub Peds General Surgery"
+        }
+      ]
+    },
+    {
+      "title": "GENITOURINARY",
+      "skills": [
+        {
+          "id": "operating-room-circumcision-41da40e0d6",
+          "label": "Circumcision"
+        },
+        {
+          "id": "operating-room-cystoscopy-cystogram-pyelogram-2065c0e09b",
+          "label": "Cystoscopy/Cystogram/Pyelogram"
+        },
+        {
+          "id": "operating-room-hydrocelectomy",
+          "label": "Hydrocelectomy"
+        },
+        {
+          "id": "operating-room-nephrectomy-fd3d4a92dd",
+          "label": "Nephrectomy"
+        },
+        {
+          "id": "operating-room-orchidectomy-orchidopexy-e87b27fe20",
+          "label": "Orchidectomy/Orchidopexy"
+        },
+        {
+          "id": "operating-room-repair-of-hypospadias",
+          "label": "Repair of Hypospadias"
+        },
+        {
+          "id": "operating-room-retrograde-pyelogram",
+          "label": "Retrograde Pyelogram"
+        },
+        {
+          "id": "operating-room-ureterostomy-85ebd6b4f0",
+          "label": "Ureterostomy"
+        },
+        {
+          "id": "operating-room-scrub-peds-gu",
+          "label": "Scrub Peds GU"
+        }
+      ]
+    },
+    {
+      "title": "NEURO",
+      "skills": [
+        {
+          "id": "operating-room-craniotomy-799fcbb8d9",
+          "label": "Craniotomy"
+        },
+        {
+          "id": "operating-room-insertion-of-vagal-nerve-stimulator-1be92da8d8",
+          "label": "Insertion of Vagal Nerve Stimulator"
+        },
+        {
+          "id": "operating-room-insertion-of-vp-shunt-ed8587bbd2",
+          "label": "Insertion of VP Shunt"
+        },
+        {
+          "id": "operating-room-laminectomy-55141c36e6",
+          "label": "Laminectomy"
+        },
+        {
+          "id": "operating-room-scrub-peds-neuro",
+          "label": "Scrub Peds Neuro"
+        }
+      ]
+    },
+    {
+      "title": "CARDIAC/VASCULAR",
+      "skills": [
+        {
+          "id": "operating-room-arterial-switch",
+          "label": "Arterial Switch"
+        },
+        {
+          "id": "operating-room-asd-vsd-repair",
+          "label": "ASD/VSD Repair"
+        },
+        {
+          "id": "operating-room-atrial-septectomy",
+          "label": "Atrial Septectomy"
+        },
+        {
+          "id": "operating-room-bidirectional-glenn",
+          "label": "Bidirectional Glenn"
+        },
+        {
+          "id": "operating-room-bt-shunt",
+          "label": "BT Shunt"
+        },
+        {
+          "id": "operating-room-ecmo-insertion-decannulation-cardiac",
+          "label": "ECMO Insertion/Decannulation (Cardiac)"
+        },
+        {
+          "id": "operating-room-fontan-procedure",
+          "label": "Fontan Procedure"
+        },
+        {
+          "id": "operating-room-norwood-procedure",
+          "label": "Norwood Procedure"
+        },
+        {
+          "id": "operating-room-pacemaker",
+          "label": "Pacemaker"
+        },
+        {
+          "id": "operating-room-pda-ligation",
+          "label": "PDA Ligation"
+        },
+        {
+          "id": "operating-room-repair-of-coarctation-of-aorta",
+          "label": "Repair of Coarctation of Aorta"
+        },
+        {
+          "id": "operating-room-ross-procedure",
+          "label": "Ross Procedure"
+        },
+        {
+          "id": "operating-room-tetralogy-of-fallot-repair",
+          "label": "Tetralogy of Fallot Repair"
+        },
+        {
+          "id": "operating-room-valve-repair-replacement",
+          "label": "Valve Repair/Replacement"
+        },
+        {
+          "id": "operating-room-ventricular-assist-device-3bf2968e1f",
+          "label": "Ventricular Assist Device"
+        },
+        {
+          "id": "operating-room-scrub-peds-cardiac-vascular",
+          "label": "Scrub Peds Cardiac/Vascular"
+        }
+      ]
+    },
+    {
+      "title": "TRANSPLANT",
+      "skills": [
+        {
+          "id": "operating-room-heart-6162430b23",
+          "label": "Heart"
+        },
+        {
+          "id": "operating-room-kidney",
+          "label": "Kidney"
+        },
+        {
+          "id": "operating-room-liver-pancreas",
+          "label": "Liver/Pancreas"
+        },
+        {
+          "id": "operating-room-lung-33a151cf22",
+          "label": "Lung"
+        },
+        {
+          "id": "operating-room-organ-donation-55bbfece98",
+          "label": "Organ Donation"
+        },
+        {
+          "id": "operating-room-scrub-peds-transplant",
+          "label": "Scrub Peds Transplant"
+        }
+      ]
+    },
+    {
+      "title": "OPHTHALMOLOGY",
+      "skills": [
+        {
+          "id": "operating-room-corneal-transplant-061039f0d1",
+          "label": "Corneal Transplant"
+        },
+        {
+          "id": "operating-room-dacrocystorhinostomy",
+          "label": "Dacrocystorhinostomy"
+        },
+        {
+          "id": "operating-room-excision-of-chalazion",
+          "label": "Excision of Chalazion"
+        },
+        {
+          "id": "operating-room-eye-muscle-surgery",
+          "label": "Eye Muscle Surgery"
+        },
+        {
+          "id": "operating-room-levator-resection",
+          "label": "Levator Resection"
+        },
+        {
+          "id": "operating-room-orbitotomy-of-eye",
+          "label": "Orbitotomy of Eye"
+        },
+        {
+          "id": "operating-room-repair-of-ptosis",
+          "label": "Repair of Ptosis"
+        },
+        {
+          "id": "operating-room-scrub-peds-opthalmology",
+          "label": "Scrub Peds Opthalmology"
+        }
+      ]
+    },
+    {
+      "title": "EAR/NOSE/THROAT",
+      "skills": [
+        {
+          "id": "operating-room-cochlear-implant",
+          "label": "Cochlear Implant"
+        },
+        {
+          "id": "operating-room-laryngotracheoplasty",
+          "label": "Laryngotracheoplasty"
+        },
+        {
+          "id": "operating-room-myringotomy-with-tubes",
+          "label": "Myringotomy with Tubes"
+        },
+        {
+          "id": "operating-room-septoplasty-16bad4a283",
+          "label": "Septoplasty"
+        },
+        {
+          "id": "operating-room-suspension-microlaryngoscopy",
+          "label": "Suspension Microlaryngoscopy"
+        },
+        {
+          "id": "operating-room-tonsillectomy-adenoidectomy-26f96d1d52",
+          "label": "Tonsillectomy & Adenoidectomy"
+        },
+        {
+          "id": "operating-room-tracheostomy-2b837ac793",
+          "label": "Tracheostomy"
+        },
+        {
+          "id": "operating-room-turbinate-reduction",
+          "label": "Turbinate Reduction"
+        },
+        {
+          "id": "operating-room-tympanoplasty-typanomastoidectomy",
+          "label": "Tympanoplasty/Typanomastoidectomy"
+        },
+        {
+          "id": "operating-room-scrub-peds-ent",
+          "label": "Scrub Peds ENT"
+        }
+      ]
+    },
+    {
+      "title": "CRANIOFACIAL/ORAL/PLASTICS",
+      "skills": [
+        {
+          "id": "operating-room-craniectomy-b9ef688c52",
+          "label": "Craniectomy"
+        },
+        {
+          "id": "operating-room-craniofacial-reconstruction-ff6af32cba",
+          "label": "Craniofacial Reconstruction"
+        },
+        {
+          "id": "operating-room-dental-surgery-6c63ee1881",
+          "label": "Dental Surgery"
+        },
+        {
+          "id": "operating-room-leforte-1-maxillary-sagittal-osteotomy-80d8bb99ed",
+          "label": "Leforte 1 Maxillary/Sagittal Osteotomy"
+        },
+        {
+          "id": "operating-room-mandibular-osteotomy",
+          "label": "Mandibular Osteotomy"
+        },
+        {
+          "id": "operating-room-orif-mandibular-fracture-756af6f3f8",
+          "label": "ORIF Mandibular Fracture"
+        },
+        {
+          "id": "operating-room-otoplasty-4cff647f28",
+          "label": "Otoplasty"
+        },
+        {
+          "id": "operating-room-reconstruction-of-ear-0cc96baf01",
+          "label": "Reconstruction of Ear"
+        },
+        {
+          "id": "operating-room-repair-of-cleft-lip-nose-palate-91a91819b9",
+          "label": "Repair of Cleft Lip, Nose, Palate"
+        },
+        {
+          "id": "operating-room-rhinoplasty-46f9ba2ccc",
+          "label": "Rhinoplasty"
+        },
+        {
+          "id": "operating-room-skin-graft",
+          "label": "Skin Graft"
+        },
+        {
+          "id": "operating-room-scrub-peds-c-fl-oral-plastics",
+          "label": "Scrub Peds C-Fl/Oral/Plastics"
+        }
+      ]
+    },
+    {
+      "title": "ORTHOPEDICS",
+      "skills": [
+        {
+          "id": "operating-room-acetabuloplasty-triple-innominate",
+          "label": "Acetabuloplasty/Triple Innominate"
+        },
+        {
+          "id": "operating-room-arthroscopy-of-knee-wrist-shoulder",
+          "label": "Arthroscopy of Knee, Wrist, Shoulder"
+        },
+        {
+          "id": "operating-room-closed-reduction-percutaneous-pin",
+          "label": "Closed Reduction, Percutaneous Pin"
+        },
+        {
+          "id": "operating-room-external-fixator-ilizarov-orthofix",
+          "label": "External Fixator (Ilizarov/Orthofix)"
+        },
+        {
+          "id": "operating-room-orif-shoulder-humerus-tibia-femur",
+          "label": "ORIF Shoulder, Humerus, Tibia, Femur"
+        },
+        {
+          "id": "operating-room-osteotomy-vdrd-calcaneal-metatarsal",
+          "label": "Osteotomy/VDRD/Calcaneal/Metatarsal"
+        },
+        {
+          "id": "operating-room-spinal-fusion-spinal-with-instrumentation",
+          "label": "Spinal Fusion/Spinal with Instrumentation"
+        },
+        {
+          "id": "operating-room-tendoachilles-lengthening",
+          "label": "Tendoachilles Lengthening"
+        },
+        {
+          "id": "operating-room-scrub-peds-ortho",
+          "label": "Scrub Peds Ortho"
+        }
+      ]
+    },
+    {
+      "title": "OR EQUIPMENT",
+      "skills": [
+        {
+          "id": "operating-room-electrocautery-esu",
+          "label": "Electrocautery (ESU)"
+        },
+        {
+          "id": "operating-room-laparoscopy-systems",
+          "label": "Laparoscopy Systems"
+        },
+        {
+          "id": "operating-room-neuro",
+          "label": "Neuro"
+        },
+        {
+          "id": "operating-room-or-fracture-tables-list-types",
+          "label": "OR Fracture Tables (List Types)"
+        },
+        {
+          "id": "operating-room-orthopedic-total-joint-systems",
+          "label": "Orthopedic Total Joint Systems"
+        },
+        {
+          "id": "operating-room-power-equipment",
+          "label": "Power Equipment"
+        },
+        {
+          "id": "operating-room-robotics-systems-list-types",
+          "label": "Robotics Systems (List types)"
+        },
+        {
+          "id": "operating-room-spinal-fusion-instrumentation",
+          "label": "Spinal Fusion Instrumentation"
+        }
+      ]
+    },
+    {
+      "title": "PROFESSIONAL KNOWLEDGE AND SKILLS",
+      "skills": [
+        {
+          "id": "operating-room-malignant-hyperthermia-protocol",
+          "label": "Malignant Hyperthermia Protocol"
+        },
+        {
+          "id": "operating-room-administer-and-monitor-moderate-sedation",
+          "label": "Administer and Monitor Moderate Sedation"
+        },
+        {
+          "id": "operating-room-universal-protocol-for-wrong-site-surgery",
+          "label": "Universal Protocol for Wrong Site Surgery"
+        },
+        {
+          "id": "operating-room-national-patient-safety-goals-core-measures",
+          "label": "National Patient Safety Goals/Core Measures"
+        },
+        {
+          "id": "operating-room-fall-risk-assessment-prevention",
+          "label": "Fall Risk Assessment/Prevention"
+        },
+        {
+          "id": "operating-room-pressure-ulcer-risk-assessment-prevention",
+          "label": "Pressure Ulcer Risk Assessment/Prevention"
+        },
+        {
+          "id": "operating-room-restraints-use-of-least-restrictive-device",
+          "label": "Restraints/Use of Least Restrictive Device"
+        },
+        {
+          "id": "operating-room-age-specific-population-based-care",
+          "label": "Age Specific/Population-Based Care"
+        },
+        {
+          "id": "operating-room-isolation-precautions",
+          "label": "Isolation Precautions"
+        },
+        {
+          "id": "operating-room-infection-prevention",
+          "label": "Infection Prevention"
+        }
+      ]
+    },
+    {
+      "title": "EMR",
+      "skills": [
+        {
+          "id": "operating-room-epic",
+          "label": "Epic"
+        },
+        {
+          "id": "operating-room-cerner",
+          "label": "Cerner"
+        },
+        {
+          "id": "operating-room-eclipsys",
+          "label": "Eclipsys"
+        },
+        {
+          "id": "operating-room-mckesson",
+          "label": "McKesson"
+        },
+        {
+          "id": "operating-room-meditech",
+          "label": "Meditech"
+        },
+        {
+          "id": "operating-room-other-computerized-system",
+          "label": "Other Computerized System"
+        },
+        {
+          "id": "operating-room-computerized-physician-order-entry",
+          "label": "Computerized Physician Order Entry"
+        }
+      ]
+    }
+  ]
+}

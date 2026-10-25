@@ -1,0 +1,567 @@
+SOURCE SNAPSHOT
+URL: https://www.rehabilitycare.com/checklists/RN.html
+Index group: Nurse Skills Checklists
+Index title: Registered Nurse Checklist
+Document title: Registered Nurse Skills Checklist
+Fetched: 2026-10-25T00:44:17.362Z
+Rating panel count: 164
+Rendered widget count: 164
+Rated row count: 164
+Scrolled to bottom: true
+
+--- Rendered page text ---
+	 	Registered Nurse Skills Checklist
+   NAME		 	 
+
+	
+	
+	
+
+   LAST 4 OF SSN		 	 	 
+
+	
+	
+	
+
+   DATE	
+	 	 
+
+	
+	
+	
+
+	I hereby certify that ALL information I have provided on this skills checklist and all other documentation, is true and accurate. I understand and acknowledge that any misrepresentation or omission may result in disqualification from employment and/or immediate termination.	 
+
+	
+
+Instructions: This checklist is meant to serve as a general guideline for our client facilities as to the level of your skills within your nursing specialty. Please use the scale below to describe your experience/expertise in each area listed below.	 
+Proficiency Scale:	1 = No Experience
+2 = Need Training
+3 = Able to perform with supervision
+4 = Able to perform independently
+
+	 
+ 	 	 	 
+Rating Stars (Click)	Medication Administration	1	2	3	4	 
+
+	Documentation on M.A.R.					 
+
+	Dose calculation					 
+
+	Generic equivalents					 
+
+	Usage of PDR					 
+
+	Knowledge of drug actions/interactions					 
+
+	Verification of narcotic wastage					 
+
+	Oral medications					 
+
+	Sublingual medications					 
+
+	Intradermal medications					 
+
+	Parenteral medications					 
+
+	Subcutaneous medications					 
+
+	Intramuscular medications					 
+
+	Topical medications					 
+
+	Eye drops					 
+
+	Ear drops					 
+
+	Swallowing precautions					 
+
+	Inventory and storage control					 
+Rating Stars (Click)	Infectious Control	1	2	3	4	 
+
+	AIDS/HIV interaction					 
+
+	Hepatitis interaction					 
+
+	Hospice					 
+
+	MRSA					 
+
+	VRE					 
+
+	Fever management					 
+
+	Interpretation of labs					 
+
+	Decubitus/Wound care (Contaminated)					 
+
+	Linen -Transporting, storing, & Handling					 
+
+	Cleaned					 
+
+	Soiled					 
+
+	Personal clothing					 
+
+	Proper disposal of sharpes and waste					 
+
+	Standard precautions					 
+Rating Stars (Click)	Pain Management	1	2	3	4	 
+
+	Documentation and assessment of site, character, & frequency of pain					 
+
+	Assessment of pain levels					 
+
+	Documentation of response to pain medications					 
+Rating Stars (Click)	Intraveneous Therapy	1	2	3	4	 
+
+	I.V. certified (Check "4")					 
+
+	Administration of I.V. antibiotics					 
+
+	Administration of I.V. fluids					 
+
+	Administration of I.V. pain medications					 
+
+	Administration of I.V. cardiac meds					 
+
+	Blood draws - peripheral					 
+
+	Blood draws - central line					 
+
+	Blood draws - implanted catheter					 
+
+	Care of I.V. site - peripheral					 
+
+	Care of I.V. site - central line					 
+
+	Care of I.V. site - implanted catheter					 
+
+	I.V. dose calculations					 
+
+	I.V. insertion - peripheral					 
+
+	Use of infusion pumps					 
+Rating Stars (Click)	Diabetic Care	1	2	3	4	 
+
+	Diabetic monitoring					 
+
+	S/S hyper/hypoglycemia					 
+
+	Diabetic patient teaching					 
+
+	Performing fingersticks					 
+
+	Use of glucometers					 
+
+	Insulin infusions					 
+
+	Regular, long-acting insulin					 
+
+	Mixed insulin					 
+Rating Stars (Click)	Psychosocial Problems	1	2	3	4	 
+
+	Assessment and documentation of behavioral problems (target behaviors)					 
+
+	Assessment and documentation of s/s of depression					 
+
+	Assessment and documentation of patient response to psychotropic medications					 
+
+	Parameters for use of restraints in long-term care settings					 
+
+	Assessment and documentation of effectiveness of preventive medicine medications					 
+Rating Stars (Click)	Orthopedics	1	2	3	4	 
+
+	Assessment of circulation					 
+
+	Assessment of gait					 
+
+	Assessment of range of motion					 
+
+	Amputation care					 
+
+	Post-arthroscopy care					 
+
+	Casts and related care					 
+
+	Osteoporosis					 
+
+	Pinned fractures					 
+
+	Total hip replacement					 
+
+	Total knee replacement					 
+
+	Rheumatic/Arthritic disease					 
+
+	Continuous passive motion					 
+
+	Canes					 
+
+	Cervical collars					 
+
+	Gait belts					 
+
+	Prostheses					 
+
+	Slings					 
+
+	Transfer board					 
+
+	Walker					 
+
+	Wheelchair					 
+Rating Stars (Click)	Cardiovascular Problems	1	2	3	4	 
+
+	Auscultation of rate/rythym					 
+
+	Blood pressure					 
+
+	Doppler					 
+
+	Pulses					 
+
+	Circulation checks					 
+
+	CPR					 
+
+	Post-abdominal aortic bypass					 
+
+	Aneurysm					 
+
+	Angina					 
+
+	Post carotic endarterectomy					 
+
+	Fem-pop bypass					 
+
+	Permanent pacemaker					 
+
+	Post acute M.I.					 
+
+	Post cardiac surgery					 
+
+	Thrombophlebitis					 
+
+	DVT					 
+
+	Congestive heart failure					 
+
+	Administration of post-op cardiac meds					 
+Rating Stars (Click)	Gastrointestinal Problems	1	2	3	4	 
+
+	Administration of tube feedings					 
+
+	Administration of medications via tube					 
+
+	Inflammatory bowel disease					 
+
+	Bowel prep					 
+
+	G.I. bleeding					 
+
+	Gualac					 
+
+	Nutritional status					 
+
+	Colostomy care					 
+
+	Post abdominal surgery					 
+
+	NG tube placement and care					 
+
+	Nasointestinal tube care					 
+
+	Assessment of bowel tones					 
+
+	Assessment of abdomen					 
+
+	Enema administration					 
+
+	Assessment of bowel incontinence					 
+
+	Signs and symptoms of fecal impaction					 
+Rating Stars (Click)	Neurological Problems	1	2	3	4	 
+
+	Post-Op anticonvulsant medications					 
+
+	Assessing levels of consciousness					 
+
+	Dementias (Re-direction/Validation)					 
+
+	Neuromuscular disease					 
+
+	CVA					 
+
+	Pupil check					 
+
+	A.I.M.S.					 
+
+	Seizure precautions					 
+
+	Administration of anticonvulsant					 
+
+	Medications					 
+
+	Aneurysm precautions					 
+
+	Spinal cord injuries - long term					 
+Rating Stars (Click)	Urinary Problems	1	2	3	4	 
+
+	Assessment and care of AV shunt					 
+
+	Post renal surgery					 
+
+	Renal failure					 
+
+	Assessment of urinary incontinence					 
+
+	Assessment of I and O data					 
+
+	Use of bladder scanne					 
+
+	Signs and symptoms of UTI					 
+
+	Indwelling catheter insertion					 
+
+	Indwelling catheter care					 
+
+	Straight catheter insertion					 
+
+	Suprapubic catheter care					 
+
+	Screening for UTI via urine dipstick					 
+Rating Stars (Click)	Wounds, Pressure Sores, and Skin Impairments	1	2	3	4	 
+
+	Assessment and care of post-surgical wounds					 
+
+	Assessment, prevention, and care of pressure ulcers					 
+
+	Assessment and documentation of skin conditions/wounds					 
+
+	Dressing changes - asceptic					 
+
+	Dressing changes - sterile					 
+
+	Wound irrigation					 
+
+	Application of wound care products					 
+
+	Use of air fluidized, low air-loss beds					 
+
+	Use of pressure-relieving seat cushions					 
+
+	Staple and suture removal					 
+Rating Stars (Click)	Other Skills	1	2	3	4	 
+
+	Alert charting system					 
+
+	Use of 24-hour written and verbal reporting systems					 
+
+	Use of "911" in LTC setting					 
+
+	Regulatory guidelines related to the prevention of abuse and neglect of residents					 
+
+	Regulatory guidelines related to resident rights in LTC setting					 
+
+	Discerning code status					 
+
+	Incident and accident reporting					 
+Rating Stars (Click)	Age Specific Competencies	1	2	3	4	 
+
+	Infant (Birth - 1 year)					 
+
+	Preschooler (ages 2-5 years)					 
+
+	Childhood (ages 6-12 years)					 
+
+	Adolescents (ages 13-21 years)					 
+
+	Young Adults (ages 22-39 years)					 
+
+	Adults (ages 40-64 years)					 
+
+	Older Adults (ages 65-79 years)					 
+
+	Elderly (ages 80+ years)					 
+Reset	Print	Submit
+
+--- Counted proficiency content (rendered whitespace normalized) ---
+SECTION	Medication Administration
+SKILL	Documentation on M.A.R.
+SKILL	Dose calculation
+SKILL	Generic equivalents
+SKILL	Usage of PDR
+SKILL	Knowledge of drug actions/interactions
+SKILL	Verification of narcotic wastage
+SKILL	Oral medications
+SKILL	Sublingual medications
+SKILL	Intradermal medications
+SKILL	Parenteral medications
+SKILL	Subcutaneous medications
+SKILL	Intramuscular medications
+SKILL	Topical medications
+SKILL	Eye drops
+SKILL	Ear drops
+SKILL	Swallowing precautions
+SKILL	Inventory and storage control
+SECTION	Infectious Control
+SKILL	AIDS/HIV interaction
+SKILL	Hepatitis interaction
+SKILL	Hospice
+SKILL	MRSA
+SKILL	VRE
+SKILL	Fever management
+SKILL	Interpretation of labs
+SKILL	Decubitus/Wound care (Contaminated)
+SKILL	Linen -Transporting, storing, & Handling
+SKILL	Cleaned
+SKILL	Soiled
+SKILL	Personal clothing
+SKILL	Proper disposal of sharpes and waste
+SKILL	Standard precautions
+SECTION	Pain Management
+SKILL	Documentation and assessment of site, character, & frequency of pain
+SKILL	Assessment of pain levels
+SKILL	Documentation of response to pain medications
+SECTION	Intraveneous Therapy
+SKILL	I.V. certified (Check "4")
+SKILL	Administration of I.V. antibiotics
+SKILL	Administration of I.V. fluids
+SKILL	Administration of I.V. pain medications
+SKILL	Administration of I.V. cardiac meds
+SKILL	Blood draws - peripheral
+SKILL	Blood draws - central line
+SKILL	Blood draws - implanted catheter
+SKILL	Care of I.V. site - peripheral
+SKILL	Care of I.V. site - central line
+SKILL	Care of I.V. site - implanted catheter
+SKILL	I.V. dose calculations
+SKILL	I.V. insertion - peripheral
+SKILL	Use of infusion pumps
+SECTION	Diabetic Care
+SKILL	Diabetic monitoring
+SKILL	S/S hyper/hypoglycemia
+SKILL	Diabetic patient teaching
+SKILL	Performing fingersticks
+SKILL	Use of glucometers
+SKILL	Insulin infusions
+SKILL	Regular, long-acting insulin
+SKILL	Mixed insulin
+SECTION	Psychosocial Problems
+SKILL	Assessment and documentation of behavioral problems (target behaviors)
+SKILL	Assessment and documentation of s/s of depression
+SKILL	Assessment and documentation of patient response to psychotropic medications
+SKILL	Parameters for use of restraints in long-term care settings
+SKILL	Assessment and documentation of effectiveness of preventive medicine medications
+SECTION	Orthopedics
+SKILL	Assessment of circulation
+SKILL	Assessment of gait
+SKILL	Assessment of range of motion
+SKILL	Amputation care
+SKILL	Post-arthroscopy care
+SKILL	Casts and related care
+SKILL	Osteoporosis
+SKILL	Pinned fractures
+SKILL	Total hip replacement
+SKILL	Total knee replacement
+SKILL	Rheumatic/Arthritic disease
+SKILL	Continuous passive motion
+SKILL	Canes
+SKILL	Cervical collars
+SKILL	Gait belts
+SKILL	Prostheses
+SKILL	Slings
+SKILL	Transfer board
+SKILL	Walker
+SKILL	Wheelchair
+SECTION	Cardiovascular Problems
+SKILL	Auscultation of rate/rythym
+SKILL	Blood pressure
+SKILL	Doppler
+SKILL	Pulses
+SKILL	Circulation checks
+SKILL	CPR
+SKILL	Post-abdominal aortic bypass
+SKILL	Aneurysm
+SKILL	Angina
+SKILL	Post carotic endarterectomy
+SKILL	Fem-pop bypass
+SKILL	Permanent pacemaker
+SKILL	Post acute M.I.
+SKILL	Post cardiac surgery
+SKILL	Thrombophlebitis
+SKILL	DVT
+SKILL	Congestive heart failure
+SKILL	Administration of post-op cardiac meds
+SECTION	Gastrointestinal Problems
+SKILL	Administration of tube feedings
+SKILL	Administration of medications via tube
+SKILL	Inflammatory bowel disease
+SKILL	Bowel prep
+SKILL	G.I. bleeding
+SKILL	Gualac
+SKILL	Nutritional status
+SKILL	Colostomy care
+SKILL	Post abdominal surgery
+SKILL	NG tube placement and care
+SKILL	Nasointestinal tube care
+SKILL	Assessment of bowel tones
+SKILL	Assessment of abdomen
+SKILL	Enema administration
+SKILL	Assessment of bowel incontinence
+SKILL	Signs and symptoms of fecal impaction
+SECTION	Neurological Problems
+SKILL	Post-Op anticonvulsant medications
+SKILL	Assessing levels of consciousness
+SKILL	Dementias (Re-direction/Validation)
+SKILL	Neuromuscular disease
+SKILL	CVA
+SKILL	Pupil check
+SKILL	A.I.M.S.
+SKILL	Seizure precautions
+SKILL	Administration of anticonvulsant
+SKILL	Medications
+SKILL	Aneurysm precautions
+SKILL	Spinal cord injuries - long term
+SECTION	Urinary Problems
+SKILL	Assessment and care of AV shunt
+SKILL	Post renal surgery
+SKILL	Renal failure
+SKILL	Assessment of urinary incontinence
+SKILL	Assessment of I and O data
+SKILL	Use of bladder scanne
+SKILL	Signs and symptoms of UTI
+SKILL	Indwelling catheter insertion
+SKILL	Indwelling catheter care
+SKILL	Straight catheter insertion
+SKILL	Suprapubic catheter care
+SKILL	Screening for UTI via urine dipstick
+SECTION	Wounds, Pressure Sores, and Skin Impairments
+SKILL	Assessment and care of post-surgical wounds
+SKILL	Assessment, prevention, and care of pressure ulcers
+SKILL	Assessment and documentation of skin conditions/wounds
+SKILL	Dressing changes - asceptic
+SKILL	Dressing changes - sterile
+SKILL	Wound irrigation
+SKILL	Application of wound care products
+SKILL	Use of air fluidized, low air-loss beds
+SKILL	Use of pressure-relieving seat cushions
+SKILL	Staple and suture removal
+SECTION	Other Skills
+SKILL	Alert charting system
+SKILL	Use of 24-hour written and verbal reporting systems
+SKILL	Use of "911" in LTC setting
+SKILL	Regulatory guidelines related to the prevention of abuse and neglect of residents
+SKILL	Regulatory guidelines related to resident rights in LTC setting
+SKILL	Discerning code status
+SKILL	Incident and accident reporting
+SECTION	Age Specific Competencies
+SKILL	Infant (Birth - 1 year)
+SKILL	Preschooler (ages 2-5 years)
+SKILL	Childhood (ages 6-12 years)
+SKILL	Adolescents (ages 13-21 years)
+SKILL	Young Adults (ages 22-39 years)
+SKILL	Adults (ages 40-64 years)
+SKILL	Older Adults (ages 65-79 years)
+SKILL	Elderly (ages 80+ years)

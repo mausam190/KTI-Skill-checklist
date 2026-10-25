@@ -1,0 +1,494 @@
+{
+  "id": "travel-nursing",
+  "slug": "travel-nursing",
+  "title": "Travel Nursing",
+  "category": "Nurse",
+  "description": "Skills checklist covering Travel Nursing.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "CARDIAC",
+      "skills": [
+        {
+          "id": "travel-nursing-acute-coronary-syndrome",
+          "label": "Acute Coronary Syndrome"
+        },
+        {
+          "id": "travel-nursing-congestive-heart-failure",
+          "label": "Congestive Heart Failure"
+        },
+        {
+          "id": "travel-nursing-post-open-heart-12-24-hours",
+          "label": "Post Open Heart (12-24 hours)"
+        },
+        {
+          "id": "travel-nursing-carotid-endarterectomy",
+          "label": "Carotid Endarterectomy"
+        },
+        {
+          "id": "travel-nursing-post-vascular-surgery",
+          "label": "Post Vascular Surgery"
+        },
+        {
+          "id": "travel-nursing-heart-transplant",
+          "label": "Heart Transplant"
+        },
+        {
+          "id": "travel-nursing-pacemaker-temporary-permanent",
+          "label": "Pacemaker - Temporary/Permanent"
+        },
+        {
+          "id": "travel-nursing-pacemaker-epicardial",
+          "label": "Pacemaker - Epicardial"
+        },
+        {
+          "id": "travel-nursing-sheath-removal",
+          "label": "Sheath Removal"
+        },
+        {
+          "id": "travel-nursing-heart-sounds",
+          "label": "Heart Sounds"
+        }
+      ]
+    },
+    {
+      "title": "PULMONARY",
+      "skills": [
+        {
+          "id": "travel-nursing-pneumonia",
+          "label": "Pneumonia"
+        },
+        {
+          "id": "travel-nursing-respiratory-distress",
+          "label": "Respiratory Distress"
+        },
+        {
+          "id": "travel-nursing-copd",
+          "label": "COPD"
+        },
+        {
+          "id": "travel-nursing-breath-sounds",
+          "label": "Breath Sounds"
+        },
+        {
+          "id": "travel-nursing-post-thoracic-surgery",
+          "label": "Post Thoracic Surgery"
+        },
+        {
+          "id": "travel-nursing-chest-tube-placement-management",
+          "label": "Chest Tube Placement & Management"
+        },
+        {
+          "id": "travel-nursing-trach-management",
+          "label": "Trach Management"
+        },
+        {
+          "id": "travel-nursing-modes-of-ventilation-ac-pc-simv-cpap",
+          "label": "Modes of Ventilation (AC/PC/SIMV/CPAP)"
+        },
+        {
+          "id": "travel-nursing-intubation-extubation",
+          "label": "Intubation/Extubation"
+        },
+        {
+          "id": "travel-nursing-external-cpap-bipap",
+          "label": "External CPAP/BiPAP"
+        },
+        {
+          "id": "travel-nursing-interpretation-of-arterial-blood-gases",
+          "label": "Interpretation of Arterial Blood Gases"
+        }
+      ]
+    },
+    {
+      "title": "NEUROLOGIC & PSYCHIATRIC",
+      "skills": [
+        {
+          "id": "travel-nursing-stroke-scale-assessment",
+          "label": "Stroke Scale Assessment"
+        },
+        {
+          "id": "travel-nursing-cva",
+          "label": "CVA"
+        },
+        {
+          "id": "travel-nursing-brain-injury",
+          "label": "Brain Injury"
+        },
+        {
+          "id": "travel-nursing-post-craniotomy",
+          "label": "Post Craniotomy"
+        },
+        {
+          "id": "travel-nursing-spinal-cord-injury",
+          "label": "Spinal Cord Injury"
+        },
+        {
+          "id": "travel-nursing-seizure-disorders",
+          "label": "Seizure Disorders"
+        },
+        {
+          "id": "travel-nursing-etoh-drug-withdrawal",
+          "label": "ETOH/Drug Withdrawal"
+        }
+      ]
+    },
+    {
+      "title": "GASTROINTESTINAL",
+      "skills": [
+        {
+          "id": "travel-nursing-gi-bleeding",
+          "label": "GI Bleeding"
+        },
+        {
+          "id": "travel-nursing-gi-surgery",
+          "label": "GI Surgery"
+        },
+        {
+          "id": "travel-nursing-liver-failure",
+          "label": "Liver Failure"
+        },
+        {
+          "id": "travel-nursing-pancreatitis",
+          "label": "Pancreatitis"
+        },
+        {
+          "id": "travel-nursing-liver-transplant",
+          "label": "Liver Transplant"
+        },
+        {
+          "id": "travel-nursing-pancreas-transplant",
+          "label": "Pancreas Transplant"
+        },
+        {
+          "id": "travel-nursing-liver-transplant-908e9facd0",
+          "label": "Liver Transplant"
+        },
+        {
+          "id": "travel-nursing-pancreas-transplant-74dfc0561f",
+          "label": "Pancreas Transplant"
+        }
+      ]
+    },
+    {
+      "title": "RENAL/GENITOURINARY",
+      "skills": [
+        {
+          "id": "travel-nursing-renal-failure",
+          "label": "Renal Failure"
+        },
+        {
+          "id": "travel-nursing-renal-surgery",
+          "label": "Renal Surgery"
+        },
+        {
+          "id": "travel-nursing-renal-transplant",
+          "label": "Renal Transplant"
+        },
+        {
+          "id": "travel-nursing-arteriovenous-fistula-shunt",
+          "label": "Arteriovenous Fistula/Shunt"
+        },
+        {
+          "id": "travel-nursing-nephrostomy-tubes",
+          "label": "Nephrostomy Tubes"
+        },
+        {
+          "id": "travel-nursing-peritoneal-dialysis",
+          "label": "Peritoneal Dialysis"
+        }
+      ]
+    },
+    {
+      "title": "ENDOCRINE METABOLIC",
+      "skills": [
+        {
+          "id": "travel-nursing-diabetes-hypo-hyperglycemic-crisis",
+          "label": "Diabetes - Hypo/Hyperglycemic Crisis"
+        },
+        {
+          "id": "travel-nursing-pituitary-disorders",
+          "label": "Pituitary Disorders"
+        },
+        {
+          "id": "travel-nursing-iv-insulin-protocols",
+          "label": "IV Insulin Protocols"
+        },
+        {
+          "id": "travel-nursing-indwelling-insulin-pumps",
+          "label": "Indwelling Insulin Pumps"
+        }
+      ]
+    },
+    {
+      "title": "MEDICATIONS",
+      "skills": [
+        {
+          "id": "travel-nursing-anti-arrhythmics",
+          "label": "Anti-Arrhythmics"
+        },
+        {
+          "id": "travel-nursing-anticoagulants-iv-oral-injection",
+          "label": "Anticoagulants (IV, oral, & injection)"
+        },
+        {
+          "id": "travel-nursing-anti-hypertensives",
+          "label": "Anti-Hypertensives"
+        },
+        {
+          "id": "travel-nursing-anti-psychotics",
+          "label": "Anti-Psychotics"
+        },
+        {
+          "id": "travel-nursing-anti-seizure-medications",
+          "label": "Anti-Seizure Medications"
+        },
+        {
+          "id": "travel-nursing-benzodiazepines",
+          "label": "Benzodiazepines"
+        },
+        {
+          "id": "travel-nursing-procedural-sedation",
+          "label": "Procedural Sedation"
+        },
+        {
+          "id": "travel-nursing-diuretics",
+          "label": "Diuretics"
+        },
+        {
+          "id": "travel-nursing-emergency-medications",
+          "label": "Emergency Medications"
+        },
+        {
+          "id": "travel-nursing-inhaled-medications",
+          "label": "Inhaled Medications"
+        },
+        {
+          "id": "travel-nursing-insulin",
+          "label": "Insulin"
+        },
+        {
+          "id": "travel-nursing-titrate-vasoactive-drips",
+          "label": "Titrate Vasoactive Drips"
+        },
+        {
+          "id": "travel-nursing-manage-vasoactive-drips-no-titration",
+          "label": "Manage Vasoactive Drips - No Titration"
+        },
+        {
+          "id": "travel-nursing-narcotics-opioid-analgesics-iv-oral-injection",
+          "label": "Narcotics/Opioid Analgesics (IV, oral, & injection)"
+        },
+        {
+          "id": "travel-nursing-nitrates-oral-topical",
+          "label": "Nitrates (Oral & Topical)"
+        },
+        {
+          "id": "travel-nursing-non-opioid-analgesics-iv-oral-injection",
+          "label": "Non-Opioid Analgesics (IV, Oral, & Injection)"
+        },
+        {
+          "id": "travel-nursing-reversal-agents",
+          "label": "Reversal Agents"
+        },
+        {
+          "id": "travel-nursing-steroids-iv-oral-inhaled",
+          "label": "Steroids (IV, Oral, Inhaled)"
+        },
+        {
+          "id": "travel-nursing-automated-medication-dispensing-i-e-pyxis-omnicell",
+          "label": "Automated Medication Dispensing (i.e. Pyxis, Omnicell)"
+        }
+      ]
+    },
+    {
+      "title": "IV THERAPY",
+      "skills": [
+        {
+          "id": "travel-nursing-starting-ivs",
+          "label": "Starting Ivs"
+        },
+        {
+          "id": "travel-nursing-central-line-blood-draws",
+          "label": "Central Line Blood Draws"
+        },
+        {
+          "id": "travel-nursing-central-line-implanted-line-care",
+          "label": "Central Line/Implanted Line Care"
+        },
+        {
+          "id": "travel-nursing-arterial-line-management",
+          "label": "Arterial Line Management"
+        },
+        {
+          "id": "travel-nursing-tpn-lipids",
+          "label": "TPN & Lipids"
+        },
+        {
+          "id": "travel-nursing-blood-product-administration",
+          "label": "Blood Product Administration"
+        },
+        {
+          "id": "travel-nursing-administration-of-chemotherapy",
+          "label": "Administration of Chemotherapy"
+        }
+      ]
+    },
+    {
+      "title": "CARDIAC MONITORING & EMERG. RESPONSE",
+      "skills": [
+        {
+          "id": "travel-nursing-dysrhythmia-interpretation",
+          "label": "Dysrhythmia Interpretation"
+        },
+        {
+          "id": "travel-nursing-dysrhythmia-management",
+          "label": "Dysrhythmia Management"
+        },
+        {
+          "id": "travel-nursing-obtain-12-lead-ekg",
+          "label": "Obtain 12 Lead EKG"
+        },
+        {
+          "id": "travel-nursing-interpret-12-lead-ekg",
+          "label": "Interpret 12 Lead EKG"
+        },
+        {
+          "id": "travel-nursing-cardioversion",
+          "label": "Cardioversion"
+        },
+        {
+          "id": "travel-nursing-defibrillation",
+          "label": "Defibrillation"
+        },
+        {
+          "id": "travel-nursing-malignant-hyperthermia",
+          "label": "Malignant Hyperthermia"
+        }
+      ]
+    },
+    {
+      "title": "PROFESSIONAL KNOWLEDGE AND SKILLS",
+      "skills": [
+        {
+          "id": "travel-nursing-national-patient-safety-goals-core-measures",
+          "label": "National Patient Safety Goals/Core Measures"
+        },
+        {
+          "id": "travel-nursing-fall-risk-assessment-prevention",
+          "label": "Fall Risk Assessment/Prevention"
+        },
+        {
+          "id": "travel-nursing-pressure-ulcer-risk-assessment-prevention",
+          "label": "Pressure Ulcer Risk Assessment/Prevention"
+        },
+        {
+          "id": "travel-nursing-restraints-use-of-least-restrictive-device",
+          "label": "Restraints/Use of Least Restrictive Device"
+        },
+        {
+          "id": "travel-nursing-patient-family-teaching",
+          "label": "Patient/Family Teaching"
+        },
+        {
+          "id": "travel-nursing-age-specific-population-based-care",
+          "label": "Age Specific/Population-Based Care"
+        },
+        {
+          "id": "travel-nursing-isolation-precautions",
+          "label": "Isolation Precautions"
+        },
+        {
+          "id": "travel-nursing-infection-prevention",
+          "label": "Infection Prevention"
+        },
+        {
+          "id": "travel-nursing-pain-assessment-management",
+          "label": "Pain Assessment & Management"
+        },
+        {
+          "id": "travel-nursing-charge-experience",
+          "label": "Charge Experience"
+        },
+        {
+          "id": "travel-nursing-specialty-beds",
+          "label": "Specialty Beds"
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Competencies",
+      "skills": [
+        {
+          "id": "travel-nursing-infant-birth-1-year",
+          "label": "Infant (Birth - 1 year)"
+        },
+        {
+          "id": "travel-nursing-preschooler-ages-2-5-years",
+          "label": "Preschooler (ages 2-5 years)"
+        },
+        {
+          "id": "travel-nursing-childhood-ages-6-12-years",
+          "label": "Childhood (ages 6-12 years)"
+        },
+        {
+          "id": "travel-nursing-adolescents-ages-13-21-years",
+          "label": "Adolescents (ages 13-21 years)"
+        },
+        {
+          "id": "travel-nursing-young-adults-ages-22-39-years",
+          "label": "Young Adults (ages 22-39 years)"
+        },
+        {
+          "id": "travel-nursing-adults-ages-40-64-years",
+          "label": "Adults (ages 40-64 years)"
+        },
+        {
+          "id": "travel-nursing-older-adults-ages-65-79-years",
+          "label": "Older Adults (ages 65-79 years)"
+        },
+        {
+          "id": "travel-nursing-elderly-ages-80-years",
+          "label": "Elderly (ages 80+ years)"
+        }
+      ]
+    },
+    {
+      "title": "EMR",
+      "skills": [
+        {
+          "id": "travel-nursing-epic",
+          "label": "Epic"
+        },
+        {
+          "id": "travel-nursing-cerner",
+          "label": "Cerner"
+        },
+        {
+          "id": "travel-nursing-eclipsys",
+          "label": "Eclipsys"
+        },
+        {
+          "id": "travel-nursing-mckesson",
+          "label": "McKesson"
+        },
+        {
+          "id": "travel-nursing-meditech",
+          "label": "Meditech"
+        },
+        {
+          "id": "travel-nursing-other-computerized-system",
+          "label": "Other Computerized System"
+        },
+        {
+          "id": "travel-nursing-computerized-physician-order-entry",
+          "label": "Computerized Physician Order Entry"
+        },
+        {
+          "id": "travel-nursing-bar-coding-for-medication-administration",
+          "label": "Bar Coding for Medication Administration"
+        }
+      ]
+    }
+  ]
+}

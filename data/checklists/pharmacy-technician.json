@@ -1,0 +1,310 @@
+{
+  "id": "pharmacy-technician",
+  "slug": "pharmacy-technician",
+  "title": "Pharmacy Technician",
+  "category": "Allied/Other",
+  "description": "Skills checklist covering Pharmacy Technician.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "SKILL: Patient Interaction / Staff Relations",
+      "skills": [
+        {
+          "id": "pharmacy-technician-greets-patient-and-introduces-self",
+          "label": "Greets patient and introduces self"
+        },
+        {
+          "id": "pharmacy-technician-puts-others-at-ease",
+          "label": "Puts others at ease"
+        },
+        {
+          "id": "pharmacy-technician-interview-patient-or-caregiver-to-collect-pertinent-patient-information",
+          "label": "Interview patient or caregiver to collect pertinent patient information"
+        },
+        {
+          "id": "pharmacy-technician-use-different-strategies-for-communicating-with-non-english-speakers-or-patients-who-are-impaired-i-e-deaf-cognitively-impaired-etc",
+          "label": "Use different strategies for communicating with non-English speakers or patients who are impaired i.e. deaf, cognitively impaired, etc"
+        },
+        {
+          "id": "pharmacy-technician-exhibit-empathy-and-compassion",
+          "label": "Exhibit empathy and compassion"
+        },
+        {
+          "id": "pharmacy-technician-cooperation-diplomacy-and-tact-with-staff",
+          "label": "Cooperation / Diplomacy and Tact with Staff"
+        },
+        {
+          "id": "pharmacy-technician-emotional-maturity-to-function-under-stress",
+          "label": "Emotional Maturity to Function Under Stress"
+        },
+        {
+          "id": "pharmacy-technician-appropriate-conversation-with-staff-patients",
+          "label": "Appropriate Conversation with Staff/Patients"
+        },
+        {
+          "id": "pharmacy-technician-use-of-correct-terminology",
+          "label": "Use of Correct Terminology"
+        },
+        {
+          "id": "pharmacy-technician-sensitivity-to-patient-comfort",
+          "label": "Sensitivity to Patient Comfort"
+        },
+        {
+          "id": "pharmacy-technician-other-by-site",
+          "label": "Other by site:"
+        }
+      ]
+    },
+    {
+      "title": "SKILL: Personal Characteristics",
+      "skills": [
+        {
+          "id": "pharmacy-technician-problem-solve-in-the-workplace-to-better-a-situation-i-e-coworker-conflict-workflow-mechanics-etc",
+          "label": "Problem solve in the workplace to better a situation i.e. coworker conflict, workflow mechanics, etc."
+        },
+        {
+          "id": "pharmacy-technician-adaptable-to-change-industrious",
+          "label": "Adaptable to change; industrious"
+        },
+        {
+          "id": "pharmacy-technician-ability-to-learn-and-retain-information",
+          "label": "Ability to learn and retain information"
+        },
+        {
+          "id": "pharmacy-technician-sufficent-speed-in-completing-tasks",
+          "label": "Sufficent speed in completing tasks"
+        },
+        {
+          "id": "pharmacy-technician-ability-to-adapt-to-new-procedures",
+          "label": "Ability to adapt to new procedures"
+        },
+        {
+          "id": "pharmacy-technician-displays-initiative",
+          "label": "Displays initiative"
+        },
+        {
+          "id": "pharmacy-technician-demonstrate-ethical-behavior-with-emphasis-on-confidentiality-realization-of-professional-liability-and-importance-of-following-protocol",
+          "label": "Demonstrate ethical behavior with emphasis on confidentiality, realization of professional liability, and importance of following protocol"
+        },
+        {
+          "id": "pharmacy-technician-maintain-emotional-stability-to-withstand-the-stresses-uncertainties-and-changing-circumstances-that-characterize-patient-client-care-responsibilities",
+          "label": "Maintain emotional stability to withstand the stresses, uncertainties, and changing circumstances that characterize patient/client care responsibilities"
+        },
+        {
+          "id": "pharmacy-technician-accept-direction-and-guidance-from-a-supervisor-or-faculty-member",
+          "label": "Accept direction and guidance from a supervisor or faculty member"
+        },
+        {
+          "id": "pharmacy-technician-understands-that-each-facility-has-some-procedures-that-may-differ-from-others-and-easily-adapts-to-yours",
+          "label": "Understands that each facility has some procedures that may differ from others and easily adapts to yours"
+        },
+        {
+          "id": "pharmacy-technician-arrives-for-shift-on-time-punctual",
+          "label": "Arrives for shift on time / punctual"
+        },
+        {
+          "id": "pharmacy-technician-undertaking-of-appropriate-additional-duties",
+          "label": "Undertaking of appropriate & additional duties"
+        },
+        {
+          "id": "pharmacy-technician-maintains-impeccable-personal-hygiene-professional-personal-appearance",
+          "label": "Maintains impeccable personal hygiene & professional personal appearance"
+        },
+        {
+          "id": "pharmacy-technician-anticipates-doctor-s-co-worker-needs",
+          "label": "Anticipates Doctor’s / Co-worker needs"
+        },
+        {
+          "id": "pharmacy-technician-neatness-in-accomplishing-work",
+          "label": "Neatness in accomplishing work"
+        },
+        {
+          "id": "pharmacy-technician-other-by-site-a5bdf21bfb",
+          "label": "Other by site:"
+        }
+      ]
+    },
+    {
+      "title": "SKILL: Essential Job Functions",
+      "skills": [
+        {
+          "id": "pharmacy-technician-collect-pertinent-patient-information-for-use-by-the-pharmacist-from-the-chart-or-patient-profile-with-efficiency-and-accuracy",
+          "label": "Collect pertinent patient information for use by the pharmacist from the chart or patient profile with efficiency and accuracy"
+        },
+        {
+          "id": "pharmacy-technician-be-able-to-locate-specific-information-from-a-medical-record-profile-or-electronic-medical-device",
+          "label": "Be able to locate specific information from a medical record, profile, or electronic medical device"
+        },
+        {
+          "id": "pharmacy-technician-understand-what-is-needed-by-the-pharmacist-to-efficiently-and-accurately-manage-pharmacy-services",
+          "label": "Understand what is needed by the pharmacist to efficiently and accurately manage pharmacy services"
+        },
+        {
+          "id": "pharmacy-technician-demonstrate-proficiency-with-word-processing-and-database-software",
+          "label": "Demonstrate proficiency with word processing and database software"
+        },
+        {
+          "id": "pharmacy-technician-be-able-to-use-the-internet-e-mail-and-computerized-medication-information-databases",
+          "label": "Be able to use the internet, e-mail and computerized medication information databases"
+        },
+        {
+          "id": "pharmacy-technician-follow-an-established-procedure-for-purchasing-and-pharmaceuticals-devices-and-supplies",
+          "label": "Follow an established procedure for purchasing and pharmaceuticals, devices and supplies"
+        },
+        {
+          "id": "pharmacy-technician-understand-observe-and-comply-with-state-federal-laws-at-practice-site",
+          "label": "Understand, observe, and comply with State/Federal laws at practice site"
+        },
+        {
+          "id": "pharmacy-technician-be-able-to-compound-a-sterile-and-non-sterile-product",
+          "label": "Be able to compound a sterile and non-sterile product"
+        },
+        {
+          "id": "pharmacy-technician-prepare-an-iv-admixture",
+          "label": "Prepare an IV admixture"
+        },
+        {
+          "id": "pharmacy-technician-observe-or-prepare-a-t-p-n-order",
+          "label": "Observe or prepare a T.P.N. order"
+        },
+        {
+          "id": "pharmacy-technician-suggest-alternative-avenues-for-procuring-a-product-which-is-unavailable",
+          "label": "Suggest alternative avenues for procuring a product which is unavailable"
+        },
+        {
+          "id": "pharmacy-technician-understand-alternative-avenues-for-pricing-and-products-available",
+          "label": "Understand alternative avenues for pricing and products available"
+        },
+        {
+          "id": "pharmacy-technician-know-proper-storage-conditions-for-pharmaceutical-items",
+          "label": "Know proper storage conditions for pharmaceutical items"
+        },
+        {
+          "id": "pharmacy-technician-know-how-to-return-expired-damaged-or-recalled-pharmaceuticals",
+          "label": "Know how to return expired, damaged or recalled pharmaceuticals"
+        },
+        {
+          "id": "pharmacy-technician-understand-how-to-deter-theft-and-or-medication-diversion",
+          "label": "Understand how to deter theft and/or medication diversion"
+        },
+        {
+          "id": "pharmacy-technician-inventory-and-maintain-records-for-controlled-substances",
+          "label": "Inventory and maintain records for controlled substances"
+        },
+        {
+          "id": "pharmacy-technician-screen-medication-orders-prescriptions-for-completeness",
+          "label": "Screen medication orders/prescriptions for completeness"
+        },
+        {
+          "id": "pharmacy-technician-create-new-patient-profile",
+          "label": "Create new patient profile"
+        },
+        {
+          "id": "pharmacy-technician-enter-information-accurately-into-computer-to-obtain-label-and-mar",
+          "label": "Enter information accurately into computer to obtain label and MAR"
+        },
+        {
+          "id": "pharmacy-technician-accurately-prepare-medication-order-prescription",
+          "label": "Accurately prepare medication order/prescription"
+        },
+        {
+          "id": "pharmacy-technician-know-how-to-dispose-of-hazardous-materials-waste",
+          "label": "Know how to dispose of hazardous materials/waste"
+        },
+        {
+          "id": "pharmacy-technician-know-how-to-prepare-and-label-repackaged-products",
+          "label": "Know how to prepare and label repackaged products"
+        },
+        {
+          "id": "pharmacy-technician-process-reimbursement-claim-forms",
+          "label": "Process reimbursement claim forms"
+        },
+        {
+          "id": "pharmacy-technician-sterilize-a-laminar-or-horizontal-air-flow-hood",
+          "label": "Sterilize a laminar or horizontal air flow hood"
+        },
+        {
+          "id": "pharmacy-technician-efficiently-deliver-the-correct-medication-to-the-correct-patient-representative",
+          "label": "Efficiently deliver the correct medication to the correct patient/representative"
+        },
+        {
+          "id": "pharmacy-technician-know-the-pertinent-policies-and-procedures-for-distribution-of-medications-controlled-substances",
+          "label": "Know the Pertinent policies and procedures for distribution of medications/controlled substances"
+        },
+        {
+          "id": "pharmacy-technician-know-the-facets-of-patient-consultation-a-technician-can-can-t-perform",
+          "label": "Know the facets of patient consultation a technician can/can’t perform"
+        },
+        {
+          "id": "pharmacy-technician-know-how-to-handle-3rd-party-rejection-claims",
+          "label": "Know how to handle 3rd party rejection claims"
+        },
+        {
+          "id": "pharmacy-technician-understand-how-to-prevent-and-report-medication-errors",
+          "label": "Understand how to prevent and report medication errors"
+        },
+        {
+          "id": "pharmacy-technician-be-able-to-work-a-cash-register",
+          "label": "Be able to work a cash register"
+        },
+        {
+          "id": "pharmacy-technician-reconstitute-a-granular-antibiotic-into-suspension-form",
+          "label": "Reconstitute a granular antibiotic into suspension form"
+        },
+        {
+          "id": "pharmacy-technician-know-how-to-prepare-store-and-distribute-investigational-drug-products",
+          "label": "Know how to prepare, store and distribute investigational drug products"
+        },
+        {
+          "id": "pharmacy-technician-know-how-to-obtain-technician-licensure-and-certification",
+          "label": "Know how to obtain technician licensure and certification"
+        },
+        {
+          "id": "pharmacy-technician-determine-patient-eligibility-and-co-pay",
+          "label": "Determine patient eligibility and co-pay"
+        },
+        {
+          "id": "pharmacy-technician-calibrate-a-device",
+          "label": "Calibrate a device"
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Competencies",
+      "skills": [
+        {
+          "id": "pharmacy-technician-infant-birth-1-year",
+          "label": "Infant (Birth - 1 year)"
+        },
+        {
+          "id": "pharmacy-technician-preschooler-ages-2-5-years",
+          "label": "Preschooler (ages 2-5 years)"
+        },
+        {
+          "id": "pharmacy-technician-childhood-ages-6-12-years",
+          "label": "Childhood (ages 6-12 years)"
+        },
+        {
+          "id": "pharmacy-technician-adolescents-ages-13-21-years",
+          "label": "Adolescents (ages 13-21 years)"
+        },
+        {
+          "id": "pharmacy-technician-young-adults-ages-22-39-years",
+          "label": "Young Adults (ages 22-39 years)"
+        },
+        {
+          "id": "pharmacy-technician-adults-ages-40-64-years",
+          "label": "Adults (ages 40-64 years)"
+        },
+        {
+          "id": "pharmacy-technician-older-adults-ages-65-79-years",
+          "label": "Older Adults (ages 65-79 years)"
+        },
+        {
+          "id": "pharmacy-technician-elderly-ages-80-years",
+          "label": "Elderly (ages 80+ years)"
+        }
+      ]
+    }
+  ]
+}

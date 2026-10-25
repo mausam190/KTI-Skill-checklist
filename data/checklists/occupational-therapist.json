@@ -1,0 +1,552 @@
+{
+  "id": "occupational-therapist",
+  "slug": "occupational-therapist",
+  "title": "Occupational Therapy",
+  "category": "Therapist",
+  "description": "Skills checklist covering Occupational Therapy.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "Work Settings",
+      "skills": [
+        {
+          "id": "occupational-therapist-general-acute-care",
+          "label": "General acute care"
+        },
+        {
+          "id": "occupational-therapist-adult-adult-icu",
+          "label": "Adult/adult ICU"
+        },
+        {
+          "id": "occupational-therapist-pediatrics-picu",
+          "label": "Pediatrics/PICU"
+        },
+        {
+          "id": "occupational-therapist-children-s-hospital",
+          "label": "Children’s hospital"
+        },
+        {
+          "id": "occupational-therapist-hand-therapy",
+          "label": "Hand therapy"
+        },
+        {
+          "id": "occupational-therapist-home-health-care",
+          "label": "Home health care"
+        },
+        {
+          "id": "occupational-therapist-outpatient-neuro",
+          "label": "Outpatient neuro"
+        },
+        {
+          "id": "occupational-therapist-outpatient-ortho",
+          "label": "Outpatient ortho"
+        },
+        {
+          "id": "occupational-therapist-psychiatric-hospital",
+          "label": "Psychiatric hospital"
+        },
+        {
+          "id": "occupational-therapist-rehabilitation-hospital-inpatient-rehabilitation-unit",
+          "label": "Rehabilitation hospital/inpatient rehabilitation unit"
+        },
+        {
+          "id": "occupational-therapist-skilled-care-facility",
+          "label": "Skilled care facility"
+        },
+        {
+          "id": "occupational-therapist-school-setting",
+          "label": "School setting"
+        },
+        {
+          "id": "occupational-therapist-early-intervention",
+          "label": "Early intervention"
+        },
+        {
+          "id": "occupational-therapist-subacute",
+          "label": "Subacute"
+        }
+      ]
+    },
+    {
+      "title": "Orthopedics",
+      "skills": [
+        {
+          "id": "occupational-therapist-hand-injury",
+          "label": "Hand injury"
+        },
+        {
+          "id": "occupational-therapist-total-joint-replacement-upper-extremities",
+          "label": "Total joint replacement/upper extremities"
+        },
+        {
+          "id": "occupational-therapist-lower-back-spinal-surgeries",
+          "label": "Lower back/spinal surgeries"
+        },
+        {
+          "id": "occupational-therapist-arthritis-programs",
+          "label": "Arthritis programs"
+        },
+        {
+          "id": "occupational-therapist-soft-tissue-injuries",
+          "label": "Soft tissue injuries"
+        },
+        {
+          "id": "occupational-therapist-knee-injuries-total-knee-replacement",
+          "label": "Knee injuries & total knee replacement"
+        },
+        {
+          "id": "occupational-therapist-hip-fractures-total-hip-replacement",
+          "label": "Hip fractures & total hip replacement"
+        },
+        {
+          "id": "occupational-therapist-mobilization-techniques",
+          "label": "Mobilization techniques"
+        },
+        {
+          "id": "occupational-therapist-prosthetics-amputations",
+          "label": "Prosthetics/amputations"
+        }
+      ]
+    },
+    {
+      "title": "Neurologic",
+      "skills": [
+        {
+          "id": "occupational-therapist-alzheimers-dementia",
+          "label": "Alzheimers/dementia"
+        },
+        {
+          "id": "occupational-therapist-degenerative-diseases-of-the-cns",
+          "label": "Degenerative diseases of the CNS"
+        },
+        {
+          "id": "occupational-therapist-multiple-sclerosis",
+          "label": "Multiple sclerosis"
+        },
+        {
+          "id": "occupational-therapist-parkinson-s-disease",
+          "label": "Parkinson’s disease"
+        },
+        {
+          "id": "occupational-therapist-spinal-cord-injury",
+          "label": "Spinal cord injury"
+        },
+        {
+          "id": "occupational-therapist-adaptive-equipment",
+          "label": "Adaptive equipment"
+        },
+        {
+          "id": "occupational-therapist-neurodevelopmental-testing-ndt",
+          "label": "Neurodevelopmental testing (NDT)"
+        },
+        {
+          "id": "occupational-therapist-wheelchair-evaluation",
+          "label": "Wheelchair evaluation"
+        },
+        {
+          "id": "occupational-therapist-stroke-acute",
+          "label": "Stroke acute"
+        },
+        {
+          "id": "occupational-therapist-stroke-rehabilitation",
+          "label": "Stroke rehabilitation"
+        },
+        {
+          "id": "occupational-therapist-functional-splinting",
+          "label": "Functional splinting"
+        },
+        {
+          "id": "occupational-therapist-traumatic-brain-injury",
+          "label": "Traumatic brain injury"
+        }
+      ]
+    },
+    {
+      "title": "Pediatric Assessments",
+      "skills": [
+        {
+          "id": "occupational-therapist-neurodevelopmental-testing",
+          "label": "Neurodevelopmental testing"
+        },
+        {
+          "id": "occupational-therapist-developmental-screening",
+          "label": "Developmental screening"
+        },
+        {
+          "id": "occupational-therapist-sensory-motor-testing",
+          "label": "Sensory-motor testing"
+        },
+        {
+          "id": "occupational-therapist-visual-perceptual-testing",
+          "label": "Visual perceptual testing"
+        },
+        {
+          "id": "occupational-therapist-feeding-swallowing-oral-motor",
+          "label": "Feeding/swallowing/oral motor"
+        },
+        {
+          "id": "occupational-therapist-seating-positioning-assessment-i-e-w-c",
+          "label": "Seating & positioning assessment (i.e. w/c)"
+        }
+      ]
+    },
+    {
+      "title": "Other Assessments",
+      "skills": [
+        {
+          "id": "occupational-therapist-physical-capacity-evaluation",
+          "label": "Physical capacity evaluation"
+        },
+        {
+          "id": "occupational-therapist-home-assessments-home-accessibility",
+          "label": "Home assessments/home accessibility"
+        },
+        {
+          "id": "occupational-therapist-activities-of-daily-living",
+          "label": "Activities of daily living"
+        },
+        {
+          "id": "occupational-therapist-driving-evaluation",
+          "label": "Driving evaluation"
+        },
+        {
+          "id": "occupational-therapist-cognitive-perception",
+          "label": "Cognitive/perception"
+        }
+      ]
+    },
+    {
+      "title": "Treatment Approaches",
+      "skills": [
+        {
+          "id": "occupational-therapist-adl",
+          "label": "ADL"
+        },
+        {
+          "id": "occupational-therapist-cognitive-retraining",
+          "label": "Cognitive retraining"
+        },
+        {
+          "id": "occupational-therapist-community-re-entry",
+          "label": "Community re-entry"
+        },
+        {
+          "id": "occupational-therapist-energy-conservation-work-simplification-techniques",
+          "label": "Energy conservation/work simplification techniques"
+        },
+        {
+          "id": "occupational-therapist-functional-transfer-training",
+          "label": "Functional transfer training"
+        },
+        {
+          "id": "occupational-therapist-home-safety",
+          "label": "Home safety"
+        },
+        {
+          "id": "occupational-therapist-lymphedema-management",
+          "label": "Lymphedema management"
+        },
+        {
+          "id": "occupational-therapist-orthotics-prosthetics-training",
+          "label": "Orthotics/Prosthetics training"
+        }
+      ]
+    },
+    {
+      "title": "Treatment Approaches - cont.",
+      "skills": [
+        {
+          "id": "occupational-therapist-patient-family-staff-training",
+          "label": "Patient, family & staff training"
+        },
+        {
+          "id": "occupational-therapist-pnf",
+          "label": "PNF"
+        },
+        {
+          "id": "occupational-therapist-si",
+          "label": "SI"
+        },
+        {
+          "id": "occupational-therapist-therapeutic-exercises-activities",
+          "label": "Therapeutic exercises/activities"
+        },
+        {
+          "id": "occupational-therapist-work-hardening",
+          "label": "Work hardening"
+        },
+        {
+          "id": "occupational-therapist-splinting",
+          "label": "Splinting"
+        },
+        {
+          "id": "occupational-therapist-neurodevelopmental-testing-ndt-5156668ab9",
+          "label": "Neurodevelopmental testing (NDT)"
+        },
+        {
+          "id": "occupational-therapist-incontinence-management",
+          "label": "Incontinence management"
+        }
+      ]
+    },
+    {
+      "title": "Modalities",
+      "skills": [
+        {
+          "id": "occupational-therapist-anodyne",
+          "label": "Anodyne"
+        },
+        {
+          "id": "occupational-therapist-biofeedback",
+          "label": "Biofeedback"
+        },
+        {
+          "id": "occupational-therapist-electrical-stimulation",
+          "label": "Electrical stimulation"
+        },
+        {
+          "id": "occupational-therapist-feeding-techniques",
+          "label": "Feeding techniques"
+        },
+        {
+          "id": "occupational-therapist-fluidotherapy",
+          "label": "Fluidotherapy"
+        },
+        {
+          "id": "occupational-therapist-oral-motor-facilities",
+          "label": "Oral motor facilities"
+        },
+        {
+          "id": "occupational-therapist-paraffin-bath",
+          "label": "Paraffin bath"
+        },
+        {
+          "id": "occupational-therapist-tens",
+          "label": "TENS"
+        },
+        {
+          "id": "occupational-therapist-therapeutic-pool",
+          "label": "Therapeutic pool"
+        },
+        {
+          "id": "occupational-therapist-ultrasound",
+          "label": "Ultrasound"
+        }
+      ]
+    },
+    {
+      "title": "Prosthetics/Orthotics",
+      "skills": [
+        {
+          "id": "occupational-therapist-ue-prosthetics",
+          "label": "UE prosthetics"
+        },
+        {
+          "id": "occupational-therapist-static-splints",
+          "label": "Static splints"
+        },
+        {
+          "id": "occupational-therapist-dynamic-splints",
+          "label": "Dynamic splints"
+        },
+        {
+          "id": "occupational-therapist-serial-casting",
+          "label": "Serial casting"
+        }
+      ]
+    },
+    {
+      "title": "Other",
+      "skills": [
+        {
+          "id": "occupational-therapist-burn-management",
+          "label": "Burn management"
+        },
+        {
+          "id": "occupational-therapist-cardiac-rehabilitation",
+          "label": "Cardiac rehabilitation"
+        },
+        {
+          "id": "occupational-therapist-cognitive-retraining-eb6d24be82",
+          "label": "Cognitive retraining"
+        },
+        {
+          "id": "occupational-therapist-computer-skills",
+          "label": "Computer skills"
+        },
+        {
+          "id": "occupational-therapist-fim-scoring",
+          "label": "FIM scoring"
+        },
+        {
+          "id": "occupational-therapist-geriatrics",
+          "label": "Geriatrics"
+        },
+        {
+          "id": "occupational-therapist-group-dynamics",
+          "label": "Group dynamics"
+        },
+        {
+          "id": "occupational-therapist-iep-skills",
+          "label": "IEP skills"
+        }
+      ]
+    },
+    {
+      "title": "Other - cont.",
+      "skills": [
+        {
+          "id": "occupational-therapist-inservice-education",
+          "label": "Inservice education"
+        },
+        {
+          "id": "occupational-therapist-job-task-analysis",
+          "label": "Job task analysis"
+        },
+        {
+          "id": "occupational-therapist-therapeutic-media",
+          "label": "Therapeutic media"
+        },
+        {
+          "id": "occupational-therapist-knowledge-of-payment-sources",
+          "label": "Knowledge of payment sources"
+        },
+        {
+          "id": "occupational-therapist-medicare",
+          "label": "Medicare"
+        },
+        {
+          "id": "occupational-therapist-medicaid",
+          "label": "Medicaid"
+        },
+        {
+          "id": "occupational-therapist-mds",
+          "label": "MDS"
+        }
+      ]
+    },
+    {
+      "title": "General Skills",
+      "skills": [
+        {
+          "id": "occupational-therapist-patient-family-teaching",
+          "label": "Patient/family teaching"
+        },
+        {
+          "id": "occupational-therapist-patients-in-isolation",
+          "label": "Patients in isolation"
+        },
+        {
+          "id": "occupational-therapist-patients-in-restraints",
+          "label": "Patients in restraints"
+        },
+        {
+          "id": "occupational-therapist-initial-evaluation",
+          "label": "Initial evaluation"
+        },
+        {
+          "id": "occupational-therapist-lift-transfer-devices",
+          "label": "Lift/transfer devices"
+        },
+        {
+          "id": "occupational-therapist-specialty-beds",
+          "label": "Specialty beds"
+        },
+        {
+          "id": "occupational-therapist-end-of-life-care-palliative-care",
+          "label": "End of life care/palliative care"
+        },
+        {
+          "id": "occupational-therapist-cerner",
+          "label": "Cerner"
+        },
+        {
+          "id": "occupational-therapist-epic",
+          "label": "EPIC"
+        },
+        {
+          "id": "occupational-therapist-mckesson",
+          "label": "McKesson"
+        },
+        {
+          "id": "occupational-therapist-meditech",
+          "label": "Meditech"
+        },
+        {
+          "id": "occupational-therapist-accurate-patient-identification",
+          "label": "Accurate patient identification"
+        },
+        {
+          "id": "occupational-therapist-pain-assessment-management",
+          "label": "Pain assessment & management"
+        },
+        {
+          "id": "occupational-therapist-infection-control",
+          "label": "Infection control"
+        },
+        {
+          "id": "occupational-therapist-universal-precautions",
+          "label": "Universal precautions"
+        },
+        {
+          "id": "occupational-therapist-care-of-patients-in-isolation",
+          "label": "Care of patients in isolation"
+        },
+        {
+          "id": "occupational-therapist-minimize-risk-of-falls",
+          "label": "Minimize risk of falls"
+        },
+        {
+          "id": "occupational-therapist-prevention-of-pressure-ulcers",
+          "label": "Prevention of pressure ulcers"
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Competencies",
+      "skills": [
+        {
+          "id": "occupational-therapist-infant-birth-to-1-year",
+          "label": "Infant (birth to 1 year)"
+        },
+        {
+          "id": "occupational-therapist-toddler-ages-1-3-years",
+          "label": "Toddler (ages 1-3 years)"
+        },
+        {
+          "id": "occupational-therapist-preschooler-ages-3-5-years",
+          "label": "Preschooler (ages 3-5 years)"
+        },
+        {
+          "id": "occupational-therapist-childhood-ages-6-12-years",
+          "label": "Childhood (ages 6-12 years)"
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Competencies - cont.",
+      "skills": [
+        {
+          "id": "occupational-therapist-adolescents-ages-12-21-years",
+          "label": "Adolescents (ages 12-21 years)"
+        },
+        {
+          "id": "occupational-therapist-young-adults-ages-21-39-years",
+          "label": "Young Adults (ages 21-39 years)"
+        },
+        {
+          "id": "occupational-therapist-adults-ages-40-64-years",
+          "label": "Adults (ages 40-64 years)"
+        },
+        {
+          "id": "occupational-therapist-older-adults-ages-65-79-years",
+          "label": "Older Adults (ages 65-79 years)"
+        },
+        {
+          "id": "occupational-therapist-elderly-ages-80-years",
+          "label": "Elderly (ages 80+ years)"
+        }
+      ]
+    }
+  ]
+}

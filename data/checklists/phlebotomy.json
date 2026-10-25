@@ -1,0 +1,175 @@
+{
+  "id": "phlebotomy",
+  "slug": "phlebotomy",
+  "title": "Phlebotomy Competency",
+  "category": "Allied/Other",
+  "description": "Skills checklist covering Phlebotomy Competency.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "Preparation",
+      "skills": [
+        {
+          "id": "phlebotomy-introduces-self-to-patient-and-explains-blood-tests-have-been-ordered-by-physician",
+          "label": "Introduces self to patient and explains blood tests have been ordered by physician."
+        },
+        {
+          "id": "phlebotomy-identifies-the-patient-with-two-unique-identifiers-armband-ask-for-name-dob-compare-patient-id-information-with-barcode-label",
+          "label": "Identifies the patient with two unique identifiers (armband, ask for name & DOB). Compare patient ID information with barcode label."
+        },
+        {
+          "id": "phlebotomy-checks-testing-requirements-ie-fasting",
+          "label": "Checks testing requirements (ie fasting)."
+        },
+        {
+          "id": "phlebotomy-prepares-supplies-and-tube-selection",
+          "label": "Prepares supplies and tube selection."
+        },
+        {
+          "id": "phlebotomy-washes-hand-dons-gloves",
+          "label": "Washes hand, dons gloves."
+        }
+      ]
+    },
+    {
+      "title": "Getting Started",
+      "skills": [
+        {
+          "id": "phlebotomy-positions-patient-and-applies-tourniquet",
+          "label": "Positions Patient and applies tourniquet."
+        },
+        {
+          "id": "phlebotomy-palpates-antecubital-area-to-select-venipuncture-site",
+          "label": "Palpates antecubital area to select venipuncture site."
+        },
+        {
+          "id": "phlebotomy-properly-cleanses-venipuncture-site",
+          "label": "Properly cleanses venipuncture site."
+        }
+      ]
+    },
+    {
+      "title": "Sample Collection",
+      "skills": [
+        {
+          "id": "phlebotomy-stablizes-vein",
+          "label": "Stablizes vein."
+        },
+        {
+          "id": "phlebotomy-inserts-needle-bevel-up",
+          "label": "Inserts needle, bevel up."
+        },
+        {
+          "id": "phlebotomy-smoothly-pushes-tube-s-into-holder-without-changing-needle-position",
+          "label": "Smoothly pushes tube(s) into holder without changing needle position."
+        },
+        {
+          "id": "phlebotomy-adjusts-needle-if-necessary-to-obtain-flow-then-stablizes-vacutainer",
+          "label": "Adjusts needle, if necessary, to obtain flow then stablizes vacutainer."
+        },
+        {
+          "id": "phlebotomy-releases-tourniquet-as-blood-begins-to-flow",
+          "label": "Releases tourniquet as blood begins to flow."
+        },
+        {
+          "id": "phlebotomy-changes-vacutubes-without-changing-needle-position",
+          "label": "Changes vacutubes without changing needle position."
+        },
+        {
+          "id": "phlebotomy-fills-vacutubes-in-correct-order",
+          "label": "Fills vacutubes in correct order."
+        },
+        {
+          "id": "phlebotomy-mixes-anticoagulated-vacutubes-properly",
+          "label": "Mixes anticoagulated vacutubes properly."
+        },
+        {
+          "id": "phlebotomy-removes-last-tube-from-needle-before-withdrawing-needle",
+          "label": "Removes last tube from needle before withdrawing needle."
+        },
+        {
+          "id": "phlebotomy-withdraws-needle-from-arm-smoothly",
+          "label": "Withdraws needle from arm smoothly."
+        },
+        {
+          "id": "phlebotomy-applies-pressure-to-site-after-withdrawing-needle",
+          "label": "Applies pressure to site after withdrawing needle."
+        },
+        {
+          "id": "phlebotomy-disposes-of-needle-properly-and-safely-discards-tourniquet",
+          "label": "Disposes of needle properly and safely, Discards tourniquet."
+        }
+      ]
+    },
+    {
+      "title": "Handling & Processing",
+      "skills": [
+        {
+          "id": "phlebotomy-labels-tubes-immediately-ie-at-bedside",
+          "label": "Labels tubes immediately (ie at bedside)."
+        },
+        {
+          "id": "phlebotomy-legibly-completes-label-requisition-with-username-and-date-time-of-collection",
+          "label": "Legibly completes label/requisition with username and date/time of collection."
+        },
+        {
+          "id": "phlebotomy-observe-special-handling-requirements",
+          "label": "Observe special handling requirements."
+        },
+        {
+          "id": "phlebotomy-checks-puncture-site-to-ascertain-bleeding-has-stopped-applies-bandage",
+          "label": "Checks puncture site to ascertain bleeding has stopped. Applies bandage."
+        },
+        {
+          "id": "phlebotomy-places-tubes-into-biohazard-bag-label-s-requisiton-are-placed-in-sleeve-of-bag",
+          "label": "Places tubes into biohazard bag. Label(s)/requisiton are placed in sleeve of bag."
+        },
+        {
+          "id": "phlebotomy-removes-gloves-and-practice-hand-hygiene",
+          "label": "Removes gloves and practice hand hygiene."
+        },
+        {
+          "id": "phlebotomy-transport-specimens-to-lab-via-porter-or-pneumatic-tube-system-stats-are-sent-immediately",
+          "label": "Transport specimens to lab via porter or pneumatic tube system. STATs are sent immediately."
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Competencies",
+      "skills": [
+        {
+          "id": "phlebotomy-infant-birth-1-year",
+          "label": "Infant (Birth - 1 year)"
+        },
+        {
+          "id": "phlebotomy-preschooler-ages-2-5-years",
+          "label": "Preschooler (ages 2-5 years)"
+        },
+        {
+          "id": "phlebotomy-childhood-ages-6-12-years",
+          "label": "Childhood (ages 6-12 years)"
+        },
+        {
+          "id": "phlebotomy-adolescents-ages-13-21-years",
+          "label": "Adolescents (ages 13-21 years)"
+        },
+        {
+          "id": "phlebotomy-young-adults-ages-22-39-years",
+          "label": "Young Adults (ages 22-39 years)"
+        },
+        {
+          "id": "phlebotomy-adults-ages-40-64-years",
+          "label": "Adults (ages 40-64 years)"
+        },
+        {
+          "id": "phlebotomy-older-adults-ages-65-79-years",
+          "label": "Older Adults (ages 65-79 years)"
+        },
+        {
+          "id": "phlebotomy-elderly-ages-80-years",
+          "label": "Elderly (ages 80+ years)"
+        }
+      ]
+    }
+  ]
+}

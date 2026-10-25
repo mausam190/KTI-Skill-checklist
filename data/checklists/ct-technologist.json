@@ -1,0 +1,225 @@
+{
+  "id": "ct-technologist",
+  "slug": "ct-technologist",
+  "title": "CT Technologist",
+  "category": "Allied/Other",
+  "description": "Skills checklist covering CT Technologist.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "CT TECHNOLOGIST SKILLS",
+      "skills": [
+        {
+          "id": "ct-technologist-abdominal",
+          "label": "Abdominal"
+        },
+        {
+          "id": "ct-technologist-pancreas",
+          "label": "Pancreas"
+        },
+        {
+          "id": "ct-technologist-liver",
+          "label": "Liver"
+        },
+        {
+          "id": "ct-technologist-pelvis",
+          "label": "Pelvis"
+        },
+        {
+          "id": "ct-technologist-temporomandibular",
+          "label": "Temporomandibular"
+        },
+        {
+          "id": "ct-technologist-adrenal",
+          "label": "Adrenal"
+        },
+        {
+          "id": "ct-technologist-aorta",
+          "label": "Aorta"
+        },
+        {
+          "id": "ct-technologist-thorax",
+          "label": "Thorax"
+        },
+        {
+          "id": "ct-technologist-brain-ct-scans-contrast-non-contrast",
+          "label": "Brain CT Scans Contrast Non-contrast"
+        },
+        {
+          "id": "ct-technologist-chest",
+          "label": "Chest"
+        },
+        {
+          "id": "ct-technologist-orbit",
+          "label": "Orbit"
+        },
+        {
+          "id": "ct-technologist-pulmonary-embolism",
+          "label": "Pulmonary embolism"
+        },
+        {
+          "id": "ct-technologist-internal-auditory-canal",
+          "label": "Internal Auditory canal"
+        },
+        {
+          "id": "ct-technologist-facial-bone",
+          "label": "Facial Bone"
+        },
+        {
+          "id": "ct-technologist-sinus",
+          "label": "Sinus"
+        },
+        {
+          "id": "ct-technologist-mastoid-scan",
+          "label": "Mastoid Scan"
+        },
+        {
+          "id": "ct-technologist-neck-scans",
+          "label": "Neck Scans"
+        },
+        {
+          "id": "ct-technologist-thoracic-scans",
+          "label": "Thoracic Scans"
+        },
+        {
+          "id": "ct-technologist-cervical-spines",
+          "label": "Cervical Spines"
+        },
+        {
+          "id": "ct-technologist-lumbar-sacral-spine-scans",
+          "label": "Lumbar/Sacral Spine Scans"
+        },
+        {
+          "id": "ct-technologist-post-myelogram-scans",
+          "label": "Post Myelogram scans"
+        },
+        {
+          "id": "ct-technologist-trauma-spinal-scans",
+          "label": "Trauma Spinal scans"
+        },
+        {
+          "id": "ct-technologist-upper-extremity-scans",
+          "label": "Upper extremity scans"
+        },
+        {
+          "id": "ct-technologist-lower-extremity-scans",
+          "label": "Lower extremity scans"
+        },
+        {
+          "id": "ct-technologist-renal-ct-renal-cyst-puncture",
+          "label": "Renal CT Renal cyst puncture"
+        },
+        {
+          "id": "ct-technologist-spin-echo-images",
+          "label": "Spin-echo images"
+        },
+        {
+          "id": "ct-technologist-surface-coils",
+          "label": "Surface coils"
+        },
+        {
+          "id": "ct-technologist-biopsy-procedures",
+          "label": "Biopsy procedures"
+        },
+        {
+          "id": "ct-technologist-gradient-echo-imaging",
+          "label": "Gradient Echo imaging"
+        },
+        {
+          "id": "ct-technologist-ct-guided-thoracic-drainage-s-abdominal-drainages",
+          "label": "CT guided Thoracic drainage’s, abdominal drainages."
+        },
+        {
+          "id": "ct-technologist-pediatric-head-ct-scans",
+          "label": "Pediatric Head CT Scans"
+        },
+        {
+          "id": "ct-technologist-pediatric-thoracic-and-abdominal-ct-scans",
+          "label": "Pediatric thoracic and abdominal CT Scans"
+        },
+        {
+          "id": "ct-technologist-quality-improvement-studies-participation",
+          "label": "Quality improvement studies/participation."
+        }
+      ]
+    },
+    {
+      "title": "EQUIPMENT USAGE:",
+      "skills": [
+        {
+          "id": "ct-technologist-general-electric",
+          "label": "General Electric"
+        },
+        {
+          "id": "ct-technologist-hitachi",
+          "label": "Hitachi"
+        },
+        {
+          "id": "ct-technologist-kodak-processor",
+          "label": "Kodak Processor"
+        },
+        {
+          "id": "ct-technologist-siemens",
+          "label": "Siemens"
+        },
+        {
+          "id": "ct-technologist-phillips",
+          "label": "Phillips"
+        },
+        {
+          "id": "ct-technologist-high-speed-advantage",
+          "label": "High speed Advantage"
+        },
+        {
+          "id": "ct-technologist-radiation-badge-ppe",
+          "label": "Radiation badge/ PPE"
+        },
+        {
+          "id": "ct-technologist-hewlett-packard",
+          "label": "Hewlett Packard"
+        },
+        {
+          "id": "ct-technologist-other-list",
+          "label": "Other (list):"
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Competencies",
+      "skills": [
+        {
+          "id": "ct-technologist-infant-birth-1-year",
+          "label": "Infant (Birth - 1 year)"
+        },
+        {
+          "id": "ct-technologist-preschooler-ages-2-5-years",
+          "label": "Preschooler (ages 2-5 years)"
+        },
+        {
+          "id": "ct-technologist-childhood-ages-6-12-years",
+          "label": "Childhood (ages 6-12 years)"
+        },
+        {
+          "id": "ct-technologist-adolescents-ages-13-21-years",
+          "label": "Adolescents (ages 13-21 years)"
+        },
+        {
+          "id": "ct-technologist-young-adults-ages-22-39-years",
+          "label": "Young Adults (ages 22-39 years)"
+        },
+        {
+          "id": "ct-technologist-adults-ages-40-64-years",
+          "label": "Adults (ages 40-64 years)"
+        },
+        {
+          "id": "ct-technologist-older-adults-ages-65-79-years",
+          "label": "Older Adults (ages 65-79 years)"
+        },
+        {
+          "id": "ct-technologist-elderly-ages-80-years",
+          "label": "Elderly (ages 80+ years)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,585 @@
+{
+  "id": "pediatrics",
+  "slug": "pediatrics",
+  "title": "Pediatric",
+  "category": "Nurse",
+  "description": "Skills checklist covering Pediatric.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "WORK SETTINGS",
+      "skills": [
+        {
+          "id": "pediatrics-pediatric-medsurg",
+          "label": "Pediatric MedSurg"
+        },
+        {
+          "id": "pediatrics-pediatric-step-down-telemetry",
+          "label": "Pediatric Step Down/Telemetry"
+        },
+        {
+          "id": "pediatrics-pediatric-oncology",
+          "label": "Pediatric Oncology"
+        },
+        {
+          "id": "pediatrics-pediatric-ortho",
+          "label": "Pediatric Ortho"
+        },
+        {
+          "id": "pediatrics-pediatric-neuro",
+          "label": "Pediatric Neuro"
+        }
+      ]
+    },
+    {
+      "title": "CARDIOVASCULAR",
+      "skills": [
+        {
+          "id": "pediatrics-congenital-heart-disease-repair",
+          "label": "Congenital Heart Disease/Repair"
+        },
+        {
+          "id": "pediatrics-pre-cardiac-surgery",
+          "label": "Pre Cardiac Surgery"
+        },
+        {
+          "id": "pediatrics-post-cardiac-surgery",
+          "label": "Post Cardiac Surgery"
+        },
+        {
+          "id": "pediatrics-heart-sounds",
+          "label": "Heart Sounds"
+        }
+      ]
+    },
+    {
+      "title": "PULMONARY",
+      "skills": [
+        {
+          "id": "pediatrics-reactive-airway-disease",
+          "label": "Reactive Airway Disease"
+        },
+        {
+          "id": "pediatrics-rsv",
+          "label": "RSV"
+        },
+        {
+          "id": "pediatrics-tuberculosis",
+          "label": "Tuberculosis"
+        },
+        {
+          "id": "pediatrics-esophageal-atresia",
+          "label": "Esophageal Atresia"
+        },
+        {
+          "id": "pediatrics-epiglottitis",
+          "label": "Epiglottitis"
+        },
+        {
+          "id": "pediatrics-tonsillitis",
+          "label": "Tonsillitis"
+        },
+        {
+          "id": "pediatrics-laryngotracheobronchitis-croup",
+          "label": "Laryngotracheobronchitis (Croup)"
+        },
+        {
+          "id": "pediatrics-ent-surgery",
+          "label": "ENT Surgery"
+        },
+        {
+          "id": "pediatrics-oxygen-delivery-systems",
+          "label": "Oxygen Delivery Systems"
+        },
+        {
+          "id": "pediatrics-tracheostomy-management",
+          "label": "Tracheostomy Management"
+        },
+        {
+          "id": "pediatrics-oral-suctioning",
+          "label": "Oral Suctioning"
+        },
+        {
+          "id": "pediatrics-deep-suctioning",
+          "label": "Deep Suctioning"
+        },
+        {
+          "id": "pediatrics-management-of-chest-tubes",
+          "label": "Management of Chest Tubes"
+        },
+        {
+          "id": "pediatrics-apnea-monitor",
+          "label": "Apnea Monitor"
+        },
+        {
+          "id": "pediatrics-home-ventilator-therapy",
+          "label": "Home Ventilator Therapy"
+        }
+      ]
+    },
+    {
+      "title": "NEUROLOGIC/ORTHOPEDIC",
+      "skills": [
+        {
+          "id": "pediatrics-brain-injury",
+          "label": "Brain Injury"
+        },
+        {
+          "id": "pediatrics-spinal-cord-injury",
+          "label": "Spinal Cord Injury"
+        },
+        {
+          "id": "pediatrics-seizure-disorders",
+          "label": "Seizure Disorders"
+        },
+        {
+          "id": "pediatrics-meningitis",
+          "label": "Meningitis"
+        },
+        {
+          "id": "pediatrics-neuromuscular-disease",
+          "label": "Neuromuscular Disease"
+        },
+        {
+          "id": "pediatrics-extremity-fracture-cast",
+          "label": "Extremity Fracture/Cast"
+        },
+        {
+          "id": "pediatrics-post-vertebral-surgery",
+          "label": "Post Vertebral Surgery"
+        },
+        {
+          "id": "pediatrics-traction-general",
+          "label": "Traction - General"
+        },
+        {
+          "id": "pediatrics-traction-halo",
+          "label": "Traction - Halo"
+        },
+        {
+          "id": "pediatrics-pin-care",
+          "label": "Pin Care"
+        },
+        {
+          "id": "pediatrics-vp-shunts-internal-external",
+          "label": "VP Shunts/Internal/External"
+        }
+      ]
+    },
+    {
+      "title": "GASTROINTESTINAL",
+      "skills": [
+        {
+          "id": "pediatrics-cleft-lip-palate",
+          "label": "Cleft Lip/Palate"
+        },
+        {
+          "id": "pediatrics-inflammatory-bowel-disease",
+          "label": "Inflammatory Bowel Disease"
+        },
+        {
+          "id": "pediatrics-colostomy-ileostomy",
+          "label": "Colostomy/Ileostomy"
+        },
+        {
+          "id": "pediatrics-surgical-drains",
+          "label": "Surgical Drains"
+        },
+        {
+          "id": "pediatrics-failure-to-thrive",
+          "label": "Failure to Thrive"
+        },
+        {
+          "id": "pediatrics-feeding-intolerance",
+          "label": "Feeding Intolerance"
+        },
+        {
+          "id": "pediatrics-gastroenteritis-dehydration",
+          "label": "Gastroenteritis/Dehydration"
+        },
+        {
+          "id": "pediatrics-bowel-obstruction",
+          "label": "Bowel Obstruction"
+        },
+        {
+          "id": "pediatrics-short-gut-syndrome",
+          "label": "Short Gut Syndrome"
+        },
+        {
+          "id": "pediatrics-breastfeeding-support-handling-of-breast-milk",
+          "label": "Breastfeeding Support/Handling of Breast Milk"
+        }
+      ]
+    },
+    {
+      "title": "RENAL/GENITOURINARY",
+      "skills": [
+        {
+          "id": "pediatrics-circumcision",
+          "label": "Circumcision"
+        },
+        {
+          "id": "pediatrics-testicular-torsion",
+          "label": "Testicular Torsion"
+        },
+        {
+          "id": "pediatrics-glomerulonephritis",
+          "label": "Glomerulonephritis"
+        },
+        {
+          "id": "pediatrics-renal-failure",
+          "label": "Renal Failure"
+        },
+        {
+          "id": "pediatrics-renal-transplant",
+          "label": "Renal Transplant"
+        },
+        {
+          "id": "pediatrics-urinary-retention",
+          "label": "Urinary Retention"
+        },
+        {
+          "id": "pediatrics-bladder-scan",
+          "label": "Bladder Scan"
+        },
+        {
+          "id": "pediatrics-insertion-management-of-bladder-catheters",
+          "label": "Insertion/Management of Bladder Catheters"
+        },
+        {
+          "id": "pediatrics-management-of-suprapubic-catheters",
+          "label": "Management of Suprapubic Catheters"
+        }
+      ]
+    },
+    {
+      "title": "ENDOCRINE/METABOLIC",
+      "skills": [
+        {
+          "id": "pediatrics-diabetes-hypo-hyperglycemia",
+          "label": "Diabetes - Hypo/Hyperglycemia"
+        },
+        {
+          "id": "pediatrics-diabetic-ketoacidosis",
+          "label": "Diabetic Ketoacidosis"
+        },
+        {
+          "id": "pediatrics-iv-insulin-pumps",
+          "label": "IV Insulin Pumps"
+        },
+        {
+          "id": "pediatrics-indwelling-insulin-pumps",
+          "label": "Indwelling Insulin Pumps"
+        },
+        {
+          "id": "pediatrics-hyperbilirubinemia",
+          "label": "Hyperbilirubinemia"
+        },
+        {
+          "id": "pediatrics-bili-bed",
+          "label": "Bili Bed"
+        }
+      ]
+    },
+    {
+      "title": "ONCOLOGY",
+      "skills": [
+        {
+          "id": "pediatrics-chemotherapy-administration",
+          "label": "Chemotherapy Administration"
+        },
+        {
+          "id": "pediatrics-hodgkin-s-disease",
+          "label": "Hodgkin's Disease"
+        },
+        {
+          "id": "pediatrics-hemophilia",
+          "label": "Hemophilia"
+        },
+        {
+          "id": "pediatrics-sickle-cell-anemia",
+          "label": "Sickle Cell Anemia"
+        },
+        {
+          "id": "pediatrics-leukemia",
+          "label": "Leukemia"
+        },
+        {
+          "id": "pediatrics-solid-tumors",
+          "label": "Solid Tumors"
+        },
+        {
+          "id": "pediatrics-bone-marrow-transplant",
+          "label": "Bone Marrow Transplant"
+        }
+      ]
+    },
+    {
+      "title": "INFECTIOUS DISEASE",
+      "skills": [
+        {
+          "id": "pediatrics-childhood-communicable-diseases",
+          "label": "Childhood Communicable Diseases"
+        },
+        {
+          "id": "pediatrics-hepatitis",
+          "label": "Hepatitis"
+        },
+        {
+          "id": "pediatrics-hiv",
+          "label": "HIV"
+        },
+        {
+          "id": "pediatrics-kawasaki-disease",
+          "label": "Kawasaki Disease"
+        }
+      ]
+    },
+    {
+      "title": "MEDICATIONS",
+      "skills": [
+        {
+          "id": "pediatrics-pediatric-dosage-calculations",
+          "label": "Pediatric Dosage Calculations"
+        },
+        {
+          "id": "pediatrics-anti-hypertensives",
+          "label": "Anti-Hypertensives"
+        },
+        {
+          "id": "pediatrics-anticoagulants",
+          "label": "Anticoagulants"
+        },
+        {
+          "id": "pediatrics-anti-seizure-medications",
+          "label": "Anti-Seizure Medications"
+        },
+        {
+          "id": "pediatrics-benzodiazepines",
+          "label": "Benzodiazepines"
+        },
+        {
+          "id": "pediatrics-digoxin",
+          "label": "Digoxin"
+        },
+        {
+          "id": "pediatrics-diurectics",
+          "label": "Diurectics"
+        },
+        {
+          "id": "pediatrics-emergency-medications",
+          "label": "Emergency Medications"
+        },
+        {
+          "id": "pediatrics-inhaled-medications",
+          "label": "Inhaled Medications"
+        },
+        {
+          "id": "pediatrics-insulin",
+          "label": "Insulin"
+        },
+        {
+          "id": "pediatrics-narcotics-opioid-analgesics-iv-oral-injection",
+          "label": "Narcotics/Opioid Analgesics (IV/Oral/Injection)"
+        },
+        {
+          "id": "pediatrics-non-opioid-analgesics-iv-oral-injection",
+          "label": "Non-Opioid Analgesics (IV/Oral/Injection)"
+        },
+        {
+          "id": "pediatrics-procedural-sedation-recovery",
+          "label": "Procedural Sedation - Recovery"
+        },
+        {
+          "id": "pediatrics-reversal-agents",
+          "label": "Reversal Agents"
+        },
+        {
+          "id": "pediatrics-steroids-iv-oral-inhaled",
+          "label": "Steroids (IV/Oral/Inhaled)"
+        },
+        {
+          "id": "pediatrics-automated-medication-dispensing-i-e-pyxis-omnicell",
+          "label": "Automated Medication Dispensing (i.e. Pyxis, Omnicell)"
+        }
+      ]
+    },
+    {
+      "title": "IV THERAPY",
+      "skills": [
+        {
+          "id": "pediatrics-starting-ivs",
+          "label": "Starting Ivs"
+        },
+        {
+          "id": "pediatrics-central-line-blood-draw",
+          "label": "Central Line Blood Draw"
+        },
+        {
+          "id": "pediatrics-central-line-implanted-line-care",
+          "label": "Central Line/Implanted Line Care"
+        },
+        {
+          "id": "pediatrics-tpn-lipids",
+          "label": "TPN/Lipids"
+        },
+        {
+          "id": "pediatrics-blood-product-administration",
+          "label": "Blood Product Administration"
+        },
+        {
+          "id": "pediatrics-administration-of-chemotherapy",
+          "label": "Administration of Chemotherapy"
+        }
+      ]
+    },
+    {
+      "title": "CARDIAC MONITORING & EMERG. RESPONSE",
+      "skills": [
+        {
+          "id": "pediatrics-pediatric-early-warning-score-pews-rapid-response-team",
+          "label": "Pediatric Early Warning Score (PEWS)/Rapid Response Team"
+        },
+        {
+          "id": "pediatrics-dysrhythmia-interpretation",
+          "label": "Dysrhythmia Interpretation"
+        },
+        {
+          "id": "pediatrics-dysrhythmia-management",
+          "label": "Dysrhythmia Management"
+        }
+      ]
+    },
+    {
+      "title": "PROFESSIONAL KNOWLEDGE AND SKILLS",
+      "skills": [
+        {
+          "id": "pediatrics-national-patient-safety-goals-core-measures",
+          "label": "National Patient Safety Goals/Core Measures"
+        },
+        {
+          "id": "pediatrics-recognize-report-signs-of-abuse",
+          "label": "Recognize/Report Signs of Abuse"
+        },
+        {
+          "id": "pediatrics-fall-risk-assessment-prevention",
+          "label": "Fall Risk Assessment/Prevention"
+        },
+        {
+          "id": "pediatrics-pressure-ulcer-risk-assessment-prevention",
+          "label": "Pressure Ulcer Risk Assessment/Prevention"
+        },
+        {
+          "id": "pediatrics-restraints-use-of-least-restrictive-device",
+          "label": "Restraints/Use of Least Restrictive Device"
+        },
+        {
+          "id": "pediatrics-normal-growth-and-development",
+          "label": "Normal Growth and Development"
+        },
+        {
+          "id": "pediatrics-age-specific-population-based-care",
+          "label": "Age Specific/Population Based Care"
+        },
+        {
+          "id": "pediatrics-patient-family-teaching",
+          "label": "Patient Family Teaching"
+        },
+        {
+          "id": "pediatrics-isolation-precautions",
+          "label": "Isolation Precautions"
+        },
+        {
+          "id": "pediatrics-infection-prevention",
+          "label": "Infection Prevention"
+        },
+        {
+          "id": "pediatrics-reporting-communicable-diseases",
+          "label": "Reporting Communicable Diseases"
+        },
+        {
+          "id": "pediatrics-pain-assessment-management",
+          "label": "Pain Assessment & Management"
+        },
+        {
+          "id": "pediatrics-charge-experience",
+          "label": "Charge Experience"
+        }
+      ]
+    },
+    {
+      "title": "EMR",
+      "skills": [
+        {
+          "id": "pediatrics-epic",
+          "label": "Epic"
+        },
+        {
+          "id": "pediatrics-cerner",
+          "label": "Cerner"
+        },
+        {
+          "id": "pediatrics-eclipsys",
+          "label": "Eclipsys"
+        },
+        {
+          "id": "pediatrics-mckesson",
+          "label": "McKesson"
+        },
+        {
+          "id": "pediatrics-meditech",
+          "label": "Meditech"
+        },
+        {
+          "id": "pediatrics-other-computerized-system",
+          "label": "Other Computerized System"
+        },
+        {
+          "id": "pediatrics-computerized-physician-order-entry",
+          "label": "Computerized Physician Order Entry"
+        },
+        {
+          "id": "pediatrics-bar-coding-for-medication-administration",
+          "label": "Bar Coding for Medication Administration"
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Competencies",
+      "skills": [
+        {
+          "id": "pediatrics-infant-birth-1-year",
+          "label": "Infant (Birth - 1 year)"
+        },
+        {
+          "id": "pediatrics-preschooler-ages-2-5-years",
+          "label": "Preschooler (ages 2-5 years)"
+        },
+        {
+          "id": "pediatrics-childhood-ages-6-12-years",
+          "label": "Childhood (ages 6-12 years)"
+        },
+        {
+          "id": "pediatrics-adolescents-ages-13-21-years",
+          "label": "Adolescents (ages 13-21 years)"
+        },
+        {
+          "id": "pediatrics-young-adults-ages-22-39-years",
+          "label": "Young Adults (ages 22-39 years)"
+        },
+        {
+          "id": "pediatrics-adults-ages-40-64-years",
+          "label": "Adults (ages 40-64 years)"
+        },
+        {
+          "id": "pediatrics-older-adults-ages-65-79-years",
+          "label": "Older Adults (ages 65-79 years)"
+        },
+        {
+          "id": "pediatrics-elderly-ages-80-years",
+          "label": "Elderly (ages 80+ years)"
+        }
+      ]
+    }
+  ]
+}

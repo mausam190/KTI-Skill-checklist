@@ -1,0 +1,719 @@
+{
+  "id": "emergency-department",
+  "slug": "emergency-department",
+  "title": "Emergency Department",
+  "category": "Nurse",
+  "description": "Skills checklist covering Emergency Department.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "WORK SETTINGS",
+      "skills": [
+        {
+          "id": "emergency-department-level-i-trauma-center",
+          "label": "Level I Trauma Center"
+        },
+        {
+          "id": "emergency-department-level-ii-trauma-center",
+          "label": "Level II Trauma Center"
+        },
+        {
+          "id": "emergency-department-non-trauma-center-emergency-department",
+          "label": "Non-Trauma Center Emergency Department"
+        },
+        {
+          "id": "emergency-department-pediatric-emergency-department",
+          "label": "Pediatric Emergency Department"
+        },
+        {
+          "id": "emergency-department-emergency-department-combined-adult-pediatric",
+          "label": "Emergency Department - Combined Adult/Pediatric"
+        },
+        {
+          "id": "emergency-department-critical-care-transport",
+          "label": "Critical Care Transport"
+        }
+      ]
+    },
+    {
+      "title": "CARDIAC",
+      "skills": [
+        {
+          "id": "emergency-department-acute-coronary-syndrome",
+          "label": "Acute Coronary Syndrome"
+        },
+        {
+          "id": "emergency-department-congestive-heart-failure-pulmonary-edema",
+          "label": "Congestive Heart Failure/Pulmonary Edema"
+        },
+        {
+          "id": "emergency-department-aneurysm",
+          "label": "Aneurysm"
+        },
+        {
+          "id": "emergency-department-cardioversion",
+          "label": "Cardioversion"
+        },
+        {
+          "id": "emergency-department-transcutaneous-pacemaker",
+          "label": "Transcutaneous Pacemaker"
+        },
+        {
+          "id": "emergency-department-heart-sound",
+          "label": "Heart Sound"
+        }
+      ]
+    },
+    {
+      "title": "PULMONARY",
+      "skills": [
+        {
+          "id": "emergency-department-respiratory-failure",
+          "label": "Respiratory Failure"
+        },
+        {
+          "id": "emergency-department-copd-asthma",
+          "label": "COPD/Asthma"
+        },
+        {
+          "id": "emergency-department-aspiration",
+          "label": "Aspiration"
+        },
+        {
+          "id": "emergency-department-pneumonia",
+          "label": "Pneumonia"
+        },
+        {
+          "id": "emergency-department-pneumo-hemothorax",
+          "label": "Pneumo/Hemothorax"
+        },
+        {
+          "id": "emergency-department-chest-tube-insertion-management",
+          "label": "Chest Tube Insertion/Management"
+        },
+        {
+          "id": "emergency-department-pulmonary-embolism",
+          "label": "Pulmonary Embolism"
+        },
+        {
+          "id": "emergency-department-tuberculosis",
+          "label": "Tuberculosis"
+        },
+        {
+          "id": "emergency-department-external-cpap-bipap",
+          "label": "External CPAP/BiPAP"
+        },
+        {
+          "id": "emergency-department-intubation",
+          "label": "Intubation"
+        },
+        {
+          "id": "emergency-department-ventilated-patients",
+          "label": "Ventilated Patients"
+        },
+        {
+          "id": "emergency-department-abg-interpretation",
+          "label": "ABG Interpretation"
+        }
+      ]
+    },
+    {
+      "title": "NEUROLOGICAL",
+      "skills": [
+        {
+          "id": "emergency-department-cva",
+          "label": "CVA"
+        },
+        {
+          "id": "emergency-department-stroke-scale",
+          "label": "Stroke Scale"
+        },
+        {
+          "id": "emergency-department-brain-injury",
+          "label": "Brain Injury"
+        },
+        {
+          "id": "emergency-department-glascow-coma-scale",
+          "label": "Glascow Coma Scale"
+        },
+        {
+          "id": "emergency-department-spinal-cord-injury",
+          "label": "Spinal Cord Injury"
+        },
+        {
+          "id": "emergency-department-meningitis",
+          "label": "Meningitis"
+        },
+        {
+          "id": "emergency-department-seizures",
+          "label": "Seizures"
+        }
+      ]
+    },
+    {
+      "title": "ORTHOPEDICS",
+      "skills": [
+        {
+          "id": "emergency-department-fractures-casting",
+          "label": "Fractures/Casting"
+        },
+        {
+          "id": "emergency-department-open-complex-fractures",
+          "label": "Open/Complex Fractures"
+        },
+        {
+          "id": "emergency-department-apply-manage-splints",
+          "label": "Apply/Manage Splints"
+        },
+        {
+          "id": "emergency-department-circulation-checks",
+          "label": "Circulation Checks"
+        }
+      ]
+    },
+    {
+      "title": "GASTROINTESTINAL",
+      "skills": [
+        {
+          "id": "emergency-department-gi-bleeding",
+          "label": "GI Bleeding"
+        },
+        {
+          "id": "emergency-department-liver-disease",
+          "label": "Liver Disease"
+        },
+        {
+          "id": "emergency-department-gi-obstruction",
+          "label": "GI Obstruction"
+        },
+        {
+          "id": "emergency-department-abdominal-pain-distress",
+          "label": "Abdominal Pain/Distress"
+        },
+        {
+          "id": "emergency-department-gastric-tubes",
+          "label": "Gastric Tubes"
+        }
+      ]
+    },
+    {
+      "title": "RENAL/GU",
+      "skills": [
+        {
+          "id": "emergency-department-acute-renal-failure",
+          "label": "Acute Renal Failure"
+        },
+        {
+          "id": "emergency-department-renal-calculi",
+          "label": "Renal Calculi"
+        },
+        {
+          "id": "emergency-department-renal-trauma",
+          "label": "Renal Trauma"
+        },
+        {
+          "id": "emergency-department-testicular-torsion",
+          "label": "Testicular Torsion"
+        }
+      ]
+    },
+    {
+      "title": "ENDOCRINE",
+      "skills": [
+        {
+          "id": "emergency-department-hypoglycemia",
+          "label": "Hypoglycemia"
+        },
+        {
+          "id": "emergency-department-hyperglycemia",
+          "label": "Hyperglycemia"
+        },
+        {
+          "id": "emergency-department-dka",
+          "label": "DKA"
+        }
+      ]
+    },
+    {
+      "title": "WOUND MANAGEMENT",
+      "skills": [
+        {
+          "id": "emergency-department-skin-integrity-assessment",
+          "label": "Skin Integrity Assessment"
+        },
+        {
+          "id": "emergency-department-wound-repair",
+          "label": "Wound Repair"
+        }
+      ]
+    },
+    {
+      "title": "SHOCK/TRAUMA",
+      "skills": [
+        {
+          "id": "emergency-department-some-items-are-covered-in-system-specific-areas",
+          "label": "Some items are covered in system specific areas."
+        },
+        {
+          "id": "emergency-department-injury-severity-score",
+          "label": "Injury Severity Score"
+        },
+        {
+          "id": "emergency-department-trauma-code",
+          "label": "Trauma Code"
+        },
+        {
+          "id": "emergency-department-trauma-team-member",
+          "label": "Trauma Team Member"
+        },
+        {
+          "id": "emergency-department-major-trauma",
+          "label": "Major Trauma"
+        },
+        {
+          "id": "emergency-department-traumatic-amputation",
+          "label": "Traumatic Amputation"
+        },
+        {
+          "id": "emergency-department-peritoneal-lavage",
+          "label": "Peritoneal Lavage"
+        },
+        {
+          "id": "emergency-department-hypovolemic-shock",
+          "label": "Hypovolemic Shock"
+        },
+        {
+          "id": "emergency-department-neurogenic-shock",
+          "label": "Neurogenic Shock"
+        },
+        {
+          "id": "emergency-department-anaphylactic-shock",
+          "label": "Anaphylactic Shock"
+        },
+        {
+          "id": "emergency-department-septic-shock",
+          "label": "Septic Shock"
+        },
+        {
+          "id": "emergency-department-cardiogenic-shock",
+          "label": "Cardiogenic Shock"
+        },
+        {
+          "id": "emergency-department-burns-2nd-degree",
+          "label": "Burns - 2nd Degree"
+        },
+        {
+          "id": "emergency-department-burns-3rd-degree",
+          "label": "Burns - 3rd Degree"
+        }
+      ]
+    },
+    {
+      "title": "INFECTIOUS DISEASE/IMMUNOSUPPRESSED PATIENTS",
+      "skills": [
+        {
+          "id": "emergency-department-contagious-infectious-patients",
+          "label": "Contagious/Infectious Patients"
+        },
+        {
+          "id": "emergency-department-isolation",
+          "label": "Isolation"
+        },
+        {
+          "id": "emergency-department-neutropenia-reverse-isolation",
+          "label": "Neutropenia/Reverse Isolation"
+        }
+      ]
+    },
+    {
+      "title": "WOMEN'S HEALTH",
+      "skills": [
+        {
+          "id": "emergency-department-placenta-abruptio-previa",
+          "label": "Placenta Abruptio/Previa"
+        },
+        {
+          "id": "emergency-department-precipitous-delivery",
+          "label": "Precipitous Delivery"
+        },
+        {
+          "id": "emergency-department-pregnancy-induced-hypertension",
+          "label": "Pregnancy Induced Hypertension"
+        },
+        {
+          "id": "emergency-department-fetal-heart-tones",
+          "label": "Fetal Heart Tones"
+        },
+        {
+          "id": "emergency-department-sexual-assault",
+          "label": "Sexual Assault"
+        },
+        {
+          "id": "emergency-department-reporting-acts-of-violence",
+          "label": "Reporting Acts of Violence"
+        }
+      ]
+    },
+    {
+      "title": "PEDIATRICS",
+      "skills": [
+        {
+          "id": "emergency-department-management-of-pediatric-emergency-patients",
+          "label": "Management of Pediatric Emergency Patients"
+        },
+        {
+          "id": "emergency-department-identification-reporting-abuse",
+          "label": "Identification/Reporting Abuse"
+        },
+        {
+          "id": "emergency-department-abdominal-pain",
+          "label": "Abdominal Pain"
+        },
+        {
+          "id": "emergency-department-epiglottitis",
+          "label": "Epiglottitis"
+        },
+        {
+          "id": "emergency-department-asthma-reactive-airway-disease",
+          "label": "Asthma/Reactive Airway Disease"
+        },
+        {
+          "id": "emergency-department-fractures",
+          "label": "Fractures"
+        },
+        {
+          "id": "emergency-department-head-spinal-injury",
+          "label": "Head/Spinal Injury"
+        },
+        {
+          "id": "emergency-department-poison-ingestion",
+          "label": "Poison Ingestion"
+        },
+        {
+          "id": "emergency-department-seizures-c30e33fffa",
+          "label": "Seizures"
+        },
+        {
+          "id": "emergency-department-sickle-cell-crisis",
+          "label": "Sickle Cell Crisis"
+        }
+      ]
+    },
+    {
+      "title": "PSYCHIATRIC",
+      "skills": [
+        {
+          "id": "emergency-department-acute-psychotic-patient",
+          "label": "Acute Psychotic Patient"
+        },
+        {
+          "id": "emergency-department-managing-violent-behavior",
+          "label": "Managing Violent Behavior"
+        },
+        {
+          "id": "emergency-department-drug-etoh-overdose-withdrawal",
+          "label": "Drug /ETOH Overdose/Withdrawal"
+        },
+        {
+          "id": "emergency-department-psychiatric-hold",
+          "label": "Psychiatric Hold"
+        },
+        {
+          "id": "emergency-department-suicidal-patient",
+          "label": "Suicidal Patient"
+        }
+      ]
+    },
+    {
+      "title": "MISCELLANEOUS",
+      "skills": [
+        {
+          "id": "emergency-department-bites-animal-snake-human",
+          "label": "Bites- Animal/Snake/Human"
+        },
+        {
+          "id": "emergency-department-hazardous-material-exposure",
+          "label": "Hazardous Material Exposure"
+        },
+        {
+          "id": "emergency-department-heat-exhaustion-stroke",
+          "label": "Heat Exhaustion/Stroke"
+        },
+        {
+          "id": "emergency-department-drowning",
+          "label": "Drowning"
+        }
+      ]
+    },
+    {
+      "title": "IV THERAPY",
+      "skills": [
+        {
+          "id": "emergency-department-starting-ivs",
+          "label": "Starting IVs"
+        },
+        {
+          "id": "emergency-department-central-line-placement",
+          "label": "Central Line Placement"
+        },
+        {
+          "id": "emergency-department-intraosseous-infusion",
+          "label": "Intraosseous Infusion"
+        },
+        {
+          "id": "emergency-department-blood-product-administration",
+          "label": "Blood Product Administration"
+        }
+      ]
+    },
+    {
+      "title": "MEDICATIONS",
+      "skills": [
+        {
+          "id": "emergency-department-anti-arrhythmics",
+          "label": "Anti-Arrhythmics"
+        },
+        {
+          "id": "emergency-department-anticoagulants-iv-oral-injection",
+          "label": "Anticoagulants (IV, oral, & injection)"
+        },
+        {
+          "id": "emergency-department-anti-hypertensives",
+          "label": "Anti-Hypertensives"
+        },
+        {
+          "id": "emergency-department-anti-psychotics",
+          "label": "Anti-Psychotics"
+        },
+        {
+          "id": "emergency-department-anti-seizure-medications",
+          "label": "Anti-Seizure Medications"
+        },
+        {
+          "id": "emergency-department-benzodiazepines",
+          "label": "Benzodiazepines"
+        },
+        {
+          "id": "emergency-department-continuous-iv-paralytics",
+          "label": "Continuous IV Paralytics"
+        },
+        {
+          "id": "emergency-department-continuous-iv-sedation",
+          "label": "Continuous IV Sedation"
+        },
+        {
+          "id": "emergency-department-procedural-sedation-administration",
+          "label": "Procedural Sedation - Administration"
+        },
+        {
+          "id": "emergency-department-emergency-medications",
+          "label": "Emergency Medications"
+        },
+        {
+          "id": "emergency-department-inhaled-medications",
+          "label": "Inhaled Medications"
+        },
+        {
+          "id": "emergency-department-insulin",
+          "label": "Insulin"
+        },
+        {
+          "id": "emergency-department-iv-vasopressors",
+          "label": "IV Vasopressors"
+        },
+        {
+          "id": "emergency-department-narcotics-opioid-analgesics-iv-oral-injection",
+          "label": "Narcotics/Opioid Analgesics (IV, oral, & injection)"
+        },
+        {
+          "id": "emergency-department-nitrates-oral-topical",
+          "label": "Nitrates (Oral & Topical)"
+        },
+        {
+          "id": "emergency-department-non-opioid-analgesics-iv-oral-injection",
+          "label": "Non-Opioid Analgesics (IV, Oral, & Injection)"
+        },
+        {
+          "id": "emergency-department-reversal-agents",
+          "label": "Reversal Agents"
+        },
+        {
+          "id": "emergency-department-thrombolytic-therapy",
+          "label": "Thrombolytic Therapy"
+        },
+        {
+          "id": "emergency-department-steroids-iv-oral-inhaled",
+          "label": "Steroids (IV, Oral, Inhaled)"
+        },
+        {
+          "id": "emergency-department-automated-medication-dispensing-i-e-pyxis-omnicell",
+          "label": "Automated Medication Dispensing (i.e. Pyxis, Omnicell)"
+        }
+      ]
+    },
+    {
+      "title": "CARDIAC MONITORING & EMERG. RESPONSE",
+      "skills": [
+        {
+          "id": "emergency-department-dysrhythmia-interpretation",
+          "label": "Dysrhythmia Interpretation"
+        },
+        {
+          "id": "emergency-department-dysrhythmia-management",
+          "label": "Dysrhythmia Management"
+        },
+        {
+          "id": "emergency-department-obtain-12-lead-ekg",
+          "label": "Obtain 12 Lead EKG"
+        },
+        {
+          "id": "emergency-department-interpret-12-lead-ekg",
+          "label": "Interpret 12 Lead EKG"
+        },
+        {
+          "id": "emergency-department-management-of-cardiac-arrest",
+          "label": "Management of Cardiac Arrest"
+        }
+      ]
+    },
+    {
+      "title": "PROFESSIONAL KNOWLEDGE AND SKILLS",
+      "skills": [
+        {
+          "id": "emergency-department-triage",
+          "label": "Triage"
+        },
+        {
+          "id": "emergency-department-ambulance-paramedic-radio",
+          "label": "Ambulance/Paramedic Radio"
+        },
+        {
+          "id": "emergency-department-charge-experience",
+          "label": "Charge Experience"
+        },
+        {
+          "id": "emergency-department-ama-procedures",
+          "label": "AMA procedures"
+        },
+        {
+          "id": "emergency-department-emtala",
+          "label": "EMTALA"
+        },
+        {
+          "id": "emergency-department-national-patient-safety-goals-core-measures",
+          "label": "National Patient Safety Goals/Core Measures"
+        },
+        {
+          "id": "emergency-department-fall-risk-assessment-prevention",
+          "label": "Fall Risk Assessment/Prevention"
+        },
+        {
+          "id": "emergency-department-pressure-ulcer-risk-assessment-prevention",
+          "label": "Pressure Ulcer Risk Assessment/Prevention"
+        },
+        {
+          "id": "emergency-department-restraints-use-of-least-restrictive-device",
+          "label": "Restraints/Use of Least Restrictive Device"
+        },
+        {
+          "id": "emergency-department-patient-family-teaching",
+          "label": "Patient/Family Teaching"
+        },
+        {
+          "id": "emergency-department-age-specific-population-based-care",
+          "label": "Age Specific/Population-Based Care"
+        },
+        {
+          "id": "emergency-department-isolation-precautions",
+          "label": "Isolation Precautions"
+        },
+        {
+          "id": "emergency-department-infection-prevention",
+          "label": "Infection Prevention"
+        },
+        {
+          "id": "emergency-department-pain-assessment-management",
+          "label": "Pain Assessment & Management"
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Competencies",
+      "skills": [
+        {
+          "id": "emergency-department-infant-birth-1-year",
+          "label": "Infant (Birth - 1 year)"
+        },
+        {
+          "id": "emergency-department-preschooler-ages-2-5-years",
+          "label": "Preschooler (ages 2-5 years)"
+        },
+        {
+          "id": "emergency-department-childhood-ages-6-12-years",
+          "label": "Childhood (ages 6-12 years)"
+        },
+        {
+          "id": "emergency-department-adolescents-ages-13-21-years",
+          "label": "Adolescents (ages 13-21 years)"
+        },
+        {
+          "id": "emergency-department-young-adults-ages-22-39-years",
+          "label": "Young Adults (ages 22-39 years)"
+        },
+        {
+          "id": "emergency-department-adults-ages-40-64-years",
+          "label": "Adults (ages 40-64 years)"
+        },
+        {
+          "id": "emergency-department-older-adults-ages-65-79-years",
+          "label": "Older Adults (ages 65-79 years)"
+        },
+        {
+          "id": "emergency-department-elderly-ages-80-years",
+          "label": "Elderly (ages 80+ years)"
+        }
+      ]
+    },
+    {
+      "title": "EMR",
+      "skills": [
+        {
+          "id": "emergency-department-epic",
+          "label": "Epic"
+        },
+        {
+          "id": "emergency-department-cerner",
+          "label": "Cerner"
+        },
+        {
+          "id": "emergency-department-eclipsys",
+          "label": "Eclipsys"
+        },
+        {
+          "id": "emergency-department-mckesson",
+          "label": "McKesson"
+        },
+        {
+          "id": "emergency-department-meditech",
+          "label": "Meditech"
+        },
+        {
+          "id": "emergency-department-allscripts",
+          "label": "Allscripts"
+        },
+        {
+          "id": "emergency-department-other-computerized-system",
+          "label": "Other Computerized System"
+        },
+        {
+          "id": "emergency-department-computerized-physician-order-entry",
+          "label": "Computerized Physician Order Entry"
+        },
+        {
+          "id": "emergency-department-bar-coding-for-medication-administration",
+          "label": "Bar Coding for Medication Administration"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,486 @@
+{
+  "id": "intermediate-care",
+  "slug": "intermediate-care",
+  "title": "Intermediate Care",
+  "category": "Nurse",
+  "description": "Skills checklist covering Intermediate Care.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "CARDIAC",
+      "skills": [
+        {
+          "id": "intermediate-care-acute-coronary-syndrome",
+          "label": "Acute Coronary Syndrome"
+        },
+        {
+          "id": "intermediate-care-congestive-heart-failure",
+          "label": "Congestive Heart Failure"
+        },
+        {
+          "id": "intermediate-care-post-open-heart-12-24-hours",
+          "label": "Post Open Heart (12-24 hours)"
+        },
+        {
+          "id": "intermediate-care-carotid-endarterectomy",
+          "label": "Carotid Endarterectomy"
+        },
+        {
+          "id": "intermediate-care-post-vascular-surgery",
+          "label": "Post Vascular Surgery"
+        },
+        {
+          "id": "intermediate-care-heart-transplant",
+          "label": "Heart Transplant"
+        },
+        {
+          "id": "intermediate-care-pacemaker-temporary-permanent",
+          "label": "Pacemaker - Temporary/Permanent"
+        },
+        {
+          "id": "intermediate-care-pacemaker-epicardial",
+          "label": "Pacemaker - Epicardial"
+        },
+        {
+          "id": "intermediate-care-sheath-removal",
+          "label": "Sheath Removal"
+        },
+        {
+          "id": "intermediate-care-heart-sounds",
+          "label": "Heart Sounds"
+        }
+      ]
+    },
+    {
+      "title": "PULMONARY",
+      "skills": [
+        {
+          "id": "intermediate-care-pneumonia",
+          "label": "Pneumonia"
+        },
+        {
+          "id": "intermediate-care-respiratory-distress",
+          "label": "Respiratory Distress"
+        },
+        {
+          "id": "intermediate-care-copd",
+          "label": "COPD"
+        },
+        {
+          "id": "intermediate-care-breath-sounds",
+          "label": "Breath Sounds"
+        },
+        {
+          "id": "intermediate-care-post-thoracic-surgery",
+          "label": "Post Thoracic Surgery"
+        },
+        {
+          "id": "intermediate-care-chest-tube-placement-management",
+          "label": "Chest Tube Placement & Management"
+        },
+        {
+          "id": "intermediate-care-trach-management",
+          "label": "Trach Management"
+        },
+        {
+          "id": "intermediate-care-modes-of-ventilation-ac-pc-simv-cpap",
+          "label": "Modes of Ventilation (AC/PC/SIMV/CPAP)"
+        },
+        {
+          "id": "intermediate-care-intubation-extubation",
+          "label": "Intubation/Extubation"
+        },
+        {
+          "id": "intermediate-care-external-cpap-bipap",
+          "label": "External CPAP/BiPAP"
+        },
+        {
+          "id": "intermediate-care-interpretation-of-arterial-blood-gases",
+          "label": "Interpretation of Arterial Blood Gases"
+        }
+      ]
+    },
+    {
+      "title": "NEUROLOGIC & PSYCHIATRIC",
+      "skills": [
+        {
+          "id": "intermediate-care-stroke-scale-assessment",
+          "label": "Stroke Scale Assessment"
+        },
+        {
+          "id": "intermediate-care-cva",
+          "label": "CVA"
+        },
+        {
+          "id": "intermediate-care-brain-injury",
+          "label": "Brain Injury"
+        },
+        {
+          "id": "intermediate-care-post-craniotomy",
+          "label": "Post Craniotomy"
+        },
+        {
+          "id": "intermediate-care-spinal-cord-injury",
+          "label": "Spinal Cord Injury"
+        },
+        {
+          "id": "intermediate-care-seizure-disorders",
+          "label": "Seizure Disorders"
+        },
+        {
+          "id": "intermediate-care-etoh-drug-withdrawal",
+          "label": "ETOH/Drug Withdrawal"
+        }
+      ]
+    },
+    {
+      "title": "GASTROINTESTINAL",
+      "skills": [
+        {
+          "id": "intermediate-care-gi-bleeding",
+          "label": "GI Bleeding"
+        },
+        {
+          "id": "intermediate-care-gi-surgery",
+          "label": "GI Surgery"
+        },
+        {
+          "id": "intermediate-care-liver-failure",
+          "label": "Liver Failure"
+        },
+        {
+          "id": "intermediate-care-pancreatitis",
+          "label": "Pancreatitis"
+        },
+        {
+          "id": "intermediate-care-liver-transplant",
+          "label": "Liver Transplant"
+        },
+        {
+          "id": "intermediate-care-pancreas-transplant",
+          "label": "Pancreas Transplant"
+        }
+      ]
+    },
+    {
+      "title": "RENAL/GENITOURINARY",
+      "skills": [
+        {
+          "id": "intermediate-care-renal-failure",
+          "label": "Renal Failure"
+        },
+        {
+          "id": "intermediate-care-renal-surgery",
+          "label": "Renal Surgery"
+        },
+        {
+          "id": "intermediate-care-renal-transplant",
+          "label": "Renal Transplant"
+        },
+        {
+          "id": "intermediate-care-arteriovenous-fistula-shunt",
+          "label": "Arteriovenous Fistula/Shunt"
+        },
+        {
+          "id": "intermediate-care-nephrostomy-tubes",
+          "label": "Nephrostomy Tubes"
+        },
+        {
+          "id": "intermediate-care-peritoneal-dialysis",
+          "label": "Peritoneal Dialysis"
+        }
+      ]
+    },
+    {
+      "title": "ENDOCRINE METABOLIC",
+      "skills": [
+        {
+          "id": "intermediate-care-diabetes-hypo-hyperglycemic-crisis",
+          "label": "Diabetes - Hypo/Hyperglycemic Crisis"
+        },
+        {
+          "id": "intermediate-care-pituitary-disorders",
+          "label": "Pituitary Disorders"
+        },
+        {
+          "id": "intermediate-care-iv-insulin-protocols",
+          "label": "IV Insulin Protocols"
+        },
+        {
+          "id": "intermediate-care-indwelling-insulin-pumps",
+          "label": "Indwelling Insulin Pumps"
+        }
+      ]
+    },
+    {
+      "title": "MEDICATIONS",
+      "skills": [
+        {
+          "id": "intermediate-care-anti-arrhythmics",
+          "label": "Anti- Arrhythmics"
+        },
+        {
+          "id": "intermediate-care-anticoagulants-iv-oral-injection",
+          "label": "Anticoagulants (IV, oral & injection)"
+        },
+        {
+          "id": "intermediate-care-anti-hypertensives",
+          "label": "Anti-Hypertensives"
+        },
+        {
+          "id": "intermediate-care-anti-psychotics",
+          "label": "Anti-Psychotics"
+        },
+        {
+          "id": "intermediate-care-anti-seizure-medications",
+          "label": "Anti-Seizure Medications"
+        },
+        {
+          "id": "intermediate-care-benzodiazepines",
+          "label": "Benzodiazepines"
+        },
+        {
+          "id": "intermediate-care-procedural-sedation",
+          "label": "Procedural Sedation"
+        },
+        {
+          "id": "intermediate-care-diuretics",
+          "label": "Diuretics"
+        },
+        {
+          "id": "intermediate-care-emergency-medications",
+          "label": "Emergency Medications"
+        },
+        {
+          "id": "intermediate-care-inhaled-medications",
+          "label": "Inhaled Medications"
+        },
+        {
+          "id": "intermediate-care-insulin",
+          "label": "Insulin"
+        },
+        {
+          "id": "intermediate-care-titrate-vasoactive-drips",
+          "label": "Titrate Vasoactive Drips"
+        },
+        {
+          "id": "intermediate-care-manage-vasoactive-drips-no-titration",
+          "label": "Manage Vasoactive Drips - No Titration"
+        },
+        {
+          "id": "intermediate-care-narcotics-opioid-analgesics-iv-oral-injection",
+          "label": "Narcotics/Opioid Analgesics (IV, oral & injection)"
+        },
+        {
+          "id": "intermediate-care-nitrates-oral-topical",
+          "label": "Nitrates (Oral & Topical)"
+        },
+        {
+          "id": "intermediate-care-non-opioid-analgesics-iv-oral-injection",
+          "label": "Non-Opioid Analgesics (IV, Oral & Injection)"
+        },
+        {
+          "id": "intermediate-care-reversal-agents",
+          "label": "Reversal Agents"
+        },
+        {
+          "id": "intermediate-care-steroids-iv-oral-inhaled",
+          "label": "Steroids (IV, Oral, Inhaled)"
+        },
+        {
+          "id": "intermediate-care-automated-medication-dispensing-i-e-pyxis-omnicell",
+          "label": "Automated Medication Dispensing (i.e. Pyxis, Omnicell)"
+        }
+      ]
+    },
+    {
+      "title": "IV THERAPY",
+      "skills": [
+        {
+          "id": "intermediate-care-starting-ivs",
+          "label": "Starting Ivs"
+        },
+        {
+          "id": "intermediate-care-central-line-blood-draws",
+          "label": "Central Line Blood Draws"
+        },
+        {
+          "id": "intermediate-care-central-line-implanted-line-care",
+          "label": "Central Line/Implanted Line Care"
+        },
+        {
+          "id": "intermediate-care-arterial-line-management",
+          "label": "Arterial Line Management"
+        },
+        {
+          "id": "intermediate-care-tpn-lipids",
+          "label": "TPN & Lipids"
+        },
+        {
+          "id": "intermediate-care-blood-product-administration",
+          "label": "Blood Product Administration"
+        },
+        {
+          "id": "intermediate-care-administration-of-chemotherapy",
+          "label": "Administration of Chemotherapy"
+        }
+      ]
+    },
+    {
+      "title": "CARDIAC MONITORING & EMERGENCY RESPONSE",
+      "skills": [
+        {
+          "id": "intermediate-care-dysrhythmia-interpretation",
+          "label": "Dysrhythmia Interpretation"
+        },
+        {
+          "id": "intermediate-care-dysrhythmia-management",
+          "label": "Dysrhythmia Management"
+        },
+        {
+          "id": "intermediate-care-obtain-12-lead-ekg",
+          "label": "Obtain 12 Lead EKG"
+        },
+        {
+          "id": "intermediate-care-interpret-12-lead-ekg",
+          "label": "Interpret 12 Lead EKG"
+        },
+        {
+          "id": "intermediate-care-cardioversion",
+          "label": "Cardioversion"
+        },
+        {
+          "id": "intermediate-care-defibrillation",
+          "label": "Defibrillation"
+        },
+        {
+          "id": "intermediate-care-malignant-hyperthermia",
+          "label": "Malignant Hyperthermia"
+        }
+      ]
+    },
+    {
+      "title": "PROFESSIONAL KNOWLEDGE AND SKILLS",
+      "skills": [
+        {
+          "id": "intermediate-care-national-patient-safety-goals-core-measures",
+          "label": "National Patient Safety Goals/Core Measures"
+        },
+        {
+          "id": "intermediate-care-fall-risk-assessment-prevention",
+          "label": "Fall Risk Assessment/Prevention"
+        },
+        {
+          "id": "intermediate-care-pressure-ulcer-risk-assessment-prevention",
+          "label": "Pressure Ulcer Risk Assessment/Prevention"
+        },
+        {
+          "id": "intermediate-care-restraints-use-of-least-restrictive-device",
+          "label": "Restraints/Use of Least Restrictive Device"
+        },
+        {
+          "id": "intermediate-care-patient-family-teaching",
+          "label": "Patient/Family Teaching"
+        },
+        {
+          "id": "intermediate-care-age-specific-population-based-care",
+          "label": "Age Specific/Population-Based Care"
+        },
+        {
+          "id": "intermediate-care-isolation-precautions",
+          "label": "Isolation Precautions"
+        },
+        {
+          "id": "intermediate-care-infection-prevention",
+          "label": "Infection Prevention"
+        },
+        {
+          "id": "intermediate-care-pain-assessment-management",
+          "label": "Pain Assessment & Management"
+        },
+        {
+          "id": "intermediate-care-charge-experience",
+          "label": "Charge Experience"
+        },
+        {
+          "id": "intermediate-care-specialty-beds",
+          "label": "Specialty Beds"
+        }
+      ]
+    },
+    {
+      "title": "EMR",
+      "skills": [
+        {
+          "id": "intermediate-care-epic",
+          "label": "Epic"
+        },
+        {
+          "id": "intermediate-care-cerner",
+          "label": "Cerner"
+        },
+        {
+          "id": "intermediate-care-eclipsys",
+          "label": "Eclipsys"
+        },
+        {
+          "id": "intermediate-care-mckesson",
+          "label": "McKesson"
+        },
+        {
+          "id": "intermediate-care-meditech",
+          "label": "Meditech"
+        },
+        {
+          "id": "intermediate-care-other-computerized-system",
+          "label": "Other Computerized System"
+        },
+        {
+          "id": "intermediate-care-computerized-physician-order-entry",
+          "label": "Computerized Physician Order Entry"
+        },
+        {
+          "id": "intermediate-care-bar-coding-for-medication-administration",
+          "label": "Bar Coding for Medication Administration"
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Competencies",
+      "skills": [
+        {
+          "id": "intermediate-care-infant-birth-1-year",
+          "label": "Infant (Birth - 1 year)"
+        },
+        {
+          "id": "intermediate-care-preschooler-ages-2-5-years",
+          "label": "Preschooler (ages 2-5 years)"
+        },
+        {
+          "id": "intermediate-care-childhood-ages-6-12-years",
+          "label": "Childhood (ages 6-12 years)"
+        },
+        {
+          "id": "intermediate-care-adolescents-ages-13-21-years",
+          "label": "Adolescents (ages 13-21 years)"
+        },
+        {
+          "id": "intermediate-care-young-adults-ages-22-39-years",
+          "label": "Young Adults (ages 22-39 years)"
+        },
+        {
+          "id": "intermediate-care-adults-ages-40-64-years",
+          "label": "Adults (ages 40-64 years)"
+        },
+        {
+          "id": "intermediate-care-older-adults-ages-65-79-years",
+          "label": "Older Adults (ages 65-79 years)"
+        },
+        {
+          "id": "intermediate-care-elderly-ages-80-years",
+          "label": "Elderly (ages 80+ years)"
+        }
+      ]
+    }
+  ]
+}

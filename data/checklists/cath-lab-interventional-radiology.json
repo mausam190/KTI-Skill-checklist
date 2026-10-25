@@ -1,0 +1,526 @@
+{
+  "id": "cath-lab-interventional-radiology",
+  "slug": "cath-lab-interventional-radiology",
+  "title": "Cath Lab / Interventional Radiology Nursing",
+  "category": "Nurse",
+  "description": "Skills checklist covering Cath Lab / Interventional Radiology Nursing.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "WORK SETTING",
+      "skills": [
+        {
+          "id": "cath-lab-interventional-radiology-procedural-cath-lab",
+          "label": "Procedural Cath Lab"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-lnterventional-cath-lab",
+          "label": "lnterventional Cath Lab"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-ep-lab",
+          "label": "EP Lab"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-interventional-radiology",
+          "label": "Interventional Radiology"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-pre-post-procedural-setting",
+          "label": "Pre/Post Procedural Setting"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-charge-experience",
+          "label": "Charge Experience"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-other-setting-list",
+          "label": "Other Setting (List)"
+        }
+      ]
+    },
+    {
+      "title": "EQUIPMENT",
+      "skills": [
+        {
+          "id": "cath-lab-interventional-radiology-automatic-implantable-cardiac-defibrillator",
+          "label": "Automatic Implantable Cardiac Defibrillator"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-cardioversion",
+          "label": "Cardioversion"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-cardioversion-2618931eb1",
+          "label": "Cardioversion"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-intra-aortic-balloon-pump-iabp",
+          "label": "Intra Aortic Balloon Pump (IABP)"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-sv02-recording",
+          "label": "SV02 Recording"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-ventilator-management",
+          "label": "Ventilator Management"
+        }
+      ]
+    },
+    {
+      "title": "CARDIAC CATH LAB PROCEDURES",
+      "skills": [
+        {
+          "id": "cath-lab-interventional-radiology-aicd-placement",
+          "label": "AICD Placement"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-aortography",
+          "label": "Aortography"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-cardiac-biopsy",
+          "label": "Cardiac Biopsy"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-cardiac-implant-closure-device",
+          "label": "Cardiac Implant Closure Device"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-cardiac-stent-placement",
+          "label": "Cardiac Stent Placement"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-diagnostic-cardiac-catheterization-adult",
+          "label": "Diagnostic Cardiac Catheterization Adult"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-diagnostic-cardiac-catheterization-pediatric-neonatal",
+          "label": "Diagnostic Cardiac Catheterization-Pediatric/Neonatal"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-directional-coronary-atherectomy",
+          "label": "Directional Coronary Atherectomy"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-iabp-placement-removal",
+          "label": "IABP Placement/Removal"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-internal-mammary-angiography",
+          "label": "Internal Mammary Angiography"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-laser-assisted-procedures",
+          "label": "Laser Assisted Procedures"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-percutaneous-transluminal-coronary-angioplasty",
+          "label": "Percutaneous Transluminal Coronary Angioplasty"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-pericardiocentesis",
+          "label": "Pericardiocentesis"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-permanent-pacemaker-placement",
+          "label": "Permanent Pacemaker Placement"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-pulmonary-angiography",
+          "label": "Pulmonary Angiography"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-rotational-coronary-atherectomy",
+          "label": "Rotational Coronary Atherectomy"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-saphenous-vein-graft-angiography",
+          "label": "Saphenous Vein Graft Angiography"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-transluminal-extraction-catheter",
+          "label": "Transluminal Extraction Catheter"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-valvuloplasty",
+          "label": "Valvuloplasty"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-ventricular-assist-device-insertion",
+          "label": "Ventricular Assist Device Insertion"
+        }
+      ]
+    },
+    {
+      "title": "ELECTROPHYSIOLOGY PROCEDURES",
+      "skills": [
+        {
+          "id": "cath-lab-interventional-radiology-electrophysiology-evaluation",
+          "label": "Electrophysiology Evaluation"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-baseline-measurements",
+          "label": "Baseline Measurements"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-cardiac-ablation",
+          "label": "Cardiac Ablation"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-cardiac-mapping",
+          "label": "Cardiac Mapping"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-cardioversion-9689334f49",
+          "label": "Cardioversion"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-conduction-study",
+          "label": "Conduction Study"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-internal-cardioverter-defibrillator-implant",
+          "label": "Internal Cardioverter Defibrillator Implant"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-tilt-table-study",
+          "label": "Tilt Table Study"
+        }
+      ]
+    },
+    {
+      "title": "IR-GASTROINTESTINAL STUDIES",
+      "skills": [
+        {
+          "id": "cath-lab-interventional-radiology-angioplasty",
+          "label": "Angioplasty"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-chemoembolization",
+          "label": "Chemoembolization"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-cholecystostomy",
+          "label": "Cholecystostomy"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-embolization",
+          "label": "Embolization"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-ercp",
+          "label": "ERCP"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-esophageal-stent-placement",
+          "label": "Esophageal Stent Placement"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-gastrojejunostomy",
+          "label": "Gastrojejunostomy"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-gastrostomy-tube-placement",
+          "label": "Gastrostomy Tube Placement"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-liver-ablation",
+          "label": "Liver Ablation"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-pericentesis",
+          "label": "Pericentesis"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-percutaneous-hepatic-angiography",
+          "label": "Percutaneous Hepatic Angiography"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-tips",
+          "label": "TIPS"
+        }
+      ]
+    },
+    {
+      "title": "IR-GENITOURINARY STUDIES",
+      "skills": [
+        {
+          "id": "cath-lab-interventional-radiology-adrenal-angiography",
+          "label": "Adrenal Angiography"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-angiography-of-female-gu-system",
+          "label": "Angiography of Female GU System"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-angiography-of-male-gu-system",
+          "label": "Angiography of Male GU System"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-cystostomy",
+          "label": "Cystostomy"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-embolization-ea05534954",
+          "label": "Embolization"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-nephrostomy",
+          "label": "Nephrostomy"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-percutaneous-stone-extraction",
+          "label": "Percutaneous Stone Extraction"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-renal-angiography",
+          "label": "Renal Angiography"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-renal-artery-angioplasty",
+          "label": "Renal Artery Angioplasty"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-renal-artery-stent-placement",
+          "label": "Renal Artery Stent Placement"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-ureteral-stent",
+          "label": "Ureteral Stent"
+        }
+      ]
+    },
+    {
+      "title": "IR-NEUROLOGIC STUDIES",
+      "skills": [
+        {
+          "id": "cath-lab-interventional-radiology-cerebral-angiography",
+          "label": "Cerebral Angiography"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-carotid-angiography",
+          "label": "Carotid Angiography"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-neurologic-angioplasty",
+          "label": "Neurologic Angioplasty"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-neurologic-thrombolysis",
+          "label": "Neurologic Thrombolysis"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-vertebroplasty",
+          "label": "Vertebroplasty"
+        }
+      ]
+    },
+    {
+      "title": "IR-PERIPHERAL VASCULAR STUDIES",
+      "skills": [
+        {
+          "id": "cath-lab-interventional-radiology-ir-peripheral-vascular-studies",
+          "label": "IR-PERIPHERAL VASCULAR STUDIES"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-angioplasty-cca744f91a",
+          "label": "Angioplasty"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-central-venous-access-port-placement",
+          "label": "Central Venous Access/Port Placement"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-dialysis-graft-creation-revision",
+          "label": "Dialysis Graft Creation/Revision"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-dialysis-graft-lnterventional",
+          "label": "Dialysis Graft lnterventional"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-peripheral-vascular-embolization",
+          "label": "Peripheral Vascular Embolization"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-stent-graft-placement",
+          "label": "Stent Graft Placement"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-svc-ivc-venograph",
+          "label": "SVC/IVC Venograph"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-thoracic-aortography",
+          "label": "Thoracic Aortography"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-upper-and-lower-extremity-angiography",
+          "label": "Upper and Lower Extremity Angiography"
+        }
+      ]
+    },
+    {
+      "title": "IR-PULMONARY PROCEDURES",
+      "skills": [
+        {
+          "id": "cath-lab-interventional-radiology-chest-tube-placement",
+          "label": "Chest Tube Placement"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-pulmonary-embolization",
+          "label": "Pulmonary Embolization"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-pulmonary-angiography-2116725cde",
+          "label": "Pulmonary Angiography"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-thoracentesis",
+          "label": "Thoracentesis"
+        }
+      ]
+    },
+    {
+      "title": "PROFESSIONAL KNOWLEDGE AND SKILLS",
+      "skills": [
+        {
+          "id": "cath-lab-interventional-radiology-conscious-procedural-sedation",
+          "label": "Conscious/Procedural Sedation"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-assist-w-central-line-venous-line-insertion",
+          "label": "Assist w/Central Line/Venous Line Insertion"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-venous-sampling",
+          "label": "Venous Sampling"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-topical-hemostasis-d-stat-chito-seal-syvek-patch-etc",
+          "label": "Topical Hemostasis (D-Stat, Chito-Seal, Syvek Patch, etc.)"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-vascular-closure-systems-perclose-starclose-etc",
+          "label": "Vascular Closure Systems (Perclose, StarClose, etc.)"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-external-compression-devices-c-clamp-sandbags-etc",
+          "label": "External Compression Devices (C-Clamp, Sandbags,etc.)"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-physiologic-monitoring-recording",
+          "label": "Physiologic Monitoring/Recording"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-sheath-removal-and-monitoring",
+          "label": "Sheath Removal and Monitoring"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-national-patient-safety-goals-core-measures",
+          "label": "National Patient Safety Goals/Core Measures"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-universal-protocol-procedures",
+          "label": "Universal Protocol Procedures"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-isolation-precautions",
+          "label": "Isolation Precautions"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-infection-prevention",
+          "label": "Infection Prevention"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-age-specific-population-based-care",
+          "label": "Age Specific/Population-Based Care"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-fall-risk-assessment-prevention",
+          "label": "Fall Risk Assessment/Prevention"
+        }
+      ]
+    },
+    {
+      "title": "EMR",
+      "skills": [
+        {
+          "id": "cath-lab-interventional-radiology-cerner",
+          "label": "Cerner"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-eclipsys",
+          "label": "Eclipsys"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-epic",
+          "label": "Epic"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-ge",
+          "label": "GE"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-mckesson",
+          "label": "McKesson"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-meditech",
+          "label": "Meditech"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-other-computerized-system",
+          "label": "Other Computerized System"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-computerized-physician-order-entry",
+          "label": "Computerized Physician Order Entry"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-medication-administration-using-bar-coding-technology",
+          "label": "Medication Administration using Bar Coding Technology"
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Competencies",
+      "skills": [
+        {
+          "id": "cath-lab-interventional-radiology-infant-birth-1-year",
+          "label": "Infant (Birth - 1 year)"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-preschooler-ages-2-5-years",
+          "label": "Preschooler (ages 2-5 years)"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-childhood-ages-6-12-years",
+          "label": "Childhood (ages 6-12 years)"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-adolescents-ages-13-21-years",
+          "label": "Adolescents (ages 13-21 years)"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-young-adults-ages-22-39-years",
+          "label": "Young Adults (ages 22-39 years)"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-adults-ages-40-64-years",
+          "label": "Adults (ages 40-64 years)"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-older-adults-ages-65-79-years",
+          "label": "Older Adults (ages 65-79 years)"
+        },
+        {
+          "id": "cath-lab-interventional-radiology-elderly-ages-80-years",
+          "label": "Elderly (ages 80+ years)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,448 @@
+{
+  "id": "acute-rehab",
+  "slug": "acute-rehab",
+  "title": "Acute Rehab",
+  "category": "Therapist",
+  "description": "Skills checklist covering Acute Rehab.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "Work Settings",
+      "skills": [
+        {
+          "id": "acute-rehab-general-acute-care",
+          "label": "General Acute Care"
+        },
+        {
+          "id": "acute-rehab-home-health",
+          "label": "Home Health"
+        },
+        {
+          "id": "acute-rehab-nursing-home",
+          "label": "Nursing Home"
+        },
+        {
+          "id": "acute-rehab-outpatient-clinic",
+          "label": "Outpatient Clinic"
+        },
+        {
+          "id": "acute-rehab-pediatric-rehab",
+          "label": "Pediatric Rehab"
+        },
+        {
+          "id": "acute-rehab-acute-rehab-hospital",
+          "label": "Acute Rehab Hospital"
+        },
+        {
+          "id": "acute-rehab-rehab-unit-in-hospital",
+          "label": "Rehab Unit in Hospital"
+        }
+      ]
+    },
+    {
+      "title": "Neuro",
+      "skills": [
+        {
+          "id": "acute-rehab-cerebral-vascular-accident",
+          "label": "Cerebral Vascular Accident"
+        },
+        {
+          "id": "acute-rehab-coma-patients",
+          "label": "Coma Patients"
+        },
+        {
+          "id": "acute-rehab-head-trauma",
+          "label": "Head Trauma"
+        },
+        {
+          "id": "acute-rehab-spinal-cord-injury",
+          "label": "Spinal Cord Injury"
+        },
+        {
+          "id": "acute-rehab-parkinson-s-disease",
+          "label": "Parkinson’s Disease"
+        },
+        {
+          "id": "acute-rehab-traumatic-brain-injury",
+          "label": "Traumatic Brain Injury"
+        },
+        {
+          "id": "acute-rehab-neuromuscular-disease",
+          "label": "Neuromuscular Disease"
+        },
+        {
+          "id": "acute-rehab-post-craniotomy",
+          "label": "Post Craniotomy"
+        },
+        {
+          "id": "acute-rehab-bowl-bladder-programs",
+          "label": "Bowl/Bladder Programs"
+        }
+      ]
+    },
+    {
+      "title": "Ortho",
+      "skills": [
+        {
+          "id": "acute-rehab-arthritis-programs",
+          "label": "Arthritis Programs"
+        },
+        {
+          "id": "acute-rehab-back-syndrome",
+          "label": "Back Syndrome"
+        },
+        {
+          "id": "acute-rehab-cervical-traction",
+          "label": "Cervical Traction"
+        },
+        {
+          "id": "acute-rehab-continuous-passive-motion-machine-n-a",
+          "label": "Continuous Passive Motion Machine N/A"
+        },
+        {
+          "id": "acute-rehab-gait-training",
+          "label": "Gait Training"
+        },
+        {
+          "id": "acute-rehab-hand-injury",
+          "label": "Hand Injury"
+        },
+        {
+          "id": "acute-rehab-hip-fractures",
+          "label": "Hip Fractures"
+        },
+        {
+          "id": "acute-rehab-care-of-patient-with-halo",
+          "label": "Care of Patient with Halo"
+        },
+        {
+          "id": "acute-rehab-hot-cold-packs",
+          "label": "Hot/Cold Packs"
+        },
+        {
+          "id": "acute-rehab-mobilization-techniques",
+          "label": "Mobilization Techniques"
+        },
+        {
+          "id": "acute-rehab-neck-injuries",
+          "label": "Neck Injuries"
+        },
+        {
+          "id": "acute-rehab-tmj-dysfunction",
+          "label": "TMJ Dysfunction"
+        },
+        {
+          "id": "acute-rehab-total-hip-replacement",
+          "label": "Total Hip Replacement"
+        },
+        {
+          "id": "acute-rehab-total-knee-replacement",
+          "label": "Total Knee Replacement"
+        }
+      ]
+    },
+    {
+      "title": "Pulmonary",
+      "skills": [
+        {
+          "id": "acute-rehab-assessment-of-breath-sounds",
+          "label": "Assessment of breath sounds"
+        },
+        {
+          "id": "acute-rehab-chest-physiotherapy",
+          "label": "Chest Physiotherapy"
+        },
+        {
+          "id": "acute-rehab-oximetry",
+          "label": "Oximetry"
+        },
+        {
+          "id": "acute-rehab-nasal-cannula",
+          "label": "Nasal cannula"
+        },
+        {
+          "id": "acute-rehab-face-mask",
+          "label": "Face Mask"
+        },
+        {
+          "id": "acute-rehab-portable-o2-tank",
+          "label": "Portable O2 tank"
+        },
+        {
+          "id": "acute-rehab-nasotracheal-suctioning",
+          "label": "Nasotracheal Suctioning"
+        },
+        {
+          "id": "acute-rehab-tracheal-suctioning",
+          "label": "Tracheal Suctioning"
+        },
+        {
+          "id": "acute-rehab-care-of-patient-w-mechanical-vent",
+          "label": "Care of patient w/Mechanical Vent"
+        },
+        {
+          "id": "acute-rehab-copd",
+          "label": "COPD"
+        }
+      ]
+    },
+    {
+      "title": "Pediatrics",
+      "skills": [
+        {
+          "id": "acute-rehab-cerebral-palsy",
+          "label": "Cerebral Palsy"
+        },
+        {
+          "id": "acute-rehab-activities-of-daily-living",
+          "label": "Activities of Daily Living"
+        },
+        {
+          "id": "acute-rehab-learning-disabilities",
+          "label": "Learning Disabilities"
+        },
+        {
+          "id": "acute-rehab-orthotics",
+          "label": "Orthotics"
+        },
+        {
+          "id": "acute-rehab-spina-bifida",
+          "label": "Spina Bifida"
+        },
+        {
+          "id": "acute-rehab-autism",
+          "label": "Autism"
+        },
+        {
+          "id": "acute-rehab-ak-prosthetics",
+          "label": "AK Prosthetics"
+        },
+        {
+          "id": "acute-rehab-amputees",
+          "label": "Amputees"
+        },
+        {
+          "id": "acute-rehab-bk-prosthetics",
+          "label": "BK Prosthetics"
+        },
+        {
+          "id": "acute-rehab-bracing-joint-immobilization",
+          "label": "Bracing/Joint Immobilization"
+        },
+        {
+          "id": "acute-rehab-resting-splints",
+          "label": "Resting Splints"
+        },
+        {
+          "id": "acute-rehab-casts-check-for-circulation",
+          "label": "Casts/Check for Circulation"
+        },
+        {
+          "id": "acute-rehab-upper-extremity-prosthetics",
+          "label": "Upper Extremity Prosthetics"
+        }
+      ]
+    },
+    {
+      "title": "Nutritional Requirements",
+      "skills": [
+        {
+          "id": "acute-rehab-thickened-liquids",
+          "label": "Thickened Liquids"
+        },
+        {
+          "id": "acute-rehab-minimal",
+          "label": "Minimal"
+        },
+        {
+          "id": "acute-rehab-thick",
+          "label": "Thick"
+        },
+        {
+          "id": "acute-rehab-extra-thick",
+          "label": "Extra Thick"
+        },
+        {
+          "id": "acute-rehab-pudding-thick",
+          "label": "Pudding Thick"
+        },
+        {
+          "id": "acute-rehab-ng-tubes",
+          "label": "NG Tubes"
+        },
+        {
+          "id": "acute-rehab-peg-tubes",
+          "label": "Peg Tubes"
+        }
+      ]
+    },
+    {
+      "title": "Restraints",
+      "skills": [
+        {
+          "id": "acute-rehab-4pt",
+          "label": "4pt"
+        },
+        {
+          "id": "acute-rehab-shoulder-strap",
+          "label": "Shoulder Strap"
+        },
+        {
+          "id": "acute-rehab-hand-mitts",
+          "label": "Hand Mitts"
+        },
+        {
+          "id": "acute-rehab-wrist",
+          "label": "Wrist"
+        },
+        {
+          "id": "acute-rehab-ankle",
+          "label": "Ankle"
+        },
+        {
+          "id": "acute-rehab-pelvic-strap",
+          "label": "Pelvic Strap"
+        }
+      ]
+    },
+    {
+      "title": "EMR",
+      "skills": [
+        {
+          "id": "acute-rehab-epic",
+          "label": "Epic"
+        },
+        {
+          "id": "acute-rehab-cerner",
+          "label": "Cerner"
+        },
+        {
+          "id": "acute-rehab-eclipsys",
+          "label": "Eclipsys"
+        },
+        {
+          "id": "acute-rehab-mckesson",
+          "label": "McKesson"
+        },
+        {
+          "id": "acute-rehab-meditech",
+          "label": "Meditech"
+        },
+        {
+          "id": "acute-rehab-other-computerized-system",
+          "label": "Other Computerized System"
+        },
+        {
+          "id": "acute-rehab-computerized-physician-order-entry",
+          "label": "Computerized Physician Order Entry"
+        },
+        {
+          "id": "acute-rehab-bar-coding-for-medication-administration",
+          "label": "Bar Coding for Medication Administration"
+        }
+      ]
+    },
+    {
+      "title": "Other",
+      "skills": [
+        {
+          "id": "acute-rehab-ability-to-evaluate-and-assign-functional-independence-score",
+          "label": "Ability to evaluate and assign Functional Independence Score"
+        },
+        {
+          "id": "acute-rehab-aids-patients",
+          "label": "AIDS Patients"
+        },
+        {
+          "id": "acute-rehab-burn-management",
+          "label": "Burn Management"
+        },
+        {
+          "id": "acute-rehab-cardiac-rehabilitation",
+          "label": "Cardiac Rehabilitation"
+        },
+        {
+          "id": "acute-rehab-function-capacity-evaluation",
+          "label": "Function Capacity Evaluation"
+        },
+        {
+          "id": "acute-rehab-geriatrics",
+          "label": "Geriatrics"
+        },
+        {
+          "id": "acute-rehab-manual-therapy",
+          "label": "Manual Therapy"
+        },
+        {
+          "id": "acute-rehab-massage-therapy",
+          "label": "Massage Therapy"
+        },
+        {
+          "id": "acute-rehab-muscle-stimulation",
+          "label": "Muscle Stimulation"
+        },
+        {
+          "id": "acute-rehab-pain-management-giving-meds",
+          "label": "Pain Management/Giving Meds"
+        },
+        {
+          "id": "acute-rehab-physical-capacity",
+          "label": "Physical Capacity"
+        },
+        {
+          "id": "acute-rehab-pulmonary-rehab",
+          "label": "Pulmonary Rehab"
+        },
+        {
+          "id": "acute-rehab-sterilization-technique",
+          "label": "Sterilization Technique"
+        },
+        {
+          "id": "acute-rehab-tens",
+          "label": "TENS"
+        },
+        {
+          "id": "acute-rehab-wound-debridement-dressing-change",
+          "label": "Wound Debridement/Dressing Change"
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Competencies",
+      "skills": [
+        {
+          "id": "acute-rehab-infant-birth-1-year",
+          "label": "Infant (Birth - 1 year)"
+        },
+        {
+          "id": "acute-rehab-preschooler-ages-2-5-years",
+          "label": "Preschooler (ages 2-5 years)"
+        },
+        {
+          "id": "acute-rehab-childhood-ages-6-12-years",
+          "label": "Childhood (ages 6-12 years)"
+        },
+        {
+          "id": "acute-rehab-adolescents-ages-13-21-years",
+          "label": "Adolescents (ages 13-21 years)"
+        },
+        {
+          "id": "acute-rehab-young-adults-ages-22-39-years",
+          "label": "Young Adults (ages 22-39 years)"
+        },
+        {
+          "id": "acute-rehab-adults-ages-40-64-years",
+          "label": "Adults (ages 40-64 years)"
+        },
+        {
+          "id": "acute-rehab-older-adults-ages-65-79-years",
+          "label": "Older Adults (ages 65-79 years)"
+        },
+        {
+          "id": "acute-rehab-elderly-ages-80-years",
+          "label": "Elderly (ages 80+ years)"
+        }
+      ]
+    }
+  ]
+}

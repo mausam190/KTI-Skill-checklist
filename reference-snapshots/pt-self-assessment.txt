@@ -1,0 +1,476 @@
+SOURCE SNAPSHOT
+URL: https://www.rehabilitycare.com/checklists/PT_Self.html
+Index group: Therapist Skills Checklists
+Index title: Physical Therapist Self Assessment
+Document title: Physical Therapy Skills Checklist
+Fetched: 2026-10-25T00:45:17.709Z
+Rating panel count: 129
+Rendered widget count: 129
+Rated row count: 129
+Scrolled to bottom: true
+
+--- Rendered page text ---
+	 	Physical Therapy Skills Checklist
+   NAME		 	 
+
+	
+	
+	
+
+   LAST 4 OF SSN		 	 	 
+
+	
+	
+	
+
+   DATE	
+	 	 
+
+	
+	
+	
+
+	I hereby certify that ALL information I have provided on this skills checklist and all other documentation, is true and accurate. I understand and acknowledge that any misrepresentation or omission may result in disqualification from employment and/or immediate termination.	 
+
+	
+
+Instructions: This checklist is meant to serve as a general guideline for our client facilities as to the level of your skills within your nursing specialty. Please use the scale below to describe your experience/expertise in each area listed below.	 
+Proficiency Scale:	1 = No Experience
+2 = Need Training
+3 = Able to perform with supervision
+4 = Able to perform independently
+
+	 
+ 	 	 	 
+Rating Stars (Click)	Work Settings	1	2	3	4	 
+
+	Adult/adult ICU					 
+
+	Children’s hospital					 
+
+	General acute care					 
+
+	Home health care					 
+
+	Outpatient neuro					 
+
+	Outpatient ortho					 
+
+	Pediatrics/PICU					 
+
+	Psychiatric hospital					 
+
+	Rehabilitation hospital					 
+
+	School setting					 
+
+	Early intervention					 
+
+	Skilled care facility					 
+
+	Subacute					 
+Rating Stars (Click)	Orthopedics	1	2	3	4	 
+
+	Upper extremities					 
+
+	Arthritis programs					 
+
+	Back syndrome					 
+
+	Cervical injuries					 
+
+	Chronic fatigue syndrome					 
+
+	Fibromyalgia					 
+
+	Halo traction					 
+
+	Hand injury					 
+
+	Hip fracture					 
+
+	Kyphoplasty					 
+Rating Stars (Click)	Orthopedics - cont.	1	2	3	4	 
+
+	Manual therapy					 
+
+	Mobilization techniques					 
+
+	Pelvic fracture					 
+
+	Postpolio syndrome					 
+
+	Shoulder injuries					 
+
+	TMJ dysfunction					 
+
+	Total hip/total knee					 
+
+	Total joint replacement					 
+
+	Total shoulder/CPM					 
+Rating Stars (Click)	Neurologic	1	2	3	4	 
+
+	ALS					 
+
+	Brain tumors					 
+
+	Cerebral palsy					 
+
+	Multiple sclerosis					 
+
+	Muscular dystrophy					 
+
+	Polio/post polio syndrome					 
+
+	Spinal cord injury					 
+
+	Adaptive equipment					 
+
+	Functional splinting					 
+
+	Neurodevelopmental testing (NDT)					 
+
+	Head trauma					 
+
+	Glasgow coma scale					 
+
+	Stroke rehabilitation					 
+
+	Wheelchair prescription					 
+Rating Stars (Click)	Pediatrics	1	2	3	4	 
+
+	Activities of daily living					 
+
+	Adaptive					 
+
+	Developmental disability					 
+
+	Equipment assessment					 
+
+	Individualized education programs					 
+
+	Neurodevelopmental testing (NDT)					 
+
+	Orthotics					 
+
+	Sequencing testing					 
+Rating Stars (Click)	Sports Medicine	1	2	3	4	 
+
+	Biodex					 
+
+	Bracing/joint					 
+
+	Cybex					 
+
+	Immobilization					 
+
+	Lido					 
+
+	Medical expenses (Norwegian)					 
+
+	Nautilus/eagle					 
+
+	Orthotron/kinetron					 
+
+	Stabilization techniques					 
+
+	Swiss ball			 		 
+
+	Taping/strapping			 		 
+Rating Stars (Click)	Prosthetics/Orthotics	1	2	3	4	 
+
+	Dynamic splints					 
+
+	LE prosthetics					 
+
+	Protonics					 
+
+	Removeable rigid dressings					 
+
+	Serial casting					 
+
+	Static splints					 
+
+	UE prosthetics					 
+Rating Stars (Click)	Modalities	1	2	3	4	 
+
+	Anodyne					 
+
+	Biofeedback					 
+
+	Edema massage					 
+
+	Fluidotherapy					 
+
+	Iontophoresis					 
+
+	JOBST compression pump					 
+
+	Muscle stimulation					 
+
+	Paraffin bath					 
+
+	Phonophoresis					 
+
+	TENS					 
+
+	Therapeutic pool					 
+
+	Ultrasound					 
+Rating Stars (Click)	Other	1	2	3	4	 
+
+	Burn management					 
+
+	Cardiac rehabilitation					 
+
+	Chest physical therapy					 
+
+	DME ordering					 
+
+	FIM scoring					 
+
+	Job task analysis					 
+
+	Lymphedema management					 
+
+	OASIS assessment for home care					 
+
+	Obstetrics in physical therapy					 
+
+	Tone management/spasticity					 
+
+	Wheelchair ordering for SCI patients					 
+
+	Work capacity evaluation					 
+
+	Work hardening					 
+
+	Wound care					 
+ 	Knowledge of payment sources:	 	 
+
+	Medicare					 
+
+	Medicaid					 
+
+	MDS					 
+Rating Stars (Click)	General Skills	1	2	3	4	 
+
+	Patient/family teaching					 
+
+	Patients in isolation					 
+
+	Patients in restraints					 
+
+	Initial evaluation					 
+
+	Lift/transfer devices					 
+
+	Specialty beds					 
+
+	End of life care/palliative care					 
+ 	Computerized Charting:	 	 
+
+	Cerner					 
+
+	EPIC					 
+
+	McKesson					 
+
+	Meditech					 
+ 	National Patient Safety Goals:	 	 
+
+	Accurate patient identification					 
+
+	Effective communication					 
+Rating Stars (Click)	General Skills - cont.	1	2	3	4	 
+
+	Pain assessment & management					 
+
+	Infection control					 
+
+	Universal precautions					 
+
+	Care of patients in isolation					 
+
+	Minimize risk of falls					 
+
+	Prevention of pressure ulcers					 
+Rating Stars (Click)	Age Specific Competencies	1	2	3	4	 
+
+	Infant (birth to 1 year)					 
+
+	Toddler (ages 1-3 years)					 
+
+	Preschooler (ages 3-5 years)					 
+
+	Childhood (ages 6-12 years)					 
+
+	Adolescents (ages 12-21 years)					 
+
+	Young Adults (ages 21-39 years)					 
+
+	Adults (ages 40-64 years)					 
+
+	Older Adults (ages 65-79 years)					 
+
+	Elderly (ages 80+ years)					 
+Rating Stars (Click)	Please list any Additional Skills:	1	2	3	4	 
+1		 
+2		 
+3		 
+4		 
+ 	Additional training:	 
+1		 
+2		 
+3		 
+4		 
+ 	Additional equipment:	 
+1		 
+2		 
+3		 
+4		 
+Reset	Print	Submit
+
+--- Counted proficiency content (rendered whitespace normalized) ---
+SECTION	Work Settings
+SKILL	Adult/adult ICU
+SKILL	Children’s hospital
+SKILL	General acute care
+SKILL	Home health care
+SKILL	Outpatient neuro
+SKILL	Outpatient ortho
+SKILL	Pediatrics/PICU
+SKILL	Psychiatric hospital
+SKILL	Rehabilitation hospital
+SKILL	School setting
+SKILL	Early intervention
+SKILL	Skilled care facility
+SKILL	Subacute
+SECTION	Orthopedics
+SKILL	Upper extremities
+SKILL	Arthritis programs
+SKILL	Back syndrome
+SKILL	Cervical injuries
+SKILL	Chronic fatigue syndrome
+SKILL	Fibromyalgia
+SKILL	Halo traction
+SKILL	Hand injury
+SKILL	Hip fracture
+SKILL	Kyphoplasty
+SECTION	Orthopedics - cont.
+SKILL	Manual therapy
+SKILL	Mobilization techniques
+SKILL	Pelvic fracture
+SKILL	Postpolio syndrome
+SKILL	Shoulder injuries
+SKILL	TMJ dysfunction
+SKILL	Total hip/total knee
+SKILL	Total joint replacement
+SKILL	Total shoulder/CPM
+SECTION	Neurologic
+SKILL	ALS
+SKILL	Brain tumors
+SKILL	Cerebral palsy
+SKILL	Multiple sclerosis
+SKILL	Muscular dystrophy
+SKILL	Polio/post polio syndrome
+SKILL	Spinal cord injury
+SKILL	Adaptive equipment
+SKILL	Functional splinting
+SKILL	Neurodevelopmental testing (NDT)
+SKILL	Head trauma
+SKILL	Glasgow coma scale
+SKILL	Stroke rehabilitation
+SKILL	Wheelchair prescription
+SECTION	Pediatrics
+SKILL	Activities of daily living
+SKILL	Adaptive
+SKILL	Developmental disability
+SKILL	Equipment assessment
+SKILL	Individualized education programs
+SKILL	Neurodevelopmental testing (NDT)
+SKILL	Orthotics
+SKILL	Sequencing testing
+SECTION	Sports Medicine
+SKILL	Biodex
+SKILL	Bracing/joint
+SKILL	Cybex
+SKILL	Immobilization
+SKILL	Lido
+SKILL	Medical expenses (Norwegian)
+SKILL	Nautilus/eagle
+SKILL	Orthotron/kinetron
+SKILL	Stabilization techniques
+SKILL	Swiss ball
+SKILL	Taping/strapping
+SECTION	Prosthetics/Orthotics
+SKILL	Dynamic splints
+SKILL	LE prosthetics
+SKILL	Protonics
+SKILL	Removeable rigid dressings
+SKILL	Serial casting
+SKILL	Static splints
+SKILL	UE prosthetics
+SECTION	Modalities
+SKILL	Anodyne
+SKILL	Biofeedback
+SKILL	Edema massage
+SKILL	Fluidotherapy
+SKILL	Iontophoresis
+SKILL	JOBST compression pump
+SKILL	Muscle stimulation
+SKILL	Paraffin bath
+SKILL	Phonophoresis
+SKILL	TENS
+SKILL	Therapeutic pool
+SKILL	Ultrasound
+SECTION	Other
+SKILL	Burn management
+SKILL	Cardiac rehabilitation
+SKILL	Chest physical therapy
+SKILL	DME ordering
+SKILL	FIM scoring
+SKILL	Job task analysis
+SKILL	Lymphedema management
+SKILL	OASIS assessment for home care
+SKILL	Obstetrics in physical therapy
+SKILL	Tone management/spasticity
+SKILL	Wheelchair ordering for SCI patients
+SKILL	Work capacity evaluation
+SKILL	Work hardening
+SKILL	Wound care
+SKILL	Medicare
+SKILL	Medicaid
+SKILL	MDS
+SECTION	General Skills
+SKILL	Patient/family teaching
+SKILL	Patients in isolation
+SKILL	Patients in restraints
+SKILL	Initial evaluation
+SKILL	Lift/transfer devices
+SKILL	Specialty beds
+SKILL	End of life care/palliative care
+SKILL	Cerner
+SKILL	EPIC
+SKILL	McKesson
+SKILL	Meditech
+SKILL	Accurate patient identification
+SKILL	Effective communication
+SECTION	General Skills - cont.
+SKILL	Pain assessment & management
+SKILL	Infection control
+SKILL	Universal precautions
+SKILL	Care of patients in isolation
+SKILL	Minimize risk of falls
+SKILL	Prevention of pressure ulcers
+SECTION	Age Specific Competencies
+SKILL	Infant (birth to 1 year)
+SKILL	Toddler (ages 1-3 years)
+SKILL	Preschooler (ages 3-5 years)
+SKILL	Childhood (ages 6-12 years)
+SKILL	Adolescents (ages 12-21 years)
+SKILL	Young Adults (ages 21-39 years)
+SKILL	Adults (ages 40-64 years)
+SKILL	Older Adults (ages 65-79 years)
+SKILL	Elderly (ages 80+ years)

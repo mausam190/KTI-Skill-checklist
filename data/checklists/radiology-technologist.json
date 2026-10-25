@@ -1,0 +1,355 @@
+{
+  "id": "radiology-technologist",
+  "slug": "radiology-technologist",
+  "title": "RADIOLOGY TECHNOLOGIST",
+  "category": "Allied/Other",
+  "description": "Skills checklist covering RADIOLOGY TECHNOLOGIST.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "SETTING",
+      "skills": [
+        {
+          "id": "radiology-technologist-adult-inpatient",
+          "label": "Adult Inpatient"
+        },
+        {
+          "id": "radiology-technologist-er-trauma",
+          "label": "ER/Trauma"
+        },
+        {
+          "id": "radiology-technologist-adult-outpatient",
+          "label": "Adult Outpatient"
+        },
+        {
+          "id": "radiology-technologist-pediatric-inpatient",
+          "label": "Pediatric Inpatient"
+        },
+        {
+          "id": "radiology-technologist-pediatric-outpatient",
+          "label": "Pediatric Outpatient"
+        }
+      ]
+    },
+    {
+      "title": "Procedures",
+      "skills": [
+        {
+          "id": "radiology-technologist-chest-studies",
+          "label": "Chest Studies"
+        },
+        {
+          "id": "radiology-technologist-abdominal-studies",
+          "label": "Abdominal Studies"
+        },
+        {
+          "id": "radiology-technologist-foreign-body-soft-tissue-studies",
+          "label": "Foreign Body/Soft Tissue Studies"
+        },
+        {
+          "id": "radiology-technologist-specimen-radiography",
+          "label": "Specimen Radiography"
+        }
+      ]
+    },
+    {
+      "title": "Extremities",
+      "skills": [
+        {
+          "id": "radiology-technologist-upper",
+          "label": "Upper"
+        },
+        {
+          "id": "radiology-technologist-lower",
+          "label": "Lower"
+        },
+        {
+          "id": "radiology-technologist-pelvis-obls-judet-views",
+          "label": "Pelvis Obls/Judet Views"
+        },
+        {
+          "id": "radiology-technologist-pelvis-si-joints",
+          "label": "Pelvis SI Joints"
+        },
+        {
+          "id": "radiology-technologist-pelvis-sacrum-coccyx",
+          "label": "Pelvis Sacrum/Coccyx"
+        }
+      ]
+    },
+    {
+      "title": "Spine",
+      "skills": [
+        {
+          "id": "radiology-technologist-cervical-spine-obls-flexion-extension",
+          "label": "Cervical Spine-Obls/Flexion/Extension"
+        },
+        {
+          "id": "radiology-technologist-thoracic-spine-swimmer-s-view",
+          "label": "Thoracic Spine-Swimmer’s View"
+        },
+        {
+          "id": "radiology-technologist-lumbar-spine-obls-flexion-extension",
+          "label": "Lumbar Spine-Obls/Flexion. Extension"
+        }
+      ]
+    },
+    {
+      "title": "Head",
+      "skills": [
+        {
+          "id": "radiology-technologist-facial-bones",
+          "label": "Facial Bones"
+        },
+        {
+          "id": "radiology-technologist-mandible",
+          "label": "Mandible"
+        }
+      ]
+    },
+    {
+      "title": "Head (cont.)",
+      "skills": [
+        {
+          "id": "radiology-technologist-mastoids",
+          "label": "Mastoids"
+        },
+        {
+          "id": "radiology-technologist-orbits",
+          "label": "Orbits"
+        },
+        {
+          "id": "radiology-technologist-sinus-series",
+          "label": "Sinus Series"
+        },
+        {
+          "id": "radiology-technologist-tmj",
+          "label": "TMJ"
+        },
+        {
+          "id": "radiology-technologist-skull-series",
+          "label": "Skull Series"
+        }
+      ]
+    },
+    {
+      "title": "Tomography",
+      "skills": [
+        {
+          "id": "radiology-technologist-renal",
+          "label": "Renal"
+        },
+        {
+          "id": "radiology-technologist-tmj-9272052948",
+          "label": "TMJ"
+        },
+        {
+          "id": "radiology-technologist-spine",
+          "label": "Spine"
+        }
+      ]
+    },
+    {
+      "title": "Flouroscopy/Contrast Studies",
+      "skills": [
+        {
+          "id": "radiology-technologist-barium-swallow-esophagram",
+          "label": "Barium Swallow/Esophagram"
+        },
+        {
+          "id": "radiology-technologist-modified-barium-swallow-protocol-swallow",
+          "label": "Modified Barium Swallow/Protocol Swallow"
+        },
+        {
+          "id": "radiology-technologist-swallow-studies-with-videotaping",
+          "label": "Swallow Studies with Videotaping"
+        },
+        {
+          "id": "radiology-technologist-upper-gi-series-single-contrast",
+          "label": "Upper GI Series-Single Contrast"
+        },
+        {
+          "id": "radiology-technologist-upper-gi-series-air-contrast",
+          "label": "Upper GI Series-Air Contrast"
+        },
+        {
+          "id": "radiology-technologist-small-bowel-follow-through",
+          "label": "Small Bowel Follow Through"
+        }
+      ]
+    },
+    {
+      "title": "Enema Studies",
+      "skills": [
+        {
+          "id": "radiology-technologist-barium-enema-single-contrast",
+          "label": "Barium Enema-Single Contrast"
+        },
+        {
+          "id": "radiology-technologist-water-soluble-contrast-enema-e-g-hypaque",
+          "label": "Water Soluble Contrast Enema (e.g. Hypaque)"
+        },
+        {
+          "id": "radiology-technologist-barium-enema-air-contrast",
+          "label": "Barium Enema-Air Contrast"
+        },
+        {
+          "id": "radiology-technologist-lower-gi-studies-thru-colostomy",
+          "label": "Lower GI Studies thru Colostomy"
+        }
+      ]
+    },
+    {
+      "title": "Cystography",
+      "skills": [
+        {
+          "id": "radiology-technologist-cystogram",
+          "label": "Cystogram"
+        },
+        {
+          "id": "radiology-technologist-voiding-cystogram",
+          "label": "Voiding Cystogram"
+        }
+      ]
+    },
+    {
+      "title": "Cystography (cont.)",
+      "skills": [
+        {
+          "id": "radiology-technologist-urethrography",
+          "label": "Urethrography"
+        }
+      ]
+    },
+    {
+      "title": "Contrast Injection Studies",
+      "skills": [
+        {
+          "id": "radiology-technologist-ivp",
+          "label": "IVP"
+        },
+        {
+          "id": "radiology-technologist-ivp-with-tomograms",
+          "label": "IVP with Tomograms"
+        }
+      ]
+    },
+    {
+      "title": "Myelograms",
+      "skills": [
+        {
+          "id": "radiology-technologist-cervical-spine",
+          "label": "Cervical Spine"
+        },
+        {
+          "id": "radiology-technologist-thoracic-spine",
+          "label": "Thoracic Spine"
+        },
+        {
+          "id": "radiology-technologist-lumbar-spine",
+          "label": "Lumbar Spine"
+        }
+      ]
+    },
+    {
+      "title": "Mobile C-Arm Flouroscopy",
+      "skills": [
+        {
+          "id": "radiology-technologist-broncoscopy-with-fluoro-guidance",
+          "label": "Broncoscopy with Fluoro Guidance"
+        },
+        {
+          "id": "radiology-technologist-bedside-line-and-tube-placement",
+          "label": "Bedside Line and Tube Placement"
+        }
+      ]
+    },
+    {
+      "title": "OR Cases",
+      "skills": [
+        {
+          "id": "radiology-technologist-sterile-procedures-in-or",
+          "label": "Sterile Procedures in OR"
+        },
+        {
+          "id": "radiology-technologist-spine-work",
+          "label": "Spine Work"
+        },
+        {
+          "id": "radiology-technologist-operative-cholangiography",
+          "label": "Operative Cholangiography"
+        },
+        {
+          "id": "radiology-technologist-hip-studies",
+          "label": "Hip Studies"
+        },
+        {
+          "id": "radiology-technologist-extremity-studies",
+          "label": "Extremity Studies"
+        },
+        {
+          "id": "radiology-technologist-cystography",
+          "label": "Cystography"
+        },
+        {
+          "id": "radiology-technologist-retrograde-urography",
+          "label": "Retrograde Urography"
+        }
+      ]
+    },
+    {
+      "title": "Patient Safety",
+      "skills": [
+        {
+          "id": "radiology-technologist-national-patient-safety-goals",
+          "label": "National Patient Safety Goals"
+        },
+        {
+          "id": "radiology-technologist-computerized-charting",
+          "label": "Computerized Charting"
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Practice Criteria",
+      "skills": [
+        {
+          "id": "radiology-technologist-newborn-neonate-birth-30-days",
+          "label": "Newborn/neonate (birth-30 days)"
+        },
+        {
+          "id": "radiology-technologist-infant-30-days-1-year",
+          "label": "Infant (30 days-1 year)"
+        },
+        {
+          "id": "radiology-technologist-toddler-1-3-years",
+          "label": "Toddler (1-3 years)"
+        },
+        {
+          "id": "radiology-technologist-preschooler-3-5-years",
+          "label": "Preschooler (3-5 years)"
+        },
+        {
+          "id": "radiology-technologist-school-age-children-5-12-years",
+          "label": "School age children (5-12 years)"
+        },
+        {
+          "id": "radiology-technologist-adolescents-12-18-years",
+          "label": "Adolescents (12-18 years)"
+        },
+        {
+          "id": "radiology-technologist-young-adults-18-39-years",
+          "label": "Young adults (18-39 years)"
+        },
+        {
+          "id": "radiology-technologist-middle-adults-39-64-years",
+          "label": "Middle adults (39-64 years)"
+        },
+        {
+          "id": "radiology-technologist-older-adults-64",
+          "label": "Older adults (64+)"
+        }
+      ]
+    }
+  ]
+}

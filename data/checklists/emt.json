@@ -1,0 +1,127 @@
+{
+  "id": "emt",
+  "slug": "emt",
+  "title": "Emergency Medical Technician",
+  "category": "Allied/Other",
+  "description": "Skills checklist covering Emergency Medical Technician.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "Skills",
+      "skills": [
+        {
+          "id": "emt-vital-sign-pulse",
+          "label": "Vital Sign - PULSE"
+        },
+        {
+          "id": "emt-vital-sign-respiration",
+          "label": "Vital Sign - RESPIRATION"
+        },
+        {
+          "id": "emt-vital-sign-lung-sounds",
+          "label": "Vital Sign - LUNG SOUNDS"
+        },
+        {
+          "id": "emt-vital-sign-blood-pressure",
+          "label": "Vital Sign - BLOOD PRESSURE"
+        },
+        {
+          "id": "emt-vital-sign-pulse-oximetry",
+          "label": "Vital Sign - PULSE OXIMETRY"
+        },
+        {
+          "id": "emt-basic-airway-oropharyngeal-airway-opa",
+          "label": "Basic Airway - OROPHARYNGEAL AIRWAY (OPA)"
+        },
+        {
+          "id": "emt-basic-airway-nasopharyngeal-airway-npa",
+          "label": "Basic Airway - NASOPHARYNGEAL AIRWAY (NPA)"
+        },
+        {
+          "id": "emt-basic-airway-oral-suctioning",
+          "label": "Basic Airway - ORAL SUCTIONING"
+        },
+        {
+          "id": "emt-basic-airway-bag-valve-mask",
+          "label": "Basic Airway - BAG VALVE MASK"
+        },
+        {
+          "id": "emt-basic-airway-oxygen-administration",
+          "label": "Basic Airway - OXYGEN ADMINISTRATION"
+        },
+        {
+          "id": "emt-advanced-airway-multi-lumen-airway-combi-tube",
+          "label": "Advanced Airway - MULTI-LUMEN AIRWAY (COMBI-TUBE)"
+        },
+        {
+          "id": "emt-patient-assessment-trauma",
+          "label": "Patient Assessment - TRAUMA"
+        },
+        {
+          "id": "emt-patient-assessment-medical",
+          "label": "Patient Assessment - MEDICAL"
+        },
+        {
+          "id": "emt-bleeding-control-shock-management",
+          "label": "Bleeding Control/Shock Management"
+        },
+        {
+          "id": "emt-pneumatic-anti-shock-garment-mast",
+          "label": "PNEUMATIC ANTI SHOCK GARMENT (MAST)"
+        },
+        {
+          "id": "emt-spinal-immobilization-b-b-supine-pt",
+          "label": "Spinal Immobilization - B/B (SUPINE PT.)"
+        },
+        {
+          "id": "emt-spinal-immobilization-ked-seated-pt",
+          "label": "Spinal Immobilization - KED (SEATED PT.)"
+        },
+        {
+          "id": "emt-helmet-removal-football",
+          "label": "Helmet Removal - FOOTBALL"
+        },
+        {
+          "id": "emt-helmet-removal-motorcycle",
+          "label": "Helmet Removal - MOTORCYCLE"
+        },
+        {
+          "id": "emt-splinting-long-bone",
+          "label": "Splinting - LONG BONE"
+        },
+        {
+          "id": "emt-splinting-bipolar-traction-hare",
+          "label": "Splinting - BIPOLAR TRACTION (HARE)"
+        },
+        {
+          "id": "emt-splinting-unipolar-traction-sager",
+          "label": "Splinting - UNIPOLAR TRACTION (SAGER)"
+        },
+        {
+          "id": "emt-scoop-stretcher",
+          "label": "Scoop Stretcher"
+        },
+        {
+          "id": "emt-bls-als-cardiac-arrest-management-aed",
+          "label": "BLS/ALS - Cardiac Arrest Management (AED)"
+        },
+        {
+          "id": "emt-bls-als-nitroglycerin-administration-ntg",
+          "label": "BLS/ALS - Nitroglycerin Administration (NTG)"
+        },
+        {
+          "id": "emt-bls-als-epinephrine-administration-epi",
+          "label": "BLS/ALS - Epinephrine Administration (EPI)"
+        },
+        {
+          "id": "emt-cpr-adult-child-infant",
+          "label": "CPR - ADULT / CHILD / INFANT"
+        },
+        {
+          "id": "emt-fbao-adult-child-infant",
+          "label": "FBAO - ADULT / CHILD / INFANT"
+        }
+      ]
+    }
+  ]
+}

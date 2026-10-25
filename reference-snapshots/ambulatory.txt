@@ -1,0 +1,504 @@
+SOURCE SNAPSHOT
+URL: https://www.rehabilitycare.com/checklists/Ambulatory.html
+Index group: Nurse Skills Checklists
+Index title: Ambulatory
+Document title: AMBULATORY SKILLS CHECKLIST
+Fetched: 2026-10-25T00:40:55.812Z
+Rating panel count: 137
+Rendered widget count: 137
+Rated row count: 137
+Scrolled to bottom: true
+
+--- Rendered page text ---
+	 	AMBULATORY SKILLS CHECKLIST
+   NAME		 	 
+
+	
+	
+	
+
+   LAST 4 OF SSN		 	 	 
+
+	
+	
+	
+
+   DATE	
+	 	 
+
+	
+	
+	
+
+	I hereby certify that ALL information I have provided on this skills checklist and all other documentation, is true and accurate. I understand and acknowledge that any misrepresentation or omission may result in disqualification from employment and/or immediate termination.	 
+
+	
+
+Instructions: This checklist is meant to serve as a general guideline for our client facilities as to the level of your skills within your nursing specialty. Please use the scale below to describe your experience/expertise in each area listed below.	 
+Proficiency Scale:	1 = No Experience
+2 = Need Training
+3 = Able to perform with supervision
+4 = Able to perform independently
+
+	 
+ 	 	 	 
+Rating Stars (Click)	General Patient Care	1	2	3	4	 
+
+	Admit and Assess Patients					 
+
+	Advance Directives					 
+
+	Collect Appropriate Data					 
+
+	Discharge Teaching					 
+
+	Preoperative Teaching					 
+
+	Patient Prep					 
+
+	Computerized Documentation					 
+Rating Stars (Click)	Cardiovascular	1	2	3	4	 
+
+	Assess Heart Tones					 
+
+	Bedside Tele Monitoring					 
+
+	Interpretation of Coagulation Studies					 
+
+	Perform Pulses/Circulation Checks					 
+
+	Pre/Post Op Care Pacemaker					 
+Rating Stars (Click)	Pulmonary	1	2	3	4	 
+
+	Assess Breath Sounds					 
+
+	Apply Oxygen					 
+
+	Interpret ABGs					 
+
+	Thoracentesis					 
+
+	Oximetry					 
+Rating Stars (Click)	Neurology	1	2	3	4	 
+
+	Assess Neurological Signs					 
+
+	Epidurals					 
+
+	Selective Nerve Root Blocks					 
+
+	Level of Consciousness					 
+Rating Stars (Click)	GI	1	2	3	4	 
+
+	Insertion/Monitoring NG Tubes					 
+
+	Assessment/Patient Care Continued					 
+
+	Flexible Sigmoidoscopy					 
+
+	Hemorrhoid Banding					 
+
+	Liver Biopsy					 
+
+	Paracentesis					 
+
+	Lap Band Surgery					 
+Rating Stars (Click)	GU	1	2	3	4	 
+
+	Bladder Biopsy					 
+
+	Cystoscopy					 
+
+	Urethral Dilation					 
+
+	Nephrostomy					 
+
+	Kidney Biopsy					 
+
+	Suprapubic Catheter					 
+
+	Prostate Biopsy					 
+Rating Stars (Click)	Endocrine	1	2	3	4	 
+
+	Care of Diabetic Patient					 
+
+	Diabetic Teaching					 
+Rating Stars (Click)	ENT and Mouth	1	2	3	4	 
+
+	Prosthondontics – Restorative Dentistry					 
+
+	Mouth Biopsy					 
+
+	Myringotomy					 
+
+	Maxillofacial Prosthetics					 
+
+	Nose Biopsy					 
+
+	Thyroid Aspirate Biopsy					 
+
+	Fiberoptic Laryngoscopy					 
+
+	Tonsilectomy					 
+
+	Rhinoplasty					 
+Rating Stars (Click)	Wounds/Integument	1	2	3	4	 
+
+	Application of Burn Dressings					 
+
+	Application of Dressing					 
+
+	Debridement of Wound					 
+
+	Wound Care					 
+Rating Stars (Click)	OB/GYN	1	2	3	4	 
+
+	Electrodesiccation and Curettage (ED&C)					 
+
+	Nipple Reconstruction					 
+Rating Stars (Click)	Musculoskeletal	1	2	3	4	 
+
+	Arthrocentesis					 
+
+	External Hardware and Pin Care					 
+
+	Arthroscopy					 
+
+	Open Reduction and Internal Fixation					 
+
+	Closed Reduction and Internal Fixation					 
+
+	Trigger Point Injections					 
+Rating Stars (Click)	Plastics	1	2	3	4	 
+
+	Liposuction					 
+
+	Plastic Surgery					 
+
+	Cosmetic					 
+Rating Stars (Click)	General Medications/Therapeutic Interventions	1	2	3	4	 
+
+	Administer IM and SQ Meds					 
+
+	Administer Inhalation Medications					 
+
+	Administer PO Medications					 
+
+	Bladder Irrigation and Instillation					 
+
+	Needleless Systems					 
+
+	Chemotherapy					 
+Rating Stars (Click)	IV Therapy	1	2	3	4	 
+
+	Infusion Pumps					 
+
+	Peipheral IV Insertion					 
+
+	Syringe Pumps					 
+
+	Vascular Access Devices Care/Maintenance					 
+
+	Administer IV Medications					 
+Rating Stars (Click)	Oxygen Administration	1	2	3	4	 
+
+	Ambu-Bug					 
+
+	Nasal Cannula					 
+
+	Non-ReBreather Mask					 
+
+	Pulse Oximetry					 
+
+	Venti Mask					 
+
+	Face Mask					 
+Rating Stars (Click)	Nutritional Therapy	1	2	3	4	 
+
+	Lipids					 
+
+	TPN					 
+
+	Procalamine					 
+
+	Enteral Administration					 
+Rating Stars (Click)	Pain Management/Anesthesia	1	2	3	4	 
+
+	Inplantable Narcotic Pump Re ll					 
+
+	Moderate Sedation					 
+
+	Epidural					 
+
+	Spinal					 
+
+	Local					 
+
+	General					 
+
+	Axillary Block					 
+
+	Bier Block					 
+Rating Stars (Click)	Blood	1	2	3	4	 
+
+	Blood and Blood Products					 
+
+	Albumin					 
+Rating Stars (Click)	General Procedures/Equipment	1	2	3	4	 
+
+	Apply Immobilizers (clavicle, knee, etc.)					 
+
+	Assist with Code Resuscitation					 
+
+	Assist with Lumbar Puncture					 
+
+	Laser					 
+
+	Dermabrasion					 
+
+	Drain Removal					 
+
+	Incision and Drainage					 
+
+	NGT Insertion					 
+
+	Patch Test					 
+
+	Punch Biopsy					 
+
+	Procedure Set Up					 
+
+	Procedures/Equipment Continued					 
+
+	Remove External Fixators With Pin					 
+
+	Scissor Biopsy					 
+
+	Scrub					 
+
+	Screw-Hardware Removal					 
+
+	Set-up Assist Suturing					 
+
+	Staple Removal					 
+
+	Straight/Foley Cath Female					 
+
+	Straight/Foley Cath Male					 
+
+	Suture Removal					 
+
+	TENS (Transcutaneous Elec. Nerve Stimulator)					 
+
+	Use of Doppler			 		 
+Rating Stars (Click)	Specimen Collections	1	2	3	4	 
+
+	Venipuncture					 
+
+	Clean Catch Urine					 
+
+	Sterile Urine Collection					 
+
+	Stool					 
+
+	Sputum					 
+
+	Butter y Stick					 
+
+	Central Line Draw					 
+Rating Stars (Click)	Clinical Settings	1	2	3	4	 
+
+	Surgi-Center					 
+
+	Out Patient Clinic					 
+
+	Age Group Experience Continued					 
+
+	Physician O ce					 
+
+	Ambulatory Surgery Clinic					 
+Rating Stars (Click)	Joint Commission	1	2	3	4	 
+
+	National Safety Goals					 
+
+	“Do Not Use” Abbreviations and Terms					 
+Rating Stars (Click)	Age Specific Competencies	1	2	3	4	 
+
+	Infant (Birth - 1 year)					 
+
+	Preschooler (ages 2-5 years)					 
+
+	Childhood (ages 6-12 years)					 
+
+	Adolescents (ages 13-21 years)					 
+
+	Young Adults (ages 22-39 years)					 
+
+	Adults (ages 40-64 years)					 
+
+	Older Adults (ages 65-79 years)					 
+
+	Elderly (ages 80+ years)					 
+Reset	Print	Submit
+
+--- Counted proficiency content (rendered whitespace normalized) ---
+SECTION	General Patient Care
+SKILL	Admit and Assess Patients
+SKILL	Advance Directives
+SKILL	Collect Appropriate Data
+SKILL	Discharge Teaching
+SKILL	Preoperative Teaching
+SKILL	Patient Prep
+SKILL	Computerized Documentation
+SECTION	Cardiovascular
+SKILL	Assess Heart Tones
+SKILL	Bedside Tele Monitoring
+SKILL	Interpretation of Coagulation Studies
+SKILL	Perform Pulses/Circulation Checks
+SKILL	Pre/Post Op Care Pacemaker
+SECTION	Pulmonary
+SKILL	Assess Breath Sounds
+SKILL	Apply Oxygen
+SKILL	Interpret ABGs
+SKILL	Thoracentesis
+SKILL	Oximetry
+SECTION	Neurology
+SKILL	Assess Neurological Signs
+SKILL	Epidurals
+SKILL	Selective Nerve Root Blocks
+SKILL	Level of Consciousness
+SECTION	GI
+SKILL	Insertion/Monitoring NG Tubes
+SKILL	Assessment/Patient Care Continued
+SKILL	Flexible Sigmoidoscopy
+SKILL	Hemorrhoid Banding
+SKILL	Liver Biopsy
+SKILL	Paracentesis
+SKILL	Lap Band Surgery
+SECTION	GU
+SKILL	Bladder Biopsy
+SKILL	Cystoscopy
+SKILL	Urethral Dilation
+SKILL	Nephrostomy
+SKILL	Kidney Biopsy
+SKILL	Suprapubic Catheter
+SKILL	Prostate Biopsy
+SECTION	Endocrine
+SKILL	Care of Diabetic Patient
+SKILL	Diabetic Teaching
+SECTION	ENT and Mouth
+SKILL	Prosthondontics – Restorative Dentistry
+SKILL	Mouth Biopsy
+SKILL	Myringotomy
+SKILL	Maxillofacial Prosthetics
+SKILL	Nose Biopsy
+SKILL	Thyroid Aspirate Biopsy
+SKILL	Fiberoptic Laryngoscopy
+SKILL	Tonsilectomy
+SKILL	Rhinoplasty
+SECTION	Wounds/Integument
+SKILL	Application of Burn Dressings
+SKILL	Application of Dressing
+SKILL	Debridement of Wound
+SKILL	Wound Care
+SECTION	OB/GYN
+SKILL	Electrodesiccation and Curettage (ED&C)
+SKILL	Nipple Reconstruction
+SECTION	Musculoskeletal
+SKILL	Arthrocentesis
+SKILL	External Hardware and Pin Care
+SKILL	Arthroscopy
+SKILL	Open Reduction and Internal Fixation
+SKILL	Closed Reduction and Internal Fixation
+SKILL	Trigger Point Injections
+SECTION	Plastics
+SKILL	Liposuction
+SKILL	Plastic Surgery
+SKILL	Cosmetic
+SECTION	General Medications/Therapeutic Interventions
+SKILL	Administer IM and SQ Meds
+SKILL	Administer Inhalation Medications
+SKILL	Administer PO Medications
+SKILL	Bladder Irrigation and Instillation
+SKILL	Needleless Systems
+SKILL	Chemotherapy
+SECTION	IV Therapy
+SKILL	Infusion Pumps
+SKILL	Peipheral IV Insertion
+SKILL	Syringe Pumps
+SKILL	Vascular Access Devices Care/Maintenance
+SKILL	Administer IV Medications
+SECTION	Oxygen Administration
+SKILL	Ambu-Bug
+SKILL	Nasal Cannula
+SKILL	Non-ReBreather Mask
+SKILL	Pulse Oximetry
+SKILL	Venti Mask
+SKILL	Face Mask
+SECTION	Nutritional Therapy
+SKILL	Lipids
+SKILL	TPN
+SKILL	Procalamine
+SKILL	Enteral Administration
+SECTION	Pain Management/Anesthesia
+SKILL	Inplantable Narcotic Pump Re ll
+SKILL	Moderate Sedation
+SKILL	Epidural
+SKILL	Spinal
+SKILL	Local
+SKILL	General
+SKILL	Axillary Block
+SKILL	Bier Block
+SECTION	Blood
+SKILL	Blood and Blood Products
+SKILL	Albumin
+SECTION	General Procedures/Equipment
+SKILL	Apply Immobilizers (clavicle, knee, etc.)
+SKILL	Assist with Code Resuscitation
+SKILL	Assist with Lumbar Puncture
+SKILL	Laser
+SKILL	Dermabrasion
+SKILL	Drain Removal
+SKILL	Incision and Drainage
+SKILL	NGT Insertion
+SKILL	Patch Test
+SKILL	Punch Biopsy
+SKILL	Procedure Set Up
+SKILL	Procedures/Equipment Continued
+SKILL	Remove External Fixators With Pin
+SKILL	Scissor Biopsy
+SKILL	Scrub
+SKILL	Screw-Hardware Removal
+SKILL	Set-up Assist Suturing
+SKILL	Staple Removal
+SKILL	Straight/Foley Cath Female
+SKILL	Straight/Foley Cath Male
+SKILL	Suture Removal
+SKILL	TENS (Transcutaneous Elec. Nerve Stimulator)
+SKILL	Use of Doppler
+SECTION	Specimen Collections
+SKILL	Venipuncture
+SKILL	Clean Catch Urine
+SKILL	Sterile Urine Collection
+SKILL	Stool
+SKILL	Sputum
+SKILL	Butter y Stick
+SKILL	Central Line Draw
+SECTION	Clinical Settings
+SKILL	Surgi-Center
+SKILL	Out Patient Clinic
+SKILL	Age Group Experience Continued
+SKILL	Physician O ce
+SKILL	Ambulatory Surgery Clinic
+SECTION	Joint Commission
+SKILL	National Safety Goals
+SKILL	“Do Not Use” Abbreviations and Terms
+SECTION	Age Specific Competencies
+SKILL	Infant (Birth - 1 year)
+SKILL	Preschooler (ages 2-5 years)
+SKILL	Childhood (ages 6-12 years)
+SKILL	Adolescents (ages 13-21 years)
+SKILL	Young Adults (ages 22-39 years)
+SKILL	Adults (ages 40-64 years)
+SKILL	Older Adults (ages 65-79 years)
+SKILL	Elderly (ages 80+ years)

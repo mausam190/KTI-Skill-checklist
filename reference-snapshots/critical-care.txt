@@ -1,0 +1,722 @@
+SOURCE SNAPSHOT
+URL: https://www.rehabilitycare.com/checklists/Critical_Care.html
+Index group: Nurse Skills Checklists
+Index title: Critical Care
+Document title: Critical Care Skills Checklist
+Fetched: 2026-10-25T00:41:13.175Z
+Rating panel count: 207
+Rendered widget count: 207
+Rated row count: 207
+Scrolled to bottom: true
+
+--- Rendered page text ---
+	 	Critical Care Skills Checklist
+   NAME		 	 
+
+	
+	
+	
+
+   LAST 4 OF SSN		 	 	 
+
+	
+	
+	
+
+   DATE	
+	 	 
+
+	
+	
+	
+
+	I hereby certify that ALL information I have provided on this skills checklist and all other documentation, is true and accurate. I understand and acknowledge that any misrepresentation or omission may result in disqualification from employment and/or immediate termination.	 
+
+	
+
+Instructions: This checklist is meant to serve as a general guideline for our client facilities as to the level of your skills within your nursing specialty. Please use the scale below to describe your experience/expertise in each area listed below.	 
+Proficiency Scale:	1 = No Experience
+2 = Need Training
+3 = Able to perform with supervision
+4 = Able to perform independently
+
+	 
+ 	 	 	 
+Rating Stars (Click)	General Skills	1	2	3	4	 
+
+	Advanced directives					 
+
+	Patient/family teaching					 
+
+	Restrictive devices (restraints)					 
+
+	Lift/transfer devices					 
+
+	Specialty beds					 
+
+	End of life care/palliative care					 
+
+	Wound assessment & care					 
+
+	Automated Medication Dispensing System, Pyxis, Omnicell, or other					 
+
+	Bar coding for medication administration					 
+
+	Blood Glucose Monitor (BGM)					 
+
+	Cardioversion/defibrillation					 
+
+	Electronic ICU					 
+
+	National Patient Safety Goals					 
+
+	Accurate patient identification					 
+
+	Effective communication					 
+
+	Interpretation & communication of lab values					 
+
+	Medication administration					 
+
+	Medication reconciliation					 
+
+	Labeling (medications & specimens)					 
+
+	Anticoagulation therapy					 
+
+	Monitoring conscious sedation					 
+
+	Pain assessment & management					 
+
+	Infection control					 
+
+	Universal precautions					 
+
+	Isolation					 
+
+	Minimize risk for falls					 
+
+	Prevention of pressure ulcers					 
+
+	Use of rapid response teams					 
+
+	Awareness of HCAHPS					 
+Rating Stars (Click)	Cardiovascular	 	 
+
+	Assessment of heart sounds					 
+
+	Interpretation of arrhythmias					 
+
+	Performing 12 lead EKG’s					 
+
+	Interpretation of 12 lead EKG					 
+
+	Interpretation of hemodynamic monitoring					 
+ 	Assist with Insertion & Management of:	 	 
+
+	CVC (Central Venous Catheter)					 
+
+	Arterial line					 
+
+	Swanz Ganz catheter					 
+
+	Flow trac or Vigileo monitoring caths					 
+
+	Intra-Aortic Balloon Pump (IABP)					 
+
+	Ventricular Assist Device (LVAD, RVAD)					 
+ 	Maintenance & Management of:	 	 
+
+	Permanent pacemakers					 
+
+	Implantable Cardioverter Defibrillator (ICD)					 
+
+	External pacemakers					 
+
+	Epicardial pacemaker wires					 
+
+	Discontinuing venous/arterial sheaths					 
+
+	Femostop/vasoseal					 
+ 	Care of Patients with:	 	 
+
+	Acute myocardial infarction					 
+
+	Pre/post: cardiac catheterization					 
+
+	Congestive heart failure					 
+
+	Cardiomyopathy					 
+
+	Dysrhythmias/conduction disturbances					 
+
+	Aortic aneurysm					 
+
+	Thoracic/abdominal surgery					 
+
+	Endoluminal graft					 
+
+	Cardiogenic shock					 
+
+	Hypertensive crisis					 
+
+	Pericarditis/endocarditis					 
+
+	MAZE procedure					 
+
+	Post open heart (CABG/valve)					 
+
+	Cardiac contusion/trauma					 
+
+	Heart transplant					 
+
+	Cardiac tamponade					 
+	Medication Administration:					 
+
+	ACLS medications and protocols					 
+
+	Antidysrythmics					 
+
+	Antihypertensives					 
+
+	Vasoactive/vasopressor agents					 
+
+	Anesthetics (propofol/presedex)					 
+
+	Thrombolytics (retavase/activase)					 
+
+	Platelet inhibitors (ReoPro/Integrilin/Aggrastat)					 
+
+	Flolan for pulmonary hypertension					 
+Rating Stars (Click)	Pulmonary	 	 
+
+	Assessment of breath sounds					 
+ 	Airway Management, Care & Maintenance of:	 	 
+
+	Oral/NT/ET airway					 
+
+	Tracheostomy					 
+
+	Arterial blood gas analysis/interpretation					 
+
+	Obtaining ABG blood sample/arterial line					 
+
+	Pulse oximetry					 
+ 	Ventilator Management:	 	 
+
+	BiPAP (Bi-level Positive Airway Pressure)					 
+
+	Oscillation/high-frequency ventilation					 
+
+	Nitric					 
+
+	Interpretation of weaning parameters					 
+
+	Maintenance & management of pleural chest tubes					 
+ 	Care of Patient with:	 	 
+
+	Acute respiratory failure					 
+
+	Adult Respiratory Distress Syndrome (ARDS)					 
+
+	Sudden Inflammation Respiratory Syndrome (SIRS)					 
+
+	Inhalation injuries					 
+
+	Pneumonia					 
+
+	Pulmonary edema					 
+
+	Near drowning					 
+
+	Chronic Obstructive Pulmonary Disease (COPD)					 
+
+	Pre/post thoracic surgery					 
+
+	Pulmonary embolism					 
+
+	Pulmonary/chest trauma					 
+
+	Pulmonary hypertension					 
+
+	Status asthmaticus					 
+	Medication Administration:					 
+
+	Rapid sequence intubation drugs/protocols					 
+
+	Nebulizer treatments: Ventolin, Atrovent					 
+Rating Stars (Click)	Neurology	 	 
+
+	Cranial nerve assessment					 
+
+	Glasgow coma scale					 
+
+	NIH stroke scale					 
+
+	NIH stroke certification					 
+
+	Seizure precautions					 
+
+	Skeletal traction					 
+
+	Cervical spine precautions/logroll positioning					 
+
+	Halo vest/halo traction					 
+
+	Monitoring of neuromuscular blocking agents/paralytics					 
+
+	Assist with lumbar puncture					 
+	Intracranial/Cerebral Perfusion Pressure Monitoring (ICP/CPP) via:					 
+
+	Ventriculostomy					 
+
+	Subarachnoid screw/bolt					 
+	Care of Patients with:					 
+
+	Lumbar drains					 
+
+	Cerebral aneurysm					 
+
+	Subarachnoid hemorrhage					 
+
+	Status epilepticus					 
+
+	TBI (Traumatic Brain Injury)					 
+
+	Spinal cord injury					 
+
+	CerebroVascular Accident (CVA)					 
+
+	Pre/post cranial surgery					 
+
+	Meningitis					 
+
+	Myasthenia gravis					 
+
+	Clipping and/or coilings of aneurysms					 
+
+	Pituitary Tumor					 
+	Medication Administration:					 
+
+	Steroids: Decadron, Solu-Medrol					 
+
+	Anticonvulsants: Dilantin, phenobarbital					 
+
+	Paralytic Agents: Norcuron, Pavalon, Nimbex, Tracrium, vecuronium					 
+
+	Mannitol					 
+
+	Antipsychotics: Haldol					 
+Rating Stars (Click)	Trauma & Burns	 	 
+
+	Mass casualty					 
+
+	Electrocution					 
+
+	Amputation					 
+
+	Gangrene					 
+
+	Multiple fractures					 
+
+	Thermoregulation: hypothermia/hyperthermia					 
+ 	Burns: Calculation of Total Body Surface Area (BSA):	 	 
+
+	Berdow Formula/ “Rule of Nines”					 
+
+	Lund and Browder chart					 
+
+	Fluid resuscitation					 
+
+	Care & management of burns					 
+Rating Stars (Click)	Gastrointestinal	1	2	3	4	 
+
+	Small bore feeding tube insertion (Dobhoff or Keofeed)					 
+
+	Nasogastric tube insertion					 
+
+	Post pyloric feeding tube insertion					 
+
+	Gastric lavage					 
+
+	Use of activated charcoal					 
+
+	Maintenance of gastric/jejunostomy tube					 
+
+	Stoma care					 
+
+	Maintenance & management of enteral tube feedings					 
+
+	Assisting/monitoring bedside procedures: endo/chest tubes/bronchs/trach insertion/PEG tubes					 
+ 	Care of Patients with:	 	 
+
+	Abdominal trauma					 
+
+	Acute gastrointestinal hemorrhage					 
+
+	Esophageal varices					 
+
+	Balloon tamponade devices (i.e. Blakemore tube)					 
+
+	Peritonitis					 
+
+	Acute pancreatitis					 
+
+	Bowel obstruction					 
+
+	Liver/pancreas transplant					 
+ 	Medication Administration:	 	 
+
+	Antiemetics: Reglan, Zofran					 
+
+	H2 receptor antagonists					 
+Rating Stars (Click)	Renal	1	2	3	4	 
+
+	Foley catheter insertion					 
+
+	Suprapubic tube					 
+
+	Nephrostomy tube					 
+
+	Peritoneal dialysis					 
+
+	Continuous Arteriovenous Hemofiltration (CAVHD, CVVHD, SCUF, CRRT)					 
+
+	Hemodialysis of the critically ill patient					 
+ 	Care of Patient with:	 	 
+
+	Acute renal failure					 
+
+	Chronic renal failure					 
+
+	AV fistulas, shunts & dialysis catheters					 
+
+	Nephrectomy					 
+
+	Renal transplant					 
+
+	Renal/urinary tract trauma					 
+Rating Stars (Click)	Endocrine	1	2	3	4	 
+
+	Diabetic Ketoacidosis (DKA)					 
+
+	Hyperosmolar Hyperglycemic Nonketotic Coma (HHNK)					 
+
+	Diabetes Insipidus (DI)					 
+
+	Syndrome of Inappropriate Antidiuretic Hormone (SIADH)					 
+
+	Administration & monitoring of insulin infusion					 
+
+	Use of Endo tool					 
+Rating Stars (Click)	Intravenous Management	1	2	3	4	 
+
+	Starting peripheral IV’s					 
+
+	Care of patient with Peripherally-Inserted Central Catheter (PICC)					 
+
+	Administration/monitoring of Total Parenteral Nutrition (TPN)					 
+
+	Administration of blood/blood products					 
+
+	Administration of narcotics/sedatives: (fentanyl, Valium, Ativan, Versed, morphine)					 
+
+	Bispectral monitoring					 
+Rating Stars (Click)	Tele-ICU (ICU-E)	1	2	3	4	 
+
+	Mentoring					 
+
+	Communication					 
+
+	Video assessment					 
+
+	Utilize tele-ICU system					 
+
+	Multi-tasking					 
+
+	Troubleshoot equipment					 
+
+	Giving directions over AV system					 
+
+	Interpretation of data					 
+
+	Critical thinking					 
+
+	Diplomacy					 
+Rating Stars (Click)	Other	1	2	3	4	 
+
+	Drug or chemical overdose (TCA, ethanol, ASA)					 
+
+	Poisoning (CO, cyanide)					 
+
+	Substance abuse (ETOH, stimulants, narcotics)					 
+
+	Human Immunodeficiency Virus (HIV)					 
+
+	Multisystem Organ Dysfunction Syndrome (MODS)					 
+
+	Anaphylaxis					 
+
+	Disseminated Intravascular Coagulation (DIC)					 
+
+	Septic shock					 
+
+	Cancer					 
+
+	Administration of chemotherapy					 
+
+	Monitoring of chemotherapy (does not initiate)					 
+
+	Hyperbaric oxygenation					 
+
+	Organ/tissue donation procedures					 
+
+	Suicide precautions					 
+Rating Stars (Click)	Age Specific Competencies	1	2	3	4	 
+
+	Adolescent (ages 13-21 years)					 
+
+	Young adult (ages 22-39 years)					 
+
+	Adult (ages 40-64 years)					 
+
+	Older adult (ages 65-79 years)					 
+
+	Elderly (ages 80+ years)					 
+ 	Please list any Additional Skills:	 	 
+ 		 
+ 		 
+ 		 
+ 		 
+ 	Additional training:	 
+ 		 
+ 		 
+ 		 
+ 		 
+ 	Additional equipment:	 
+ 		 
+ 		 
+ 		 
+ 		 
+Reset	Print	Submit
+
+--- Counted proficiency content (rendered whitespace normalized) ---
+SECTION	General Skills
+SKILL	Advanced directives
+SKILL	Patient/family teaching
+SKILL	Restrictive devices (restraints)
+SKILL	Lift/transfer devices
+SKILL	Specialty beds
+SKILL	End of life care/palliative care
+SKILL	Wound assessment & care
+SKILL	Automated Medication Dispensing System, Pyxis, Omnicell, or other
+SKILL	Bar coding for medication administration
+SKILL	Blood Glucose Monitor (BGM)
+SKILL	Cardioversion/defibrillation
+SKILL	Electronic ICU
+SKILL	National Patient Safety Goals
+SKILL	Accurate patient identification
+SKILL	Effective communication
+SKILL	Interpretation & communication of lab values
+SKILL	Medication administration
+SKILL	Medication reconciliation
+SKILL	Labeling (medications & specimens)
+SKILL	Anticoagulation therapy
+SKILL	Monitoring conscious sedation
+SKILL	Pain assessment & management
+SKILL	Infection control
+SKILL	Universal precautions
+SKILL	Isolation
+SKILL	Minimize risk for falls
+SKILL	Prevention of pressure ulcers
+SKILL	Use of rapid response teams
+SKILL	Awareness of HCAHPS
+SECTION	Cardiovascular
+SKILL	Assessment of heart sounds
+SKILL	Interpretation of arrhythmias
+SKILL	Performing 12 lead EKG’s
+SKILL	Interpretation of 12 lead EKG
+SKILL	Interpretation of hemodynamic monitoring
+SKILL	CVC (Central Venous Catheter)
+SKILL	Arterial line
+SKILL	Swanz Ganz catheter
+SKILL	Flow trac or Vigileo monitoring caths
+SKILL	Intra-Aortic Balloon Pump (IABP)
+SKILL	Ventricular Assist Device (LVAD, RVAD)
+SKILL	Permanent pacemakers
+SKILL	Implantable Cardioverter Defibrillator (ICD)
+SKILL	External pacemakers
+SKILL	Epicardial pacemaker wires
+SKILL	Discontinuing venous/arterial sheaths
+SKILL	Femostop/vasoseal
+SKILL	Acute myocardial infarction
+SKILL	Pre/post: cardiac catheterization
+SKILL	Congestive heart failure
+SKILL	Cardiomyopathy
+SKILL	Dysrhythmias/conduction disturbances
+SKILL	Aortic aneurysm
+SKILL	Thoracic/abdominal surgery
+SKILL	Endoluminal graft
+SKILL	Cardiogenic shock
+SKILL	Hypertensive crisis
+SKILL	Pericarditis/endocarditis
+SKILL	MAZE procedure
+SKILL	Post open heart (CABG/valve)
+SKILL	Cardiac contusion/trauma
+SKILL	Heart transplant
+SKILL	Cardiac tamponade
+SKILL	ACLS medications and protocols
+SKILL	Antidysrythmics
+SKILL	Antihypertensives
+SKILL	Vasoactive/vasopressor agents
+SKILL	Anesthetics (propofol/presedex)
+SKILL	Thrombolytics (retavase/activase)
+SKILL	Platelet inhibitors (ReoPro/Integrilin/Aggrastat)
+SKILL	Flolan for pulmonary hypertension
+SECTION	Pulmonary
+SKILL	Assessment of breath sounds
+SKILL	Oral/NT/ET airway
+SKILL	Tracheostomy
+SKILL	Arterial blood gas analysis/interpretation
+SKILL	Obtaining ABG blood sample/arterial line
+SKILL	Pulse oximetry
+SKILL	BiPAP (Bi-level Positive Airway Pressure)
+SKILL	Oscillation/high-frequency ventilation
+SKILL	Nitric
+SKILL	Interpretation of weaning parameters
+SKILL	Maintenance & management of pleural chest tubes
+SKILL	Acute respiratory failure
+SKILL	Adult Respiratory Distress Syndrome (ARDS)
+SKILL	Sudden Inflammation Respiratory Syndrome (SIRS)
+SKILL	Inhalation injuries
+SKILL	Pneumonia
+SKILL	Pulmonary edema
+SKILL	Near drowning
+SKILL	Chronic Obstructive Pulmonary Disease (COPD)
+SKILL	Pre/post thoracic surgery
+SKILL	Pulmonary embolism
+SKILL	Pulmonary/chest trauma
+SKILL	Pulmonary hypertension
+SKILL	Status asthmaticus
+SKILL	Rapid sequence intubation drugs/protocols
+SKILL	Nebulizer treatments: Ventolin, Atrovent
+SECTION	Neurology
+SKILL	Cranial nerve assessment
+SKILL	Glasgow coma scale
+SKILL	NIH stroke scale
+SKILL	NIH stroke certification
+SKILL	Seizure precautions
+SKILL	Skeletal traction
+SKILL	Cervical spine precautions/logroll positioning
+SKILL	Halo vest/halo traction
+SKILL	Monitoring of neuromuscular blocking agents/paralytics
+SKILL	Assist with lumbar puncture
+SKILL	Ventriculostomy
+SKILL	Subarachnoid screw/bolt
+SKILL	Lumbar drains
+SKILL	Cerebral aneurysm
+SKILL	Subarachnoid hemorrhage
+SKILL	Status epilepticus
+SKILL	TBI (Traumatic Brain Injury)
+SKILL	Spinal cord injury
+SKILL	CerebroVascular Accident (CVA)
+SKILL	Pre/post cranial surgery
+SKILL	Meningitis
+SKILL	Myasthenia gravis
+SKILL	Clipping and/or coilings of aneurysms
+SKILL	Pituitary Tumor
+SKILL	Steroids: Decadron, Solu-Medrol
+SKILL	Anticonvulsants: Dilantin, phenobarbital
+SKILL	Paralytic Agents: Norcuron, Pavalon, Nimbex, Tracrium, vecuronium
+SKILL	Mannitol
+SKILL	Antipsychotics: Haldol
+SECTION	Trauma & Burns
+SKILL	Mass casualty
+SKILL	Electrocution
+SKILL	Amputation
+SKILL	Gangrene
+SKILL	Multiple fractures
+SKILL	Thermoregulation: hypothermia/hyperthermia
+SKILL	Berdow Formula/ “Rule of Nines”
+SKILL	Lund and Browder chart
+SKILL	Fluid resuscitation
+SKILL	Care & management of burns
+SECTION	Gastrointestinal
+SKILL	Small bore feeding tube insertion (Dobhoff or Keofeed)
+SKILL	Nasogastric tube insertion
+SKILL	Post pyloric feeding tube insertion
+SKILL	Gastric lavage
+SKILL	Use of activated charcoal
+SKILL	Maintenance of gastric/jejunostomy tube
+SKILL	Stoma care
+SKILL	Maintenance & management of enteral tube feedings
+SKILL	Assisting/monitoring bedside procedures: endo/chest tubes/bronchs/trach insertion/PEG tubes
+SKILL	Abdominal trauma
+SKILL	Acute gastrointestinal hemorrhage
+SKILL	Esophageal varices
+SKILL	Balloon tamponade devices (i.e. Blakemore tube)
+SKILL	Peritonitis
+SKILL	Acute pancreatitis
+SKILL	Bowel obstruction
+SKILL	Liver/pancreas transplant
+SKILL	Antiemetics: Reglan, Zofran
+SKILL	H2 receptor antagonists
+SECTION	Renal
+SKILL	Foley catheter insertion
+SKILL	Suprapubic tube
+SKILL	Nephrostomy tube
+SKILL	Peritoneal dialysis
+SKILL	Continuous Arteriovenous Hemofiltration (CAVHD, CVVHD, SCUF, CRRT)
+SKILL	Hemodialysis of the critically ill patient
+SKILL	Acute renal failure
+SKILL	Chronic renal failure
+SKILL	AV fistulas, shunts & dialysis catheters
+SKILL	Nephrectomy
+SKILL	Renal transplant
+SKILL	Renal/urinary tract trauma
+SECTION	Endocrine
+SKILL	Diabetic Ketoacidosis (DKA)
+SKILL	Hyperosmolar Hyperglycemic Nonketotic Coma (HHNK)
+SKILL	Diabetes Insipidus (DI)
+SKILL	Syndrome of Inappropriate Antidiuretic Hormone (SIADH)
+SKILL	Administration & monitoring of insulin infusion
+SKILL	Use of Endo tool
+SECTION	Intravenous Management
+SKILL	Starting peripheral IV’s
+SKILL	Care of patient with Peripherally-Inserted Central Catheter (PICC)
+SKILL	Administration/monitoring of Total Parenteral Nutrition (TPN)
+SKILL	Administration of blood/blood products
+SKILL	Administration of narcotics/sedatives: (fentanyl, Valium, Ativan, Versed, morphine)
+SKILL	Bispectral monitoring
+SECTION	Tele-ICU (ICU-E)
+SKILL	Mentoring
+SKILL	Communication
+SKILL	Video assessment
+SKILL	Utilize tele-ICU system
+SKILL	Multi-tasking
+SKILL	Troubleshoot equipment
+SKILL	Giving directions over AV system
+SKILL	Interpretation of data
+SKILL	Critical thinking
+SKILL	Diplomacy
+SECTION	Other
+SKILL	Drug or chemical overdose (TCA, ethanol, ASA)
+SKILL	Poisoning (CO, cyanide)
+SKILL	Substance abuse (ETOH, stimulants, narcotics)
+SKILL	Human Immunodeficiency Virus (HIV)
+SKILL	Multisystem Organ Dysfunction Syndrome (MODS)
+SKILL	Anaphylaxis
+SKILL	Disseminated Intravascular Coagulation (DIC)
+SKILL	Septic shock
+SKILL	Cancer
+SKILL	Administration of chemotherapy
+SKILL	Monitoring of chemotherapy (does not initiate)
+SKILL	Hyperbaric oxygenation
+SKILL	Organ/tissue donation procedures
+SKILL	Suicide precautions
+SECTION	Age Specific Competencies
+SKILL	Adolescent (ages 13-21 years)
+SKILL	Young adult (ages 22-39 years)
+SKILL	Adult (ages 40-64 years)
+SKILL	Older adult (ages 65-79 years)
+SKILL	Elderly (ages 80+ years)

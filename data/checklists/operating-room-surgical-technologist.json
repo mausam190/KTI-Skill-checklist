@@ -1,0 +1,995 @@
+{
+  "id": "or-surgical",
+  "slug": "operating-room-surgical-technologist",
+  "title": "Operating Room Surgical Technologist",
+  "category": "Nurse",
+  "description": "Skills checklist covering Operating Room Surgical Technologist.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "GENERAL SURGERY",
+      "skills": [
+        {
+          "id": "operating-room-surgical-technologist-abdominal-perineal-resection",
+          "label": "Abdominal Perineal Resection"
+        },
+        {
+          "id": "operating-room-surgical-technologist-appendectomy-cholescystectomy",
+          "label": "Appendectomy/Cholescystectomy"
+        },
+        {
+          "id": "operating-room-surgical-technologist-breast-biopsy",
+          "label": "Breast Biopsy"
+        },
+        {
+          "id": "operating-room-surgical-technologist-colon-resection-surgery",
+          "label": "Colon Resection/Surgery"
+        },
+        {
+          "id": "operating-room-surgical-technologist-gastrectomy",
+          "label": "Gastrectomy"
+        },
+        {
+          "id": "operating-room-surgical-technologist-gastric-bypass-roux-en-y",
+          "label": "Gastric Bypass/Roux-en-Y"
+        },
+        {
+          "id": "operating-room-surgical-technologist-hemorrhoidectomy",
+          "label": "Hemorrhoidectomy"
+        },
+        {
+          "id": "operating-room-surgical-technologist-herniorrhaphy-inguinal-ventral-femoral-umbilical",
+          "label": "Herniorrhaphy - Inguinal, Ventral, Femoral, Umbilical"
+        },
+        {
+          "id": "operating-room-surgical-technologist-laparoscopic-general-surgeries",
+          "label": "Laparoscopic General Surgeries"
+        },
+        {
+          "id": "operating-room-surgical-technologist-laparoscopic-nissen-fundoplication",
+          "label": "Laparoscopic Nissen Fundoplication"
+        },
+        {
+          "id": "operating-room-surgical-technologist-mastectomy",
+          "label": "Mastectomy"
+        },
+        {
+          "id": "operating-room-surgical-technologist-splenectomy",
+          "label": "Splenectomy"
+        },
+        {
+          "id": "operating-room-surgical-technologist-thyroidectomy",
+          "label": "Thyroidectomy"
+        }
+      ]
+    },
+    {
+      "title": "CARDIOVASCULAR",
+      "skills": [
+        {
+          "id": "operating-room-surgical-technologist-aorta-repair",
+          "label": "Aorta Repair"
+        },
+        {
+          "id": "operating-room-surgical-technologist-aorto-bifemoral-femoral-pop-bypass-graft",
+          "label": "Aorto-Bifemoral/Femoral-Pop Bypass Graft"
+        },
+        {
+          "id": "operating-room-surgical-technologist-cardiac-bypass-surgery",
+          "label": "Cardiac Bypass Surgery"
+        },
+        {
+          "id": "operating-room-surgical-technologist-carotid-endarterectomy",
+          "label": "Carotid Endarterectomy"
+        },
+        {
+          "id": "operating-room-surgical-technologist-endoscopic-vascular-procedures",
+          "label": "Endoscopic Vascular Procedures"
+        },
+        {
+          "id": "operating-room-surgical-technologist-femoral-popliteal-bypass-graft",
+          "label": "Femoral Popliteal Bypass Graft"
+        },
+        {
+          "id": "operating-room-surgical-technologist-laparascopic-cardiac-surgery",
+          "label": "Laparascopic Cardiac Surgery"
+        },
+        {
+          "id": "operating-room-surgical-technologist-robotic-assisted-cardiac-surgery",
+          "label": "Robotic Assisted Cardiac Surgery"
+        },
+        {
+          "id": "operating-room-surgical-technologist-valve-replacement-repair",
+          "label": "Valve Replacement/Repair"
+        },
+        {
+          "id": "operating-room-surgical-technologist-ventricular-assist-device",
+          "label": "Ventricular Assist Device"
+        }
+      ]
+    },
+    {
+      "title": "THORACIC",
+      "skills": [
+        {
+          "id": "operating-room-surgical-technologist-endoscopic-thoracic-procedures",
+          "label": "Endoscopic Thoracic Procedures"
+        },
+        {
+          "id": "operating-room-surgical-technologist-esophagogastrectomy",
+          "label": "Esophagogastrectomy"
+        },
+        {
+          "id": "operating-room-surgical-technologist-mediastinotomy-sternotomy",
+          "label": "Mediastinotomy/Sternotomy"
+        },
+        {
+          "id": "operating-room-surgical-technologist-thoracoscopy-nuss-procedure",
+          "label": "Thoracoscopy/Nuss Procedure"
+        },
+        {
+          "id": "operating-room-surgical-technologist-thoracotomy",
+          "label": "Thoracotomy"
+        }
+      ]
+    },
+    {
+      "title": "ORTHOPEDIC",
+      "skills": [
+        {
+          "id": "operating-room-surgical-technologist-total-joint-replacement",
+          "label": "Total Joint Replacement"
+        },
+        {
+          "id": "operating-room-surgical-technologist-closed-reduction-of-fracture",
+          "label": "Closed Reduction of Fracture"
+        },
+        {
+          "id": "operating-room-surgical-technologist-external-fixator",
+          "label": "External Fixator"
+        },
+        {
+          "id": "operating-room-surgical-technologist-cannulated-hip-screws",
+          "label": "Cannulated Hip Screws"
+        },
+        {
+          "id": "operating-room-surgical-technologist-bankhart-procedure",
+          "label": "Bankhart Procedure"
+        },
+        {
+          "id": "operating-room-surgical-technologist-birmingham-procedure",
+          "label": "Birmingham Procedure"
+        },
+        {
+          "id": "operating-room-surgical-technologist-carpal-tunnel-release",
+          "label": "Carpal Tunnel Release"
+        },
+        {
+          "id": "operating-room-surgical-technologist-arthroscopy",
+          "label": "Arthroscopy"
+        },
+        {
+          "id": "operating-room-surgical-technologist-anterior-cruciate-ligament-reconstruction",
+          "label": "Anterior Cruciate Ligament Reconstruction"
+        }
+      ]
+    },
+    {
+      "title": "NEUROLOGICAL",
+      "skills": [
+        {
+          "id": "operating-room-surgical-technologist-craniotomy",
+          "label": "Craniotomy"
+        },
+        {
+          "id": "operating-room-surgical-technologist-steriotactic-guided-brain-biopsy",
+          "label": "Steriotactic Guided Brain Biopsy"
+        },
+        {
+          "id": "operating-room-surgical-technologist-laminectomy",
+          "label": "Laminectomy"
+        },
+        {
+          "id": "operating-room-surgical-technologist-laparoscopic-anterior-laminectomy",
+          "label": "Laparoscopic Anterior Laminectomy"
+        },
+        {
+          "id": "operating-room-surgical-technologist-insertion-of-vagal-nerve-stimulator",
+          "label": "Insertion of Vagal Nerve Stimulator"
+        },
+        {
+          "id": "operating-room-surgical-technologist-insertion-of-vp-shunt",
+          "label": "Insertion of VP Shunt"
+        },
+        {
+          "id": "operating-room-surgical-technologist-spinal-fusion",
+          "label": "Spinal Fusion"
+        },
+        {
+          "id": "operating-room-surgical-technologist-anterior-cervical-discectomy-with-fusion",
+          "label": "Anterior Cervical Discectomy with Fusion"
+        },
+        {
+          "id": "operating-room-surgical-technologist-posterior-cervical-laminectomy",
+          "label": "Posterior Cervical Laminectomy"
+        }
+      ]
+    },
+    {
+      "title": "GENITOURINARY",
+      "skills": [
+        {
+          "id": "operating-room-surgical-technologist-vasicaurethropexy",
+          "label": "Vasicaurethropexy"
+        },
+        {
+          "id": "operating-room-surgical-technologist-marshall-marchetti",
+          "label": "Marshall Marchetti"
+        },
+        {
+          "id": "operating-room-surgical-technologist-circumcision",
+          "label": "Circumcision"
+        },
+        {
+          "id": "operating-room-surgical-technologist-cystoscopy-cystogram-pyelogram",
+          "label": "Cystoscopy/Cystogram/Pyelogram"
+        },
+        {
+          "id": "operating-room-surgical-technologist-prostatectomy",
+          "label": "Prostatectomy"
+        },
+        {
+          "id": "operating-room-surgical-technologist-nephrectomy",
+          "label": "Nephrectomy"
+        },
+        {
+          "id": "operating-room-surgical-technologist-orchidectomy-orchidopexy",
+          "label": "Orchidectomy/Orchidopexy"
+        },
+        {
+          "id": "operating-room-surgical-technologist-ureterostomy",
+          "label": "Ureterostomy"
+        },
+        {
+          "id": "operating-room-surgical-technologist-laparoscopic-assisted-gu-procedures",
+          "label": "Laparoscopic Assisted GU Procedures"
+        },
+        {
+          "id": "operating-room-surgical-technologist-robotic-assisted-gu-procedures",
+          "label": "Robotic Assisted GU Procedures"
+        }
+      ]
+    },
+    {
+      "title": "GYNECOLOGICAL",
+      "skills": [
+        {
+          "id": "operating-room-surgical-technologist-abdominal-hysterectomy",
+          "label": "Abdominal Hysterectomy"
+        },
+        {
+          "id": "operating-room-surgical-technologist-anterior-posterior-repair",
+          "label": "Anterior Posterior Repair"
+        },
+        {
+          "id": "operating-room-surgical-technologist-c-section",
+          "label": "C-Section"
+        },
+        {
+          "id": "operating-room-surgical-technologist-d-c",
+          "label": "D & C"
+        },
+        {
+          "id": "operating-room-surgical-technologist-laparoscopic-assisted-hysterectomy",
+          "label": "Laparoscopic Assisted Hysterectomy"
+        },
+        {
+          "id": "operating-room-surgical-technologist-laparotomy-with-microtuboplasty",
+          "label": "Laparotomy with Microtuboplasty"
+        },
+        {
+          "id": "operating-room-surgical-technologist-robotic-assisted-gyn-procedures",
+          "label": "Robotic Assisted GYN Procedures"
+        },
+        {
+          "id": "operating-room-surgical-technologist-vaginal-delivery",
+          "label": "Vaginal Delivery"
+        },
+        {
+          "id": "operating-room-surgical-technologist-vaginal-hysterectomy",
+          "label": "Vaginal Hysterectomy"
+        }
+      ]
+    },
+    {
+      "title": "EAR/NOSE/THROAT",
+      "skills": [
+        {
+          "id": "operating-room-surgical-technologist-endoscopic-ent-procedures",
+          "label": "Endoscopic ENT Procedures"
+        },
+        {
+          "id": "operating-room-surgical-technologist-laryngectomy",
+          "label": "Laryngectomy"
+        },
+        {
+          "id": "operating-room-surgical-technologist-mastoidectomy",
+          "label": "Mastoidectomy"
+        },
+        {
+          "id": "operating-room-surgical-technologist-myringotomy-with-insertion-of-tubes",
+          "label": "Myringotomy with Insertion of Tubes"
+        },
+        {
+          "id": "operating-room-surgical-technologist-radical-neck",
+          "label": "Radical Neck"
+        },
+        {
+          "id": "operating-room-surgical-technologist-septoplasty",
+          "label": "Septoplasty"
+        },
+        {
+          "id": "operating-room-surgical-technologist-tonsillectomy-adenoidectomy",
+          "label": "Tonsillectomy & Adenoidectomy"
+        },
+        {
+          "id": "operating-room-surgical-technologist-tracheostomy",
+          "label": "Tracheostomy"
+        },
+        {
+          "id": "operating-room-surgical-technologist-tympanoplasty",
+          "label": "Tympanoplasty"
+        }
+      ]
+    },
+    {
+      "title": "CRANIOFACIAL/ORAL/PLASTICS",
+      "skills": [
+        {
+          "id": "operating-room-surgical-technologist-craniectomy",
+          "label": "Craniectomy"
+        },
+        {
+          "id": "operating-room-surgical-technologist-craniofacial-reconstruction",
+          "label": "Craniofacial Reconstruction"
+        },
+        {
+          "id": "operating-room-surgical-technologist-dental-surgery",
+          "label": "Dental Surgery"
+        },
+        {
+          "id": "operating-room-surgical-technologist-leforte-1-maxillary-sagittal-osteotomy",
+          "label": "Leforte 1 Maxillary/Sagittal Osteotomy"
+        },
+        {
+          "id": "operating-room-surgical-technologist-orif-mandibular-fracture",
+          "label": "ORIF Mandibular Fracture"
+        },
+        {
+          "id": "operating-room-surgical-technologist-otoplasty",
+          "label": "Otoplasty"
+        },
+        {
+          "id": "operating-room-surgical-technologist-reconstruction-of-ear",
+          "label": "Reconstruction of Ear"
+        },
+        {
+          "id": "operating-room-surgical-technologist-removal-of-arch-bars",
+          "label": "Removal of Arch Bars"
+        },
+        {
+          "id": "operating-room-surgical-technologist-repair-of-cleft-lip-nose-palate",
+          "label": "Repair of Cleft Lip, Nose, Palate"
+        },
+        {
+          "id": "operating-room-surgical-technologist-rhinoplasty",
+          "label": "Rhinoplasty"
+        }
+      ]
+    },
+    {
+      "title": "PLASTIC",
+      "skills": [
+        {
+          "id": "operating-room-surgical-technologist-blephoroplasty",
+          "label": "Blephoroplasty"
+        },
+        {
+          "id": "operating-room-surgical-technologist-breast-reconstruction-with-implant",
+          "label": "Breast Reconstruction with Implant"
+        },
+        {
+          "id": "operating-room-surgical-technologist-breast-reduction-mammoplasty",
+          "label": "Breast Reduction Mammoplasty"
+        },
+        {
+          "id": "operating-room-surgical-technologist-face-lift",
+          "label": "Face Lift"
+        },
+        {
+          "id": "operating-room-surgical-technologist-mastectomy-with-tram-flap-reconstruction",
+          "label": "Mastectomy with Tram Flap Reconstruction"
+        },
+        {
+          "id": "operating-room-surgical-technologist-split-thickness-skin-graft",
+          "label": "Split Thickness Skin Graft"
+        },
+        {
+          "id": "operating-room-surgical-technologist-suction-lipectomy",
+          "label": "Suction Lipectomy"
+        }
+      ]
+    },
+    {
+      "title": "TRANSPLANTS",
+      "skills": [
+        {
+          "id": "operating-room-surgical-technologist-heart",
+          "label": "Heart"
+        },
+        {
+          "id": "operating-room-surgical-technologist-lung",
+          "label": "Lung"
+        },
+        {
+          "id": "operating-room-surgical-technologist-liver",
+          "label": "Liver"
+        },
+        {
+          "id": "operating-room-surgical-technologist-pancreas",
+          "label": "Pancreas"
+        },
+        {
+          "id": "operating-room-surgical-technologist-eye",
+          "label": "Eye"
+        },
+        {
+          "id": "operating-room-surgical-technologist-organ-donation",
+          "label": "Organ Donation"
+        }
+      ]
+    },
+    {
+      "title": "OPHTHAMOLOGY",
+      "skills": [
+        {
+          "id": "operating-room-surgical-technologist-cataract-extraction-with-implant",
+          "label": "Cataract Extraction with Implant"
+        },
+        {
+          "id": "operating-room-surgical-technologist-vitrectomy",
+          "label": "Vitrectomy"
+        },
+        {
+          "id": "operating-room-surgical-technologist-scleral-buckle",
+          "label": "Scleral Buckle"
+        },
+        {
+          "id": "operating-room-surgical-technologist-cataract-aspiration-anterior-vitrectomy",
+          "label": "Cataract Aspiration; Anterior Vitrectomy"
+        },
+        {
+          "id": "operating-room-surgical-technologist-corneal-transplant",
+          "label": "Corneal Transplant"
+        }
+      ]
+    },
+    {
+      "title": "GENERAL SURGERY",
+      "skills": [
+        {
+          "id": "operating-room-surgical-technologist-anal-fistulectomy-anoplasty",
+          "label": "Anal Fistulectomy/Anoplasty"
+        },
+        {
+          "id": "operating-room-surgical-technologist-appendectomy-cholecystectomy",
+          "label": "Appendectomy/Cholecystectomy"
+        },
+        {
+          "id": "operating-room-surgical-technologist-biopsy-mass-muscle-lymph-node",
+          "label": "Biopsy (Mass, Muscle, Lymph Node)"
+        },
+        {
+          "id": "operating-room-surgical-technologist-bronchoscopy",
+          "label": "Bronchoscopy"
+        },
+        {
+          "id": "operating-room-surgical-technologist-colostomy",
+          "label": "Colostomy"
+        },
+        {
+          "id": "operating-room-surgical-technologist-esophagogastroduodenoscopy-w-biopsy",
+          "label": "Esophagogastroduodenoscopy w/ Biopsy"
+        },
+        {
+          "id": "operating-room-surgical-technologist-esophagoscopy",
+          "label": "Esophagoscopy"
+        },
+        {
+          "id": "operating-room-surgical-technologist-exploratory-laparotomy",
+          "label": "Exploratory Laparotomy"
+        },
+        {
+          "id": "operating-room-surgical-technologist-flexible-sigmoidoscopy",
+          "label": "Flexible Sigmoidoscopy"
+        },
+        {
+          "id": "operating-room-surgical-technologist-fundoplication",
+          "label": "Fundoplication"
+        },
+        {
+          "id": "operating-room-surgical-technologist-gastrostomy",
+          "label": "Gastrostomy"
+        },
+        {
+          "id": "operating-room-surgical-technologist-herniorrhaphy",
+          "label": "Herniorrhaphy"
+        },
+        {
+          "id": "operating-room-surgical-technologist-insertion-of-port-a-cath-hickman-broviac",
+          "label": "Insertion of Port-a-Cath, Hickman, Broviac"
+        },
+        {
+          "id": "operating-room-surgical-technologist-laparascopic-general-surgery-procedures",
+          "label": "Laparascopic General Surgery Procedures"
+        },
+        {
+          "id": "operating-room-surgical-technologist-liver-biopsy",
+          "label": "Liver Biopsy"
+        },
+        {
+          "id": "operating-room-surgical-technologist-percutaneous-endoscopic-gastrostomy",
+          "label": "Percutaneous Endoscopic Gastrostomy"
+        },
+        {
+          "id": "operating-room-surgical-technologist-thoracoscopy-nuss-procedure-f08b69039d",
+          "label": "Thoracoscopy/Nuss Procedure"
+        }
+      ]
+    },
+    {
+      "title": "GENITOURINARY",
+      "skills": [
+        {
+          "id": "operating-room-surgical-technologist-circumcision-41da40e0d6",
+          "label": "Circumcision"
+        },
+        {
+          "id": "operating-room-surgical-technologist-cystoscopy-cystogram-pyelogram-2065c0e09b",
+          "label": "Cystoscopy/Cystogram/Pyelogram"
+        },
+        {
+          "id": "operating-room-surgical-technologist-hydrocelectomy",
+          "label": "Hydrocelectomy"
+        },
+        {
+          "id": "operating-room-surgical-technologist-nephrectomy-fd3d4a92dd",
+          "label": "Nephrectomy"
+        },
+        {
+          "id": "operating-room-surgical-technologist-orchidectomy-orchidopexy-e87b27fe20",
+          "label": "Orchidectomy/Orchidopexy"
+        },
+        {
+          "id": "operating-room-surgical-technologist-repair-of-hypospadias",
+          "label": "Repair of Hypospadias"
+        },
+        {
+          "id": "operating-room-surgical-technologist-retrograde-pyelogram",
+          "label": "Retrograde Pyelogram"
+        },
+        {
+          "id": "operating-room-surgical-technologist-ureterostomy-85ebd6b4f0",
+          "label": "Ureterostomy"
+        }
+      ]
+    },
+    {
+      "title": "NEURO",
+      "skills": [
+        {
+          "id": "operating-room-surgical-technologist-craniotomy-799fcbb8d9",
+          "label": "Craniotomy"
+        },
+        {
+          "id": "operating-room-surgical-technologist-insertion-of-vagal-nerve-stimulator-1be92da8d8",
+          "label": "Insertion of Vagal Nerve Stimulator"
+        },
+        {
+          "id": "operating-room-surgical-technologist-insertion-of-vp-shunt-ed8587bbd2",
+          "label": "Insertion of VP Shunt"
+        },
+        {
+          "id": "operating-room-surgical-technologist-laminectomy-55141c36e6",
+          "label": "Laminectomy"
+        }
+      ]
+    },
+    {
+      "title": "CARDIAC/VASCULAR",
+      "skills": [
+        {
+          "id": "operating-room-surgical-technologist-arterial-switch",
+          "label": "Arterial Switch"
+        },
+        {
+          "id": "operating-room-surgical-technologist-asd-vsd-repair",
+          "label": "ASD/VSD Repair"
+        },
+        {
+          "id": "operating-room-surgical-technologist-atrial-septectomy",
+          "label": "Atrial Septectomy"
+        },
+        {
+          "id": "operating-room-surgical-technologist-bidirectional-glenn",
+          "label": "Bidirectional Glenn"
+        },
+        {
+          "id": "operating-room-surgical-technologist-bt-shunt",
+          "label": "BT Shunt"
+        },
+        {
+          "id": "operating-room-surgical-technologist-ecmo-insertion-decannulation",
+          "label": "ECMO Insertion/Decannulation"
+        },
+        {
+          "id": "operating-room-surgical-technologist-fontan-procedure",
+          "label": "Fontan Procedure"
+        },
+        {
+          "id": "operating-room-surgical-technologist-norwood-procedure",
+          "label": "Norwood Procedure"
+        },
+        {
+          "id": "operating-room-surgical-technologist-pacemaker",
+          "label": "Pacemaker"
+        },
+        {
+          "id": "operating-room-surgical-technologist-pda-ligation",
+          "label": "PDA Ligation"
+        },
+        {
+          "id": "operating-room-surgical-technologist-repair-of-coarctation-of-aorta",
+          "label": "Repair of Coarctation of Aorta"
+        },
+        {
+          "id": "operating-room-surgical-technologist-ross-procedure",
+          "label": "Ross Procedure"
+        },
+        {
+          "id": "operating-room-surgical-technologist-tetralogy-of-fallot-repair",
+          "label": "Tetralogy of Fallot Repair"
+        },
+        {
+          "id": "operating-room-surgical-technologist-valve-repair-replacement",
+          "label": "Valve Repair/Replacement"
+        },
+        {
+          "id": "operating-room-surgical-technologist-ventricular-assist-device-3bf2968e1f",
+          "label": "Ventricular Assist Device"
+        }
+      ]
+    },
+    {
+      "title": "TRANSPLANT",
+      "skills": [
+        {
+          "id": "operating-room-surgical-technologist-heart-6162430b23",
+          "label": "Heart"
+        },
+        {
+          "id": "operating-room-surgical-technologist-kidney",
+          "label": "Kidney"
+        },
+        {
+          "id": "operating-room-surgical-technologist-liver-pancreas",
+          "label": "Liver/Pancreas"
+        },
+        {
+          "id": "operating-room-surgical-technologist-lung-33a151cf22",
+          "label": "Lung"
+        },
+        {
+          "id": "operating-room-surgical-technologist-organ-donation-55bbfece98",
+          "label": "Organ Donation"
+        }
+      ]
+    },
+    {
+      "title": "OPHTHAMOLOGY",
+      "skills": [
+        {
+          "id": "operating-room-surgical-technologist-corneal-transplant-78fe42f514",
+          "label": "Corneal Transplant"
+        },
+        {
+          "id": "operating-room-surgical-technologist-dacrocystorhinostomy",
+          "label": "Dacrocystorhinostomy"
+        },
+        {
+          "id": "operating-room-surgical-technologist-excision-of-chalazion",
+          "label": "Excision of Chalazion"
+        },
+        {
+          "id": "operating-room-surgical-technologist-eye-muscle-surgery",
+          "label": "Eye Muscle Surgery"
+        },
+        {
+          "id": "operating-room-surgical-technologist-levator-resection",
+          "label": "Levator Resection"
+        },
+        {
+          "id": "operating-room-surgical-technologist-orbitotomy-of-eye",
+          "label": "Orbitotomy of Eye"
+        },
+        {
+          "id": "operating-room-surgical-technologist-repair-of-ptosis",
+          "label": "Repair of Ptosis"
+        }
+      ]
+    },
+    {
+      "title": "EAR/NOSE/THROAT",
+      "skills": [
+        {
+          "id": "operating-room-surgical-technologist-cochlear-implant",
+          "label": "Cochlear Implant"
+        },
+        {
+          "id": "operating-room-surgical-technologist-laryngotracheoplasty",
+          "label": "Laryngotracheoplasty"
+        },
+        {
+          "id": "operating-room-surgical-technologist-myringotomy-with-tubes",
+          "label": "Myringotomy with Tubes"
+        },
+        {
+          "id": "operating-room-surgical-technologist-septoplasty-16bad4a283",
+          "label": "Septoplasty"
+        },
+        {
+          "id": "operating-room-surgical-technologist-suspension-microlaryngoscopy",
+          "label": "Suspension Microlaryngoscopy"
+        },
+        {
+          "id": "operating-room-surgical-technologist-tonsillectomy-adenoidectomy-26f96d1d52",
+          "label": "Tonsillectomy & Adenoidectomy"
+        },
+        {
+          "id": "operating-room-surgical-technologist-tracheostomy-2b837ac793",
+          "label": "Tracheostomy"
+        },
+        {
+          "id": "operating-room-surgical-technologist-turbinate-reduction",
+          "label": "Turbinate Reduction"
+        },
+        {
+          "id": "operating-room-surgical-technologist-tympanoplasty-typanomastoidectomy",
+          "label": "Tympanoplasty/Typanomastoidectomy"
+        }
+      ]
+    },
+    {
+      "title": "CRANIOFACIAL/ORAL/PLASTICS",
+      "skills": [
+        {
+          "id": "operating-room-surgical-technologist-craniectomy-b9ef688c52",
+          "label": "Craniectomy"
+        },
+        {
+          "id": "operating-room-surgical-technologist-craniofacial-reconstruction-ff6af32cba",
+          "label": "Craniofacial Reconstruction"
+        },
+        {
+          "id": "operating-room-surgical-technologist-dental-surgery-6c63ee1881",
+          "label": "Dental Surgery"
+        },
+        {
+          "id": "operating-room-surgical-technologist-leforte-1-maxillary-sagittal-osteotomy-80d8bb99ed",
+          "label": "Leforte 1 Maxillary/Sagittal Osteotomy"
+        },
+        {
+          "id": "operating-room-surgical-technologist-mandibular-osteotomy",
+          "label": "Mandibular Osteotomy"
+        },
+        {
+          "id": "operating-room-surgical-technologist-orif-mandibular-fracture-756af6f3f8",
+          "label": "ORIF Mandibular Fracture"
+        },
+        {
+          "id": "operating-room-surgical-technologist-otoplasty-4cff647f28",
+          "label": "Otoplasty"
+        },
+        {
+          "id": "operating-room-surgical-technologist-reconstruction-of-ear-0cc96baf01",
+          "label": "Reconstruction of Ear"
+        },
+        {
+          "id": "operating-room-surgical-technologist-repair-of-cleft-lip-nose-palate-91a91819b9",
+          "label": "Repair of Cleft Lip, Nose, Palate"
+        },
+        {
+          "id": "operating-room-surgical-technologist-rhinoplasty-46f9ba2ccc",
+          "label": "Rhinoplasty"
+        },
+        {
+          "id": "operating-room-surgical-technologist-skin-graft",
+          "label": "Skin Graft"
+        }
+      ]
+    },
+    {
+      "title": "ORTHOPEDICS",
+      "skills": [
+        {
+          "id": "operating-room-surgical-technologist-acetabuloplasty-triple-innominate",
+          "label": "Acetabuloplasty/Triple Innominate"
+        },
+        {
+          "id": "operating-room-surgical-technologist-arthroscopy-of-knee-wrist-shoulder",
+          "label": "Arthroscopy of Knee, Wrist, Shoulder"
+        },
+        {
+          "id": "operating-room-surgical-technologist-closed-reduction-percutaneous-pin",
+          "label": "Closed Reduction, Percutaneous Pin"
+        },
+        {
+          "id": "operating-room-surgical-technologist-external-fixator-ilizarov-orthofix",
+          "label": "External Fixator (Ilizarov/Orthofix)"
+        },
+        {
+          "id": "operating-room-surgical-technologist-orif-shoulder-humerus-tibia-femur",
+          "label": "ORIF Shoulder, Humerus, Tibia, Femur"
+        },
+        {
+          "id": "operating-room-surgical-technologist-osteotomy-vdrd-calcaneal-metatarsal",
+          "label": "Osteotomy/VDRD/Calcaneal/Metatarsal"
+        },
+        {
+          "id": "operating-room-surgical-technologist-spinal-fusion-spinal-with-instrumentation",
+          "label": "Spinal Fusion/Spinal with Instrumentation"
+        },
+        {
+          "id": "operating-room-surgical-technologist-tendoachilles-lengthening",
+          "label": "Tendoachilles Lengthening"
+        }
+      ]
+    },
+    {
+      "title": "OR EQUIPMENT",
+      "skills": [
+        {
+          "id": "operating-room-surgical-technologist-electrocautery-esu",
+          "label": "Electrocautery (ESU)"
+        },
+        {
+          "id": "operating-room-surgical-technologist-laparoscopy-systems",
+          "label": "Laparoscopy Systems"
+        },
+        {
+          "id": "operating-room-surgical-technologist-neuro",
+          "label": "Neuro"
+        },
+        {
+          "id": "operating-room-surgical-technologist-or-fracture-tables-list-types-below",
+          "label": "OR Fracture Tables (List types below)"
+        },
+        {
+          "id": "operating-room-surgical-technologist-orthopedic-total-joint-systems",
+          "label": "Orthopedic Total Joint Systems"
+        },
+        {
+          "id": "operating-room-surgical-technologist-power-equipment",
+          "label": "Power Equipment"
+        },
+        {
+          "id": "operating-room-surgical-technologist-robotics-systems-list-types-below",
+          "label": "Robotics Systems (List types below)"
+        },
+        {
+          "id": "operating-room-surgical-technologist-spinal-fusion-instrumentation",
+          "label": "Spinal Fusion Instrumentation"
+        }
+      ]
+    },
+    {
+      "title": "PROFESSIONAL KNOWLEDGE AND SKILLS",
+      "skills": [
+        {
+          "id": "operating-room-surgical-technologist-malignant-hyperthermia-protocol",
+          "label": "Malignant Hyperthermia Protocol"
+        },
+        {
+          "id": "operating-room-surgical-technologist-infection-prevention",
+          "label": "Infection Prevention"
+        },
+        {
+          "id": "operating-room-surgical-technologist-isolation-precautions",
+          "label": "Isolation Precautions"
+        },
+        {
+          "id": "operating-room-surgical-technologist-national-patient-safety-goals-core-measures",
+          "label": "National Patient Safety Goals/Core Measures"
+        },
+        {
+          "id": "operating-room-surgical-technologist-universal-protocol",
+          "label": "Universal Protocol"
+        }
+      ]
+    },
+    {
+      "title": "EMR",
+      "skills": [
+        {
+          "id": "operating-room-surgical-technologist-epic",
+          "label": "Epic"
+        },
+        {
+          "id": "operating-room-surgical-technologist-picis",
+          "label": "Picis"
+        },
+        {
+          "id": "operating-room-surgical-technologist-cerner",
+          "label": "Cerner"
+        },
+        {
+          "id": "operating-room-surgical-technologist-eclipsys",
+          "label": "Eclipsys"
+        },
+        {
+          "id": "operating-room-surgical-technologist-mckesson",
+          "label": "McKesson"
+        },
+        {
+          "id": "operating-room-surgical-technologist-meditech",
+          "label": "Meditech"
+        },
+        {
+          "id": "operating-room-surgical-technologist-other-computerized-system",
+          "label": "Other Computerized System"
+        },
+        {
+          "id": "operating-room-surgical-technologist-computerized-physician-order-entry",
+          "label": "Computerized Physician Order Entry"
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Competencies",
+      "skills": [
+        {
+          "id": "operating-room-surgical-technologist-infant-birth-1-year",
+          "label": "Infant (Birth - 1 year)"
+        },
+        {
+          "id": "operating-room-surgical-technologist-preschooler-ages-2-5-years",
+          "label": "Preschooler (ages 2-5 years)"
+        },
+        {
+          "id": "operating-room-surgical-technologist-childhood-ages-6-12-years",
+          "label": "Childhood (ages 6-12 years)"
+        },
+        {
+          "id": "operating-room-surgical-technologist-adolescents-ages-13-21-years",
+          "label": "Adolescents (ages 13-21 years)"
+        },
+        {
+          "id": "operating-room-surgical-technologist-young-adults-ages-22-39-years",
+          "label": "Young Adults (ages 22-39 years)"
+        },
+        {
+          "id": "operating-room-surgical-technologist-adults-ages-40-64-years",
+          "label": "Adults (ages 40-64 years)"
+        },
+        {
+          "id": "operating-room-surgical-technologist-older-adults-ages-65-79-years",
+          "label": "Older Adults (ages 65-79 years)"
+        },
+        {
+          "id": "operating-room-surgical-technologist-elderly-ages-80-years",
+          "label": "Elderly (ages 80+ years)"
+        }
+      ]
+    }
+  ]
+}

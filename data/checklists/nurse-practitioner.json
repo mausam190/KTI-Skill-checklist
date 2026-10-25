@@ -1,0 +1,1222 @@
+{
+  "id": "nurse-practitioner",
+  "slug": "nurse-practitioner",
+  "title": "Nurse Practitioner",
+  "category": "Nurse",
+  "description": "Skills checklist covering Nurse Practitioner.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "Areas Worked",
+      "skills": [
+        {
+          "id": "nurse-practitioner-emergency",
+          "label": "Emergency"
+        },
+        {
+          "id": "nurse-practitioner-urgent-care",
+          "label": "Urgent Care"
+        },
+        {
+          "id": "nurse-practitioner-private-practice",
+          "label": "Private Practice"
+        },
+        {
+          "id": "nurse-practitioner-hmo",
+          "label": "HMO"
+        },
+        {
+          "id": "nurse-practitioner-md-office",
+          "label": "MD Office"
+        },
+        {
+          "id": "nurse-practitioner-schools",
+          "label": "Schools"
+        },
+        {
+          "id": "nurse-practitioner-health-department",
+          "label": "Health Department"
+        },
+        {
+          "id": "nurse-practitioner-ambulatory-clinic",
+          "label": "Ambulatory Clinic"
+        },
+        {
+          "id": "nurse-practitioner-rural-health-clinic",
+          "label": "Rural Health Clinic"
+        },
+        {
+          "id": "nurse-practitioner-psychiatric-facility",
+          "label": "Psychiatric Facility"
+        },
+        {
+          "id": "nurse-practitioner-correctional-facility",
+          "label": "Correctional Facility"
+        },
+        {
+          "id": "nurse-practitioner-mobile-medical-unit",
+          "label": "Mobile Medical Unit"
+        },
+        {
+          "id": "nurse-practitioner-corporate-worksite",
+          "label": "Corporate Worksite"
+        },
+        {
+          "id": "nurse-practitioner-occupational-health",
+          "label": "Occupational Health"
+        },
+        {
+          "id": "nurse-practitioner-rehabilitation",
+          "label": "Rehabilitation"
+        },
+        {
+          "id": "nurse-practitioner-nursing-home-long-term-care-facility",
+          "label": "Nursing Home/ Long-term Care Facility"
+        },
+        {
+          "id": "nurse-practitioner-women-s-health-clinic",
+          "label": "Women's Health Clinic"
+        },
+        {
+          "id": "nurse-practitioner-government-health-agency",
+          "label": "Government Health Agency"
+        },
+        {
+          "id": "nurse-practitioner-hospice-palliative-care",
+          "label": "Hospice/Palliative Care"
+        }
+      ]
+    },
+    {
+      "title": "Experience With",
+      "skills": [
+        {
+          "id": "nurse-practitioner-diabetes",
+          "label": "Diabetes"
+        },
+        {
+          "id": "nurse-practitioner-contractures",
+          "label": "Contractures"
+        },
+        {
+          "id": "nurse-practitioner-bedridden-residents",
+          "label": "Bedridden residents"
+        },
+        {
+          "id": "nurse-practitioner-splinting-of-extremities",
+          "label": "Splinting of extremities"
+        },
+        {
+          "id": "nurse-practitioner-local-infiltration",
+          "label": "Local infiltration"
+        },
+        {
+          "id": "nurse-practitioner-comprehensive-physical-assessment",
+          "label": "Comprehensive physical assessment"
+        },
+        {
+          "id": "nurse-practitioner-acute-disease-condition",
+          "label": "Acute disease condition"
+        },
+        {
+          "id": "nurse-practitioner-differential-diagnosis",
+          "label": "Differential diagnosis"
+        },
+        {
+          "id": "nurse-practitioner-order-may-perform-interpret-screening-diagnostic-test",
+          "label": "Order, may perform, & interpret screening & diagnostic test"
+        },
+        {
+          "id": "nurse-practitioner-central-line-management",
+          "label": "Central line management"
+        }
+      ]
+    },
+    {
+      "title": "Disorders – Emergencies",
+      "skills": [
+        {
+          "id": "nurse-practitioner-anaphylaxis",
+          "label": "Anaphylaxis"
+        },
+        {
+          "id": "nurse-practitioner-cardiac-arrest",
+          "label": "Cardiac arrest"
+        },
+        {
+          "id": "nurse-practitioner-seizures",
+          "label": "Seizures"
+        },
+        {
+          "id": "nurse-practitioner-minor-head-injuries",
+          "label": "Minor head injuries"
+        },
+        {
+          "id": "nurse-practitioner-animal-bites",
+          "label": "Animal bites"
+        },
+        {
+          "id": "nurse-practitioner-ingestions-and-poisonings",
+          "label": "Ingestions and poisonings"
+        },
+        {
+          "id": "nurse-practitioner-overdose-of-sedative-hypnotics-opiates",
+          "label": "Overdose of sedative, hypnotics, opiates"
+        },
+        {
+          "id": "nurse-practitioner-snake-bites",
+          "label": "Snake bites"
+        },
+        {
+          "id": "nurse-practitioner-minor-burns",
+          "label": "Minor burns"
+        },
+        {
+          "id": "nurse-practitioner-shock",
+          "label": "Shock"
+        },
+        {
+          "id": "nurse-practitioner-open-wounds",
+          "label": "Open wounds"
+        }
+      ]
+    },
+    {
+      "title": "Collaboration",
+      "skills": [
+        {
+          "id": "nurse-practitioner-family-support-system-community-resources",
+          "label": "Family, support system, community resources"
+        },
+        {
+          "id": "nurse-practitioner-consulting-with-physicians",
+          "label": "Consulting with Physicians"
+        },
+        {
+          "id": "nurse-practitioner-consulting-with-pharmacists",
+          "label": "Consulting with Pharmacists"
+        },
+        {
+          "id": "nurse-practitioner-consulting-with-speech-therapist",
+          "label": "Consulting with Speech Therapist"
+        },
+        {
+          "id": "nurse-practitioner-consulting-with-dietician-and-diet-aide",
+          "label": "Consulting with Dietician and Diet Aide"
+        },
+        {
+          "id": "nurse-practitioner-consulting-with-occupational-therapist",
+          "label": "Consulting with Occupational Therapist"
+        },
+        {
+          "id": "nurse-practitioner-referral-to-pastoral-services",
+          "label": "Referral to Pastoral Services"
+        }
+      ]
+    },
+    {
+      "title": "Respiratory",
+      "skills": [
+        {
+          "id": "nurse-practitioner-croup",
+          "label": "Croup"
+        },
+        {
+          "id": "nurse-practitioner-influenza",
+          "label": "Influenza"
+        },
+        {
+          "id": "nurse-practitioner-tracheobronchitis",
+          "label": "Tracheobronchitis"
+        },
+        {
+          "id": "nurse-practitioner-bronchitis",
+          "label": "Bronchitis"
+        },
+        {
+          "id": "nurse-practitioner-copd-chronic-obstructive-pulmonary-disease",
+          "label": "COPD (chronic obstructive pulmonary disease)"
+        },
+        {
+          "id": "nurse-practitioner-asthma",
+          "label": "Asthma"
+        },
+        {
+          "id": "nurse-practitioner-uri-upper-respiratory-infection",
+          "label": "URI (upper respiratory infection)"
+        },
+        {
+          "id": "nurse-practitioner-obstructive-sleep-apnea",
+          "label": "Obstructive Sleep Apnea"
+        },
+        {
+          "id": "nurse-practitioner-viral",
+          "label": "Viral"
+        },
+        {
+          "id": "nurse-practitioner-bacterial",
+          "label": "Bacterial"
+        },
+        {
+          "id": "nurse-practitioner-bacterial-f1b6890f8f",
+          "label": "Bacterial"
+        },
+        {
+          "id": "nurse-practitioner-nonbacteria",
+          "label": "Nonbacteria"
+        },
+        {
+          "id": "nurse-practitioner-oxygen-administration",
+          "label": "Oxygen administration"
+        },
+        {
+          "id": "nurse-practitioner-liquid-oxygen",
+          "label": "Liquid oxygen"
+        },
+        {
+          "id": "nurse-practitioner-ippb-machine-use",
+          "label": "IPPB machine use"
+        },
+        {
+          "id": "nurse-practitioner-tracheotomies",
+          "label": "Tracheotomies"
+        },
+        {
+          "id": "nurse-practitioner-interpret-abg-blood-gases",
+          "label": "Interpret ABG (blood gases)"
+        },
+        {
+          "id": "nurse-practitioner-intubations",
+          "label": "Intubations"
+        },
+        {
+          "id": "nurse-practitioner-sputum-collection",
+          "label": "Sputum Collection"
+        }
+      ]
+    },
+    {
+      "title": "Cardiovascular System",
+      "skills": [
+        {
+          "id": "nurse-practitioner-congestive-heart-failure",
+          "label": "Congestive heart failure"
+        },
+        {
+          "id": "nurse-practitioner-chronic-obstructive-pulmonary-disease",
+          "label": "Chronic obstructive pulmonary disease"
+        },
+        {
+          "id": "nurse-practitioner-stasis-ulcer-of-lower-extremities",
+          "label": "Stasis ulcer of lower extremities"
+        },
+        {
+          "id": "nurse-practitioner-angina",
+          "label": "Angina"
+        },
+        {
+          "id": "nurse-practitioner-pericarditis",
+          "label": "Pericarditis"
+        },
+        {
+          "id": "nurse-practitioner-coronary-artery-disease",
+          "label": "Coronary artery disease"
+        },
+        {
+          "id": "nurse-practitioner-functional-murmurs",
+          "label": "Functional murmurs"
+        },
+        {
+          "id": "nurse-practitioner-congenital-heart-disease",
+          "label": "Congenital heart disease"
+        },
+        {
+          "id": "nurse-practitioner-hypertension",
+          "label": "Hypertension"
+        },
+        {
+          "id": "nurse-practitioner-ashd-arteriosclerotic-heart-disease",
+          "label": "ASHD (arteriosclerotic heart disease)"
+        },
+        {
+          "id": "nurse-practitioner-dyslipidemia",
+          "label": "Dyslipidemia"
+        },
+        {
+          "id": "nurse-practitioner-pvd-peripheral-vascular-disease",
+          "label": "PVD (peripheral vascular disease)"
+        },
+        {
+          "id": "nurse-practitioner-peripheral-neuropathy",
+          "label": "Peripheral neuropathy"
+        },
+        {
+          "id": "nurse-practitioner-interpreting-12-lead-ekg-s",
+          "label": "Interpreting 12 lead EKG’s"
+        }
+      ]
+    },
+    {
+      "title": "OB/GYN",
+      "skills": [
+        {
+          "id": "nurse-practitioner-candida-vaginitis",
+          "label": "Candida vaginitis"
+        },
+        {
+          "id": "nurse-practitioner-dysmenorrhea",
+          "label": "Dysmenorrhea"
+        },
+        {
+          "id": "nurse-practitioner-abnormal-pap-smear-findings",
+          "label": "Abnormal pap smear findings"
+        },
+        {
+          "id": "nurse-practitioner-pap-smears",
+          "label": "Pap smears"
+        },
+        {
+          "id": "nurse-practitioner-trichomonal-vaginitis",
+          "label": "Trichomonal vaginitis"
+        },
+        {
+          "id": "nurse-practitioner-atrophic-vaginitis",
+          "label": "Atrophic vaginitis"
+        },
+        {
+          "id": "nurse-practitioner-fibrocystic-breast-disease",
+          "label": "Fibrocystic breast disease"
+        },
+        {
+          "id": "nurse-practitioner-menopause",
+          "label": "Menopause"
+        },
+        {
+          "id": "nurse-practitioner-intrapartum-medications",
+          "label": "Intrapartum medications"
+        },
+        {
+          "id": "nurse-practitioner-bartholin-s-cyst-abscess",
+          "label": "Bartholin's cyst/abscess"
+        },
+        {
+          "id": "nurse-practitioner-preparation-for-childbirth",
+          "label": "Preparation for childbirth"
+        },
+        {
+          "id": "nurse-practitioner-pregnancy-diagnosis-and-referral",
+          "label": "Pregnancy - diagnosis and referral"
+        },
+        {
+          "id": "nurse-practitioner-pain-relief-in-active-phase-of-labor",
+          "label": "Pain relief in active phase of labor"
+        },
+        {
+          "id": "nurse-practitioner-medications-in-the-third-stage",
+          "label": "Medications in the third stage"
+        },
+        {
+          "id": "nurse-practitioner-dysfunctional-uterine-bleeding",
+          "label": "Dysfunctional uterine bleeding"
+        },
+        {
+          "id": "nurse-practitioner-medications-in-the-postpartum-phase",
+          "label": "Medications in the postpartum phase"
+        },
+        {
+          "id": "nurse-practitioner-rh-blood-factor",
+          "label": "Rh blood factor"
+        },
+        {
+          "id": "nurse-practitioner-mastitis",
+          "label": "Mastitis"
+        },
+        {
+          "id": "nurse-practitioner-birth-control-methods",
+          "label": "Birth control methods"
+        },
+        {
+          "id": "nurse-practitioner-prenatal-care",
+          "label": "Prenatal care"
+        },
+        {
+          "id": "nurse-practitioner-fetal-well-being",
+          "label": "Fetal well-being"
+        },
+        {
+          "id": "nurse-practitioner-nausea-and-vomiting-with-pregnancy",
+          "label": "Nausea and vomiting with pregnancy"
+        },
+        {
+          "id": "nurse-practitioner-pap-smears-77897607f2",
+          "label": "Pap smears"
+        },
+        {
+          "id": "nurse-practitioner-pregnancy-test-kits",
+          "label": "Pregnancy test kits"
+        }
+      ]
+    },
+    {
+      "title": "GI System",
+      "skills": [
+        {
+          "id": "nurse-practitioner-constipation",
+          "label": "Constipation"
+        },
+        {
+          "id": "nurse-practitioner-diarrhea-simple",
+          "label": "Diarrhea (simple)"
+        },
+        {
+          "id": "nurse-practitioner-acute-gastroenteritis",
+          "label": "Acute gastroenteritis"
+        },
+        {
+          "id": "nurse-practitioner-cholecystitis",
+          "label": "Cholecystitis"
+        },
+        {
+          "id": "nurse-practitioner-pyloric-stenosis",
+          "label": "Pyloric stenosis"
+        },
+        {
+          "id": "nurse-practitioner-colic",
+          "label": "Colic"
+        },
+        {
+          "id": "nurse-practitioner-appendicitis",
+          "label": "Appendicitis"
+        },
+        {
+          "id": "nurse-practitioner-naso-gastric-tubes",
+          "label": "Naso-gastric tubes"
+        },
+        {
+          "id": "nurse-practitioner-gastrostomy-care",
+          "label": "Gastrostomy Care"
+        }
+      ]
+    },
+    {
+      "title": "Skin",
+      "skills": [
+        {
+          "id": "nurse-practitioner-warts",
+          "label": "Warts"
+        },
+        {
+          "id": "nurse-practitioner-basal-cell-carcinoma",
+          "label": "Basal cell carcinoma"
+        },
+        {
+          "id": "nurse-practitioner-scabies",
+          "label": "Scabies"
+        },
+        {
+          "id": "nurse-practitioner-impetigo",
+          "label": "Impetigo"
+        },
+        {
+          "id": "nurse-practitioner-diaper-dermatitis",
+          "label": "Diaper dermatitis"
+        },
+        {
+          "id": "nurse-practitioner-acne",
+          "label": "Acne"
+        },
+        {
+          "id": "nurse-practitioner-folliculitis",
+          "label": "Folliculitis"
+        },
+        {
+          "id": "nurse-practitioner-furuncles",
+          "label": "Furuncles"
+        },
+        {
+          "id": "nurse-practitioner-carbuncles",
+          "label": "Carbuncles"
+        },
+        {
+          "id": "nurse-practitioner-herpes-simplex",
+          "label": "Herpes Simplex"
+        },
+        {
+          "id": "nurse-practitioner-herpes-zoster",
+          "label": "Herpes Zoster"
+        },
+        {
+          "id": "nurse-practitioner-malignant-melanoma",
+          "label": "Malignant melanoma"
+        },
+        {
+          "id": "nurse-practitioner-pityriasis-rosea",
+          "label": "Pityriasis Rosea"
+        },
+        {
+          "id": "nurse-practitioner-contact-dermatitis",
+          "label": "Contact dermatitis"
+        },
+        {
+          "id": "nurse-practitioner-tinea-corporis",
+          "label": "Tinea corporis"
+        },
+        {
+          "id": "nurse-practitioner-tinea-pedis",
+          "label": "Tinea pedis"
+        },
+        {
+          "id": "nurse-practitioner-staph-infections",
+          "label": "Staph infections"
+        },
+        {
+          "id": "nurse-practitioner-wound-care",
+          "label": "Wound care"
+        },
+        {
+          "id": "nurse-practitioner-single-layer-wound-closure",
+          "label": "Single layer wound closure"
+        },
+        {
+          "id": "nurse-practitioner-incision-and-drainage",
+          "label": "Incision and drainage"
+        },
+        {
+          "id": "nurse-practitioner-excisions",
+          "label": "Excisions"
+        }
+      ]
+    },
+    {
+      "title": "Ears, Nose and Throat",
+      "skills": [
+        {
+          "id": "nurse-practitioner-epistaxis",
+          "label": "Epistaxis"
+        },
+        {
+          "id": "nurse-practitioner-otitis-externa",
+          "label": "Otitis externa"
+        },
+        {
+          "id": "nurse-practitioner-serous-otitis-media",
+          "label": "Serous otitis media"
+        },
+        {
+          "id": "nurse-practitioner-acute-purulent-otitis-media",
+          "label": "Acute purulent otitis media"
+        },
+        {
+          "id": "nurse-practitioner-allergic-rhinitis",
+          "label": "Allergic rhinitis"
+        },
+        {
+          "id": "nurse-practitioner-pharyngitis",
+          "label": "Pharyngitis"
+        },
+        {
+          "id": "nurse-practitioner-oral-candidiasis",
+          "label": "Oral candidiasis"
+        }
+      ]
+    },
+    {
+      "title": "Eye",
+      "skills": [
+        {
+          "id": "nurse-practitioner-conjunctivitis",
+          "label": "Conjunctivitis"
+        },
+        {
+          "id": "nurse-practitioner-strabismus",
+          "label": "Strabismus"
+        },
+        {
+          "id": "nurse-practitioner-chalazion",
+          "label": "Chalazion"
+        },
+        {
+          "id": "nurse-practitioner-stye",
+          "label": "Stye"
+        },
+        {
+          "id": "nurse-practitioner-visual-acuity",
+          "label": "Visual acuity"
+        },
+        {
+          "id": "nurse-practitioner-fluorescein-staining-of-eyes",
+          "label": "Fluorescein staining of eyes"
+        },
+        {
+          "id": "nurse-practitioner-audiometry",
+          "label": "Audiometry"
+        },
+        {
+          "id": "nurse-practitioner-tympanometry",
+          "label": "Tympanometry"
+        }
+      ]
+    },
+    {
+      "title": "Musculoskeletal",
+      "skills": [
+        {
+          "id": "nurse-practitioner-osteoporosis",
+          "label": "Osteoporosis"
+        },
+        {
+          "id": "nurse-practitioner-osteomyelitis",
+          "label": "Osteomyelitis"
+        },
+        {
+          "id": "nurse-practitioner-rheumatoid-arthritis",
+          "label": "Rheumatoid arthritis"
+        },
+        {
+          "id": "nurse-practitioner-juvenile-diabetes",
+          "label": "Juvenile diabetes"
+        },
+        {
+          "id": "nurse-practitioner-gout",
+          "label": "Gout"
+        },
+        {
+          "id": "nurse-practitioner-minor-sprains-and-strains",
+          "label": "Minor sprains and strains"
+        },
+        {
+          "id": "nurse-practitioner-osteoarthritis",
+          "label": "Osteoarthritis"
+        },
+        {
+          "id": "nurse-practitioner-carpal-tunnel-syndrome",
+          "label": "Carpal tunnel syndrome"
+        },
+        {
+          "id": "nurse-practitioner-scoliosis",
+          "label": "Scoliosis"
+        },
+        {
+          "id": "nurse-practitioner-tendonitis",
+          "label": "Tendonitis"
+        },
+        {
+          "id": "nurse-practitioner-bursitis",
+          "label": "Bursitis"
+        },
+        {
+          "id": "nurse-practitioner-muscular-dystrophy",
+          "label": "Muscular dystrophy"
+        }
+      ]
+    },
+    {
+      "title": "Parasitic Infections",
+      "skills": [
+        {
+          "id": "nurse-practitioner-pinworms",
+          "label": "Pinworms"
+        },
+        {
+          "id": "nurse-practitioner-ascariasis",
+          "label": "Ascariasis"
+        },
+        {
+          "id": "nurse-practitioner-pediculosis",
+          "label": "Pediculosis"
+        }
+      ]
+    },
+    {
+      "title": "Genitourinary System",
+      "skills": [
+        {
+          "id": "nurse-practitioner-syphilis",
+          "label": "Syphilis"
+        },
+        {
+          "id": "nurse-practitioner-chlamydia",
+          "label": "Chlamydia"
+        },
+        {
+          "id": "nurse-practitioner-herpes",
+          "label": "Herpes"
+        },
+        {
+          "id": "nurse-practitioner-cystitis",
+          "label": "Cystitis"
+        },
+        {
+          "id": "nurse-practitioner-pyelonephritis",
+          "label": "Pyelonephritis"
+        },
+        {
+          "id": "nurse-practitioner-urinary-tract-infection",
+          "label": "Urinary tract infection"
+        },
+        {
+          "id": "nurse-practitioner-benign-prostatic-hypertrophy",
+          "label": "Benign prostatic hypertrophy"
+        },
+        {
+          "id": "nurse-practitioner-vulvovaginitis",
+          "label": "Vulvovaginitis"
+        },
+        {
+          "id": "nurse-practitioner-hypospadias",
+          "label": "Hypospadias"
+        },
+        {
+          "id": "nurse-practitioner-hydrocele",
+          "label": "Hydrocele"
+        },
+        {
+          "id": "nurse-practitioner-gonococcal-infections",
+          "label": "Gonococcal infections"
+        },
+        {
+          "id": "nurse-practitioner-prostatitis",
+          "label": "Prostatitis"
+        },
+        {
+          "id": "nurse-practitioner-catheter-care",
+          "label": "Catheter Care"
+        },
+        {
+          "id": "nurse-practitioner-incontinence-care-bowel",
+          "label": "Incontinence care-bowel"
+        },
+        {
+          "id": "nurse-practitioner-dermal-ulcers",
+          "label": "Dermal ulcers"
+        },
+        {
+          "id": "nurse-practitioner-enemas-suppositories-fecal",
+          "label": "Enemas/ Suppositories/ Fecal"
+        },
+        {
+          "id": "nurse-practitioner-urine-collection",
+          "label": "Urine collection"
+        }
+      ]
+    },
+    {
+      "title": "Nervous System",
+      "skills": [
+        {
+          "id": "nurse-practitioner-vasovagal-syncope",
+          "label": "Vasovagal syncope"
+        },
+        {
+          "id": "nurse-practitioner-migraine-headaches",
+          "label": "Migraine headaches"
+        },
+        {
+          "id": "nurse-practitioner-multiple-sclerosis",
+          "label": "Multiple sclerosis"
+        },
+        {
+          "id": "nurse-practitioner-headaches",
+          "label": "Headaches"
+        },
+        {
+          "id": "nurse-practitioner-head-injury",
+          "label": "Head injury"
+        },
+        {
+          "id": "nurse-practitioner-tension",
+          "label": "Tension"
+        },
+        {
+          "id": "nurse-practitioner-anxiety",
+          "label": "Anxiety"
+        },
+        {
+          "id": "nurse-practitioner-parkinson-s",
+          "label": "Parkinson’s"
+        },
+        {
+          "id": "nurse-practitioner-alzheimer-s",
+          "label": "Alzheimer’s"
+        },
+        {
+          "id": "nurse-practitioner-bell-s-palsy",
+          "label": "Bell’s Palsy"
+        },
+        {
+          "id": "nurse-practitioner-tia-transient-ischemic-attacks",
+          "label": "TIA (transient ischemic attacks)"
+        },
+        {
+          "id": "nurse-practitioner-trigeminal-neuralgia",
+          "label": "Trigeminal neuralgia"
+        }
+      ]
+    },
+    {
+      "title": "Endocrine",
+      "skills": [
+        {
+          "id": "nurse-practitioner-type-i-diabetes-mellitus",
+          "label": "Type I diabetes mellitus"
+        },
+        {
+          "id": "nurse-practitioner-type-ii-diabetes-mellitus",
+          "label": "Type II diabetes mellitus"
+        },
+        {
+          "id": "nurse-practitioner-graves-disease",
+          "label": "Graves disease"
+        },
+        {
+          "id": "nurse-practitioner-addison-s-disease",
+          "label": "Addison's disease"
+        },
+        {
+          "id": "nurse-practitioner-juvenile-diabetes-8f120dd617",
+          "label": "Juvenile diabetes"
+        },
+        {
+          "id": "nurse-practitioner-hypoglycemia",
+          "label": "Hypoglycemia"
+        },
+        {
+          "id": "nurse-practitioner-hypothyroidism",
+          "label": "Hypothyroidism"
+        }
+      ]
+    },
+    {
+      "title": "Hematological",
+      "skills": [
+        {
+          "id": "nurse-practitioner-folic-acid-deficiency-anemia",
+          "label": "Folic acid deficiency anemia"
+        },
+        {
+          "id": "nurse-practitioner-aplastic-anemia",
+          "label": "Aplastic anemia"
+        },
+        {
+          "id": "nurse-practitioner-iron-deficiency",
+          "label": "Iron deficiency"
+        },
+        {
+          "id": "nurse-practitioner-sickle-cell-anemia",
+          "label": "Sickle cell anemia"
+        },
+        {
+          "id": "nurse-practitioner-pernicious-anemia",
+          "label": "Pernicious anemia"
+        },
+        {
+          "id": "nurse-practitioner-hemoglobinmeter",
+          "label": "Hemoglobinmeter"
+        }
+      ]
+    },
+    {
+      "title": "Psychosocial",
+      "skills": [
+        {
+          "id": "nurse-practitioner-depression",
+          "label": "Depression"
+        },
+        {
+          "id": "nurse-practitioner-suicide",
+          "label": "Suicide"
+        },
+        {
+          "id": "nurse-practitioner-obesity",
+          "label": "Obesity"
+        },
+        {
+          "id": "nurse-practitioner-grief",
+          "label": "Grief"
+        },
+        {
+          "id": "nurse-practitioner-anxiety-2dca3695bd",
+          "label": "Anxiety"
+        },
+        {
+          "id": "nurse-practitioner-anorexia",
+          "label": "Anorexia"
+        },
+        {
+          "id": "nurse-practitioner-bulimia",
+          "label": "Bulimia"
+        }
+      ]
+    },
+    {
+      "title": "Drug Therapy",
+      "skills": [
+        {
+          "id": "nurse-practitioner-prescription",
+          "label": "Prescription"
+        },
+        {
+          "id": "nurse-practitioner-over-the-counter-otc",
+          "label": "Over the counter (OTC)"
+        },
+        {
+          "id": "nurse-practitioner-herbal-drugs",
+          "label": "Herbal drugs"
+        },
+        {
+          "id": "nurse-practitioner-knowledge-of-pharmacology",
+          "label": "Knowledge of pharmacology"
+        },
+        {
+          "id": "nurse-practitioner-knowledge-of-pharmacokinetics",
+          "label": "Knowledge of pharmacokinetics"
+        },
+        {
+          "id": "nurse-practitioner-knowledge-of-drug-interactions",
+          "label": "Knowledge of drug interactions"
+        },
+        {
+          "id": "nurse-practitioner-knowledge-of-side-effects",
+          "label": "Knowledge of side effects"
+        },
+        {
+          "id": "nurse-practitioner-allergic-reactions",
+          "label": "Allergic reactions"
+        },
+        {
+          "id": "nurse-practitioner-anaphylaxis-reaction",
+          "label": "Anaphylaxis reaction"
+        },
+        {
+          "id": "nurse-practitioner-tpn-lipid-management",
+          "label": "TPN/Lipid Management"
+        },
+        {
+          "id": "nurse-practitioner-management-titration-of-iv-therapies",
+          "label": "Management/Titration of IV Therapies"
+        },
+        {
+          "id": "nurse-practitioner-iv-po-antibiotic-therapy-and-understanding-of-cultures",
+          "label": "IV/PO Antibiotic Therapy and understanding of cultures"
+        }
+      ]
+    },
+    {
+      "title": "Dispensing Medication",
+      "skills": [
+        {
+          "id": "nurse-practitioner-monitoring-drug-therapy",
+          "label": "Monitoring drug therapy"
+        },
+        {
+          "id": "nurse-practitioner-management-of-controlled-substances",
+          "label": "Management of controlled substances"
+        },
+        {
+          "id": "nurse-practitioner-injections",
+          "label": "Injections"
+        }
+      ]
+    },
+    {
+      "title": "Non-Pharmacologic Interventions",
+      "skills": [
+        {
+          "id": "nurse-practitioner-medical-nutrition-therapy",
+          "label": "Medical nutrition therapy"
+        },
+        {
+          "id": "nurse-practitioner-exercise",
+          "label": "Exercise"
+        },
+        {
+          "id": "nurse-practitioner-cessation-of-substance-abuse-alcohol-tobacco",
+          "label": "Cessation of substance abuse (alcohol, tobacco)"
+        },
+        {
+          "id": "nurse-practitioner-mental-health-issues-stress-management-depression",
+          "label": "Mental health issues (stress management, depression)"
+        },
+        {
+          "id": "nurse-practitioner-obesity-management",
+          "label": "Obesity management"
+        },
+        {
+          "id": "nurse-practitioner-tube-feeding-management",
+          "label": "Tube Feeding Management"
+        }
+      ]
+    },
+    {
+      "title": "Miscellaneous",
+      "skills": [
+        {
+          "id": "nurse-practitioner-public-health-and-health-promotion",
+          "label": "Public health and health promotion"
+        },
+        {
+          "id": "nurse-practitioner-research",
+          "label": "Research"
+        },
+        {
+          "id": "nurse-practitioner-quality-assurance",
+          "label": "Quality assurance"
+        },
+        {
+          "id": "nurse-practitioner-leadership-and-teaching-skills",
+          "label": "Leadership and teaching skills"
+        },
+        {
+          "id": "nurse-practitioner-legal-and-ethical-issues",
+          "label": "Legal and ethical issues"
+        },
+        {
+          "id": "nurse-practitioner-confidentiality",
+          "label": "Confidentiality"
+        },
+        {
+          "id": "nurse-practitioner-cultural-awareness",
+          "label": "Cultural awareness"
+        },
+        {
+          "id": "nurse-practitioner-self-evaluation-to-improve-patient-care",
+          "label": "Self evaluation to improve patient care"
+        },
+        {
+          "id": "nurse-practitioner-continuing-education",
+          "label": "Continuing education"
+        },
+        {
+          "id": "nurse-practitioner-working-within-scope-of-practice",
+          "label": "Working within scope of practice"
+        },
+        {
+          "id": "nurse-practitioner-discharge-planning-collaboration",
+          "label": "Discharge planning / collaboration"
+        },
+        {
+          "id": "nurse-practitioner-suturing",
+          "label": "Suturing"
+        },
+        {
+          "id": "nurse-practitioner-cell-biopsy",
+          "label": "Cell biopsy"
+        },
+        {
+          "id": "nurse-practitioner-starting-iv",
+          "label": "Starting IV"
+        },
+        {
+          "id": "nurse-practitioner-casting-and-splinting",
+          "label": "Casting and splinting"
+        },
+        {
+          "id": "nurse-practitioner-radiographic-interpretation-initial",
+          "label": "Radiographic interpretation (initial)"
+        },
+        {
+          "id": "nurse-practitioner-informed-consent",
+          "label": "Informed consent"
+        },
+        {
+          "id": "nurse-practitioner-explanation-to-patient-family",
+          "label": "Explanation to patient/family"
+        },
+        {
+          "id": "nurse-practitioner-documentation",
+          "label": "Documentation"
+        },
+        {
+          "id": "nurse-practitioner-venipuncture",
+          "label": "Venipuncture"
+        },
+        {
+          "id": "nurse-practitioner-ultrasounds",
+          "label": "Ultrasounds"
+        }
+      ]
+    },
+    {
+      "title": "Programs",
+      "skills": [
+        {
+          "id": "nurse-practitioner-osha-occupational-safety-and-health-administration",
+          "label": "OSHA (Occupational Safety and Health Administration)"
+        },
+        {
+          "id": "nurse-practitioner-medicare-and-medicaid",
+          "label": "Medicare and Medicaid"
+        },
+        {
+          "id": "nurse-practitioner-clia-waiver-clinical-laboratory-improvement-amendments",
+          "label": "CLIA waiver (Clinical Laboratory Improvement Amendments)"
+        },
+        {
+          "id": "nurse-practitioner-tjc-the-joint-commission",
+          "label": "TJC (The Joint Commission)"
+        },
+        {
+          "id": "nurse-practitioner-hedis-health-plan-employer-data-and-information-set",
+          "label": "HEDIS (Health Plan Employer Data and Information Set)"
+        },
+        {
+          "id": "nurse-practitioner-dqip-diabetes-quality-improvement-program",
+          "label": "DQIP (Diabetes Quality Improvement Program)"
+        },
+        {
+          "id": "nurse-practitioner-hipaa-health-insurance-portability-accountability-act",
+          "label": "HIPAA (Health Insurance Portability & Accountability Act)"
+        },
+        {
+          "id": "nurse-practitioner-hcahps",
+          "label": "HCAHPS"
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Competencies",
+      "skills": [
+        {
+          "id": "nurse-practitioner-newborn-neonate-birth-30-days",
+          "label": "Newborn/neonate (birth-30 days)"
+        },
+        {
+          "id": "nurse-practitioner-infant-31-days-1-year",
+          "label": "Infant (31 days-1 year)"
+        },
+        {
+          "id": "nurse-practitioner-toddler-ages-2-3-years",
+          "label": "Toddler (ages 2-3 years)"
+        },
+        {
+          "id": "nurse-practitioner-preschool-ages-4-5-years",
+          "label": "Preschool (ages 4-5 years)"
+        },
+        {
+          "id": "nurse-practitioner-school-age-ages-6-12-years",
+          "label": "School age (ages 6-12 years)"
+        },
+        {
+          "id": "nurse-practitioner-adolescents-ages-13-21-years",
+          "label": "Adolescents (ages 13-21 years)"
+        },
+        {
+          "id": "nurse-practitioner-young-adult-ages-22-39-years",
+          "label": "Young adult (ages 22-39 years)"
+        },
+        {
+          "id": "nurse-practitioner-adults-ages-40-64-years",
+          "label": "Adults (ages 40-64 years)"
+        },
+        {
+          "id": "nurse-practitioner-older-adult-ages-65-79-years",
+          "label": "Older adult (ages 65-79 years)"
+        },
+        {
+          "id": "nurse-practitioner-elderly-ages-80-years",
+          "label": "Elderly (ages 80+ years)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,701 @@
+{
+  "id": "pharmacist",
+  "slug": "pharmacist",
+  "title": "Pharmacist",
+  "category": "Allied/Other",
+  "description": "Skills checklist covering Pharmacist.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "Practice Settings/Experience",
+      "skills": [
+        {
+          "id": "pharmacist-academia",
+          "label": "Academia"
+        },
+        {
+          "id": "pharmacist-ambulatory-care",
+          "label": "Ambulatory Care"
+        },
+        {
+          "id": "pharmacist-clinic",
+          "label": "Clinic"
+        },
+        {
+          "id": "pharmacist-compounding",
+          "label": "Compounding"
+        },
+        {
+          "id": "pharmacist-consulting",
+          "label": "Consulting"
+        },
+        {
+          "id": "pharmacist-correctional-facility-jail",
+          "label": "Correctional Facility (Jail)"
+        },
+        {
+          "id": "pharmacist-diabetes",
+          "label": "Diabetes"
+        },
+        {
+          "id": "pharmacist-drug-information",
+          "label": "Drug Information"
+        },
+        {
+          "id": "pharmacist-formulary-management",
+          "label": "Formulary Management"
+        },
+        {
+          "id": "pharmacist-geriatrics",
+          "label": "Geriatrics"
+        },
+        {
+          "id": "pharmacist-home-health",
+          "label": "Home Health"
+        },
+        {
+          "id": "pharmacist-home-infusion",
+          "label": "Home Infusion"
+        },
+        {
+          "id": "pharmacist-hospital-inpatient",
+          "label": "Hospital– Inpatient"
+        },
+        {
+          "id": "pharmacist-hospital-outpatient",
+          "label": "Hospital– Outpatient"
+        },
+        {
+          "id": "pharmacist-infectious-disease",
+          "label": "Infectious Disease"
+        },
+        {
+          "id": "pharmacist-long-term-care-ltc",
+          "label": "Long Term Care (LTC)"
+        },
+        {
+          "id": "pharmacist-mail-order",
+          "label": "Mail Order"
+        },
+        {
+          "id": "pharmacist-military-government-va",
+          "label": "Military/Government/VA"
+        },
+        {
+          "id": "pharmacist-nuclear",
+          "label": "Nuclear"
+        },
+        {
+          "id": "pharmacist-oncology",
+          "label": "Oncology"
+        },
+        {
+          "id": "pharmacist-pain-management",
+          "label": "Pain Management"
+        },
+        {
+          "id": "pharmacist-pediatrics",
+          "label": "Pediatrics"
+        },
+        {
+          "id": "pharmacist-pharmaceutical-research",
+          "label": "Pharmaceutical Research"
+        },
+        {
+          "id": "pharmacist-pharmaceutical-sales",
+          "label": "Pharmaceutical Sales"
+        },
+        {
+          "id": "pharmacist-pharmacy-benefits-management-pbm",
+          "label": "Pharmacy Benefits Management (PBM )"
+        },
+        {
+          "id": "pharmacist-poison-control",
+          "label": "Poison Control"
+        },
+        {
+          "id": "pharmacist-psychiatric-patient-management",
+          "label": "Psychiatric Patient Management"
+        },
+        {
+          "id": "pharmacist-public-health",
+          "label": "Public Health"
+        },
+        {
+          "id": "pharmacist-renal-patient-management",
+          "label": "Renal Patient Management"
+        },
+        {
+          "id": "pharmacist-retail-chain",
+          "label": "Retail– Chain"
+        },
+        {
+          "id": "pharmacist-retail-independent",
+          "label": "Retail– Independent"
+        },
+        {
+          "id": "pharmacist-sub-acute-care",
+          "label": "Sub-Acute Care"
+        },
+        {
+          "id": "pharmacist-veterinary",
+          "label": "Veterinary"
+        },
+        {
+          "id": "pharmacist-other",
+          "label": "Other:"
+        },
+        {
+          "id": "pharmacist-other-b4d04a7a40",
+          "label": "Other:"
+        },
+        {
+          "id": "pharmacist-other-b4d04a7a40-2",
+          "label": "Other:"
+        }
+      ]
+    },
+    {
+      "title": "Pharmacy Software Systems",
+      "skills": [
+        {
+          "id": "pharmacist-etreby",
+          "label": "Etreby"
+        },
+        {
+          "id": "pharmacist-hbs",
+          "label": "HBS"
+        },
+        {
+          "id": "pharmacist-jasrx",
+          "label": "JASRx"
+        },
+        {
+          "id": "pharmacist-mckesson-3pm",
+          "label": "McKesson– 3PM"
+        },
+        {
+          "id": "pharmacist-mckesson-pharmserv",
+          "label": "McKesson– Pharmserv"
+        },
+        {
+          "id": "pharmacist-meditech",
+          "label": "Meditech"
+        },
+        {
+          "id": "pharmacist-ndc",
+          "label": "NDC"
+        },
+        {
+          "id": "pharmacist-opus-ism",
+          "label": "OPUS– ISM"
+        },
+        {
+          "id": "pharmacist-oscor",
+          "label": "OSCOR"
+        },
+        {
+          "id": "pharmacist-pdx",
+          "label": "PDX"
+        },
+        {
+          "id": "pharmacist-pharmnet",
+          "label": "PharmNet"
+        },
+        {
+          "id": "pharmacist-pharmtrak",
+          "label": "Pharmtrak"
+        },
+        {
+          "id": "pharmacist-proscript-2000",
+          "label": "PROScript 2000"
+        },
+        {
+          "id": "pharmacist-qs1",
+          "label": "QS1"
+        },
+        {
+          "id": "pharmacist-renlar",
+          "label": "Renlar"
+        },
+        {
+          "id": "pharmacist-rescot-omni-dx",
+          "label": "Rescot– Omni-DX"
+        },
+        {
+          "id": "pharmacist-rx-link",
+          "label": "Rx-Link"
+        },
+        {
+          "id": "pharmacist-speed-script",
+          "label": "Speed Script"
+        },
+        {
+          "id": "pharmacist-techrx",
+          "label": "TechRx"
+        },
+        {
+          "id": "pharmacist-winpharm",
+          "label": "WinPharm"
+        },
+        {
+          "id": "pharmacist-other-28cbd8eab1",
+          "label": "Other:"
+        }
+      ]
+    },
+    {
+      "title": "Automation",
+      "skills": [
+        {
+          "id": "pharmacist-accumed-baker-cells",
+          "label": "Accumed/Baker Cells"
+        },
+        {
+          "id": "pharmacist-baxa-rapid-fill-asf",
+          "label": "BAXA– Rapid-Fill (ASF)"
+        },
+        {
+          "id": "pharmacist-baxa-repeater-pump",
+          "label": "BAXA– Repeater Pump"
+        },
+        {
+          "id": "pharmacist-baxter",
+          "label": "Baxter"
+        },
+        {
+          "id": "pharmacist-baxter-automix-compounder",
+          "label": "Baxter– AUTOMIX Compounder"
+        },
+        {
+          "id": "pharmacist-baxter-micromix-compounder",
+          "label": "Baxter– MICROMIX Compounder"
+        },
+        {
+          "id": "pharmacist-kirby-lester",
+          "label": "Kirby Lester"
+        },
+        {
+          "id": "pharmacist-mckesson-acudose-rx",
+          "label": "McKesson– AcuDose-Rx"
+        },
+        {
+          "id": "pharmacist-mckesson-baker-scale",
+          "label": "McKesson– Baker Scale"
+        },
+        {
+          "id": "pharmacist-mckesson-intellishelf-rx",
+          "label": "McKesson– IntelliShelf-Rx"
+        },
+        {
+          "id": "pharmacist-mckesson-medcarousel",
+          "label": "McKesson– MedCarousel"
+        },
+        {
+          "id": "pharmacist-mckesson-robot-rx",
+          "label": "McKesson– ROBOT– Rx"
+        },
+        {
+          "id": "pharmacist-mckesson-pacmed",
+          "label": "McKesson– PACMED"
+        },
+        {
+          "id": "pharmacist-mts-automated-sealers",
+          "label": "MTS– Automated Sealers"
+        },
+        {
+          "id": "pharmacist-mts-prepackaging",
+          "label": "MTS– Prepackaging"
+        },
+        {
+          "id": "pharmacist-parata-pacmed",
+          "label": "Parata– PACMED"
+        },
+        {
+          "id": "pharmacist-parata-rds",
+          "label": "Parata– RDS"
+        },
+        {
+          "id": "pharmacist-parata-apm",
+          "label": "Parata– APM"
+        },
+        {
+          "id": "pharmacist-pharmassist-rds-robotx",
+          "label": "PharmASSIST– RDS ROBOTx"
+        },
+        {
+          "id": "pharmacist-pharmassist-robotx",
+          "label": "PharmASSIST– ROBOTx"
+        },
+        {
+          "id": "pharmacist-pharmassist-smartcabinet",
+          "label": "PharmASSIST– SmartCabinet"
+        },
+        {
+          "id": "pharmacist-pharmassist-smartscale",
+          "label": "PharmASSIST– SmartScale"
+        },
+        {
+          "id": "pharmacist-pyxis",
+          "label": "Pyxis"
+        },
+        {
+          "id": "pharmacist-other-5359837912",
+          "label": "Other:"
+        },
+        {
+          "id": "pharmacist-other-5359837912-2",
+          "label": "Other:"
+        }
+      ]
+    },
+    {
+      "title": "Disease State Management",
+      "skills": [
+        {
+          "id": "pharmacist-aids-hiv",
+          "label": "AIDS/HIV"
+        },
+        {
+          "id": "pharmacist-anticoagulation",
+          "label": "Anticoagulation"
+        },
+        {
+          "id": "pharmacist-asthma",
+          "label": "Asthma"
+        },
+        {
+          "id": "pharmacist-cardiovascular-disease",
+          "label": "Cardiovascular Disease"
+        },
+        {
+          "id": "pharmacist-chemotherapy",
+          "label": "Chemotherapy"
+        },
+        {
+          "id": "pharmacist-cystic-fibrosis",
+          "label": "Cystic Fibrosis"
+        },
+        {
+          "id": "pharmacist-depression",
+          "label": "Depression"
+        },
+        {
+          "id": "pharmacist-diabetes-67ecbc178e",
+          "label": "Diabetes"
+        },
+        {
+          "id": "pharmacist-dyslipidemia",
+          "label": "Dyslipidemia"
+        },
+        {
+          "id": "pharmacist-hormone-replacement-therapy",
+          "label": "Hormone Replacement Therapy"
+        },
+        {
+          "id": "pharmacist-hypertension",
+          "label": "Hypertension"
+        },
+        {
+          "id": "pharmacist-osteoporosis",
+          "label": "Osteoporosis"
+        },
+        {
+          "id": "pharmacist-pain-management-e3fd3f020b",
+          "label": "Pain Management"
+        },
+        {
+          "id": "pharmacist-smoking-cessation",
+          "label": "Smoking Cessation"
+        },
+        {
+          "id": "pharmacist-transplant",
+          "label": "Transplant"
+        },
+        {
+          "id": "pharmacist-other-4943e2e3f9",
+          "label": "Other:"
+        },
+        {
+          "id": "pharmacist-other-4943e2e3f9-2",
+          "label": "Other:"
+        },
+        {
+          "id": "pharmacist-other-4943e2e3f9-3",
+          "label": "Other:"
+        }
+      ]
+    },
+    {
+      "title": "Clinical and Job related Experience",
+      "skills": [
+        {
+          "id": "pharmacist-admixture",
+          "label": "Admixture"
+        },
+        {
+          "id": "pharmacist-adolescent-care",
+          "label": "Adolescent Care"
+        },
+        {
+          "id": "pharmacist-aseptic-techniques",
+          "label": "Aseptic Techniques"
+        },
+        {
+          "id": "pharmacist-blister-packs",
+          "label": "Blister Packs"
+        },
+        {
+          "id": "pharmacist-cart-check",
+          "label": "Cart Check"
+        },
+        {
+          "id": "pharmacist-cart-fill",
+          "label": "Cart Fill"
+        },
+        {
+          "id": "pharmacist-chemotherapy-2640cf6a16",
+          "label": "Chemotherapy"
+        },
+        {
+          "id": "pharmacist-computerized-physician-order-entry",
+          "label": "Computerized Physician Order Entry"
+        },
+        {
+          "id": "pharmacist-consulting-cbe04aa5f7",
+          "label": "Consulting"
+        },
+        {
+          "id": "pharmacist-discharge-counseling",
+          "label": "Discharge Counseling"
+        },
+        {
+          "id": "pharmacist-dme-equipment",
+          "label": "DME Equipment"
+        },
+        {
+          "id": "pharmacist-drug-information-f300c1e581",
+          "label": "Drug Information"
+        },
+        {
+          "id": "pharmacist-drug-information-rounds",
+          "label": "Drug Information Rounds"
+        },
+        {
+          "id": "pharmacist-drug-rehabilitation-programs",
+          "label": "Drug Rehabilitation Programs"
+        },
+        {
+          "id": "pharmacist-emergency-room",
+          "label": "Emergency Room"
+        },
+        {
+          "id": "pharmacist-enteral-nutrition-products",
+          "label": "Enteral Nutrition Products"
+        },
+        {
+          "id": "pharmacist-formulary-management-86832bee93",
+          "label": "Formulary Management"
+        },
+        {
+          "id": "pharmacist-geriatric-care",
+          "label": "Geriatric Care"
+        },
+        {
+          "id": "pharmacist-hazardous-drug-handling",
+          "label": "Hazardous Drug Handling"
+        },
+        {
+          "id": "pharmacist-homeopathic-treatments",
+          "label": "Homeopathic Treatments"
+        },
+        {
+          "id": "pharmacist-hyperalimentation-calculation",
+          "label": "Hyperalimentation Calculation"
+        },
+        {
+          "id": "pharmacist-immunizations",
+          "label": "Immunizations"
+        },
+        {
+          "id": "pharmacist-immunoglobulin-therapy",
+          "label": "Immunoglobulin Therapy"
+        },
+        {
+          "id": "pharmacist-incontinence-supplies",
+          "label": "Incontinence Supplies"
+        },
+        {
+          "id": "pharmacist-infectious-disease-e7c013a3cb",
+          "label": "Infectious Disease"
+        },
+        {
+          "id": "pharmacist-infusion-pumps-and-systems",
+          "label": "Infusion Pumps and Systems"
+        },
+        {
+          "id": "pharmacist-intensive-care-icu",
+          "label": "Intensive Care (ICU)"
+        },
+        {
+          "id": "pharmacist-iv-preparation",
+          "label": "IV Preparation"
+        },
+        {
+          "id": "pharmacist-neonatal-intensive-care-nicu",
+          "label": "Neonatal Intensive Care (NICU)"
+        },
+        {
+          "id": "pharmacist-oncology-530ab0bd1b",
+          "label": "Oncology"
+        },
+        {
+          "id": "pharmacist-ostomy-supplies",
+          "label": "Ostomy Supplies"
+        },
+        {
+          "id": "pharmacist-otc-selection-and-recommendations",
+          "label": "OTC selection and recommendations"
+        },
+        {
+          "id": "pharmacist-p-t-committee-participant",
+          "label": "P&T committee participant"
+        },
+        {
+          "id": "pharmacist-pain-management-05c4eefda6",
+          "label": "Pain Management"
+        },
+        {
+          "id": "pharmacist-pca-pumps",
+          "label": "PCA Pumps"
+        },
+        {
+          "id": "pharmacist-pediatric-care",
+          "label": "Pediatric Care"
+        },
+        {
+          "id": "pharmacist-poison-control-1c244bfa7f",
+          "label": "Poison Control"
+        },
+        {
+          "id": "pharmacist-psychiatric-care",
+          "label": "Psychiatric Care"
+        },
+        {
+          "id": "pharmacist-retail-compounding",
+          "label": "Retail Compounding"
+        },
+        {
+          "id": "pharmacist-surgical-supplies",
+          "label": "Surgical Supplies"
+        },
+        {
+          "id": "pharmacist-tocolytic-therapy",
+          "label": "Tocolytic Therapy"
+        },
+        {
+          "id": "pharmacist-tpn-preparation",
+          "label": "TPN Preparation"
+        },
+        {
+          "id": "pharmacist-transplant-therapy",
+          "label": "Transplant Therapy"
+        },
+        {
+          "id": "pharmacist-urological-supplies",
+          "label": "Urological Supplies"
+        },
+        {
+          "id": "pharmacist-other-61b437b094",
+          "label": "Other:"
+        },
+        {
+          "id": "pharmacist-other-61b437b094-2",
+          "label": "Other:"
+        },
+        {
+          "id": "pharmacist-other-61b437b094-3",
+          "label": "Other:"
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Competencies",
+      "skills": [
+        {
+          "id": "pharmacist-infant-birth-1-year",
+          "label": "Infant (Birth - 1 year)"
+        },
+        {
+          "id": "pharmacist-preschooler-ages-2-5-years",
+          "label": "Preschooler (ages 2-5 years)"
+        },
+        {
+          "id": "pharmacist-childhood-ages-6-12-years",
+          "label": "Childhood (ages 6-12 years)"
+        },
+        {
+          "id": "pharmacist-adolescents-ages-13-21-years",
+          "label": "Adolescents (ages 13-21 years)"
+        },
+        {
+          "id": "pharmacist-young-adults-ages-22-39-years",
+          "label": "Young Adults (ages 22-39 years)"
+        },
+        {
+          "id": "pharmacist-adults-ages-40-64-years",
+          "label": "Adults (ages 40-64 years)"
+        },
+        {
+          "id": "pharmacist-older-adults-ages-65-79-years",
+          "label": "Older Adults (ages 65-79 years)"
+        },
+        {
+          "id": "pharmacist-elderly-ages-80-years",
+          "label": "Elderly (ages 80+ years)"
+        }
+      ]
+    },
+    {
+      "title": "Pharmacokinetic Dosing of",
+      "skills": [
+        {
+          "id": "pharmacist-aminoglycosides",
+          "label": "Aminoglycosides"
+        },
+        {
+          "id": "pharmacist-anticoagulation-fb24042105",
+          "label": "Anticoagulation"
+        },
+        {
+          "id": "pharmacist-digoxin",
+          "label": "Digoxin"
+        },
+        {
+          "id": "pharmacist-lithium",
+          "label": "Lithium"
+        },
+        {
+          "id": "pharmacist-theophylline",
+          "label": "Theophylline"
+        },
+        {
+          "id": "pharmacist-vancomycin",
+          "label": "Vancomycin"
+        },
+        {
+          "id": "pharmacist-other-4c0302800e",
+          "label": "Other:"
+        },
+        {
+          "id": "pharmacist-other-4c0302800e-2",
+          "label": "Other:"
+        },
+        {
+          "id": "pharmacist-other-4c0302800e-3",
+          "label": "Other:"
+        }
+      ]
+    }
+  ]
+}

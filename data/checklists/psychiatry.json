@@ -1,0 +1,584 @@
+{
+  "id": "psychiatry",
+  "slug": "psychiatry",
+  "title": "Psychiatry",
+  "category": "Nurse",
+  "description": "Skills checklist covering Psychiatry.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "GENERAL NURSING",
+      "skills": [
+        {
+          "id": "psychiatry-admit-orient-voluntary-clients",
+          "label": "ADMIT / ORIENT VOLUNTARY CLIENTS"
+        },
+        {
+          "id": "psychiatry-admit-orient-involuntary-clients",
+          "label": "ADMIT / ORIENT INVOLUNTARY CLIENTS"
+        },
+        {
+          "id": "psychiatry-initial-comprehensive-assessment",
+          "label": "INITIAL COMPREHENSIVE ASSESSMENT"
+        },
+        {
+          "id": "psychiatry-initial-focused-assessment",
+          "label": "INITIAL FOCUSED ASSESSMENT"
+        },
+        {
+          "id": "psychiatry-initial-screening-assessment",
+          "label": "INITIAL SCREENING ASSESSMENT"
+        },
+        {
+          "id": "psychiatry-initiate-care-plan",
+          "label": "INITIATE CARE PLAN"
+        },
+        {
+          "id": "psychiatry-reassessment-update-care-plan",
+          "label": "REASSESSMENT / UPDATE CARE PLAN"
+        },
+        {
+          "id": "psychiatry-multi-disciplinary-planning",
+          "label": "MULTI-DISCIPLINARY PLANNING"
+        },
+        {
+          "id": "psychiatry-supervise-unlicensed-personnel",
+          "label": "SUPERVISE UNLICENSED PERSONNEL"
+        },
+        {
+          "id": "psychiatry-vital-sign-monitoring",
+          "label": "VITAL SIGN MONITORING"
+        },
+        {
+          "id": "psychiatry-full-restraints",
+          "label": "FULL RESTRAINTS"
+        },
+        {
+          "id": "psychiatry-wrist-restraints",
+          "label": "WRIST RESTRAINTS"
+        },
+        {
+          "id": "psychiatry-ambulatory-cuffs",
+          "label": "AMBULATORY CUFFS"
+        },
+        {
+          "id": "psychiatry-admin-monitor-tube-feedings",
+          "label": "ADMIN / MONITOR TUBE FEEDINGS"
+        },
+        {
+          "id": "psychiatry-admin-monitor-tube-feedings-f55026f128",
+          "label": "ADMIN / MONITOR TUBE FEEDINGS"
+        },
+        {
+          "id": "psychiatry-insert-care-of-foley-catheter",
+          "label": "INSERT / CARE OF FOLEY CATHETER"
+        },
+        {
+          "id": "psychiatry-assist-with-lumbar-puncture",
+          "label": "ASSIST WITH LUMBAR PUNCTURE"
+        },
+        {
+          "id": "psychiatry-isolation-techniques",
+          "label": "ISOLATION TECHNIQUES"
+        },
+        {
+          "id": "psychiatry-advance-directives",
+          "label": "ADVANCE DIRECTIVES"
+        },
+        {
+          "id": "psychiatry-patient-teaching",
+          "label": "PATIENT TEACHING"
+        },
+        {
+          "id": "psychiatry-case-manager",
+          "label": "CASE MANAGER"
+        },
+        {
+          "id": "psychiatry-discharge-planning",
+          "label": "DISCHARGE PLANNING"
+        },
+        {
+          "id": "psychiatry-discharge-clients",
+          "label": "DISCHARGE CLIENTS"
+        },
+        {
+          "id": "psychiatry-cultural-diversity",
+          "label": "CULTURAL DIVERSITY"
+        },
+        {
+          "id": "psychiatry-ethnic-awareness",
+          "label": "ETHNIC AWARENESS"
+        },
+        {
+          "id": "psychiatry-forensic-nurse",
+          "label": "FORENSIC NURSE"
+        }
+      ]
+    },
+    {
+      "title": "CARE OF PSYCH DISORDERS",
+      "skills": [
+        {
+          "id": "psychiatry-schizophrenia",
+          "label": "SCHIZOPHRENIA"
+        },
+        {
+          "id": "psychiatry-paranoid-psychotic-disorder",
+          "label": "PARANOID PSYCHOTIC DISORDER"
+        },
+        {
+          "id": "psychiatry-catatonic-psychotic-disorder",
+          "label": "CATATONIC PSYCHOTIC DISORDER"
+        },
+        {
+          "id": "psychiatry-hallucinations",
+          "label": "HALLUCINATIONS"
+        },
+        {
+          "id": "psychiatry-bipolar-disorder",
+          "label": "BIPOLAR DISORDER"
+        },
+        {
+          "id": "psychiatry-depression",
+          "label": "DEPRESSION"
+        },
+        {
+          "id": "psychiatry-suicidal-ideation-attempts",
+          "label": "SUICIDAL IDEATION / ATTEMPTS"
+        },
+        {
+          "id": "psychiatry-delusional-disorders",
+          "label": "DELUSIONAL DISORDERS"
+        },
+        {
+          "id": "psychiatry-anxiety-disorders",
+          "label": "ANXIETY DISORDERS"
+        },
+        {
+          "id": "psychiatry-panic-attacks",
+          "label": "PANIC ATTACKS"
+        },
+        {
+          "id": "psychiatry-phobias",
+          "label": "PHOBIAS"
+        },
+        {
+          "id": "psychiatry-obsessive-compulsive-disorder",
+          "label": "OBSESSIVE / COMPULSIVE DISORDER"
+        },
+        {
+          "id": "psychiatry-dissociative-identity-disorder",
+          "label": "DISSOCIATIVE IDENTITY DISORDER"
+        },
+        {
+          "id": "psychiatry-sexual-disorders",
+          "label": "SEXUAL DISORDERS"
+        },
+        {
+          "id": "psychiatry-sexual-abuse-assault",
+          "label": "SEXUAL ABUSE / ASSAULT"
+        },
+        {
+          "id": "psychiatry-survivor-of-abuse-violence",
+          "label": "SURVIVOR OF ABUSE / VIOLENCE"
+        },
+        {
+          "id": "psychiatry-post-traumatic-stress-disorder",
+          "label": "POST TRAUMATIC STRESS DISORDER"
+        },
+        {
+          "id": "psychiatry-somatoform-disorders-pain-etc",
+          "label": "SOMATOFORM DISORDERS (PAIN ETC.)"
+        },
+        {
+          "id": "psychiatry-mental-retardation",
+          "label": "MENTAL RETARDATION"
+        },
+        {
+          "id": "psychiatry-mental-retardation-f9afe52a80",
+          "label": "MENTAL RETARDATION"
+        }
+      ]
+    },
+    {
+      "title": "CARE OF PSYCH DISORDERS",
+      "skills": [
+        {
+          "id": "psychiatry-adhd",
+          "label": "ADHD"
+        },
+        {
+          "id": "psychiatry-developmental-autistic-disorders",
+          "label": "DEVELOPMENTAL / AUTISTIC DISORDERS"
+        }
+      ]
+    },
+    {
+      "title": "COGNITIVE DISORDERS",
+      "skills": [
+        {
+          "id": "psychiatry-delirium",
+          "label": "DELIRIUM"
+        },
+        {
+          "id": "psychiatry-dementia",
+          "label": "DEMENTIA"
+        },
+        {
+          "id": "psychiatry-alzheimer-s-dementia",
+          "label": "ALZHEIMER'S (DEMENTIA)"
+        },
+        {
+          "id": "psychiatry-amnestic-disorders",
+          "label": "AMNESTIC DISORDERS"
+        }
+      ]
+    },
+    {
+      "title": "PERSONALITY DISORDERS",
+      "skills": [
+        {
+          "id": "psychiatry-cluster-a-paranoid-schizoid",
+          "label": "CLUSTER A - PARANOID / SCHIZOID"
+        },
+        {
+          "id": "psychiatry-cluster-b-antisocial-borderline",
+          "label": "CLUSTER B - ANTISOCIAL / BORDERLINE"
+        },
+        {
+          "id": "psychiatry-cluster-c-anxious-fearful",
+          "label": "CLUSTER C - ANXIOUS / FEARFUL"
+        }
+      ]
+    },
+    {
+      "title": "EATING DISORDERS",
+      "skills": [
+        {
+          "id": "psychiatry-anorexia-nervosa",
+          "label": "ANOREXIA NERVOSA"
+        },
+        {
+          "id": "psychiatry-bulimia-nervosa",
+          "label": "BULIMIA NERVOSA"
+        },
+        {
+          "id": "psychiatry-obesity",
+          "label": "OBESITY"
+        }
+      ]
+    },
+    {
+      "title": "SUBSTANCE RELATED DISORDERS",
+      "skills": [
+        {
+          "id": "psychiatry-alcohol-related",
+          "label": "ALCOHOL -RELATED"
+        },
+        {
+          "id": "psychiatry-drug-related",
+          "label": "DRUG -RELATED"
+        }
+      ]
+    },
+    {
+      "title": "INTERVENTIONS / THERAPIES",
+      "skills": [
+        {
+          "id": "psychiatry-crisis-intervention",
+          "label": "CRISIS INTERVENTION"
+        },
+        {
+          "id": "psychiatry-therapeutic-milieu",
+          "label": "THERAPEUTIC MILIEU"
+        },
+        {
+          "id": "psychiatry-education-or-vocational-training",
+          "label": "EDUCATION OR VOCATIONAL TRAINING"
+        },
+        {
+          "id": "psychiatry-drug-alcohol-education",
+          "label": "DRUG & ALCOHOL EDUCATION"
+        },
+        {
+          "id": "psychiatry-electroconvulsive-therapy",
+          "label": "ELECTROCONVULSIVE THERAPY"
+        }
+      ]
+    },
+    {
+      "title": "ALTERNATIVE THERAPIES",
+      "skills": [
+        {
+          "id": "psychiatry-biofeedback",
+          "label": "BIOFEEDBACK"
+        },
+        {
+          "id": "psychiatry-guided-imagery",
+          "label": "GUIDED IMAGERY"
+        },
+        {
+          "id": "psychiatry-expressive-therapy-art-movement",
+          "label": "EXPRESSIVE THERAPY (ART, MOVEMENT)"
+        },
+        {
+          "id": "psychiatry-massage-therapy",
+          "label": "MASSAGE THERAPY"
+        },
+        {
+          "id": "psychiatry-meditation",
+          "label": "MEDITATION"
+        },
+        {
+          "id": "psychiatry-recreational-therapy",
+          "label": "RECREATIONAL THERAPY"
+        },
+        {
+          "id": "psychiatry-therapeutic-touch",
+          "label": "THERAPEUTIC TOUCH"
+        }
+      ]
+    },
+    {
+      "title": "CONDUCTING PSYCHOTHERAPY",
+      "skills": [
+        {
+          "id": "psychiatry-individual",
+          "label": "INDIVIDUAL"
+        },
+        {
+          "id": "psychiatry-group",
+          "label": "GROUP"
+        },
+        {
+          "id": "psychiatry-couple-family",
+          "label": "COUPLE / FAMILY"
+        },
+        {
+          "id": "psychiatry-behavioral",
+          "label": "BEHAVIORAL"
+        }
+      ]
+    },
+    {
+      "title": "MEDS / IV THERAPY",
+      "skills": [
+        {
+          "id": "psychiatry-administer-po-medications",
+          "label": "ADMINISTER PO MEDICATIONS"
+        },
+        {
+          "id": "psychiatry-administer-ng-gt-meds",
+          "label": "ADMINISTER NG / GT MEDS"
+        },
+        {
+          "id": "psychiatry-administer-rectal-medications",
+          "label": "ADMINISTER RECTAL MEDICATIONS"
+        },
+        {
+          "id": "psychiatry-administer-im-sq-meds",
+          "label": "ADMINISTER IM & SQ MEDS"
+        },
+        {
+          "id": "psychiatry-peripheral-iv-insertion",
+          "label": "PERIPHERAL IV INSERTION"
+        },
+        {
+          "id": "psychiatry-use-of-heparin-saline-locks",
+          "label": "USE OF HEPARIN / SALINE LOCKS"
+        },
+        {
+          "id": "psychiatry-administer-iv-medications",
+          "label": "ADMINISTER IV MEDICATIONS"
+        },
+        {
+          "id": "psychiatry-needle-less-systems",
+          "label": "NEEDLE - LESS SYSTEMS"
+        },
+        {
+          "id": "psychiatry-care-of-central-lines",
+          "label": "CARE OF CENTRAL LINES"
+        },
+        {
+          "id": "psychiatry-care-of-picc-lines",
+          "label": "CARE OF PICC LINES"
+        },
+        {
+          "id": "psychiatry-admin-of-hyperalimentation",
+          "label": "ADMIN OF HYPERALIMENTATION"
+        },
+        {
+          "id": "psychiatry-admin-of-blood-blood-products",
+          "label": "ADMIN OF BLOOD / BLOOD PRODUCTS"
+        },
+        {
+          "id": "psychiatry-infusion-pumps",
+          "label": "INFUSION PUMPS"
+        },
+        {
+          "id": "psychiatry-discontinue-peripheral-ivs",
+          "label": "DISCONTINUE PERIPHERAL IVS"
+        },
+        {
+          "id": "psychiatry-venipuncture-blood-draws",
+          "label": "VENIPUNCTURE BLOOD DRAWS"
+        },
+        {
+          "id": "psychiatry-pain-assessment-management",
+          "label": "PAIN ASSESSMENT / MANAGEMENT"
+        }
+      ]
+    },
+    {
+      "title": "PSYCHOTROPIC AGENTS",
+      "skills": [
+        {
+          "id": "psychiatry-rapid-tranquilization",
+          "label": "RAPID TRANQUILIZATION"
+        },
+        {
+          "id": "psychiatry-antipsychotic-agents",
+          "label": "ANTIPSYCHOTIC AGENTS"
+        },
+        {
+          "id": "psychiatry-hypnotics",
+          "label": "HYPNOTICS"
+        },
+        {
+          "id": "psychiatry-antianxiety-agents",
+          "label": "ANTIANXIETY AGENTS"
+        },
+        {
+          "id": "psychiatry-antidepressants-mood-elevators",
+          "label": "ANTIDEPRESSANTS / MOOD ELEVATORS"
+        },
+        {
+          "id": "psychiatry-antimanic-agents",
+          "label": "ANTIMANIC AGENTS"
+        },
+        {
+          "id": "psychiatry-anticonvulsants",
+          "label": "ANTICONVULSANTS"
+        },
+        {
+          "id": "psychiatry-anticholinergics-antiparkinsons",
+          "label": "ANTICHOLINERGICS / ANTIPARKINSONS"
+        }
+      ]
+    },
+    {
+      "title": "MEDS SIDE EFFECTS - RECOGNITION AND MANAGEMENT",
+      "skills": [
+        {
+          "id": "psychiatry-blurred-vision",
+          "label": "BLURRED VISION"
+        },
+        {
+          "id": "psychiatry-constipation",
+          "label": "CONSTIPATION"
+        },
+        {
+          "id": "psychiatry-drowsiness",
+          "label": "DROWSINESS"
+        },
+        {
+          "id": "psychiatry-dry-mouth",
+          "label": "DRY MOUTH"
+        },
+        {
+          "id": "psychiatry-gastrointestinal-effects",
+          "label": "GASTROINTESTINAL EFFECTS"
+        },
+        {
+          "id": "psychiatry-hypo-hyperglycemia",
+          "label": "HYPO / HYPERGLYCEMIA"
+        },
+        {
+          "id": "psychiatry-hypotension-orthostatic",
+          "label": "HYPOTENSION / ORTHOSTATIC"
+        },
+        {
+          "id": "psychiatry-insomnia",
+          "label": "INSOMNIA"
+        },
+        {
+          "id": "psychiatry-changes-in-libido",
+          "label": "CHANGES IN LIBIDO"
+        },
+        {
+          "id": "psychiatry-tachycardia",
+          "label": "TACHYCARDIA"
+        },
+        {
+          "id": "psychiatry-urinary-retention",
+          "label": "URINARY RETENTION"
+        },
+        {
+          "id": "psychiatry-weight-gain",
+          "label": "WEIGHT GAIN"
+        },
+        {
+          "id": "psychiatry-parkinsonism-symptoms",
+          "label": "PARKINSONISM SYMPTOMS"
+        },
+        {
+          "id": "psychiatry-akathisia-motor-restlessness",
+          "label": "AKATHISIA (MOTOR RESTLESSNESS)"
+        },
+        {
+          "id": "psychiatry-acute-dystonic-reactions",
+          "label": "ACUTE DYSTONIC REACTIONS"
+        },
+        {
+          "id": "psychiatry-tardive-dyskinesia",
+          "label": "TARDIVE DYSKINESIA"
+        },
+        {
+          "id": "psychiatry-neuroleptic-malignant-syndrome",
+          "label": "NEUROLEPTIC MALIGNANT SYNDROME"
+        }
+      ]
+    },
+    {
+      "title": "AGE APPROPRIATE CARE",
+      "skills": [
+        {
+          "id": "psychiatry-newborn-birth-30-days",
+          "label": "NEWBORN (BIRTH-30 DAYS)"
+        },
+        {
+          "id": "psychiatry-infant-30-days-1-year",
+          "label": "INFANT (30 DAYS - 1 YEAR)"
+        },
+        {
+          "id": "psychiatry-toddler-1-3-years",
+          "label": "TODDLER (1 - 3 YEARS)"
+        },
+        {
+          "id": "psychiatry-preschooler-3-5-years",
+          "label": "PRESCHOOLER (3 - 5 YEARS)"
+        },
+        {
+          "id": "psychiatry-school-age-5-12-years",
+          "label": "SCHOOL AGE (5 - 12 YEARS)"
+        },
+        {
+          "id": "psychiatry-adolescents-12-18-years",
+          "label": "ADOLESCENTS (12 - 18 YEARS)"
+        },
+        {
+          "id": "psychiatry-young-adults-18-39-years",
+          "label": "YOUNG ADULTS (18 - 39 YEARS)"
+        },
+        {
+          "id": "psychiatry-middle-adults-39-64-years",
+          "label": "MIDDLE ADULTS (39 - 64 YEARS)"
+        },
+        {
+          "id": "psychiatry-older-adults-64-years",
+          "label": "OLDER ADULTS (64+ YEARS)"
+        }
+      ]
+    }
+  ]
+}

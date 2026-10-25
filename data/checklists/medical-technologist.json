@@ -1,0 +1,563 @@
+{
+  "id": "medical-technologist",
+  "slug": "medical-technologist",
+  "title": "Medical Technologist",
+  "category": "Allied/Other",
+  "description": "Skills checklist covering Medical Technologist.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "Blood Bank",
+      "skills": [
+        {
+          "id": "medical-technologist-component-preparation",
+          "label": "Component Preparation"
+        },
+        {
+          "id": "medical-technologist-special-blood-typing",
+          "label": "Special Blood Typing"
+        },
+        {
+          "id": "medical-technologist-procedures",
+          "label": "Procedures"
+        },
+        {
+          "id": "medical-technologist-patient-identification",
+          "label": "Patient Identification"
+        },
+        {
+          "id": "medical-technologist-emergency-release",
+          "label": "Emergency Release"
+        },
+        {
+          "id": "medical-technologist-freezing-blood",
+          "label": "Freezing Blood"
+        },
+        {
+          "id": "medical-technologist-antibody-identification",
+          "label": "Antibody Identification"
+        },
+        {
+          "id": "medical-technologist-antibody-titer",
+          "label": "Antibody Titer"
+        },
+        {
+          "id": "medical-technologist-blood-irradiation",
+          "label": "Blood Irradiation"
+        },
+        {
+          "id": "medical-technologist-cold-agglutinins",
+          "label": "Cold Agglutinins"
+        },
+        {
+          "id": "medical-technologist-direct-coombs-test",
+          "label": "Direct Coombs Test"
+        },
+        {
+          "id": "medical-technologist-indirect-coombs-test",
+          "label": "Indirect Coombs Test"
+        },
+        {
+          "id": "medical-technologist-cross-match",
+          "label": "Cross Match"
+        },
+        {
+          "id": "medical-technologist-donor-unit-collections",
+          "label": "Donor Unit Collections"
+        },
+        {
+          "id": "medical-technologist-immediate-spin-cross-match",
+          "label": "Immediate Spin Cross Match"
+        },
+        {
+          "id": "medical-technologist-plasmapheresis",
+          "label": "Plasmapheresis"
+        },
+        {
+          "id": "medical-technologist-rhogam",
+          "label": "Rhogam"
+        },
+        {
+          "id": "medical-technologist-kell-kidd-duffy-rh-hr-mns-lewis-p",
+          "label": "Kell, Kidd, Duffy, RH HR, MNS, Lewis, P"
+        },
+        {
+          "id": "medical-technologist-type-rh",
+          "label": "Type RH"
+        }
+      ]
+    },
+    {
+      "title": "Urinalysis",
+      "skills": [
+        {
+          "id": "medical-technologist-automated-instrumentation",
+          "label": "Automated Instrumentation"
+        },
+        {
+          "id": "medical-technologist-crystal-identification",
+          "label": "Crystal Identification"
+        },
+        {
+          "id": "medical-technologist-semen-analysis",
+          "label": "Semen Analysis"
+        },
+        {
+          "id": "medical-technologist-macroscopic-ua",
+          "label": "Macroscopic UA"
+        },
+        {
+          "id": "medical-technologist-microscopic-ua",
+          "label": "Microscopic UA"
+        }
+      ]
+    },
+    {
+      "title": "Hematology",
+      "skills": [
+        {
+          "id": "medical-technologist-body-fluid-count",
+          "label": "Body Fluid Count"
+        },
+        {
+          "id": "medical-technologist-bleeding-time",
+          "label": "Bleeding Time"
+        },
+        {
+          "id": "medical-technologist-lee-white-clotting-time",
+          "label": "Lee-White Clotting Time"
+        },
+        {
+          "id": "medical-technologist-differential",
+          "label": "Differential"
+        },
+        {
+          "id": "medical-technologist-eosinophil-count",
+          "label": "Eosinophil Count"
+        },
+        {
+          "id": "medical-technologist-factor-assays",
+          "label": "Factor Assays"
+        },
+        {
+          "id": "medical-technologist-fibrinogen",
+          "label": "Fibrinogen"
+        },
+        {
+          "id": "medical-technologist-fibrin-split-products-fdb",
+          "label": "Fibrin Split Products/FDB"
+        },
+        {
+          "id": "medical-technologist-platelet-aggregation",
+          "label": "Platelet Aggregation"
+        },
+        {
+          "id": "medical-technologist-platelet-count",
+          "label": "Platelet Count"
+        },
+        {
+          "id": "medical-technologist-pt-and-ptt",
+          "label": "PT and PTT"
+        },
+        {
+          "id": "medical-technologist-reticulocyte",
+          "label": "Reticulocyte"
+        },
+        {
+          "id": "medical-technologist-sedimentation-rate",
+          "label": "Sedimentation Rate"
+        },
+        {
+          "id": "medical-technologist-sicle-cell-prep",
+          "label": "Sicle Cell Prep"
+        },
+        {
+          "id": "medical-technologist-pas-peroxidase-leukocyte-aldaline-phosphatase",
+          "label": "PAS, Peroxidase, Leukocyte, Aldaline, Phosphatase"
+        },
+        {
+          "id": "medical-technologist-thrombin-time",
+          "label": "Thrombin Time"
+        },
+        {
+          "id": "medical-technologist-fetal-hemoglobin",
+          "label": "Fetal Hemoglobin"
+        }
+      ]
+    },
+    {
+      "title": "Chemistry",
+      "skills": [
+        {
+          "id": "medical-technologist-acetone-analysis",
+          "label": "Acetone Analysis"
+        },
+        {
+          "id": "medical-technologist-atomic-absorption",
+          "label": "Atomic Absorption"
+        },
+        {
+          "id": "medical-technologist-thin-layer-chromatography",
+          "label": "Thin Layer Chromatography"
+        },
+        {
+          "id": "medical-technologist-gas-chromatography",
+          "label": "Gas Chromatography"
+        },
+        {
+          "id": "medical-technologist-csf-body-fluid-drug-monitoring",
+          "label": "CSF/Body Fluid Drug Monitoring"
+        },
+        {
+          "id": "medical-technologist-csf-body-fluid-electrolytes",
+          "label": "CSF/Body Fluid Electrolytes"
+        },
+        {
+          "id": "medical-technologist-electrophoresis",
+          "label": "Electrophoresis"
+        },
+        {
+          "id": "medical-technologist-immunoelectrophoresis",
+          "label": "Immunoelectrophoresis"
+        },
+        {
+          "id": "medical-technologist-osmolality",
+          "label": "Osmolality"
+        },
+        {
+          "id": "medical-technologist-stool-analysis",
+          "label": "Stool Analysis"
+        },
+        {
+          "id": "medical-technologist-instrumentation-used-blood-gas",
+          "label": "Instrumentation Used - Blood Gas"
+        },
+        {
+          "id": "medical-technologist-instrumentation-used-main-chemistry-unit",
+          "label": "Instrumentation Used - Main Chemistry Unit"
+        }
+      ]
+    },
+    {
+      "title": "Serology/Immunology",
+      "skills": [
+        {
+          "id": "medical-technologist-hemagglutination-inhibition",
+          "label": "Hemagglutination Inhibition"
+        },
+        {
+          "id": "medical-technologist-pregnancy-testing",
+          "label": "Pregnancy Testing"
+        },
+        {
+          "id": "medical-technologist-meningitis-screen",
+          "label": "Meningitis Screen"
+        },
+        {
+          "id": "medical-technologist-body-fluids",
+          "label": "Body Fluids"
+        },
+        {
+          "id": "medical-technologist-rubella-serology",
+          "label": "Rubella Serology"
+        },
+        {
+          "id": "medical-technologist-ana",
+          "label": "ANA"
+        },
+        {
+          "id": "medical-technologist-aso-titer",
+          "label": "ASO Titer"
+        },
+        {
+          "id": "medical-technologist-c3-c4-total-complement",
+          "label": "C3, C4, Total Complement"
+        },
+        {
+          "id": "medical-technologist-febrile-agglutinations",
+          "label": "Febrile Agglutinations"
+        },
+        {
+          "id": "medical-technologist-fta-abs",
+          "label": "FTA-ABS"
+        },
+        {
+          "id": "medical-technologist-le-cell-prep",
+          "label": "LE Cell Prep"
+        },
+        {
+          "id": "medical-technologist-monostat",
+          "label": "Monostat"
+        },
+        {
+          "id": "medical-technologist-radial-immuno-diffusion",
+          "label": "Radial Immuno Diffusion"
+        },
+        {
+          "id": "medical-technologist-rhumatoid-factor",
+          "label": "Rhumatoid Factor"
+        },
+        {
+          "id": "medical-technologist-rpr",
+          "label": "RPR"
+        }
+      ]
+    },
+    {
+      "title": "Phlebotomy",
+      "skills": [
+        {
+          "id": "medical-technologist-basic-safety-guidelines-gloves-and-goggles",
+          "label": "Basic Safety Guidelines: gloves and goggles"
+        },
+        {
+          "id": "medical-technologist-ability-to-write-procedures",
+          "label": "Ability to Write Procedures"
+        },
+        {
+          "id": "medical-technologist-masks",
+          "label": "Masks"
+        },
+        {
+          "id": "medical-technologist-use-of-balance-weighing",
+          "label": "Use of Balance (weighing)"
+        },
+        {
+          "id": "medical-technologist-anticoagulants-knowledge-of-tube-types-and-uses",
+          "label": "Anticoagulants - Knowledge of Tube Types and Uses"
+        },
+        {
+          "id": "medical-technologist-calculation-for-solution-prep-molarity-and-molality",
+          "label": "Calculation for Solution Prep: Molarity and Molality"
+        },
+        {
+          "id": "medical-technologist-finger-stick",
+          "label": "Finger Stick"
+        },
+        {
+          "id": "medical-technologist-heel-stik",
+          "label": "Heel Stik"
+        },
+        {
+          "id": "medical-technologist-m-l-a",
+          "label": "M.L.A."
+        },
+        {
+          "id": "medical-technologist-operatoin-of-centrifuge",
+          "label": "Operatoin of Centrifuge"
+        },
+        {
+          "id": "medical-technologist-pediatric",
+          "label": "Pediatric"
+        },
+        {
+          "id": "medical-technologist-pipetting",
+          "label": "Pipetting"
+        },
+        {
+          "id": "medical-technologist-to-contain",
+          "label": "To Contain"
+        },
+        {
+          "id": "medical-technologist-to-deliver",
+          "label": "To Deliver"
+        },
+        {
+          "id": "medical-technologist-venipuncture",
+          "label": "Venipuncture"
+        },
+        {
+          "id": "medical-technologist-volumetric",
+          "label": "Volumetric"
+        }
+      ]
+    },
+    {
+      "title": "Microbiology/Virology",
+      "skills": [
+        {
+          "id": "medical-technologist-blood-culture",
+          "label": "Blood Culture"
+        },
+        {
+          "id": "medical-technologist-cell-culture",
+          "label": "Cell Culture"
+        },
+        {
+          "id": "medical-technologist-aerobic-culture",
+          "label": "Aerobic Culture"
+        },
+        {
+          "id": "medical-technologist-anaereobic-culture",
+          "label": "Anaereobic Culture"
+        },
+        {
+          "id": "medical-technologist-anaereobic-identification",
+          "label": "Anaereobic Identification"
+        },
+        {
+          "id": "medical-technologist-mycobacteria-culture",
+          "label": "Mycobacteria Culture"
+        },
+        {
+          "id": "medical-technologist-sensitivities",
+          "label": "Sensitivities"
+        },
+        {
+          "id": "medical-technologist-virus-identification",
+          "label": "Virus Identification"
+        },
+        {
+          "id": "medical-technologist-virus-isolation",
+          "label": "Virus Isolation"
+        },
+        {
+          "id": "medical-technologist-acid-fast-stain-fluorescent",
+          "label": "Acid Fast Stain (Fluorescent)"
+        },
+        {
+          "id": "medical-technologist-acid-fast-stain-kinyoun",
+          "label": "Acid Fast Stain (Kinyoun)"
+        },
+        {
+          "id": "medical-technologist-c-difficili-assay",
+          "label": "C Difficili Assay"
+        },
+        {
+          "id": "medical-technologist-concentration-techniques",
+          "label": "Concentration Techniques"
+        },
+        {
+          "id": "medical-technologist-culture-plating",
+          "label": "Culture Plating"
+        },
+        {
+          "id": "medical-technologist-darkfield",
+          "label": "Darkfield"
+        },
+        {
+          "id": "medical-technologist-gram-stain",
+          "label": "Gram Stain"
+        },
+        {
+          "id": "medical-technologist-identification",
+          "label": "Identification"
+        },
+        {
+          "id": "medical-technologist-india-ink",
+          "label": "India Ink"
+        },
+        {
+          "id": "medical-technologist-koh-prep",
+          "label": "KOH Prep"
+        },
+        {
+          "id": "medical-technologist-m-i-c",
+          "label": "M.I.C"
+        },
+        {
+          "id": "medical-technologist-chlamydia-culture",
+          "label": "Chlamydia Culture"
+        },
+        {
+          "id": "medical-technologist-malarial-examination",
+          "label": "Malarial Examination"
+        },
+        {
+          "id": "medical-technologist-occult-blood",
+          "label": "Occult Blood"
+        },
+        {
+          "id": "medical-technologist-organism-identification-aerobic",
+          "label": "Organism Identification (Aerobic)"
+        },
+        {
+          "id": "medical-technologist-ova-and-parasite-concentration",
+          "label": "OVA and Parasite Concentration"
+        },
+        {
+          "id": "medical-technologist-ova-and-parasite-identification-trichone",
+          "label": "Ova and Parasite Identification: Trichone"
+        },
+        {
+          "id": "medical-technologist-west-mount-mobility",
+          "label": "West Mount - Mobility"
+        },
+        {
+          "id": "medical-technologist-wet-mount",
+          "label": "Wet Mount"
+        }
+      ]
+    },
+    {
+      "title": "RIA",
+      "skills": [
+        {
+          "id": "medical-technologist-data-reduction",
+          "label": "Data Reduction"
+        },
+        {
+          "id": "medical-technologist-curves-regression",
+          "label": "Curves/Regression"
+        },
+        {
+          "id": "medical-technologist-counters",
+          "label": "Counters"
+        },
+        {
+          "id": "medical-technologist-background-counts",
+          "label": "Background Counts"
+        },
+        {
+          "id": "medical-technologist-scintillation-counter",
+          "label": "Scintillation Counter"
+        },
+        {
+          "id": "medical-technologist-hormone-testing",
+          "label": "Hormone Testing"
+        },
+        {
+          "id": "medical-technologist-radiation-safety-techniques",
+          "label": "Radiation Safety Techniques"
+        },
+        {
+          "id": "medical-technologist-instrumentation-gamma-counters",
+          "label": "Instrumentation/Gamma Counters"
+        },
+        {
+          "id": "medical-technologist-b12-folates",
+          "label": "B12/Folates"
+        },
+        {
+          "id": "medical-technologist-hepatitis",
+          "label": "Hepatitis"
+        },
+        {
+          "id": "medical-technologist-thyroid-testing",
+          "label": "Thyroid Testing"
+        },
+        {
+          "id": "medical-technologist-tumor-markers",
+          "label": "Tumor Markers"
+        }
+      ]
+    },
+    {
+      "title": "EMR",
+      "skills": [
+        {
+          "id": "medical-technologist-allscripts",
+          "label": "Allscripts"
+        },
+        {
+          "id": "medical-technologist-cerner",
+          "label": "Cerner"
+        },
+        {
+          "id": "medical-technologist-epic",
+          "label": "Epic"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "id": "adon-don",
+  "slug": "adon-don",
+  "title": "ADON OR DON",
+  "category": "Nurse",
+  "description": "Skills checklist covering ADON OR DON.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "Leadership Domain",
+      "skills": [
+        {
+          "id": "adon-don-communicates-effectively-with-residents-families-significant-others-and-other-team-members",
+          "label": "Communicates effectively with residents, families, significant others and other team members"
+        },
+        {
+          "id": "adon-don-communicates-effectively-with-peers-physicians-and-state-agencies",
+          "label": "Communicates effectively with peers, physicians, and State agencies"
+        },
+        {
+          "id": "adon-don-coordinates-resident-care-to-the-multidisciplinary-team-via-at-risk-meetings-qa-and-a-rehab-meetings-etc",
+          "label": "Coordinates resident care to the multidisciplinary team via “at risk meetings, QA and A, rehab meetings, etc."
+        },
+        {
+          "id": "adon-don-provides-updated-resident-information-to-physician-resident-family-legal-consultants-state-agencies-in-accordance-with-regulations-and-or-bhc-standards",
+          "label": "Provides updated resident information to physician, resident, family, legal, consultants, State agencies in accordance with regulations and/or BHC standards"
+        },
+        {
+          "id": "adon-don-knowledgeable-and-able-to-execute-human-resource-policies-as-applicable-to-a-variety-of-people-issues",
+          "label": "Knowledgeable and able to execute human resource policies as applicable to a variety of people issues."
+        },
+        {
+          "id": "adon-don-delegates-as-appropriate",
+          "label": "Delegates as appropriate"
+        },
+        {
+          "id": "adon-don-actions-demonstrate-excellent-customer-service-skills-and-builds-relationships-with-families-and-associates",
+          "label": "Actions demonstrate excellent customer service skills and builds relationships with families and associates."
+        },
+        {
+          "id": "adon-don-monitors-the-progress-of-others-and-associates-are-held-accountable",
+          "label": "Monitors the progress of others and associates are held accountable"
+        },
+        {
+          "id": "adon-don-enforces-regulatory-and-employee-law-compliance",
+          "label": "Enforces regulatory and employee law compliance"
+        }
+      ]
+    },
+    {
+      "title": "Technical Domain",
+      "skills": [
+        {
+          "id": "adon-don-assesses-and-monitors-staff-compliance-of-infection-control-and-safety-programs",
+          "label": "Assesses and monitors staff compliance of infection control and safety programs"
+        },
+        {
+          "id": "adon-don-demonstrates-excellent-technical-skills-and-judgment-as-evidenced-by-daily-start-up-execution-follow-up-24-hour-report-computer-reports-medicare-reports-672-802",
+          "label": "Demonstrates excellent technical skills and judgment, as evidenced by: Daily Start up execution, Follow-up 24 hour report, Computer reports, Medicare Reports, 672/802"
+        },
+        {
+          "id": "adon-don-assess-and-monitors-accuracy-of-facility-scorecard-and-cms-quality-indicator-data-and-initiates-corrective-action-as-indicated",
+          "label": "Assess and monitors accuracy of Facility Scorecard and CMS quality indicator data and initiates corrective action as indicated"
+        },
+        {
+          "id": "adon-don-actively-participants-and-contributes-to-facility-qa-a-meetings-qr-qrfu-and-process-improvement-activities",
+          "label": "Actively participants and contributes to facility QA &A meetings, QR/QRFU and process improvement activities"
+        },
+        {
+          "id": "adon-don-promotes-survey-preparedness-at-all-times",
+          "label": "Promotes survey preparedness at all times"
+        },
+        {
+          "id": "adon-don-demonstrates-basic-working-knowledge-of-computer-i-e-adt-po-s-mds-modules-and-management-reports",
+          "label": "Demonstrates basic working knowledge of Computer i.e. ADT, PO’s, MDS modules and management reports"
+        },
+        {
+          "id": "adon-don-demonstrates-basic-understanding-of-quality-event-investigating-and-reporting-process",
+          "label": "Demonstrates basic understanding of quality event investigating and reporting process"
+        },
+        {
+          "id": "adon-don-maintains-a-current-knowledge-of-ltc-federal-state-regulations-including-medicare-medicaid-and-jcaho-as-applicable",
+          "label": "Maintains a current knowledge of LTC Federal, state regulations including Medicare, Medicaid and JCAHO as applicable"
+        },
+        {
+          "id": "adon-don-ensure-that-rai-functions-are-completed-timely-for-all-residents-i-e-concurrent-review-state-submissions-careplan-meetings-etc",
+          "label": "Ensure that RAI functions are completed timely for all residents, i.e. concurrent review, State submissions, careplan meetings, etc"
+        },
+        {
+          "id": "adon-don-assess-and-ensure-execution-of-facility-standards-protocols-and-policies",
+          "label": "Assess and ensure execution of Facility standards, protocols and policies"
+        },
+        {
+          "id": "adon-don-provides-and-monitors-the-effectiveness-of-clinical-orientation-and-ongoing-training-to-all-associates",
+          "label": "Provides and monitors the effectiveness of clinical orientation and ongoing training to all associates"
+        },
+        {
+          "id": "adon-don-actively-participates-in-recruiting-hiring-and-orientation-of-all-associates",
+          "label": "Actively participates in recruiting, hiring and orientation of all associates"
+        }
+      ]
+    },
+    {
+      "title": "Problem Solving Domain",
+      "skills": [
+        {
+          "id": "adon-don-utilizes-the-nursing-process-to-structure-care-to-individual-resident-s-needs",
+          "label": "Utilizes the nursing process to structure care to individual resident ‘s needs"
+        },
+        {
+          "id": "adon-don-demonstrates-the-ability-to-assess-and-interpret-data-about-the-resident-s-status-and-ensure-timely-interventions-are-executed",
+          "label": "Demonstrates the ability to assess and interpret data about the resident’s status and ensure timely interventions are executed"
+        },
+        {
+          "id": "adon-don-collaborates-with-dns-consultants-on-identified-areas-of-noncompliance-and-implements-necessary-corrective-actions",
+          "label": "Collaborates with DNS/ Consultants on identified areas of noncompliance and implements necessary corrective actions"
+        },
+        {
+          "id": "adon-don-effectively-troubleshoots-and-ensure-allocation-of-staffing-resources-to-meet-the-needs-of-the-residents-patients",
+          "label": "Effectively troubleshoots and ensure allocation of staffing resources to meet the needs of the residents/patients"
+        },
+        {
+          "id": "adon-don-demonstrates-understanding-of-census-as-it-relates-to-hol-expense-control-and-budgeted-ppd-i-e-nursing-supplies",
+          "label": "Demonstrates understanding of census as it relates to HOL, expense control and budgeted PPD, i.e. nursing supplies"
+        },
+        {
+          "id": "adon-don-assess-and-monitors-discharge-rehospitalization-patterns-and-implements-corrective-actions-as-indicated",
+          "label": "Assess and monitors discharge, rehospitalization patterns and implements corrective actions as indicated"
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Competencies",
+      "skills": [
+        {
+          "id": "adon-don-infant-birth-1-year",
+          "label": "Infant (Birth - 1 year)"
+        },
+        {
+          "id": "adon-don-preschooler-ages-2-5-years",
+          "label": "Preschooler (ages 2-5 years)"
+        },
+        {
+          "id": "adon-don-childhood-ages-6-12-years",
+          "label": "Childhood (ages 6-12 years)"
+        },
+        {
+          "id": "adon-don-adolescents-ages-13-21-years",
+          "label": "Adolescents (ages 13-21 years)"
+        },
+        {
+          "id": "adon-don-young-adults-ages-22-39-years",
+          "label": "Young Adults (ages 22-39 years)"
+        },
+        {
+          "id": "adon-don-adults-ages-40-64-years",
+          "label": "Adults (ages 40-64 years)"
+        },
+        {
+          "id": "adon-don-older-adults-ages-65-79-years",
+          "label": "Older Adults (ages 65-79 years)"
+        },
+        {
+          "id": "adon-don-elderly-ages-80-years",
+          "label": "Elderly (ages 80+ years)"
+        }
+      ]
+    }
+  ]
+}

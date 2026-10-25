@@ -1,0 +1,233 @@
+{
+  "id": "infection-control",
+  "slug": "infection-control",
+  "title": "INFECTION CONTROL",
+  "category": "Nurse",
+  "description": "Skills checklist covering INFECTION CONTROL.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "Surveillance",
+      "skills": [
+        {
+          "id": "infection-control-performs-targeted-surveillance",
+          "label": "Performs targeted surveillance"
+        },
+        {
+          "id": "infection-control-outbreak-investigations",
+          "label": "Outbreak investigations"
+        },
+        {
+          "id": "infection-control-collaboration-with-infection-control-committee",
+          "label": "Collaboration with Infection Control Committee"
+        },
+        {
+          "id": "infection-control-collaboration-with-hospital-epidemiologist",
+          "label": "Collaboration with Hospital Epidemiologist"
+        },
+        {
+          "id": "infection-control-performance-improvement-projects-related-in-communicable-diseases",
+          "label": "Performance improvement projects related in communicable diseases"
+        },
+        {
+          "id": "infection-control-collects-monitors-and-maintains-data-using-facility-her",
+          "label": "Collects, monitors, and maintains data using facility HER"
+        },
+        {
+          "id": "infection-control-utilize-center-for-disease-control-cdc",
+          "label": "Utilize Center for Disease Control (CDC)"
+        },
+        {
+          "id": "infection-control-infection-criteria",
+          "label": "Infection criteria"
+        },
+        {
+          "id": "infection-control-tb-aids",
+          "label": "TB, AIDS"
+        },
+        {
+          "id": "infection-control-documentation-and-investigation-techniques",
+          "label": "Documentation and investigation techniques"
+        },
+        {
+          "id": "infection-control-rounds-of-hospital-units",
+          "label": "Rounds of hospital units"
+        },
+        {
+          "id": "infection-control-case-definition-and-other-related-patient-care-issues",
+          "label": "Case definition, and other related patient care issues"
+        },
+        {
+          "id": "infection-control-monitor-infection-control-practices",
+          "label": "Monitor infection control practices"
+        },
+        {
+          "id": "infection-control-nosocomial-infections-or-ahis-mrsas",
+          "label": "Nosocomial infections or AHIs, MRSAs"
+        },
+        {
+          "id": "infection-control-health-care-workers-exposures",
+          "label": "Health care workers exposures"
+        },
+        {
+          "id": "infection-control-tracing-the-possible-sources-of-infection-or-transmission-of-microorganisms",
+          "label": "Tracing the possible sources of infection or transmission of microorganisms"
+        }
+      ]
+    },
+    {
+      "title": "Identification of Problems",
+      "skills": [
+        {
+          "id": "infection-control-regularly-meet-with-the-hospital-epidemiologist",
+          "label": "Regularly meet with the hospital Epidemiologist"
+        },
+        {
+          "id": "infection-control-risk-reduction-among-patients-facility-staff-volunteers-students-and-visitors",
+          "label": "Risk reduction among patients, facility staff, volunteers, students, and visitors"
+        },
+        {
+          "id": "infection-control-understand-the-transmission-and-break-of-infections",
+          "label": "Understand the transmission and break of infections"
+        },
+        {
+          "id": "infection-control-identification-of-epidemiologically-important-issues-for-infection-control-committee",
+          "label": "Identification of epidemiologically important issues for Infection Control Committee"
+        }
+      ]
+    },
+    {
+      "title": "Hospital Epidemiologist, and Administration",
+      "skills": [
+        {
+          "id": "infection-control-design-coa-including-surveillance-outbreak-investigations-and-performance-improvement-projects",
+          "label": "Design COA including Surveillance, Outbreak Investigations, and Performance Improvement Projects"
+        },
+        {
+          "id": "infection-control-communicable-diseases-reporting-as-required-by-the-state-and-the-local-health-authority",
+          "label": "Communicable diseases reporting as required by the state and the local health authority"
+        },
+        {
+          "id": "infection-control-compliance-with-federal-and-state-laws-regarding-medical-wastes-chemicals-in-the-workplace-infectious-disease-exposures",
+          "label": "Compliance with federal and state laws regarding medical wastes, chemicals in the workplace, infectious disease exposures"
+        },
+        {
+          "id": "infection-control-osha-niosh-standards",
+          "label": "OSHA NIOSH standards"
+        },
+        {
+          "id": "infection-control-blood-borne-pathogens-and-respiratory-pathogens",
+          "label": "Blood borne pathogens and respiratory pathogens"
+        },
+        {
+          "id": "infection-control-chart-review",
+          "label": "Chart review"
+        }
+      ]
+    },
+    {
+      "title": "Policies and Procedures",
+      "skills": [
+        {
+          "id": "infection-control-infection-control-policies-associated-with-infection",
+          "label": "Infection Control policies associated with infection"
+        },
+        {
+          "id": "infection-control-staff-practices-associated-with-infection-contol",
+          "label": "Staff practices associated with infection contol"
+        },
+        {
+          "id": "infection-control-professional-guidelines-cdc-apic-etc",
+          "label": "Professional guidelines (CDC, APIC, etc.)"
+        },
+        {
+          "id": "infection-control-the-joint-commission-guidelines-on-infection-control",
+          "label": "The Joint Commission guidelines on infection Control"
+        },
+        {
+          "id": "infection-control-infection-control-plan-to-reflect-and-meet-any-required-changes",
+          "label": "Infection Control Plan to reflect and meet any required changes"
+        }
+      ]
+    },
+    {
+      "title": "Coordination",
+      "skills": [
+        {
+          "id": "infection-control-acts-as-department-liaison-for-infection-control-department",
+          "label": "Acts as department liaison for Infection Control Department"
+        },
+        {
+          "id": "infection-control-act-as-consultant-for-the-facility-infection-control-activities",
+          "label": "Act as consultant for the facility Infection Control activities"
+        },
+        {
+          "id": "infection-control-interdepartment-and-personnel-coordination-on-risk-reduction-transmission-and-improved-infection-control-practices",
+          "label": "Interdepartment and personnel coordination on risk reduction, transmission and improved infection control practices"
+        },
+        {
+          "id": "infection-control-provide-coordinated-services-to-patients-for-the-improvement-of-overall",
+          "label": "Provide coordinated services to patients for the improvement of overall"
+        },
+        {
+          "id": "infection-control-patient-care",
+          "label": "Patient care"
+        }
+      ]
+    },
+    {
+      "title": "Education",
+      "skills": [
+        {
+          "id": "infection-control-in-services-of-all-and-current-employees-on-infection-control",
+          "label": "In-services of all and current employees on Infection Control"
+        },
+        {
+          "id": "infection-control-orientation-programs-of-new-employees-on-infection-control",
+          "label": "Orientation programs of new employees on Infection Control"
+        },
+        {
+          "id": "infection-control-infection-control-techniques-and-policies-and-procedures",
+          "label": "Infection Control techniques and Policies and Procedures"
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Competencies",
+      "skills": [
+        {
+          "id": "infection-control-infant-birth-1-year",
+          "label": "Infant (Birth - 1 year)"
+        },
+        {
+          "id": "infection-control-preschooler-ages-2-5-years",
+          "label": "Preschooler (ages 2-5 years)"
+        },
+        {
+          "id": "infection-control-childhood-ages-6-12-years",
+          "label": "Childhood (ages 6-12 years)"
+        },
+        {
+          "id": "infection-control-adolescents-ages-13-21-years",
+          "label": "Adolescents (ages 13-21 years)"
+        },
+        {
+          "id": "infection-control-young-adults-ages-22-39-years",
+          "label": "Young Adults (ages 22-39 years)"
+        },
+        {
+          "id": "infection-control-adults-ages-40-64-years",
+          "label": "Adults (ages 40-64 years)"
+        },
+        {
+          "id": "infection-control-older-adults-ages-65-79-years",
+          "label": "Older Adults (ages 65-79 years)"
+        },
+        {
+          "id": "infection-control-elderly-ages-80-years",
+          "label": "Elderly (ages 80+ years)"
+        }
+      ]
+    }
+  ]
+}

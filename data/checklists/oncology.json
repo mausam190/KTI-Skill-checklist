@@ -1,0 +1,759 @@
+{
+  "id": "oncology",
+  "slug": "oncology",
+  "title": "ONCOLOGY NURSING",
+  "category": "Nurse",
+  "description": "Skills checklist covering ONCOLOGY NURSING.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "RADIATION THERAPY:",
+      "skills": [
+        {
+          "id": "oncology-skin-assessment",
+          "label": "Skin Assessment"
+        },
+        {
+          "id": "oncology-total-body-irradiation",
+          "label": "Total Body Irradiation"
+        },
+        {
+          "id": "oncology-side-effect-management",
+          "label": "Side Effect Management"
+        },
+        {
+          "id": "oncology-external-radiotherapy",
+          "label": "External Radiotherapy"
+        },
+        {
+          "id": "oncology-brachytherapy",
+          "label": "Brachytherapy"
+        },
+        {
+          "id": "oncology-radiation-safety-precautions",
+          "label": "Radiation Safety Precautions"
+        },
+        {
+          "id": "oncology-intraoperative-radiation",
+          "label": "Intraoperative Radiation"
+        }
+      ]
+    },
+    {
+      "title": "ONCOLOGY PATIENT CARE:",
+      "skills": [
+        {
+          "id": "oncology-renal-failure",
+          "label": "Renal Failure"
+        },
+        {
+          "id": "oncology-fever",
+          "label": "Fever"
+        },
+        {
+          "id": "oncology-pneumonia",
+          "label": "Pneumonia"
+        },
+        {
+          "id": "oncology-cqrdiac-arrhymias",
+          "label": "Cqrdiac Arrhymias"
+        },
+        {
+          "id": "oncology-hypercalcemia",
+          "label": "Hypercalcemia"
+        },
+        {
+          "id": "oncology-hyperkalemia",
+          "label": "Hyperkalemia"
+        },
+        {
+          "id": "oncology-pancreatitis",
+          "label": "Pancreatitis"
+        },
+        {
+          "id": "oncology-pulmonary-embolism",
+          "label": "Pulmonary Embolism"
+        },
+        {
+          "id": "oncology-bowel-obstruction",
+          "label": "Bowel Obstruction"
+        },
+        {
+          "id": "oncology-diabetes",
+          "label": "Diabetes"
+        },
+        {
+          "id": "oncology-pneumothorax",
+          "label": "Pneumothorax"
+        },
+        {
+          "id": "oncology-stress-fractures",
+          "label": "Stress Fractures"
+        },
+        {
+          "id": "oncology-respiratorydistress",
+          "label": "RespiratoryDistress"
+        },
+        {
+          "id": "oncology-spinal-cord-compression",
+          "label": "Spinal Cord Compression"
+        },
+        {
+          "id": "oncology-gi-bleed",
+          "label": "GI Bleed"
+        },
+        {
+          "id": "oncology-pleural-effusion",
+          "label": "Pleural Effusion"
+        },
+        {
+          "id": "oncology-infection",
+          "label": "Infection"
+        },
+        {
+          "id": "oncology-hypokalemia",
+          "label": "Hypokalemia"
+        },
+        {
+          "id": "oncology-dic",
+          "label": "DIC"
+        },
+        {
+          "id": "oncology-atlelectasis",
+          "label": "Atlelectasis"
+        },
+        {
+          "id": "oncology-lymphedema",
+          "label": "Lymphedema"
+        }
+      ]
+    },
+    {
+      "title": "VASCULAR DEVICES:",
+      "skills": [
+        {
+          "id": "oncology-flush-catheter",
+          "label": "Flush Catheter"
+        },
+        {
+          "id": "oncology-punctured-catheter",
+          "label": "Punctured Catheter"
+        },
+        {
+          "id": "oncology-chemo-port",
+          "label": "Chemo Port"
+        },
+        {
+          "id": "oncology-omega-port",
+          "label": "Omega-Port"
+        },
+        {
+          "id": "oncology-s-e-a-port",
+          "label": "S.E.A. Port"
+        },
+        {
+          "id": "oncology-port-a-cath",
+          "label": "Port-A-Cath"
+        },
+        {
+          "id": "oncology-opti-port",
+          "label": "Opti-Port"
+        },
+        {
+          "id": "oncology-picc-lines",
+          "label": "PICC Lines"
+        },
+        {
+          "id": "oncology-obtain-blood-specimens",
+          "label": "Obtain Blood Specimens"
+        },
+        {
+          "id": "oncology-line-insertion-assistance",
+          "label": "Line Insertion Assistance"
+        },
+        {
+          "id": "oncology-de-clotting-ports",
+          "label": "De-Clotting Ports"
+        },
+        {
+          "id": "oncology-groshong-catheters",
+          "label": "Groshong Catheters"
+        },
+        {
+          "id": "oncology-catheter-port",
+          "label": "Catheter Port"
+        },
+        {
+          "id": "oncology-site-care",
+          "label": "Site Care"
+        },
+        {
+          "id": "oncology-broviac-catheters",
+          "label": "Broviac Catheters"
+        },
+        {
+          "id": "oncology-patient-teaching",
+          "label": "Patient/Teaching"
+        },
+        {
+          "id": "oncology-hickan-catheters",
+          "label": "Hickan Catheters"
+        }
+      ]
+    },
+    {
+      "title": "CARE OF PATIENTS WITH:",
+      "skills": [
+        {
+          "id": "oncology-foley-catheter-irrigations",
+          "label": "Foley Catheter Irrigations"
+        },
+        {
+          "id": "oncology-cvp-line-insertion",
+          "label": "CVP Line Insertion"
+        },
+        {
+          "id": "oncology-jejunostomy-tubes",
+          "label": "Jejunostomy Tubes"
+        },
+        {
+          "id": "oncology-wound-care",
+          "label": "Wound Care"
+        },
+        {
+          "id": "oncology-colostomy-care",
+          "label": "Colostomy Care"
+        },
+        {
+          "id": "oncology-turp",
+          "label": "TURP"
+        },
+        {
+          "id": "oncology-reverse-isolation",
+          "label": "Reverse Isolation"
+        },
+        {
+          "id": "oncology-liver-biopsy",
+          "label": "Liver Biopsy"
+        },
+        {
+          "id": "oncology-platelet-precautions",
+          "label": "Platelet Precautions"
+        },
+        {
+          "id": "oncology-accucheck",
+          "label": "Accucheck"
+        },
+        {
+          "id": "oncology-ng-tube-insertion",
+          "label": "NG Tube Insertion"
+        },
+        {
+          "id": "oncology-suprapubic-catheter",
+          "label": "Suprapubic Catheter"
+        },
+        {
+          "id": "oncology-ileostomy",
+          "label": "Ileostomy"
+        },
+        {
+          "id": "oncology-thoracentesis",
+          "label": "Thoracentesis"
+        },
+        {
+          "id": "oncology-isolation",
+          "label": "Isolation"
+        },
+        {
+          "id": "oncology-foley-catheter-irrigations-423079858c",
+          "label": "Foley Catheter Irrigations"
+        },
+        {
+          "id": "oncology-bone-marrow-biopsy",
+          "label": "Bone Marrow Biopsy"
+        },
+        {
+          "id": "oncology-enterostomal-care",
+          "label": "Enterostomal Care"
+        },
+        {
+          "id": "oncology-chest-tube-care",
+          "label": "Chest Tube Care"
+        },
+        {
+          "id": "oncology-paracentesis",
+          "label": "Paracentesis"
+        },
+        {
+          "id": "oncology-gastrostomy-tube",
+          "label": "Gastrostomy Tube"
+        },
+        {
+          "id": "oncology-narcotic-infusion",
+          "label": "Narcotic Infusion"
+        },
+        {
+          "id": "oncology-hemodialysis",
+          "label": "Hemodialysis"
+        },
+        {
+          "id": "oncology-nephrostomy-tube",
+          "label": "Nephrostomy Tube"
+        },
+        {
+          "id": "oncology-pain-management",
+          "label": "Pain Management"
+        },
+        {
+          "id": "oncology-pulse-oximetry",
+          "label": "Pulse Oximetry"
+        },
+        {
+          "id": "oncology-fistulas-shunts",
+          "label": "Fistulas/Shunts"
+        },
+        {
+          "id": "oncology-seizure-precautions",
+          "label": "Seizure Precautions"
+        },
+        {
+          "id": "oncology-peritoneal-dialysis",
+          "label": "Peritoneal Dialysis"
+        },
+        {
+          "id": "oncology-nasotracheal-suctioning",
+          "label": "Nasotracheal Suctioning"
+        },
+        {
+          "id": "oncology-pca-pumps",
+          "label": "PCA Pumps"
+        }
+      ]
+    },
+    {
+      "title": "CARDIOVASCULAR:",
+      "skills": [
+        {
+          "id": "oncology-hyperalimentation",
+          "label": "Hyperalimentation"
+        },
+        {
+          "id": "oncology-peripheral-blood-stem-cells",
+          "label": "Peripheral Blood Stem Cells"
+        },
+        {
+          "id": "oncology-packed-rbc-s",
+          "label": "Packed RBC’s"
+        },
+        {
+          "id": "oncology-iv-fluid-hydration",
+          "label": "IV Fluid Hydration"
+        },
+        {
+          "id": "oncology-venoclusive-disease",
+          "label": "Venoclusive Disease"
+        },
+        {
+          "id": "oncology-fresh-frozen-plasma",
+          "label": "Fresh Frozen Plasma"
+        },
+        {
+          "id": "oncology-infections",
+          "label": "Infections"
+        },
+        {
+          "id": "oncology-pneumonitis",
+          "label": "Pneumonitis"
+        },
+        {
+          "id": "oncology-graft-rejection",
+          "label": "Graft Rejection"
+        },
+        {
+          "id": "oncology-platelets",
+          "label": "Platelets"
+        },
+        {
+          "id": "oncology-wbc-lukocytes",
+          "label": "WBC/Lukocytes"
+        },
+        {
+          "id": "oncology-blood-byproducts",
+          "label": "Blood /Byproducts"
+        },
+        {
+          "id": "oncology-antivirals",
+          "label": "Antivirals"
+        },
+        {
+          "id": "oncology-donor-education",
+          "label": "Donor Education"
+        },
+        {
+          "id": "oncology-allogeneic-bmt",
+          "label": "Allogeneic BMT"
+        },
+        {
+          "id": "oncology-antibiotics",
+          "label": "Antibiotics"
+        },
+        {
+          "id": "oncology-gvhd-graft",
+          "label": "GVHD Graft"
+        },
+        {
+          "id": "oncology-autologous-bmt",
+          "label": "Autologous BMT"
+        },
+        {
+          "id": "oncology-antifungals",
+          "label": "Antifungals"
+        },
+        {
+          "id": "oncology-implantable-infusion-pumps",
+          "label": "Implantable Infusion Pumps"
+        },
+        {
+          "id": "oncology-medtronic",
+          "label": "Medtronic"
+        },
+        {
+          "id": "oncology-infusaid",
+          "label": "Infusaid"
+        },
+        {
+          "id": "oncology-ambulatory-infusion-pumps",
+          "label": "Ambulatory Infusion Pumps"
+        },
+        {
+          "id": "oncology-synchormed",
+          "label": "Synchormed"
+        },
+        {
+          "id": "oncology-cormed",
+          "label": "Cormed"
+        },
+        {
+          "id": "oncology-pharmacia",
+          "label": "Pharmacia"
+        },
+        {
+          "id": "oncology-auto-syringe",
+          "label": "Auto Syringe"
+        },
+        {
+          "id": "oncology-pancretec",
+          "label": "Pancretec"
+        },
+        {
+          "id": "oncology-patency-maintenance",
+          "label": "Patency Maintenance"
+        },
+        {
+          "id": "oncology-patient-teaching-164dca4a7d",
+          "label": "Patient Teaching"
+        }
+      ]
+    },
+    {
+      "title": "PSYCHO & SOCIAL CARE:",
+      "skills": [
+        {
+          "id": "oncology-palliative-care",
+          "label": "Palliative Care"
+        },
+        {
+          "id": "oncology-hospice-care",
+          "label": "Hospice Care"
+        },
+        {
+          "id": "oncology-family-support",
+          "label": "Family Support"
+        },
+        {
+          "id": "oncology-counseling-death-dying",
+          "label": "Counseling/Death/Dying"
+        },
+        {
+          "id": "oncology-identifying-support-groups",
+          "label": "Identifying Support Groups"
+        },
+        {
+          "id": "oncology-advance-directives",
+          "label": "Advance Directives"
+        },
+        {
+          "id": "oncology-identifying-resources",
+          "label": "Identifying Resources"
+        },
+        {
+          "id": "oncology-health-care-proxy",
+          "label": "Health Care Proxy"
+        }
+      ]
+    },
+    {
+      "title": "PHARMACOLOGY:",
+      "skills": [
+        {
+          "id": "oncology-floxuridine-fudr",
+          "label": "Floxuridine/FUDR"
+        },
+        {
+          "id": "oncology-doxorubicin-adrianycin",
+          "label": "Doxorubicin/Adrianycin"
+        },
+        {
+          "id": "oncology-heparin-coumadin",
+          "label": "Heparin/Coumadin"
+        },
+        {
+          "id": "oncology-carmustine-bicnu",
+          "label": "Carmustine/BiCNU"
+        },
+        {
+          "id": "oncology-dopamine",
+          "label": "Dopamine"
+        },
+        {
+          "id": "oncology-cistplatin",
+          "label": "Cistplatin"
+        },
+        {
+          "id": "oncology-mitonycin-mutanycin",
+          "label": "Mitonycin/Mutanycin"
+        },
+        {
+          "id": "oncology-dilantin",
+          "label": "Dilantin"
+        },
+        {
+          "id": "oncology-fluorouracil-fu",
+          "label": "Fluorouracil/-FU"
+        },
+        {
+          "id": "oncology-usulfan-myleran",
+          "label": "Usulfan/Myleran"
+        },
+        {
+          "id": "oncology-neupogen-epogen",
+          "label": "Neupogen/Epogen"
+        },
+        {
+          "id": "oncology-hydroxyurea-hydrea",
+          "label": "Hydroxyurea/Hydrea"
+        },
+        {
+          "id": "oncology-corticosteroids",
+          "label": "Corticosteroids"
+        },
+        {
+          "id": "oncology-vincristine-oncovin",
+          "label": "Vincristine/Oncovin"
+        },
+        {
+          "id": "oncology-methotrexate-amethopterin",
+          "label": "Methotrexate/Amethopterin"
+        },
+        {
+          "id": "oncology-morphine",
+          "label": "Morphine"
+        },
+        {
+          "id": "oncology-etoposide-vp-6",
+          "label": "Etoposide/VP-6-"
+        },
+        {
+          "id": "oncology-cyclophosphamide-cytoxan",
+          "label": "Cyclophosphamide/Cytoxan"
+        },
+        {
+          "id": "oncology-decadron",
+          "label": "Decadron"
+        },
+        {
+          "id": "oncology-belomycin-blenoxane",
+          "label": "Belomycin/Blenoxane"
+        },
+        {
+          "id": "oncology-vinblastine-velban",
+          "label": "Vinblastine/Velban"
+        },
+        {
+          "id": "oncology-melphalan-alkeran",
+          "label": "Melphalan/Alkeran"
+        },
+        {
+          "id": "oncology-iv-care-skills",
+          "label": "IV Care/Skills"
+        },
+        {
+          "id": "oncology-chemotherapy-adm",
+          "label": "Chemotherapy Adm"
+        },
+        {
+          "id": "oncology-im-sq",
+          "label": "IM/SQ"
+        },
+        {
+          "id": "oncology-ivpb",
+          "label": "IVPB"
+        },
+        {
+          "id": "oncology-iv-push-intrathecal",
+          "label": "IV Push/Intrathecal"
+        }
+      ]
+    },
+    {
+      "title": "ONCOLOGY & GENERAL CARE:",
+      "skills": [
+        {
+          "id": "oncology-thrombocytopenia",
+          "label": "Thrombocytopenia"
+        },
+        {
+          "id": "oncology-stomatitis",
+          "label": "Stomatitis"
+        },
+        {
+          "id": "oncology-hemorrhabe",
+          "label": "Hemorrhabe"
+        },
+        {
+          "id": "oncology-oncology-pcu",
+          "label": "Oncology PCU"
+        },
+        {
+          "id": "oncology-neuropathy",
+          "label": "Neuropathy"
+        },
+        {
+          "id": "oncology-bone-marrow-transplant",
+          "label": "Bone Marrow Transplant"
+        },
+        {
+          "id": "oncology-death-dying",
+          "label": "Death /Dying"
+        },
+        {
+          "id": "oncology-venous-access-devices",
+          "label": "Venous Access Devices"
+        },
+        {
+          "id": "oncology-electrolyte-imbalance",
+          "label": "Electrolyte Imbalance"
+        },
+        {
+          "id": "oncology-palliative-hospice-care",
+          "label": "Palliative/Hospice Care"
+        },
+        {
+          "id": "oncology-neutropenia",
+          "label": "Neutropenia"
+        },
+        {
+          "id": "oncology-pain-management-241076620c",
+          "label": "Pain Management"
+        },
+        {
+          "id": "oncology-telemetry",
+          "label": "Telemetry"
+        },
+        {
+          "id": "oncology-nutritional-needs",
+          "label": "Nutritional Needs"
+        },
+        {
+          "id": "oncology-immunosuppression",
+          "label": "Immunosuppression"
+        },
+        {
+          "id": "oncology-iv-maintenance",
+          "label": "IV Maintenance"
+        },
+        {
+          "id": "oncology-septic-shock",
+          "label": "Septic Shock"
+        },
+        {
+          "id": "oncology-vomiting-diarrhea-nausea",
+          "label": "Vomiting/Diarrhea/Nausea"
+        },
+        {
+          "id": "oncology-skin-care",
+          "label": "Skin Care"
+        },
+        {
+          "id": "oncology-blood-blood-byproducts",
+          "label": "Blood/Blood Byproducts"
+        },
+        {
+          "id": "oncology-normal-serum-labs-values",
+          "label": "Normal Serum Labs Values"
+        },
+        {
+          "id": "oncology-radiation-therapy",
+          "label": "Radiation Therapy"
+        },
+        {
+          "id": "oncology-surgical-patient-care",
+          "label": "Surgical Patient Care"
+        },
+        {
+          "id": "oncology-chemotherapy-protocols",
+          "label": "Chemotherapy Protocols"
+        },
+        {
+          "id": "oncology-implantable-vascular-ports",
+          "label": "Implantable Vascular Ports"
+        },
+        {
+          "id": "oncology-patient-teaching-25f118f3ab",
+          "label": "Patient Teaching"
+        },
+        {
+          "id": "oncology-implantable-infusion-pumps-f7db48472d",
+          "label": "Implantable Infusion Pumps"
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Competencies",
+      "skills": [
+        {
+          "id": "oncology-infant-birth-1-year",
+          "label": "Infant (Birth - 1 year)"
+        },
+        {
+          "id": "oncology-preschooler-ages-2-5-years",
+          "label": "Preschooler (ages 2-5 years)"
+        },
+        {
+          "id": "oncology-childhood-ages-6-12-years",
+          "label": "Childhood (ages 6-12 years)"
+        },
+        {
+          "id": "oncology-adolescents-ages-13-21-years",
+          "label": "Adolescents (ages 13-21 years)"
+        },
+        {
+          "id": "oncology-young-adults-ages-22-39-years",
+          "label": "Young Adults (ages 22-39 years)"
+        },
+        {
+          "id": "oncology-adults-ages-40-64-years",
+          "label": "Adults (ages 40-64 years)"
+        },
+        {
+          "id": "oncology-older-adults-ages-65-79-years",
+          "label": "Older Adults (ages 65-79 years)"
+        },
+        {
+          "id": "oncology-elderly-ages-80-years",
+          "label": "Elderly (ages 80+ years)"
+        }
+      ]
+    }
+  ]
+}

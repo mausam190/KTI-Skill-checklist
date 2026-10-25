@@ -1,0 +1,269 @@
+{
+  "id": "case-management-utilization",
+  "slug": "case-management-utilization",
+  "title": "Case Management Utilization Review",
+  "category": "Nurse",
+  "description": "Skills checklist covering Case Management Utilization Review.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "SETTING",
+      "skills": [
+        {
+          "id": "case-management-utilization-acute-care",
+          "label": "Acute Care"
+        },
+        {
+          "id": "case-management-utilization-skilled-ltac",
+          "label": "Skilled/LTAC"
+        },
+        {
+          "id": "case-management-utilization-mds-coordinator",
+          "label": "MDS Coordinator"
+        },
+        {
+          "id": "case-management-utilization-home-health",
+          "label": "Home Health"
+        },
+        {
+          "id": "case-management-utilization-telephonic",
+          "label": "Telephonic"
+        },
+        {
+          "id": "case-management-utilization-workers-compensation",
+          "label": "Workers Compensation"
+        },
+        {
+          "id": "case-management-utilization-insurance",
+          "label": "Insurance"
+        },
+        {
+          "id": "case-management-utilization-managed-care",
+          "label": "Managed Care"
+        },
+        {
+          "id": "case-management-utilization-acute-rehab",
+          "label": "Acute Rehab"
+        }
+      ]
+    },
+    {
+      "title": "CM/UR SOFTWARE",
+      "skills": [
+        {
+          "id": "case-management-utilization-interqual",
+          "label": "Interqual"
+        },
+        {
+          "id": "case-management-utilization-milliman",
+          "label": "Milliman"
+        },
+        {
+          "id": "case-management-utilization-midas",
+          "label": "MIDAS"
+        },
+        {
+          "id": "case-management-utilization-allscripts-ur",
+          "label": "Allscripts UR"
+        },
+        {
+          "id": "case-management-utilization-word-processing-software",
+          "label": "Word Processing Software"
+        },
+        {
+          "id": "case-management-utilization-other-specify",
+          "label": "Other: Specify"
+        },
+        {
+          "id": "case-management-utilization-other-specify-1201577b64",
+          "label": "Other: Specify"
+        }
+      ]
+    },
+    {
+      "title": "REGULATORY",
+      "skills": [
+        {
+          "id": "case-management-utilization-cms-medicare",
+          "label": "CMS/Medicare"
+        },
+        {
+          "id": "case-management-utilization-hedis-measures",
+          "label": "HEDIS Measures"
+        },
+        {
+          "id": "case-management-utilization-core-measures",
+          "label": "Core Measures"
+        },
+        {
+          "id": "case-management-utilization-medicaid-medical",
+          "label": "Medicaid/Medical"
+        },
+        {
+          "id": "case-management-utilization-drg",
+          "label": "DRG"
+        },
+        {
+          "id": "case-management-utilization-icd-9-coding",
+          "label": "ICD 9 Coding"
+        },
+        {
+          "id": "case-management-utilization-icd-10-coding",
+          "label": "ICD 10 Coding"
+        },
+        {
+          "id": "case-management-utilization-cpt",
+          "label": "CPT"
+        }
+      ]
+    },
+    {
+      "title": "PROCESSES",
+      "skills": [
+        {
+          "id": "case-management-utilization-benefits-eligibility",
+          "label": "Benefits Eligibility"
+        },
+        {
+          "id": "case-management-utilization-pre-certification-review",
+          "label": "Pre-Certification Review"
+        },
+        {
+          "id": "case-management-utilization-review-for-admission-criteria",
+          "label": "Review for Admission Criteria"
+        },
+        {
+          "id": "case-management-utilization-identify-appropriate-level-of-care",
+          "label": "Identify Appropriate Level of Care"
+        },
+        {
+          "id": "case-management-utilization-review-status-during-stay",
+          "label": "Review Status During Stay"
+        },
+        {
+          "id": "case-management-utilization-discharge-planning",
+          "label": "Discharge Planning"
+        },
+        {
+          "id": "case-management-utilization-physician-advisor",
+          "label": "Physician Advisor"
+        },
+        {
+          "id": "case-management-utilization-clinical-documentation-improvement",
+          "label": "Clinical Documentation Improvement"
+        },
+        {
+          "id": "case-management-utilization-needs-assessment-order-dme",
+          "label": "Needs Assessment/Order DME"
+        },
+        {
+          "id": "case-management-utilization-needs-assessment-home-health",
+          "label": "Needs Assessment/Home Health"
+        },
+        {
+          "id": "case-management-utilization-needs-assessment-hospice",
+          "label": "Needs Assessment/Hospice"
+        },
+        {
+          "id": "case-management-utilization-needs-assessment-skilled",
+          "label": "Needs Assessment/Skilled"
+        },
+        {
+          "id": "case-management-utilization-third-party-authorization-process",
+          "label": "Third Party Authorization Process"
+        },
+        {
+          "id": "case-management-utilization-concurrent-review",
+          "label": "Concurrent Review"
+        },
+        {
+          "id": "case-management-utilization-retrospective-review",
+          "label": "Retrospective Review"
+        }
+      ]
+    },
+    {
+      "title": "PROFESSIONAL KNOWLEDGE AND SKILLS",
+      "skills": [
+        {
+          "id": "case-management-utilization-national-patient-safety-goals",
+          "label": "National Patient Safety Goals"
+        },
+        {
+          "id": "case-management-utilization-age-specific-population-based-care",
+          "label": "Age Specific/Population Based Care"
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Competencies",
+      "skills": [
+        {
+          "id": "case-management-utilization-infant-birth-1-year",
+          "label": "Infant (Birth - 1 year)"
+        },
+        {
+          "id": "case-management-utilization-preschooler-ages-2-5-years",
+          "label": "Preschooler (ages 2-5 years)"
+        },
+        {
+          "id": "case-management-utilization-childhood-ages-6-12-years",
+          "label": "Childhood (ages 6-12 years)"
+        },
+        {
+          "id": "case-management-utilization-adolescents-ages-13-21-years",
+          "label": "Adolescents (ages 13-21 years)"
+        },
+        {
+          "id": "case-management-utilization-young-adults-ages-22-39-years",
+          "label": "Young Adults (ages 22-39 years)"
+        },
+        {
+          "id": "case-management-utilization-adults-ages-40-64-years",
+          "label": "Adults (ages 40-64 years)"
+        },
+        {
+          "id": "case-management-utilization-older-adults-ages-65-79-years",
+          "label": "Older Adults (ages 65-79 years)"
+        },
+        {
+          "id": "case-management-utilization-elderly-ages-80-years",
+          "label": "Elderly (ages 80+ years)"
+        }
+      ]
+    },
+    {
+      "title": "EMR",
+      "skills": [
+        {
+          "id": "case-management-utilization-epic",
+          "label": "Epic"
+        },
+        {
+          "id": "case-management-utilization-cerner",
+          "label": "Cerner"
+        },
+        {
+          "id": "case-management-utilization-eclipsys",
+          "label": "Eclipsys"
+        },
+        {
+          "id": "case-management-utilization-mckesson",
+          "label": "McKesson"
+        },
+        {
+          "id": "case-management-utilization-meditech",
+          "label": "Meditech"
+        },
+        {
+          "id": "case-management-utilization-allscripts",
+          "label": "Allscripts"
+        },
+        {
+          "id": "case-management-utilization-other-specify-e3734f28c1",
+          "label": "Other: Specify"
+        }
+      ]
+    }
+  ]
+}

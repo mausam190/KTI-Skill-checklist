@@ -1,0 +1,315 @@
+SOURCE SNAPSHOT
+URL: https://www.rehabilitycare.com/checklists/LPN.html
+Index group: Other Skills Checklists
+Index title: LPN
+Document title: LPN Skills Checklist
+Fetched: 2026-10-25T00:45:50.233Z
+Rating panel count: 88
+Rendered widget count: 88
+Rated row count: 88
+Scrolled to bottom: true
+
+--- Rendered page text ---
+	 	LPN Skills Checklist
+   NAME		 	 
+
+	
+	
+	
+
+   LAST 4 OF SSN		 	 	 
+
+	
+	
+	
+
+   DATE	
+	 	 
+
+	
+	
+	
+
+	I hereby certify that ALL information I have provided to FILL IN THE BLANK on this skills checklist and all other documentation, is true and accurate. I understand and acknowledge that any misrepresentation or omission may result in disqualification from employment and/or immediate termination.	 
+
+	
+
+Instructions: This checklist is meant to serve as a general guideline for our client facilities as to the level of your skills within your nursing specialty. Please use the scale below to describe your experience/expertise in each area listed below.	 
+Proficiency Scale:	1 = No Experience
+2 = Need Training
+3 = Able to perform with supervision
+4 = Able to perform independently
+
+	 
+ 	 	 	 
+Rating Stars (Click)	Skills	1	2	3	4	 
+
+	Activities of daily living					 
+
+	Admission of patient					 
+
+	Administration of medication					 
+
+	Ambulation					 
+
+	Application of heat and cold 					 
+
+	Aseptic Technique 					 
+
+	Assist with medical examination					 
+
+	Bathing: Sitz, tub, bed, shower					 
+
+	Bandaging 					 
+
+	Binders					 
+
+	Body Alignment					 
+
+	Body Systems Review (Head to Toe data collection)					 
+
+	Cast care 					 
+
+	Catheterization / Foley catheter care					 
+
+	Charting 					 
+
+	Colostomy Care and irrigation					 
+
+	CPR					 
+
+	Crutch walking					 
+
+	Decubitus Care 					 
+
+	Diabetic tests and preparation forms 					 
+
+	Diabetic blood glucose testing 					 
+
+	Discharge patients					 
+
+	Dosage computation 					 
+
+	Draping					 
+
+	Dressing (sterile) 					 
+
+	Ear drops					 
+
+	Elimination needs					 
+
+	Enemas, cleansing, retention, Harris flush 					 
+
+	Restraints					 
+
+	Infection Control: Standard Universal Precautions					 
+
+	Infection Control: Reverse Isolation					 
+
+	Infection Control: TB/ Airborne Precautions					 
+
+	Infections Control: MRSA/ VRE Precautions					 
+
+	Isolation procedure for specimen collection					 
+
+	IVs: Monitor rate and infusion site					 
+
+	Medications: Oral, IM, SQ					 
+
+	Mouth care					 
+
+	Nail Care					 
+
+	Neurological Check					 
+
+	Nutritional check					 
+
+	Observations: Response to treatments/ meds					 
+
+	Observations: Signs of significant body system changes					 
+
+	Observations: Signs of shock					 
+
+	Observations: Signs of pain					 
+
+	Observes safety procedures					 
+
+	O2 administration					 
+
+	Pain assessment					 
+
+	Patient care plans (revise and update)					 
+
+	Patient safety standards/ precautions					 
+
+	Positioning patient					 
+
+	Postural drainage					 
+
+	Pre-op and post-op care					 
+
+	Provide comfort, safety and privacy					 
+
+	Pulse oxymetry					 
+
+	Range of motion					 
+
+	Report observations/ changes					 
+
+	Hand hygiene					 
+
+	Skin care					 
+
+	Specimen collection: routine urine					 
+
+	Specimen collection: clean catch 					 
+
+	Specimen collection: 12 & 24 hour specimen 					 
+
+	Specimen collection: stool 					 
+
+	Specimen collection: culture					 
+
+	Specimen collection: sputum 					 
+
+	Specimen collection: from foley catheter					 
+
+	Suppositories					 
+
+	Suction-oral					 
+
+	Surgical Preps					 
+
+	Computerized charting 					 
+
+	Trach care/suctioning					 
+
+	Telephone manners					 
+
+	Topical Medication Application					 
+
+	Traction					 
+
+	Transfer/ transport patients: wheelchair					 
+
+	Transfer/ transport patients: gurney					 
+
+	Transfer/ transport patients: to chair					 
+
+	Urine test for glucose/ acetone					 
+
+	Vital Signs					 
+
+	Weight: Bed scales and standing scales					 
+
+	IV therapy certified					 
+Rating Stars (Click)	Age Specific Competencies	1	2	3	4	 
+
+	Infant (Birth - 1 year)					 
+
+	Preschooler (ages 2-5 years)					 
+
+	Childhood (ages 6-12 years)					 
+
+	Adolescents (ages 13-21 years)					 
+
+	Young Adults (ages 22-39 years)					 
+
+	Adults (ages 40-64 years)					 
+
+	Older Adults (ages 65-79 years)					 
+
+	Elderly (ages 80+ years)					 
+Reset	Print	Submit
+
+--- Counted proficiency content (rendered whitespace normalized) ---
+SECTION	Skills
+SKILL	Activities of daily living
+SKILL	Admission of patient
+SKILL	Administration of medication
+SKILL	Ambulation
+SKILL	Application of heat and cold
+SKILL	Aseptic Technique
+SKILL	Assist with medical examination
+SKILL	Bathing: Sitz, tub, bed, shower
+SKILL	Bandaging
+SKILL	Binders
+SKILL	Body Alignment
+SKILL	Body Systems Review (Head to Toe data collection)
+SKILL	Cast care
+SKILL	Catheterization / Foley catheter care
+SKILL	Charting
+SKILL	Colostomy Care and irrigation
+SKILL	CPR
+SKILL	Crutch walking
+SKILL	Decubitus Care
+SKILL	Diabetic tests and preparation forms
+SKILL	Diabetic blood glucose testing
+SKILL	Discharge patients
+SKILL	Dosage computation
+SKILL	Draping
+SKILL	Dressing (sterile)
+SKILL	Ear drops
+SKILL	Elimination needs
+SKILL	Enemas, cleansing, retention, Harris flush
+SKILL	Restraints
+SKILL	Infection Control: Standard Universal Precautions
+SKILL	Infection Control: Reverse Isolation
+SKILL	Infection Control: TB/ Airborne Precautions
+SKILL	Infections Control: MRSA/ VRE Precautions
+SKILL	Isolation procedure for specimen collection
+SKILL	IVs: Monitor rate and infusion site
+SKILL	Medications: Oral, IM, SQ
+SKILL	Mouth care
+SKILL	Nail Care
+SKILL	Neurological Check
+SKILL	Nutritional check
+SKILL	Observations: Response to treatments/ meds
+SKILL	Observations: Signs of significant body system changes
+SKILL	Observations: Signs of shock
+SKILL	Observations: Signs of pain
+SKILL	Observes safety procedures
+SKILL	O2 administration
+SKILL	Pain assessment
+SKILL	Patient care plans (revise and update)
+SKILL	Patient safety standards/ precautions
+SKILL	Positioning patient
+SKILL	Postural drainage
+SKILL	Pre-op and post-op care
+SKILL	Provide comfort, safety and privacy
+SKILL	Pulse oxymetry
+SKILL	Range of motion
+SKILL	Report observations/ changes
+SKILL	Hand hygiene
+SKILL	Skin care
+SKILL	Specimen collection: routine urine
+SKILL	Specimen collection: clean catch
+SKILL	Specimen collection: 12 & 24 hour specimen
+SKILL	Specimen collection: stool
+SKILL	Specimen collection: culture
+SKILL	Specimen collection: sputum
+SKILL	Specimen collection: from foley catheter
+SKILL	Suppositories
+SKILL	Suction-oral
+SKILL	Surgical Preps
+SKILL	Computerized charting
+SKILL	Trach care/suctioning
+SKILL	Telephone manners
+SKILL	Topical Medication Application
+SKILL	Traction
+SKILL	Transfer/ transport patients: wheelchair
+SKILL	Transfer/ transport patients: gurney
+SKILL	Transfer/ transport patients: to chair
+SKILL	Urine test for glucose/ acetone
+SKILL	Vital Signs
+SKILL	Weight: Bed scales and standing scales
+SKILL	IV therapy certified
+SECTION	Age Specific Competencies
+SKILL	Infant (Birth - 1 year)
+SKILL	Preschooler (ages 2-5 years)
+SKILL	Childhood (ages 6-12 years)
+SKILL	Adolescents (ages 13-21 years)
+SKILL	Young Adults (ages 22-39 years)
+SKILL	Adults (ages 40-64 years)
+SKILL	Older Adults (ages 65-79 years)
+SKILL	Elderly (ages 80+ years)

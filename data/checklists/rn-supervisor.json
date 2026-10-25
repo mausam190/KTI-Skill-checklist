@@ -1,0 +1,246 @@
+{
+  "id": "rn-supervisor",
+  "slug": "rn-supervisor",
+  "title": "RN SUPERVISOR",
+  "category": "Nurse",
+  "description": "Skills checklist covering RN SUPERVISOR.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "Universal Precautions",
+      "skills": [
+        {
+          "id": "rn-supervisor-working-with-patients-in-isolation",
+          "label": "Working with patients in isolation"
+        },
+        {
+          "id": "rn-supervisor-working-with-patients-in-restraints",
+          "label": "Working with patients in restraints"
+        },
+        {
+          "id": "rn-supervisor-patient-family-teaching",
+          "label": "Patient/Family teaching"
+        },
+        {
+          "id": "rn-supervisor-patient-identification",
+          "label": "Patient Identification"
+        },
+        {
+          "id": "rn-supervisor-specialty-beds",
+          "label": "Specialty beds"
+        },
+        {
+          "id": "rn-supervisor-end-of-life-care-palliative-care",
+          "label": "End of life care/palliative care"
+        },
+        {
+          "id": "rn-supervisor-knowledge-of-do-not-use-abbreviations",
+          "label": "Knowledge of \"Do Not Use Abbreviations\""
+        },
+        {
+          "id": "rn-supervisor-do-you-have-charge-supervisor-experience",
+          "label": "Do you have charge/supervisor experience?"
+        },
+        {
+          "id": "rn-supervisor-knowledge-of-current-joint-commission-national-patient-safety-goals",
+          "label": "Knowledge of current Joint Commission National Patient Safety Goals"
+        },
+        {
+          "id": "rn-supervisor-knowledge-familiarity-with-hcahps-scores",
+          "label": "Knowledge/familiarity with HCAHPS scores"
+        }
+      ]
+    },
+    {
+      "title": "Acute Care/ Hospital",
+      "skills": [
+        {
+          "id": "rn-supervisor-durable-medical-equipment-dme",
+          "label": "Durable Medical Equipment ( DME)"
+        },
+        {
+          "id": "rn-supervisor-managed-care",
+          "label": "Managed Care"
+        },
+        {
+          "id": "rn-supervisor-snf-long-term-care",
+          "label": "SNF/ Long Term Care"
+        },
+        {
+          "id": "rn-supervisor-home-health",
+          "label": "Home Health"
+        },
+        {
+          "id": "rn-supervisor-hospice",
+          "label": "Hospice"
+        },
+        {
+          "id": "rn-supervisor-outpatient",
+          "label": "Outpatient"
+        },
+        {
+          "id": "rn-supervisor-physician-office",
+          "label": "Physician Office"
+        }
+      ]
+    },
+    {
+      "title": "Understanding of health care economics and health care policies as it applies to delivery of patient care",
+      "skills": [
+        {
+          "id": "rn-supervisor-concepts-of-capital-budgeting",
+          "label": "Concepts of capital budgeting"
+        },
+        {
+          "id": "rn-supervisor-department-unit-budgeting",
+          "label": "Department/unit budgeting"
+        },
+        {
+          "id": "rn-supervisor-recruitment-techniques",
+          "label": "Recruitment techniques"
+        },
+        {
+          "id": "rn-supervisor-interviewing-techniques",
+          "label": "Interviewing techniques"
+        },
+        {
+          "id": "rn-supervisor-labor-laws-pertaining-to-hiring",
+          "label": "Labor Laws pertaining to hiring"
+        },
+        {
+          "id": "rn-supervisor-orientation-of-new-employees",
+          "label": "Orientation of new employees"
+        },
+        {
+          "id": "rn-supervisor-knowledge-of-quality-improvement-performance-improvement-tools",
+          "label": "Knowledge of quality improvement/performance improvement tools"
+        },
+        {
+          "id": "rn-supervisor-patient-safety",
+          "label": "Patient Safety"
+        },
+        {
+          "id": "rn-supervisor-workplace-safety",
+          "label": "Workplace safety"
+        },
+        {
+          "id": "rn-supervisor-performance-management",
+          "label": "Performance management"
+        },
+        {
+          "id": "rn-supervisor-staff-development",
+          "label": "Staff Development"
+        },
+        {
+          "id": "rn-supervisor-coaching-and-mentoring",
+          "label": "Coaching and mentoring"
+        },
+        {
+          "id": "rn-supervisor-project-management",
+          "label": "Project management"
+        },
+        {
+          "id": "rn-supervisor-business-development",
+          "label": "Business development"
+        },
+        {
+          "id": "rn-supervisor-developing-strategic-plans",
+          "label": "Developing Strategic plans"
+        },
+        {
+          "id": "rn-supervisor-developing-operational-plans",
+          "label": "Developing operational plans"
+        },
+        {
+          "id": "rn-supervisor-cultural-competence",
+          "label": "Cultural competence"
+        },
+        {
+          "id": "rn-supervisor-personal-growth-and-development",
+          "label": "Personal growth and development"
+        },
+        {
+          "id": "rn-supervisor-ethical-behavior-and-practice",
+          "label": "Ethical behavior and practice"
+        },
+        {
+          "id": "rn-supervisor-professional-association-involvement",
+          "label": "Professional association involvement"
+        },
+        {
+          "id": "rn-supervisor-conflict-management",
+          "label": "Conflict Management"
+        },
+        {
+          "id": "rn-supervisor-team-dynamics",
+          "label": "Team dynamics"
+        },
+        {
+          "id": "rn-supervisor-mediation-coaching",
+          "label": "Mediation/coaching"
+        },
+        {
+          "id": "rn-supervisor-tjc-standards",
+          "label": "TJC Standards"
+        },
+        {
+          "id": "rn-supervisor-osha-standards",
+          "label": "OSHA Standards"
+        },
+        {
+          "id": "rn-supervisor-risk-management-service-utilization",
+          "label": "Risk Management/Service Utilization"
+        },
+        {
+          "id": "rn-supervisor-local-department-of-health",
+          "label": "Local Department of Health"
+        },
+        {
+          "id": "rn-supervisor-state-department-of-health",
+          "label": "State Department of Health"
+        },
+        {
+          "id": "rn-supervisor-sitter-services",
+          "label": "Sitter Services"
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Competencies",
+      "skills": [
+        {
+          "id": "rn-supervisor-infant-birth-1-year",
+          "label": "Infant (Birth - 1 year)"
+        },
+        {
+          "id": "rn-supervisor-preschooler-ages-2-5-years",
+          "label": "Preschooler (ages 2-5 years)"
+        },
+        {
+          "id": "rn-supervisor-childhood-ages-6-12-years",
+          "label": "Childhood (ages 6-12 years)"
+        },
+        {
+          "id": "rn-supervisor-adolescents-ages-13-21-years",
+          "label": "Adolescents (ages 13-21 years)"
+        },
+        {
+          "id": "rn-supervisor-young-adults-ages-22-39-years",
+          "label": "Young Adults (ages 22-39 years)"
+        },
+        {
+          "id": "rn-supervisor-adults-ages-40-64-years",
+          "label": "Adults (ages 40-64 years)"
+        },
+        {
+          "id": "rn-supervisor-older-adults-ages-65-79-years",
+          "label": "Older Adults (ages 65-79 years)"
+        },
+        {
+          "id": "rn-supervisor-elderly-ages-80-years",
+          "label": "Elderly (ages 80+ years)"
+        }
+      ]
+    }
+  ]
+}

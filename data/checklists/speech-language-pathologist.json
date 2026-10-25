@@ -1,0 +1,423 @@
+{
+  "id": "speech-language-pathologist",
+  "slug": "speech-language-pathologist",
+  "title": "Speech Language Pathologist",
+  "category": "Therapist",
+  "description": "Skills checklist covering Speech Language Pathologist.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "Work Settings",
+      "skills": [
+        {
+          "id": "speech-language-pathologist-acute-care",
+          "label": "Acute care"
+        },
+        {
+          "id": "speech-language-pathologist-children-s-hospital",
+          "label": "Children’s hospital"
+        },
+        {
+          "id": "speech-language-pathologist-daily-treatment-center",
+          "label": "Daily treatment center"
+        },
+        {
+          "id": "speech-language-pathologist-home-health-care",
+          "label": "Home health care"
+        },
+        {
+          "id": "speech-language-pathologist-inpatient-acute-rehab",
+          "label": "Inpatient acute rehab"
+        },
+        {
+          "id": "speech-language-pathologist-neonatal-intensive-care",
+          "label": "Neonatal intensive care"
+        },
+        {
+          "id": "speech-language-pathologist-outpatient-outpatient-community-re-entry",
+          "label": "Outpatient/outpatient community re-entry"
+        },
+        {
+          "id": "speech-language-pathologist-pediatrics",
+          "label": "Pediatrics"
+        },
+        {
+          "id": "speech-language-pathologist-psychiatric-hospital",
+          "label": "Psychiatric hospital"
+        },
+        {
+          "id": "speech-language-pathologist-private-practice",
+          "label": "Private practice"
+        },
+        {
+          "id": "speech-language-pathologist-school-setting",
+          "label": "School setting"
+        },
+        {
+          "id": "speech-language-pathologist-early-intervention",
+          "label": "Early intervention"
+        },
+        {
+          "id": "speech-language-pathologist-skilled-nursing-facility",
+          "label": "Skilled nursing facility"
+        }
+      ]
+    },
+    {
+      "title": "Patient Populations",
+      "skills": [
+        {
+          "id": "speech-language-pathologist-geriatrics",
+          "label": "Geriatrics"
+        },
+        {
+          "id": "speech-language-pathologist-hearing-impaired",
+          "label": "Hearing impaired"
+        },
+        {
+          "id": "speech-language-pathologist-learning-disabilities",
+          "label": "Learning disabilities"
+        },
+        {
+          "id": "speech-language-pathologist-pediatrics-school-age",
+          "label": "Pediatrics/school age"
+        },
+        {
+          "id": "speech-language-pathologist-progressive-neurologic-disease",
+          "label": "Progressive neurologic disease"
+        },
+        {
+          "id": "speech-language-pathologist-trachs-ventilators",
+          "label": "Trachs/ventilators"
+        },
+        {
+          "id": "speech-language-pathologist-transient-ischemic-attach-tia",
+          "label": "Transient Ischemic Attach (TIA)"
+        },
+        {
+          "id": "speech-language-pathologist-traumatic-brain-injury",
+          "label": "Traumatic brain injury"
+        },
+        {
+          "id": "speech-language-pathologist-voice-laryngectomy",
+          "label": "Voice/laryngectomy"
+        }
+      ]
+    },
+    {
+      "title": "Assessment Tools",
+      "skills": [
+        {
+          "id": "speech-language-pathologist-boston-assessment-of-severe-aphasia",
+          "label": "Boston assessment of severe aphasia"
+        },
+        {
+          "id": "speech-language-pathologist-boston-diagnostic-aphasia-examination",
+          "label": "Boston diagnostic aphasia examination"
+        },
+        {
+          "id": "speech-language-pathologist-minnesota-test-for-differential-diagnosis-of-aphasia",
+          "label": "Minnesota test for differential diagnosis of aphasia"
+        },
+        {
+          "id": "speech-language-pathologist-informal-testing",
+          "label": "Informal testing"
+        },
+        {
+          "id": "speech-language-pathologist-porch-index-of-communicative-abilities",
+          "label": "Porch index of communicative abilities"
+        },
+        {
+          "id": "speech-language-pathologist-reading-comprehension-battery-for-aphasia",
+          "label": "Reading comprehension battery for aphasia"
+        },
+        {
+          "id": "speech-language-pathologist-ross-information-processing-assessment-geriatric",
+          "label": "Ross information processing assessment-geriatric"
+        },
+        {
+          "id": "speech-language-pathologist-western-aphasia-battery",
+          "label": "Western aphasia battery"
+        },
+        {
+          "id": "speech-language-pathologist-bedside-swallow-evaluation",
+          "label": "Bedside swallow evaluation"
+        },
+        {
+          "id": "speech-language-pathologist-blue-dye-test",
+          "label": "Blue dye test"
+        },
+        {
+          "id": "speech-language-pathologist-cervical-auscultation",
+          "label": "Cervical auscultation"
+        },
+        {
+          "id": "speech-language-pathologist-fiber-endoscopic-evaluation-study",
+          "label": "Fiber endoscopic evaluation study"
+        },
+        {
+          "id": "speech-language-pathologist-modified-barium-swallow-study",
+          "label": "Modified barium swallow study"
+        },
+        {
+          "id": "speech-language-pathologist-augmentative-devices",
+          "label": "Augmentative devices"
+        },
+        {
+          "id": "speech-language-pathologist-pure-tone-screening",
+          "label": "Pure tone screening"
+        }
+      ]
+    },
+    {
+      "title": "Types of Disorders",
+      "skills": [
+        {
+          "id": "speech-language-pathologist-aphasia",
+          "label": "Aphasia"
+        },
+        {
+          "id": "speech-language-pathologist-apraxia",
+          "label": "Apraxia"
+        },
+        {
+          "id": "speech-language-pathologist-autism",
+          "label": "Autism"
+        },
+        {
+          "id": "speech-language-pathologist-cleft-palate",
+          "label": "Cleft palate"
+        },
+        {
+          "id": "speech-language-pathologist-cva-stroke",
+          "label": "CVA/stroke"
+        },
+        {
+          "id": "speech-language-pathologist-fluency",
+          "label": "Fluency"
+        },
+        {
+          "id": "speech-language-pathologist-dementia-alzheimers",
+          "label": "Dementia/alzheimers"
+        },
+        {
+          "id": "speech-language-pathologist-dysarthria",
+          "label": "Dysarthria"
+        },
+        {
+          "id": "speech-language-pathologist-dysphagia",
+          "label": "Dysphagia"
+        },
+        {
+          "id": "speech-language-pathologist-hearing-loss",
+          "label": "Hearing loss"
+        },
+        {
+          "id": "speech-language-pathologist-learning-disabilities-496ffae0ca",
+          "label": "Learning disabilities"
+        },
+        {
+          "id": "speech-language-pathologist-traumatic-brain-injury-e2e7b1a569",
+          "label": "Traumatic brain injury"
+        }
+      ]
+    },
+    {
+      "title": "Treatment",
+      "skills": [
+        {
+          "id": "speech-language-pathologist-augmentative-devices-83be74cff3",
+          "label": "Augmentative devices"
+        },
+        {
+          "id": "speech-language-pathologist-behavior-modification",
+          "label": "Behavior modification"
+        },
+        {
+          "id": "speech-language-pathologist-cognitive-training",
+          "label": "Cognitive training"
+        },
+        {
+          "id": "speech-language-pathologist-community-re-entry",
+          "label": "Community re-entry"
+        },
+        {
+          "id": "speech-language-pathologist-computer",
+          "label": "Computer"
+        },
+        {
+          "id": "speech-language-pathologist-co-treatment",
+          "label": "Co-treatment"
+        }
+      ]
+    },
+    {
+      "title": "Treatment - cont.",
+      "skills": [
+        {
+          "id": "speech-language-pathologist-group",
+          "label": "Group"
+        },
+        {
+          "id": "speech-language-pathologist-individual",
+          "label": "Individual"
+        },
+        {
+          "id": "speech-language-pathologist-safety-awareness",
+          "label": "Safety awareness"
+        },
+        {
+          "id": "speech-language-pathologist-vital-stimulation",
+          "label": "Vital stimulation"
+        },
+        {
+          "id": "speech-language-pathologist-dysphagia-across-the-age-spectrum",
+          "label": "Dysphagia across the age-spectrum"
+        }
+      ]
+    },
+    {
+      "title": "Regulations",
+      "skills": [
+        {
+          "id": "speech-language-pathologist-fims",
+          "label": "FIMS"
+        },
+        {
+          "id": "speech-language-pathologist-medi-cal",
+          "label": "Medi-Cal"
+        },
+        {
+          "id": "speech-language-pathologist-medicare",
+          "label": "Medicare"
+        },
+        {
+          "id": "speech-language-pathologist-omnibus-budget-reconciliation",
+          "label": "Omnibus budget reconciliation"
+        },
+        {
+          "id": "speech-language-pathologist-rug-levels",
+          "label": "RUG levels"
+        }
+      ]
+    },
+    {
+      "title": "General Skills",
+      "skills": [
+        {
+          "id": "speech-language-pathologist-patient-family-teaching",
+          "label": "Patient/family teaching"
+        },
+        {
+          "id": "speech-language-pathologist-patients-in-isolation",
+          "label": "Patients in isolation"
+        },
+        {
+          "id": "speech-language-pathologist-patients-in-restraints",
+          "label": "Patients in restraints"
+        },
+        {
+          "id": "speech-language-pathologist-initial-evaluation",
+          "label": "Initial evaluation"
+        },
+        {
+          "id": "speech-language-pathologist-lift-transfer-devices",
+          "label": "Lift/transfer devices"
+        },
+        {
+          "id": "speech-language-pathologist-specialty-beds",
+          "label": "Specialty beds"
+        },
+        {
+          "id": "speech-language-pathologist-end-of-life-care-palliative-care",
+          "label": "End of life care/palliative care"
+        },
+        {
+          "id": "speech-language-pathologist-cerner",
+          "label": "Cerner"
+        },
+        {
+          "id": "speech-language-pathologist-epic",
+          "label": "EPIC"
+        },
+        {
+          "id": "speech-language-pathologist-mckesson",
+          "label": "McKesson"
+        },
+        {
+          "id": "speech-language-pathologist-meditech",
+          "label": "Meditech"
+        },
+        {
+          "id": "speech-language-pathologist-accurate-patient-identification",
+          "label": "Accurate patient identification"
+        },
+        {
+          "id": "speech-language-pathologist-pain-assessment-management",
+          "label": "Pain assessment & management"
+        },
+        {
+          "id": "speech-language-pathologist-infection-control",
+          "label": "Infection control"
+        },
+        {
+          "id": "speech-language-pathologist-universal-precautions",
+          "label": "Universal precautions"
+        },
+        {
+          "id": "speech-language-pathologist-care-of-patients-in-isolation",
+          "label": "Care of patients in isolation"
+        },
+        {
+          "id": "speech-language-pathologist-minimize-risk-of-falls",
+          "label": "Minimize risk of falls"
+        },
+        {
+          "id": "speech-language-pathologist-prevention-of-pressure-ulcers",
+          "label": "Prevention of pressure ulcers"
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Competencies",
+      "skills": [
+        {
+          "id": "speech-language-pathologist-infant-birth-to-1-year",
+          "label": "Infant (birth to 1 year)"
+        },
+        {
+          "id": "speech-language-pathologist-toddler-ages-1-3-years",
+          "label": "Toddler (ages 1-3 years)"
+        },
+        {
+          "id": "speech-language-pathologist-preschooler-ages-3-5-years",
+          "label": "Preschooler (ages 3-5 years)"
+        },
+        {
+          "id": "speech-language-pathologist-childhood-ages-6-12-years",
+          "label": "Childhood (ages 6-12 years)"
+        },
+        {
+          "id": "speech-language-pathologist-adolescents-ages-12-21-years",
+          "label": "Adolescents (ages 12-21 years)"
+        },
+        {
+          "id": "speech-language-pathologist-young-adults-ages-21-39-years",
+          "label": "Young Adults (ages 21-39 years)"
+        },
+        {
+          "id": "speech-language-pathologist-adults-ages-40-64-years",
+          "label": "Adults (ages 40-64 years)"
+        },
+        {
+          "id": "speech-language-pathologist-older-adults-ages-65-79-years",
+          "label": "Older Adults (ages 65-79 years)"
+        },
+        {
+          "id": "speech-language-pathologist-elderly-ages-80-years",
+          "label": "Elderly (ages 80+ years)"
+        }
+      ]
+    }
+  ]
+}

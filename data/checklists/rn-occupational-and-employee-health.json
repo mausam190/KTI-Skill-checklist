@@ -1,0 +1,286 @@
+{
+  "id": "rn-occupational-and-employee-health",
+  "slug": "rn-occupational-and-employee-health",
+  "title": "RN Occupational and Employee Health",
+  "category": "Nurse",
+  "description": "Skills checklist covering RN Occupational and Employee Health.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "TRAUMA",
+      "skills": [
+        {
+          "id": "rn-occupational-and-employee-health-care-of-patient-with",
+          "label": "Care of Patient with:"
+        },
+        {
+          "id": "rn-occupational-and-employee-health-minor-trauma",
+          "label": "Minor Trauma"
+        },
+        {
+          "id": "rn-occupational-and-employee-health-major-trauma",
+          "label": "Major Trauma"
+        },
+        {
+          "id": "rn-occupational-and-employee-health-mast-suit",
+          "label": "MAST Suit"
+        }
+      ]
+    },
+    {
+      "title": "BURNS",
+      "skills": [
+        {
+          "id": "rn-occupational-and-employee-health-care-of-patient-with-2625aa0863",
+          "label": "Care of Patient with:"
+        },
+        {
+          "id": "rn-occupational-and-employee-health-first-degree",
+          "label": "First Degree"
+        },
+        {
+          "id": "rn-occupational-and-employee-health-second-degree",
+          "label": "Second Degree"
+        },
+        {
+          "id": "rn-occupational-and-employee-health-third-degree",
+          "label": "Third Degree"
+        },
+        {
+          "id": "rn-occupational-and-employee-health-electrocution",
+          "label": "Electrocution"
+        },
+        {
+          "id": "rn-occupational-and-employee-health-hazardous-materials-exposure",
+          "label": "Hazardous Materials Exposure"
+        }
+      ]
+    },
+    {
+      "title": "LACERATIONS",
+      "skills": [
+        {
+          "id": "rn-occupational-and-employee-health-care-of-patient-with-03a528fb59",
+          "label": "Care of Patient with:"
+        },
+        {
+          "id": "rn-occupational-and-employee-health-assessment",
+          "label": "Assessment"
+        },
+        {
+          "id": "rn-occupational-and-employee-health-cleansing",
+          "label": "Cleansing"
+        },
+        {
+          "id": "rn-occupational-and-employee-health-steri-strips",
+          "label": "Steri-Strips"
+        },
+        {
+          "id": "rn-occupational-and-employee-health-dressing",
+          "label": "Dressing"
+        }
+      ]
+    },
+    {
+      "title": "SPRAIN/STRAIN",
+      "skills": [
+        {
+          "id": "rn-occupational-and-employee-health-assessment-3c6a2002fb",
+          "label": "Assessment"
+        },
+        {
+          "id": "rn-occupational-and-employee-health-carpal-tunnel",
+          "label": "Carpal Tunnel"
+        },
+        {
+          "id": "rn-occupational-and-employee-health-tendonitis",
+          "label": "Tendonitis"
+        },
+        {
+          "id": "rn-occupational-and-employee-health-epicondylitis",
+          "label": "Epicondylitis"
+        }
+      ]
+    },
+    {
+      "title": "PHYSICALS",
+      "skills": [
+        {
+          "id": "rn-occupational-and-employee-health-safety",
+          "label": "Safety"
+        },
+        {
+          "id": "rn-occupational-and-employee-health-return-to-work",
+          "label": "Return to Work"
+        },
+        {
+          "id": "rn-occupational-and-employee-health-respirator",
+          "label": "Respirator"
+        },
+        {
+          "id": "rn-occupational-and-employee-health-vital-signs",
+          "label": "Vital Signs"
+        },
+        {
+          "id": "rn-occupational-and-employee-health-height-weight",
+          "label": "Height/Weight"
+        },
+        {
+          "id": "rn-occupational-and-employee-health-blood-draw",
+          "label": "Blood Draw"
+        },
+        {
+          "id": "rn-occupational-and-employee-health-medical-referral-form",
+          "label": "Medical Referral Form"
+        },
+        {
+          "id": "rn-occupational-and-employee-health-medical-certification-form",
+          "label": "Medical Certification Form"
+        },
+        {
+          "id": "rn-occupational-and-employee-health-medical-history-questionnaire",
+          "label": "Medical History Questionnaire"
+        },
+        {
+          "id": "rn-occupational-and-employee-health-potassium-iodine-assessment",
+          "label": "Potassium Iodine Assessment"
+        }
+      ]
+    },
+    {
+      "title": "RESTRICTIONS",
+      "skills": [
+        {
+          "id": "rn-occupational-and-employee-health-temporary-restrictions",
+          "label": "Temporary Restrictions"
+        },
+        {
+          "id": "rn-occupational-and-employee-health-permanent-restrictions",
+          "label": "Permanent Restrictions"
+        },
+        {
+          "id": "rn-occupational-and-employee-health-pulmonary-function",
+          "label": "Pulmonary Function"
+        },
+        {
+          "id": "rn-occupational-and-employee-health-audiometry",
+          "label": "Audiometry"
+        },
+        {
+          "id": "rn-occupational-and-employee-health-vision-testing",
+          "label": "Vision Testing"
+        },
+        {
+          "id": "rn-occupational-and-employee-health-x-ray",
+          "label": "X-ray"
+        },
+        {
+          "id": "rn-occupational-and-employee-health-urine-testing",
+          "label": "Urine Testing"
+        },
+        {
+          "id": "rn-occupational-and-employee-health-drug-testing",
+          "label": "Drug Testing"
+        },
+        {
+          "id": "rn-occupational-and-employee-health-breathalyzer",
+          "label": "Breathalyzer"
+        }
+      ]
+    },
+    {
+      "title": "IMMUNIZATIONS",
+      "skills": [
+        {
+          "id": "rn-occupational-and-employee-health-havrix-hepatitis-a",
+          "label": "Havrix (Hepatitis A)"
+        },
+        {
+          "id": "rn-occupational-and-employee-health-influenza-vaccine",
+          "label": "Influenza Vaccine"
+        },
+        {
+          "id": "rn-occupational-and-employee-health-meningitis-vaccine",
+          "label": "Meningitis Vaccine"
+        },
+        {
+          "id": "rn-occupational-and-employee-health-tetanus-diphtheria",
+          "label": "Tetanus & Diphtheria"
+        },
+        {
+          "id": "rn-occupational-and-employee-health-oral-typhoid-vaccine",
+          "label": "Oral Typhoid Vaccine"
+        },
+        {
+          "id": "rn-occupational-and-employee-health-polio-vaccine",
+          "label": "Polio Vaccine"
+        },
+        {
+          "id": "rn-occupational-and-employee-health-hepatitis-b-vaccine",
+          "label": "Hepatitis B Vaccine"
+        },
+        {
+          "id": "rn-occupational-and-employee-health-japanese-encephalitis-b",
+          "label": "Japanese Encephalitis B"
+        },
+        {
+          "id": "rn-occupational-and-employee-health-rabies-vaccine",
+          "label": "Rabies Vaccine"
+        },
+        {
+          "id": "rn-occupational-and-employee-health-typhim-injectable-type",
+          "label": "Typhim (Injectable Type)"
+        },
+        {
+          "id": "rn-occupational-and-employee-health-yellow-fever-vaccine",
+          "label": "Yellow Fever Vaccine"
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Criteria",
+      "skills": [
+        {
+          "id": "rn-occupational-and-employee-health-newborn-neonate-birth-30-days",
+          "label": "Newborn/Neonate (birth-30 days)"
+        },
+        {
+          "id": "rn-occupational-and-employee-health-infant-30-days-1-year",
+          "label": "Infant (30 days - 1 year)"
+        },
+        {
+          "id": "rn-occupational-and-employee-health-toddler-1-3-years",
+          "label": "Toddler (1-3 years)"
+        },
+        {
+          "id": "rn-occupational-and-employee-health-preschooler-3-5-years",
+          "label": "Preschooler (3-5 years)"
+        },
+        {
+          "id": "rn-occupational-and-employee-health-school-age-children-5-12-years",
+          "label": "School Age Children (5-12 years)"
+        },
+        {
+          "id": "rn-occupational-and-employee-health-adolescents-12-18-years",
+          "label": "Adolescents (12-18 years)"
+        },
+        {
+          "id": "rn-occupational-and-employee-health-adolescents-12-18-years-6ec582021e",
+          "label": "Adolescents (12-18 years)"
+        },
+        {
+          "id": "rn-occupational-and-employee-health-young-adults-18-39-years",
+          "label": "Young Adults (18-39 years)"
+        },
+        {
+          "id": "rn-occupational-and-employee-health-middle-adults-39-64-years",
+          "label": "Middle Adults (39-64 years)"
+        },
+        {
+          "id": "rn-occupational-and-employee-health-older-adults-64",
+          "label": "Older Adults (64+)"
+        }
+      ]
+    }
+  ]
+}

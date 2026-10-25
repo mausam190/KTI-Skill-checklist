@@ -1,0 +1,568 @@
+SOURCE SNAPSHOT
+URL: https://www.rehabilitycare.com/checklists/Emergency_Department.html
+Index group: Nurse Skills Checklists
+Index title: Emergency Department (ER)
+Document title: Emergency Department Skills Checklist
+Fetched: 2026-10-25T00:41:35.504Z
+Rating panel count: 152
+Rendered widget count: 152
+Rated row count: 152
+Scrolled to bottom: true
+
+--- Rendered page text ---
+	 	Emergency Department Skills Checklist
+   NAME		 	 
+
+	
+	
+	
+
+   LAST 4 OF SSN		 	 	 
+
+	
+	
+	
+
+   DATE	
+	 	 
+
+	
+	
+	
+
+	I hereby certify that ALL information I have provided on this skills checklist and all other documentation, is true and accurate. I understand and acknowledge that any misrepresentation or omission may result in disqualification from employment and/or immediate termination.	 
+
+	
+
+Instructions: This checklist is meant to serve as a general guideline for our client facilities as to the level of your skills within your nursing specialty. Please use the scale below to describe your experience/expertise in each area listed below.	 
+Proficiency Scale:	1 = No Experience
+2 = Need Training
+3 = Able to perform with supervision
+4 = Able to perform independently
+
+	 
+ 	 	 	 
+Rating Stars (Click)	WORK SETTINGS	1	2	3	4	 
+
+	Level I Trauma Center					 
+
+	Level II Trauma Center					 
+
+	Non-Trauma Center Emergency Department					 
+
+	Pediatric Emergency Department					 
+
+	Emergency Department - Combined Adult/Pediatric					 
+
+	Critical Care Transport					 
+Rating Stars (Click)	CARDIAC	1	2	3	4	 
+
+	Acute Coronary Syndrome					 
+
+	Congestive Heart Failure/Pulmonary Edema					 
+
+	Aneurysm					 
+
+	Cardioversion					 
+
+	Transcutaneous Pacemaker					 
+
+	Heart Sound					 
+Rating Stars (Click)	PULMONARY	1	2	3	4	 
+
+	Respiratory Failure					 
+
+	COPD/Asthma					 
+
+	Aspiration					 
+
+	Pneumonia					 
+
+	Pneumo/Hemothorax					 
+
+	Chest Tube Insertion/Management					 
+
+	Pulmonary Embolism					 
+
+	Tuberculosis					 
+
+	External CPAP/BiPAP					 
+
+	Intubation					 
+
+	Ventilated Patients					 
+
+	ABG Interpretation					 
+Rating Stars (Click)	NEUROLOGICAL	1	2	3	4	 
+
+	CVA					 
+
+	Stroke Scale					 
+
+	Brain Injury					 
+
+	Glascow Coma Scale					 
+
+	Spinal Cord Injury					 
+
+	Meningitis					 
+
+	Seizures					 
+Rating Stars (Click)	ORTHOPEDICS	1	2	3	4	 
+
+	Fractures/Casting					 
+
+	Open/Complex Fractures					 
+
+	Apply/Manage Splints					 
+
+	Circulation Checks					 
+Rating Stars (Click)	GASTROINTESTINAL	1	2	3	4	 
+
+	GI Bleeding					 
+
+	Liver Disease					 
+
+	GI Obstruction					 
+
+	Abdominal Pain/Distress					 
+
+	Gastric Tubes					 
+Rating Stars (Click)	RENAL/GU	1	2	3	4	 
+
+	Acute Renal Failure					 
+
+	Renal Calculi					 
+
+	Renal Trauma					 
+
+	Testicular Torsion					 
+Rating Stars (Click)	ENDOCRINE	1	2	3	4	 
+
+	Hypoglycemia					 
+
+	Hyperglycemia					 
+
+	DKA					 
+Rating Stars (Click)	WOUND MANAGEMENT	1	2	3	4	 
+
+	Skin Integrity Assessment					 
+
+	Wound Repair					 
+Rating Stars (Click)	SHOCK/TRAUMA	1	2	3	4	 
+
+	Some items are covered in system specific areas.					 
+
+	Injury Severity Score					 
+
+	Trauma Code					 
+
+	Trauma Team Member					 
+
+	Major Trauma					 
+
+	Traumatic Amputation					 
+
+	Peritoneal Lavage					 
+
+	Hypovolemic Shock					 
+
+	Neurogenic Shock					 
+
+	Anaphylactic Shock					 
+
+	Septic Shock					 
+
+	Cardiogenic Shock					 
+
+	Burns - 2nd Degree					 
+
+	Burns - 3rd Degree					 
+Rating Stars (Click)	INFECTIOUS DISEASE/IMMUNOSUPPRESSED PATIENTS	1	2	3	4	 
+
+	Contagious/Infectious Patients					 
+
+	Isolation					 
+
+	Neutropenia/Reverse Isolation					 
+Rating Stars (Click)	WOMEN'S HEALTH	1	2	3	4	 
+
+	Placenta Abruptio/Previa					 
+
+	Precipitous Delivery					 
+
+	Pregnancy Induced Hypertension					 
+
+	Fetal Heart Tones					 
+
+	Sexual Assault					 
+
+	Reporting Acts of Violence					 
+Rating Stars (Click)	PEDIATRICS	1	2	3	4	 
+
+	Management of Pediatric Emergency Patients					 
+
+	Identification/Reporting Abuse					 
+
+	Abdominal Pain					 
+
+	Epiglottitis					 
+
+	Asthma/Reactive Airway Disease					 
+
+	Fractures					 
+
+	Head/Spinal Injury					 
+
+	Poison Ingestion					 
+
+	Seizures					 
+
+	Sickle Cell Crisis					 
+Rating Stars (Click)	PSYCHIATRIC	1	2	3	4	 
+
+	Acute Psychotic Patient					 
+
+	Managing Violent Behavior					 
+
+	Drug /ETOH Overdose/Withdrawal					 
+
+	Psychiatric Hold					 
+
+	Suicidal Patient					 
+Rating Stars (Click)	MISCELLANEOUS	1	2	3	4	 
+
+	Bites- Animal/Snake/Human					 
+
+	Hazardous Material Exposure					 
+
+	Heat Exhaustion/Stroke					 
+
+	Drowning					 
+Rating Stars (Click)	IV THERAPY	1	2	3	4	 
+
+	Starting IVs					 
+
+	Central Line Placement					 
+
+	Intraosseous Infusion					 
+
+	Blood Product Administration					 
+Rating Stars (Click)	MEDICATIONS	1	2	3	4	 
+
+	Anti-Arrhythmics					 
+
+	Anticoagulants (IV, oral, & injection)					 
+
+	Anti-Hypertensives					 
+
+	Anti-Psychotics					 
+
+	Anti-Seizure Medications					 
+
+	Benzodiazepines					 
+
+	Continuous IV Paralytics					 
+
+	Continuous IV Sedation					 
+
+	Procedural Sedation - Administration					 
+
+	Emergency Medications					 
+
+	Inhaled Medications					 
+
+	Insulin					 
+
+	IV Vasopressors					 
+
+	Narcotics/Opioid Analgesics (IV, oral, & injection)					 
+
+	Nitrates (Oral & Topical)					 
+
+	Non-Opioid Analgesics (IV, Oral, & Injection)					 
+
+	Reversal Agents					 
+
+	Thrombolytic Therapy					 
+
+	Steroids (IV, Oral, Inhaled)					 
+
+	Automated Medication Dispensing (i.e. Pyxis, Omnicell)					 
+Rating Stars (Click)	CARDIAC MONITORING & EMERG. RESPONSE	1	2	3	4	 
+
+	Dysrhythmia Interpretation					 
+
+	Dysrhythmia Management					 
+
+	Obtain 12 Lead EKG					 
+
+	Interpret 12 Lead EKG					 
+
+	Management of Cardiac Arrest					 
+Rating Stars (Click)	PROFESSIONAL KNOWLEDGE AND SKILLS	1	2	3	4	 
+
+	Triage					 
+
+	Ambulance/Paramedic Radio					 
+
+	Charge Experience					 
+
+	AMA procedures					 
+
+	EMTALA					 
+
+	National Patient Safety Goals/Core Measures					 
+
+	Fall Risk Assessment/Prevention					 
+
+	Pressure Ulcer Risk Assessment/Prevention					 
+
+	Restraints/Use of Least Restrictive Device					 
+
+	Patient/Family Teaching					 
+
+	Age Specific/Population-Based Care					 
+
+	Isolation Precautions					 
+
+	Infection Prevention					 
+
+	Pain Assessment & Management					 
+
+	Interpretation and Communication of Lab Values					 
+Rating Stars (Click)	Age Specific Competencies	1	2	3	4	 
+
+	Infant (Birth - 1 year)					 
+
+	Preschooler (ages 2-5 years)					 
+
+	Childhood (ages 6-12 years)					 
+
+	Adolescents (ages 13-21 years)					 
+
+	Young Adults (ages 22-39 years)					 
+
+	Adults (ages 40-64 years)					 
+
+	Older Adults (ages 65-79 years)					 
+
+	Elderly (ages 80+ years)					 
+Rating Stars (Click)	EMR	1	2	3	4	 
+
+	Epic					 
+
+	Cerner					 
+
+	Eclipsys					 
+
+	McKesson					 
+
+	Meditech					 
+
+	Allscripts					 
+
+	Other Computerized System					 
+
+	Computerized Physician Order Entry					 
+
+	Bar Coding for Medication Administration					 
+ 	EMR Conversion	
+YES
+NO
+	 	 
+CERTIFICATIONS	 	Expiry Date :	 
+	BLS	
+	 
+	ACLS	
+	 
+	PALS	
+	 
+	PEARS	
+	 
+	TNCC	
+	 
+	ENPC	
+	 
+	CEN	
+	 
+ 	Other: Specify		
+	 
+ 	Other: Specify		
+	 
+Reset	Print	Submit
+
+--- Counted proficiency content (rendered whitespace normalized) ---
+SECTION	WORK SETTINGS
+SKILL	Level I Trauma Center
+SKILL	Level II Trauma Center
+SKILL	Non-Trauma Center Emergency Department
+SKILL	Pediatric Emergency Department
+SKILL	Emergency Department - Combined Adult/Pediatric
+SKILL	Critical Care Transport
+SECTION	CARDIAC
+SKILL	Acute Coronary Syndrome
+SKILL	Congestive Heart Failure/Pulmonary Edema
+SKILL	Aneurysm
+SKILL	Cardioversion
+SKILL	Transcutaneous Pacemaker
+SKILL	Heart Sound
+SECTION	PULMONARY
+SKILL	Respiratory Failure
+SKILL	COPD/Asthma
+SKILL	Aspiration
+SKILL	Pneumonia
+SKILL	Pneumo/Hemothorax
+SKILL	Chest Tube Insertion/Management
+SKILL	Pulmonary Embolism
+SKILL	Tuberculosis
+SKILL	External CPAP/BiPAP
+SKILL	Intubation
+SKILL	Ventilated Patients
+SKILL	ABG Interpretation
+SECTION	NEUROLOGICAL
+SKILL	CVA
+SKILL	Stroke Scale
+SKILL	Brain Injury
+SKILL	Glascow Coma Scale
+SKILL	Spinal Cord Injury
+SKILL	Meningitis
+SKILL	Seizures
+SECTION	ORTHOPEDICS
+SKILL	Fractures/Casting
+SKILL	Open/Complex Fractures
+SKILL	Apply/Manage Splints
+SKILL	Circulation Checks
+SECTION	GASTROINTESTINAL
+SKILL	GI Bleeding
+SKILL	Liver Disease
+SKILL	GI Obstruction
+SKILL	Abdominal Pain/Distress
+SKILL	Gastric Tubes
+SECTION	RENAL/GU
+SKILL	Acute Renal Failure
+SKILL	Renal Calculi
+SKILL	Renal Trauma
+SKILL	Testicular Torsion
+SECTION	ENDOCRINE
+SKILL	Hypoglycemia
+SKILL	Hyperglycemia
+SKILL	DKA
+SECTION	WOUND MANAGEMENT
+SKILL	Skin Integrity Assessment
+SKILL	Wound Repair
+SECTION	SHOCK/TRAUMA
+SKILL	Some items are covered in system specific areas.
+SKILL	Injury Severity Score
+SKILL	Trauma Code
+SKILL	Trauma Team Member
+SKILL	Major Trauma
+SKILL	Traumatic Amputation
+SKILL	Peritoneal Lavage
+SKILL	Hypovolemic Shock
+SKILL	Neurogenic Shock
+SKILL	Anaphylactic Shock
+SKILL	Septic Shock
+SKILL	Cardiogenic Shock
+SKILL	Burns - 2nd Degree
+SKILL	Burns - 3rd Degree
+SECTION	INFECTIOUS DISEASE/IMMUNOSUPPRESSED PATIENTS
+SKILL	Contagious/Infectious Patients
+SKILL	Isolation
+SKILL	Neutropenia/Reverse Isolation
+SECTION	WOMEN'S HEALTH
+SKILL	Placenta Abruptio/Previa
+SKILL	Precipitous Delivery
+SKILL	Pregnancy Induced Hypertension
+SKILL	Fetal Heart Tones
+SKILL	Sexual Assault
+SKILL	Reporting Acts of Violence
+SECTION	PEDIATRICS
+SKILL	Management of Pediatric Emergency Patients
+SKILL	Identification/Reporting Abuse
+SKILL	Abdominal Pain
+SKILL	Epiglottitis
+SKILL	Asthma/Reactive Airway Disease
+SKILL	Fractures
+SKILL	Head/Spinal Injury
+SKILL	Poison Ingestion
+SKILL	Seizures
+SKILL	Sickle Cell Crisis
+SECTION	PSYCHIATRIC
+SKILL	Acute Psychotic Patient
+SKILL	Managing Violent Behavior
+SKILL	Drug /ETOH Overdose/Withdrawal
+SKILL	Psychiatric Hold
+SKILL	Suicidal Patient
+SECTION	MISCELLANEOUS
+SKILL	Bites- Animal/Snake/Human
+SKILL	Hazardous Material Exposure
+SKILL	Heat Exhaustion/Stroke
+SKILL	Drowning
+SECTION	IV THERAPY
+SKILL	Starting IVs
+SKILL	Central Line Placement
+SKILL	Intraosseous Infusion
+SKILL	Blood Product Administration
+SECTION	MEDICATIONS
+SKILL	Anti-Arrhythmics
+SKILL	Anticoagulants (IV, oral, & injection)
+SKILL	Anti-Hypertensives
+SKILL	Anti-Psychotics
+SKILL	Anti-Seizure Medications
+SKILL	Benzodiazepines
+SKILL	Continuous IV Paralytics
+SKILL	Continuous IV Sedation
+SKILL	Procedural Sedation - Administration
+SKILL	Emergency Medications
+SKILL	Inhaled Medications
+SKILL	Insulin
+SKILL	IV Vasopressors
+SKILL	Narcotics/Opioid Analgesics (IV, oral, & injection)
+SKILL	Nitrates (Oral & Topical)
+SKILL	Non-Opioid Analgesics (IV, Oral, & Injection)
+SKILL	Reversal Agents
+SKILL	Thrombolytic Therapy
+SKILL	Steroids (IV, Oral, Inhaled)
+SKILL	Automated Medication Dispensing (i.e. Pyxis, Omnicell)
+SECTION	CARDIAC MONITORING & EMERG. RESPONSE
+SKILL	Dysrhythmia Interpretation
+SKILL	Dysrhythmia Management
+SKILL	Obtain 12 Lead EKG
+SKILL	Interpret 12 Lead EKG
+SKILL	Management of Cardiac Arrest
+SECTION	PROFESSIONAL KNOWLEDGE AND SKILLS
+SKILL	Triage
+SKILL	Ambulance/Paramedic Radio
+SKILL	Charge Experience
+SKILL	AMA procedures
+SKILL	EMTALA
+SKILL	National Patient Safety Goals/Core Measures
+SKILL	Fall Risk Assessment/Prevention
+SKILL	Pressure Ulcer Risk Assessment/Prevention
+SKILL	Restraints/Use of Least Restrictive Device
+SKILL	Patient/Family Teaching
+SKILL	Age Specific/Population-Based Care
+SKILL	Isolation Precautions
+SKILL	Infection Prevention
+SKILL	Pain Assessment & Management
+SKILL	Interpretation and Communication of Lab Values
+SECTION	Age Specific Competencies
+SKILL	Infant (Birth - 1 year)
+SKILL	Preschooler (ages 2-5 years)
+SKILL	Childhood (ages 6-12 years)
+SKILL	Adolescents (ages 13-21 years)
+SKILL	Young Adults (ages 22-39 years)
+SKILL	Adults (ages 40-64 years)
+SKILL	Older Adults (ages 65-79 years)
+SKILL	Elderly (ages 80+ years)
+SECTION	EMR
+SKILL	Epic
+SKILL	Cerner
+SKILL	Eclipsys
+SKILL	McKesson
+SKILL	Meditech
+SKILL	Allscripts
+SKILL	Other Computerized System
+SKILL	Computerized Physician Order Entry
+SKILL	Bar Coding for Medication Administration

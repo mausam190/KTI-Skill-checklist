@@ -1,0 +1,375 @@
+{
+  "id": "medical-assistant",
+  "slug": "medical-assistant",
+  "title": "Medical Assistant",
+  "category": "Allied/Other",
+  "description": "Skills checklist covering Medical Assistant.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "General Duties",
+      "skills": [
+        {
+          "id": "medical-assistant-awareness-of-hcahps",
+          "label": "Awareness of HCAHPS"
+        },
+        {
+          "id": "medical-assistant-administrative-procedures",
+          "label": "Administrative procedures"
+        },
+        {
+          "id": "medical-assistant-mds-coordinator-admit-discharge-patients",
+          "label": "MDS Coordinator Admit/discharge patients"
+        },
+        {
+          "id": "medical-assistant-blood-glucose-monitoring",
+          "label": "Blood glucose monitoring"
+        },
+        {
+          "id": "medical-assistant-coordinate-scheduling",
+          "label": "Coordinate scheduling"
+        },
+        {
+          "id": "medical-assistant-documentation",
+          "label": "Documentation"
+        },
+        {
+          "id": "medical-assistant-dressing-changes",
+          "label": "Dressing changes"
+        },
+        {
+          "id": "medical-assistant-familiarity-with-advanced-directives",
+          "label": "Familiarity with advanced directives"
+        },
+        {
+          "id": "medical-assistant-hippa-regulations",
+          "label": "HIPPA regulations"
+        },
+        {
+          "id": "medical-assistant-isolation-techniques",
+          "label": "Isolation techniques"
+        },
+        {
+          "id": "medical-assistant-observe-for-adverse-medication-reaction",
+          "label": "Observe for adverse medication reaction"
+        },
+        {
+          "id": "medical-assistant-alert-licensed-staff-of-medication-reaction",
+          "label": "Alert licensed staff of medication reaction"
+        },
+        {
+          "id": "medical-assistant-patient-education",
+          "label": "Patient education"
+        },
+        {
+          "id": "medical-assistant-position-transfer-patients",
+          "label": "Position/transfer patients"
+        },
+        {
+          "id": "medical-assistant-prepare-reports",
+          "label": "Prepare reports"
+        },
+        {
+          "id": "medical-assistant-pulse-oximetry",
+          "label": "Pulse oximetry"
+        },
+        {
+          "id": "medical-assistant-lab-draw",
+          "label": "Lab draw"
+        },
+        {
+          "id": "medical-assistant-screen-direct-provider-calls",
+          "label": "Screen/direct provider calls"
+        },
+        {
+          "id": "medical-assistant-screen-direct-patient-calls",
+          "label": "Screen/direct patient calls"
+        },
+        {
+          "id": "medical-assistant-urine-dipstick",
+          "label": "Urine dipstick"
+        },
+        {
+          "id": "medical-assistant-universal-precautions",
+          "label": "Universal precautions"
+        },
+        {
+          "id": "medical-assistant-vital-signs",
+          "label": "Vital signs"
+        },
+        {
+          "id": "medical-assistant-wound-care",
+          "label": "Wound care"
+        },
+        {
+          "id": "medical-assistant-patient-s-health-history",
+          "label": "Patient's health history"
+        },
+        {
+          "id": "medical-assistant-patient-s-physical-exam",
+          "label": "Patient's physical exam"
+        },
+        {
+          "id": "medical-assistant-patient-procedures",
+          "label": "Patient procedures"
+        },
+        {
+          "id": "medical-assistant-diagnostic-testing-and-procedures",
+          "label": "Diagnostic testing and procedures"
+        },
+        {
+          "id": "medical-assistant-discharge-instructions",
+          "label": "Discharge instructions"
+        },
+        {
+          "id": "medical-assistant-therapeutic-procedures",
+          "label": "Therapeutic procedures"
+        }
+      ]
+    },
+    {
+      "title": "Cardiac",
+      "skills": [
+        {
+          "id": "medical-assistant-assist-with-emergency",
+          "label": "Assist with emergency"
+        },
+        {
+          "id": "medical-assistant-perform-12-lead-ekg",
+          "label": "Perform 12 lead EKG"
+        },
+        {
+          "id": "medical-assistant-use-of-cardiac-monitor",
+          "label": "Use of cardiac monitor"
+        }
+      ]
+    },
+    {
+      "title": "Vascular",
+      "skills": [
+        {
+          "id": "medical-assistant-apply-monitor-noninvasive-bp-monitor",
+          "label": "Apply/monitor noninvasive BP monitor"
+        },
+        {
+          "id": "medical-assistant-intake-and-output",
+          "label": "Intake and output"
+        },
+        {
+          "id": "medical-assistant-discontinue-peripheral-iv",
+          "label": "Discontinue peripheral IV"
+        },
+        {
+          "id": "medical-assistant-manual-bp",
+          "label": "Manual BP"
+        },
+        {
+          "id": "medical-assistant-phlebotomy-draws",
+          "label": "Phlebotomy draws"
+        }
+      ]
+    },
+    {
+      "title": "Pulmonary",
+      "skills": [
+        {
+          "id": "medical-assistant-apply-nasal-cannula-face-mask",
+          "label": "Apply nasal cannula/face mask"
+        },
+        {
+          "id": "medical-assistant-incentive-spirometry",
+          "label": "Incentive spirometry"
+        },
+        {
+          "id": "medical-assistant-o2-saturation-monitor",
+          "label": "O2 saturation monitor"
+        }
+      ]
+    },
+    {
+      "title": "Neurology",
+      "skills": [
+        {
+          "id": "medical-assistant-assist-with-lumbar-puncture",
+          "label": "Assist with lumbar puncture"
+        },
+        {
+          "id": "medical-assistant-neurological-evaluation",
+          "label": "Neurological evaluation"
+        },
+        {
+          "id": "medical-assistant-seizure-precautions",
+          "label": "Seizure precautions"
+        }
+      ]
+    },
+    {
+      "title": "Orthopedic",
+      "skills": [
+        {
+          "id": "medical-assistant-cast-care",
+          "label": "Cast care"
+        },
+        {
+          "id": "medical-assistant-crutch-walking",
+          "label": "Crutch walking"
+        },
+        {
+          "id": "medical-assistant-traction",
+          "label": "Traction"
+        }
+      ]
+    },
+    {
+      "title": "Gastrointestinal",
+      "skills": [
+        {
+          "id": "medical-assistant-assist-with-feeding",
+          "label": "Assist with feeding"
+        },
+        {
+          "id": "medical-assistant-nutritional-evaluation",
+          "label": "Nutritional evaluation"
+        },
+        {
+          "id": "medical-assistant-instruct-obtain-clean-catch-urine",
+          "label": "Instruct/obtain clean catch urine"
+        },
+        {
+          "id": "medical-assistant-straight-foley-catheter-female",
+          "label": "Straight/Foley catheter female"
+        },
+        {
+          "id": "medical-assistant-straight-foley-catheter-male",
+          "label": "Straight/Foley catheter male"
+        }
+      ]
+    },
+    {
+      "title": "Medication Administration",
+      "skills": [
+        {
+          "id": "medical-assistant-vitamins-minerals-herbs",
+          "label": "Vitamins, minerals, herbs"
+        },
+        {
+          "id": "medical-assistant-antibiotics",
+          "label": "Antibiotics"
+        },
+        {
+          "id": "medical-assistant-antifungal",
+          "label": "Antifungal"
+        },
+        {
+          "id": "medical-assistant-antiviral",
+          "label": "Antiviral"
+        },
+        {
+          "id": "medical-assistant-psychotropic",
+          "label": "Psychotropic"
+        },
+        {
+          "id": "medical-assistant-ophthalmic-medications",
+          "label": "Ophthalmic medications"
+        },
+        {
+          "id": "medical-assistant-aural-medications",
+          "label": "Aural medications"
+        },
+        {
+          "id": "medical-assistant-respiratory-system-medications",
+          "label": "Respiratory system medications"
+        },
+        {
+          "id": "medical-assistant-cardiovascular-system-medications",
+          "label": "Cardiovascular system medications"
+        },
+        {
+          "id": "medical-assistant-gastrointestinal-system-medications",
+          "label": "Gastrointestinal system medications"
+        },
+        {
+          "id": "medical-assistant-urinary-system-medications",
+          "label": "Urinary system medications"
+        },
+        {
+          "id": "medical-assistant-reproductive-system-medications",
+          "label": "Reproductive system medications"
+        },
+        {
+          "id": "medical-assistant-endocrine-system-medications",
+          "label": "Endocrine system medications"
+        },
+        {
+          "id": "medical-assistant-musculoskeletal-system-medications",
+          "label": "Musculoskeletal system medications"
+        },
+        {
+          "id": "medical-assistant-nervous-system-medications",
+          "label": "Nervous system medications"
+        },
+        {
+          "id": "medical-assistant-intramuscular-im",
+          "label": "Intramuscular (IM)"
+        },
+        {
+          "id": "medical-assistant-subcutaneous-sq",
+          "label": "Subcutaneous (SQ"
+        },
+        {
+          "id": "medical-assistant-intradermal",
+          "label": "Intradermal"
+        },
+        {
+          "id": "medical-assistant-z-track",
+          "label": "Z-track"
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Competencies",
+      "skills": [
+        {
+          "id": "medical-assistant-newborn-neonate-birth-30-days",
+          "label": "Newborn/neonate (birth-30 days)"
+        },
+        {
+          "id": "medical-assistant-infant-31-days-1-year",
+          "label": "Infant (31 days-1 year)"
+        },
+        {
+          "id": "medical-assistant-toddler-ages-2-3-years",
+          "label": "Toddler (ages 2-3 years)"
+        },
+        {
+          "id": "medical-assistant-preschool-ages-4-5-years",
+          "label": "Preschool (ages 4-5 years)"
+        },
+        {
+          "id": "medical-assistant-school-age-ages-6-12-years",
+          "label": "School age (ages 6-12 years)"
+        },
+        {
+          "id": "medical-assistant-adolescent-ages-13-21-years",
+          "label": "Adolescent (ages 13-21 years)"
+        },
+        {
+          "id": "medical-assistant-young-adult-ages-22-39-years",
+          "label": "Young adult (ages 22-39 years)"
+        },
+        {
+          "id": "medical-assistant-adult-ages-40-64-years",
+          "label": "Adult (ages 40-64 years)"
+        },
+        {
+          "id": "medical-assistant-older-adult-ages-65-79-years",
+          "label": "Older adult (ages 65-79 years)"
+        },
+        {
+          "id": "medical-assistant-elderly-ages-80-years",
+          "label": "Elderly (ages 80+ years)"
+        }
+      ]
+    }
+  ]
+}

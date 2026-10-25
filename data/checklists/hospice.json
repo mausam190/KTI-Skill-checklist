@@ -1,0 +1,382 @@
+{
+  "id": "hospice",
+  "slug": "hospice",
+  "title": "Hospice",
+  "category": "Nurse",
+  "description": "Skills checklist covering Hospice.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "WORK SETTINGS",
+      "skills": [
+        {
+          "id": "hospice-home-hospice",
+          "label": "Home Hospice"
+        },
+        {
+          "id": "hospice-inpatient-hospice",
+          "label": "Inpatient Hospice"
+        },
+        {
+          "id": "hospice-pediatric-hospice",
+          "label": "Pediatric Hospice"
+        },
+        {
+          "id": "hospice-home-health-hospice-setting",
+          "label": "Home Health/Hospice Setting"
+        }
+      ]
+    },
+    {
+      "title": "ASSESSMENT",
+      "skills": [
+        {
+          "id": "hospice-intake-assessment",
+          "label": "Intake Assessment"
+        },
+        {
+          "id": "hospice-assessment-interview",
+          "label": "Assessment Interview"
+        },
+        {
+          "id": "hospice-physical-exam",
+          "label": "Physical Exam"
+        },
+        {
+          "id": "hospice-coping-status",
+          "label": "Coping Status"
+        },
+        {
+          "id": "hospice-environmental-status",
+          "label": "Environmental Status"
+        }
+      ]
+    },
+    {
+      "title": "PLAN OF CARE",
+      "skills": [
+        {
+          "id": "hospice-set-goals-with-pt-family",
+          "label": "Set Goals with Pt/Family"
+        },
+        {
+          "id": "hospice-collaborate-with-other-team-members",
+          "label": "Collaborate with Other Team Members"
+        },
+        {
+          "id": "hospice-ensure-continuity-of-care",
+          "label": "Ensure Continuity of Care"
+        }
+      ]
+    },
+    {
+      "title": "SYMPTOM MANAGEMENT",
+      "skills": [
+        {
+          "id": "hospice-urgent-assessment-of-symptoms",
+          "label": "Urgent Assessment of Symptoms"
+        },
+        {
+          "id": "hospice-reduce-symptoms-to-level-acceptable-to-pt",
+          "label": "Reduce Symptoms to Level Acceptable to Pt."
+        },
+        {
+          "id": "hospice-report-symptoms-management-to-provider",
+          "label": "Report Symptoms/Management to Provider"
+        },
+        {
+          "id": "hospice-treat-underlying-cause",
+          "label": "Treat Underlying Cause"
+        },
+        {
+          "id": "hospice-severity-scale",
+          "label": "Severity Scale"
+        },
+        {
+          "id": "hospice-management-of-nausea",
+          "label": "Management of Nausea"
+        },
+        {
+          "id": "hospice-management-of-constipation",
+          "label": "Management of Constipation"
+        },
+        {
+          "id": "hospice-management-of-fatigue",
+          "label": "Management of Fatigue"
+        },
+        {
+          "id": "hospice-anorexia-cachexia",
+          "label": "Anorexia/Cachexia"
+        },
+        {
+          "id": "hospice-restlessness",
+          "label": "Restlessness"
+        },
+        {
+          "id": "hospice-educate-family-on-symptom-management",
+          "label": "Educate Family on Symptom Management"
+        }
+      ]
+    },
+    {
+      "title": "PAIN MANAGEMENT",
+      "skills": [
+        {
+          "id": "hospice-identify-source-of-pain",
+          "label": "Identify Source of Pain"
+        },
+        {
+          "id": "hospice-pain-severity",
+          "label": "Pain Severity"
+        },
+        {
+          "id": "hospice-painad-scale-for-non-verbal-patient",
+          "label": "PAINAD Scale for Non Verbal Patient"
+        },
+        {
+          "id": "hospice-reduce-pain-to-level-acceptable-to-patient",
+          "label": "Reduce Pain to Level Acceptable to Patient"
+        },
+        {
+          "id": "hospice-who-3-step-ladder",
+          "label": "WHO 3 Step Ladder"
+        },
+        {
+          "id": "hospice-non-pharmacologic-management-of-pain",
+          "label": "Non-Pharmacologic Management of Pain"
+        },
+        {
+          "id": "hospice-pharmacologic-management-of-pain",
+          "label": "Pharmacologic Management of Pain"
+        },
+        {
+          "id": "hospice-effects-of-pharmacologic-treatment",
+          "label": "Effects of Pharmacologic Treatment"
+        },
+        {
+          "id": "hospice-nociceptive-neuropathic-mixed-pain",
+          "label": "Nociceptive/Neuropathic/Mixed Pain"
+        },
+        {
+          "id": "hospice-management-of-nociceptive-pain",
+          "label": "Management of Nociceptive Pain"
+        },
+        {
+          "id": "hospice-management-of-neuropathic-pain",
+          "label": "Management of Neuropathic Pain"
+        },
+        {
+          "id": "hospice-educate-family-on-pain-management",
+          "label": "Educate Family on Pain Management"
+        }
+      ]
+    },
+    {
+      "title": "WOUND CARE",
+      "skills": [
+        {
+          "id": "hospice-positioning-techniques",
+          "label": "Positioning Techniques"
+        },
+        {
+          "id": "hospice-bed-support-surface-selection",
+          "label": "Bed/Support Surface Selection"
+        },
+        {
+          "id": "hospice-pressure-ulcer-staging-management",
+          "label": "Pressure Ulcer Staging/Management"
+        },
+        {
+          "id": "hospice-response-to-treatment",
+          "label": "Response to Treatment"
+        },
+        {
+          "id": "hospice-evaluate-factors-that-impede-healing",
+          "label": "Evaluate Factors that Impede Healing"
+        },
+        {
+          "id": "hospice-educate-family-on-positioning-shearing",
+          "label": "Educate Family on Positioning/Shearing"
+        }
+      ]
+    },
+    {
+      "title": "PEDIATRICS",
+      "skills": [
+        {
+          "id": "hospice-developmentally-appropriate-assessment",
+          "label": "Developmentally Appropriate Assessment"
+        },
+        {
+          "id": "hospice-parental-sibling-support",
+          "label": "Parental/Sibling Support"
+        },
+        {
+          "id": "hospice-pediatric-support-team-collaboration",
+          "label": "Pediatric Support Team Collaboration"
+        }
+      ]
+    },
+    {
+      "title": "MEDICATION ADMIN",
+      "skills": [
+        {
+          "id": "hospice-equianalgesic-conversion-formula",
+          "label": "Equianalgesic Conversion Formula"
+        },
+        {
+          "id": "hospice-titration-of-opioids",
+          "label": "Titration of opioids"
+        },
+        {
+          "id": "hospice-iv-pump-management",
+          "label": "IV Pump Management"
+        },
+        {
+          "id": "hospice-evaluate-effectiveness-of-medications",
+          "label": "Evaluate Effectiveness of Medications"
+        },
+        {
+          "id": "hospice-family-management-of-medications",
+          "label": "Family Management of Medications"
+        },
+        {
+          "id": "hospice-disposal-of-medications",
+          "label": "Disposal of Medications"
+        }
+      ]
+    },
+    {
+      "title": "AFTER DEATH",
+      "skills": [
+        {
+          "id": "hospice-facility-family-cultural-rituals-rites",
+          "label": "Facility Family/Cultural Rituals/Rites"
+        },
+        {
+          "id": "hospice-patient-care-after-death",
+          "label": "Patient Care after Death"
+        },
+        {
+          "id": "hospice-coordinate-mortuary-services",
+          "label": "Coordinate Mortuary Services"
+        },
+        {
+          "id": "hospice-bereavement-services",
+          "label": "Bereavement Services"
+        }
+      ]
+    },
+    {
+      "title": "COMPLIANCE",
+      "skills": [
+        {
+          "id": "hospice-scope-and-frequency-of-services",
+          "label": "Scope and Frequency of Services"
+        },
+        {
+          "id": "hospice-medicare-state-regulations-for-hospice",
+          "label": "Medicare/State Regulations for Hospice"
+        },
+        {
+          "id": "hospice-document-progression-of-decline",
+          "label": "Document Progression of Decline"
+        },
+        {
+          "id": "hospice-dme-authorization-documentation-of-need-order",
+          "label": "DME Authorization & Documentation of Need/Order"
+        },
+        {
+          "id": "hospice-oasis-c",
+          "label": "OASIS-C"
+        }
+      ]
+    },
+    {
+      "title": "PROFESSIONAL KNOWLEDGE AND SKILLS",
+      "skills": [
+        {
+          "id": "hospice-identify-source-of-suffering",
+          "label": "Identify Source of Suffering"
+        },
+        {
+          "id": "hospice-palliative-care-philosophy",
+          "label": "Palliative Care Philosophy"
+        },
+        {
+          "id": "hospice-patient-family-directs-goals-of-care",
+          "label": "Patient/Family Directs Goals of Care"
+        },
+        {
+          "id": "hospice-maximize-quality-of-life",
+          "label": "Maximize Quality of Life"
+        },
+        {
+          "id": "hospice-cultural-diversity",
+          "label": "Cultural Diversity"
+        },
+        {
+          "id": "hospice-supervision-of-ancillary-staff",
+          "label": "Supervision of Ancillary Staff"
+        },
+        {
+          "id": "hospice-national-patient-safety-goals-core-measures",
+          "label": "National Patient Safety Goals/Core Measures"
+        },
+        {
+          "id": "hospice-fall-risk-assessment-prevention",
+          "label": "Fall Risk Assessment/Prevention"
+        },
+        {
+          "id": "hospice-infection-prevention",
+          "label": "Infection Prevention"
+        },
+        {
+          "id": "hospice-isolation-precautions",
+          "label": "Isolation Precautions"
+        }
+      ]
+    },
+    {
+      "title": "EMR",
+      "skills": [
+        {
+          "id": "hospice-epic",
+          "label": "Epic"
+        },
+        {
+          "id": "hospice-cerner",
+          "label": "Cerner"
+        },
+        {
+          "id": "hospice-eclipsys",
+          "label": "Eclipsys"
+        },
+        {
+          "id": "hospice-allscripts",
+          "label": "Allscripts"
+        },
+        {
+          "id": "hospice-mckesson",
+          "label": "McKesson"
+        },
+        {
+          "id": "hospice-meditech",
+          "label": "Meditech"
+        },
+        {
+          "id": "hospice-other-computerized-system",
+          "label": "Other Computerized System"
+        },
+        {
+          "id": "hospice-computerized-physician-order-entry",
+          "label": "Computerized Physician Order Entry"
+        },
+        {
+          "id": "hospice-bar-coding-for-medication-administration",
+          "label": "Bar Coding for Medication Administration"
+        }
+      ]
+    }
+  ]
+}

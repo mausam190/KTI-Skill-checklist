@@ -1,0 +1,564 @@
+{
+  "id": "skilled-nursing",
+  "slug": "skilled-nursing",
+  "title": "Skilled Nursing",
+  "category": "Nurse",
+  "description": "Skills checklist covering Skilled Nursing.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "General Skills",
+      "skills": [
+        {
+          "id": "skilled-nursing-advanced-directives",
+          "label": "Advanced directives"
+        },
+        {
+          "id": "skilled-nursing-awareness-of-hcahps",
+          "label": "Awareness of HCAHPS"
+        },
+        {
+          "id": "skilled-nursing-patient-family-teaching",
+          "label": "Patient/family teaching"
+        },
+        {
+          "id": "skilled-nursing-discharge-planning",
+          "label": "Discharge planning"
+        },
+        {
+          "id": "skilled-nursing-ur-medicare-review",
+          "label": "UR/medicare review"
+        },
+        {
+          "id": "skilled-nursing-lift-transfer-devices",
+          "label": "Lift/transfer devices"
+        },
+        {
+          "id": "skilled-nursing-specialty-beds",
+          "label": "Specialty beds"
+        },
+        {
+          "id": "skilled-nursing-restrictive-devices-restraints",
+          "label": "Restrictive devices (restraints)"
+        },
+        {
+          "id": "skilled-nursing-end-of-life-care-palliative-care",
+          "label": "End of life care/palliative care"
+        },
+        {
+          "id": "skilled-nursing-automated-medication-dispensing-system-pyxis-omnicell-or-other",
+          "label": "Automated Medication Dispensing System, Pyxis, Omnicell, or other"
+        },
+        {
+          "id": "skilled-nursing-national-patient-safety-goals",
+          "label": "National Patient Safety Goals"
+        },
+        {
+          "id": "skilled-nursing-accurate-patient-identification",
+          "label": "Accurate patient identification"
+        },
+        {
+          "id": "skilled-nursing-awareness-of-patient-rights",
+          "label": "Awareness of patient rights"
+        },
+        {
+          "id": "skilled-nursing-medication-administration",
+          "label": "Medication administration"
+        },
+        {
+          "id": "skilled-nursing-labeling-medications-specimens",
+          "label": "Labeling (medications & specimens)"
+        },
+        {
+          "id": "skilled-nursing-medication-reconciliation",
+          "label": "Medication reconciliation"
+        },
+        {
+          "id": "skilled-nursing-anticoagulation-therapy",
+          "label": "Anticoagulation therapy"
+        },
+        {
+          "id": "skilled-nursing-pain-assessment-management",
+          "label": "Pain assessment & management"
+        },
+        {
+          "id": "skilled-nursing-infection-control",
+          "label": "Infection control"
+        },
+        {
+          "id": "skilled-nursing-universal-precautions",
+          "label": "Universal precautions"
+        },
+        {
+          "id": "skilled-nursing-isolation",
+          "label": "Isolation"
+        },
+        {
+          "id": "skilled-nursing-minimize-risk-for-falls",
+          "label": "Minimize risk for falls"
+        },
+        {
+          "id": "skilled-nursing-prevention-of-pressure-ulcers",
+          "label": "Prevention of pressure ulcers"
+        }
+      ]
+    },
+    {
+      "title": "Cardiac",
+      "skills": [
+        {
+          "id": "skilled-nursing-assessment-of-heart-sounds",
+          "label": "Assessment of heart sounds"
+        },
+        {
+          "id": "skilled-nursing-identification-of-arrhythmias-rate-rhythm",
+          "label": "Identification of arrhythmias (rate/rhythm)"
+        },
+        {
+          "id": "skilled-nursing-pacemakers-aid-s",
+          "label": "Pacemakers/AID’s"
+        },
+        {
+          "id": "skilled-nursing-cardiac-arrest-cpr",
+          "label": "Cardiac arrest/CPR"
+        },
+        {
+          "id": "skilled-nursing-hypertension",
+          "label": "Hypertension"
+        },
+        {
+          "id": "skilled-nursing-pre-post-mi",
+          "label": "Pre/post MI"
+        },
+        {
+          "id": "skilled-nursing-chf",
+          "label": "CHF"
+        },
+        {
+          "id": "skilled-nursing-post-cardiac-surgery",
+          "label": "Post cardiac surgery"
+        },
+        {
+          "id": "skilled-nursing-fluid-electrolyte-imbalances",
+          "label": "Fluid & electrolyte imbalances"
+        },
+        {
+          "id": "skilled-nursing-anticoagulants",
+          "label": "Anticoagulants"
+        },
+        {
+          "id": "skilled-nursing-antiarrhythmics",
+          "label": "Antiarrhythmics"
+        },
+        {
+          "id": "skilled-nursing-beta-blockers",
+          "label": "Beta blockers"
+        },
+        {
+          "id": "skilled-nursing-nitroglycerin",
+          "label": "Nitroglycerin"
+        },
+        {
+          "id": "skilled-nursing-diuretics",
+          "label": "Diuretics"
+        }
+      ]
+    },
+    {
+      "title": "Respiratory",
+      "skills": [
+        {
+          "id": "skilled-nursing-assessment-auscultation-of-lung-sounds",
+          "label": "Assessment/auscultation of lung sounds"
+        },
+        {
+          "id": "skilled-nursing-establishing-an-airway",
+          "label": "Establishing an airway"
+        },
+        {
+          "id": "skilled-nursing-chest-pt",
+          "label": "Chest PT"
+        },
+        {
+          "id": "skilled-nursing-incentive-spirometry",
+          "label": "Incentive spirometry"
+        },
+        {
+          "id": "skilled-nursing-supplemental-oxygen-cannula-facemask",
+          "label": "Supplemental oxygen (cannula, facemask)"
+        },
+        {
+          "id": "skilled-nursing-tracheostomy-care",
+          "label": "Tracheostomy care"
+        },
+        {
+          "id": "skilled-nursing-suctioning-tracheostomy-nasotracheal",
+          "label": "Suctioning (tracheostomy & nasotracheal)"
+        },
+        {
+          "id": "skilled-nursing-nebulizer-use",
+          "label": "Nebulizer use"
+        },
+        {
+          "id": "skilled-nursing-pneumonia",
+          "label": "Pneumonia"
+        },
+        {
+          "id": "skilled-nursing-asthma",
+          "label": "Asthma"
+        },
+        {
+          "id": "skilled-nursing-copd",
+          "label": "COPD"
+        },
+        {
+          "id": "skilled-nursing-emphysema",
+          "label": "Emphysema"
+        },
+        {
+          "id": "skilled-nursing-bronchodilators",
+          "label": "Bronchodilators"
+        },
+        {
+          "id": "skilled-nursing-expectorants",
+          "label": "Expectorants"
+        },
+        {
+          "id": "skilled-nursing-corticosteroids",
+          "label": "Corticosteroids"
+        }
+      ]
+    },
+    {
+      "title": "Neurology",
+      "skills": [
+        {
+          "id": "skilled-nursing-assessment-of-neuro-signs",
+          "label": "Assessment of neuro signs"
+        },
+        {
+          "id": "skilled-nursing-seizure-precautions",
+          "label": "Seizure precautions"
+        },
+        {
+          "id": "skilled-nursing-tbi-traumatic-brain-injury-history-of",
+          "label": "TBI (Traumatic Brain Injury: history of)"
+        },
+        {
+          "id": "skilled-nursing-seizure-activity",
+          "label": "Seizure activity"
+        },
+        {
+          "id": "skilled-nursing-spinal-cord-injury",
+          "label": "Spinal cord injury"
+        },
+        {
+          "id": "skilled-nursing-stroke-cva",
+          "label": "Stroke (CVA)"
+        },
+        {
+          "id": "skilled-nursing-multiple-sclerosis",
+          "label": "Multiple sclerosis"
+        },
+        {
+          "id": "skilled-nursing-alzheimer-s-disease",
+          "label": "Alzheimer’s disease"
+        },
+        {
+          "id": "skilled-nursing-parkinson-s-disease",
+          "label": "Parkinson’s disease"
+        },
+        {
+          "id": "skilled-nursing-als-amyotrophic-lateral-sclerosis",
+          "label": "ALS (Amyotrophic Lateral Sclerosis)"
+        },
+        {
+          "id": "skilled-nursing-antiseizure-medications",
+          "label": "Antiseizure medications"
+        },
+        {
+          "id": "skilled-nursing-antiemetics",
+          "label": "Antiemetics"
+        },
+        {
+          "id": "skilled-nursing-laxatives",
+          "label": "Laxatives"
+        },
+        {
+          "id": "skilled-nursing-enemas",
+          "label": "Enemas"
+        },
+        {
+          "id": "skilled-nursing-bowel-prep",
+          "label": "Bowel prep"
+        }
+      ]
+    },
+    {
+      "title": "Gastrointestinal",
+      "skills": [
+        {
+          "id": "skilled-nursing-ng-tube-insertion-removal",
+          "label": "NG tube (insertion/removal)"
+        },
+        {
+          "id": "skilled-nursing-long-term-feeding-tubes-dobhoff-keofeed",
+          "label": "Long term feeding tubes (dobhoff/keofeed)"
+        },
+        {
+          "id": "skilled-nursing-gastrostomy-tube",
+          "label": "Gastrostomy tube"
+        },
+        {
+          "id": "skilled-nursing-tube-feedings",
+          "label": "Tube feedings"
+        },
+        {
+          "id": "skilled-nursing-monitoring-input-output",
+          "label": "Monitoring input/output"
+        },
+        {
+          "id": "skilled-nursing-colostomy-ileostomy",
+          "label": "Colostomy/ileostomy"
+        },
+        {
+          "id": "skilled-nursing-gi-bleed",
+          "label": "GI bleed"
+        },
+        {
+          "id": "skilled-nursing-feeding-devices-adaptive-equipment",
+          "label": "Feeding devices/adaptive equipment"
+        },
+        {
+          "id": "skilled-nursing-dietary-restrictions",
+          "label": "Dietary restrictions"
+        },
+        {
+          "id": "skilled-nursing-gt-peg-feedings",
+          "label": "GT/PEG feedings"
+        },
+        {
+          "id": "skilled-nursing-antiemetics-de9c6b232b",
+          "label": "Antiemetics"
+        },
+        {
+          "id": "skilled-nursing-laxatives-b602804e47",
+          "label": "Laxatives"
+        },
+        {
+          "id": "skilled-nursing-enemas-318d4fc470",
+          "label": "Enemas"
+        },
+        {
+          "id": "skilled-nursing-bowel-prep-95d2c9faff",
+          "label": "Bowel prep"
+        }
+      ]
+    },
+    {
+      "title": "Gastrointestinal",
+      "skills": [
+        {
+          "id": "skilled-nursing-foley-catheter-insertion-removal",
+          "label": "Foley catheter insertion/removal"
+        },
+        {
+          "id": "skilled-nursing-gu-irrigations",
+          "label": "GU irrigations"
+        },
+        {
+          "id": "skilled-nursing-nephrostomy-tube",
+          "label": "Nephrostomy tube"
+        },
+        {
+          "id": "skilled-nursing-suprapubic-catheter",
+          "label": "Suprapubic catheter"
+        },
+        {
+          "id": "skilled-nursing-ileo-conduit",
+          "label": "Ileo conduit"
+        },
+        {
+          "id": "skilled-nursing-use-of-bladder-scan-equipment",
+          "label": "Use of bladder scan equipment"
+        },
+        {
+          "id": "skilled-nursing-shunts-and-fistulas",
+          "label": "Shunts and fistulas"
+        },
+        {
+          "id": "skilled-nursing-straight-catheterizations",
+          "label": "Straight catheterizations"
+        },
+        {
+          "id": "skilled-nursing-incontinence-bladder-training",
+          "label": "Incontinence/bladder training"
+        },
+        {
+          "id": "skilled-nursing-chronic-renal-failure-dialysis",
+          "label": "Chronic renal failure/dialysis"
+        },
+        {
+          "id": "skilled-nursing-peritoneal-dialysis",
+          "label": "Peritoneal dialysis"
+        }
+      ]
+    },
+    {
+      "title": "Orthopedic",
+      "skills": [
+        {
+          "id": "skilled-nursing-total-joint-replacement",
+          "label": "Total joint replacement"
+        },
+        {
+          "id": "skilled-nursing-arthroscopic-surgery",
+          "label": "Arthroscopic surgery"
+        },
+        {
+          "id": "skilled-nursing-cast-care",
+          "label": "Cast care"
+        },
+        {
+          "id": "skilled-nursing-pulse-cms-checks",
+          "label": "Pulse/CMS checks"
+        },
+        {
+          "id": "skilled-nursing-suture-staple-removal",
+          "label": "Suture/staple removal"
+        },
+        {
+          "id": "skilled-nursing-prosthesis-application",
+          "label": "Prosthesis application"
+        },
+        {
+          "id": "skilled-nursing-standard-extremity-braces",
+          "label": "Standard extremity braces"
+        },
+        {
+          "id": "skilled-nursing-amputation",
+          "label": "Amputation"
+        },
+        {
+          "id": "skilled-nursing-stump-wrapping",
+          "label": "Stump wrapping"
+        },
+        {
+          "id": "skilled-nursing-laminectomy",
+          "label": "Laminectomy"
+        },
+        {
+          "id": "skilled-nursing-assistive-devices",
+          "label": "Assistive devices"
+        },
+        {
+          "id": "skilled-nursing-cpm-machines",
+          "label": "CPM machines"
+        }
+      ]
+    },
+    {
+      "title": "IV Therapy",
+      "skills": [
+        {
+          "id": "skilled-nursing-start-maintain-ivs",
+          "label": "Start & maintain Ivs"
+        },
+        {
+          "id": "skilled-nursing-blood-draw-venous",
+          "label": "Blood draw: venous"
+        },
+        {
+          "id": "skilled-nursing-central-line-care-picc",
+          "label": "Central line care (PICC)"
+        },
+        {
+          "id": "skilled-nursing-blood-draw-central-line-picc",
+          "label": "Blood draw: central line PICC"
+        },
+        {
+          "id": "skilled-nursing-care-management-of-ports",
+          "label": "Care & management of ports"
+        },
+        {
+          "id": "skilled-nursing-infusion-pumps",
+          "label": "Infusion pumps"
+        },
+        {
+          "id": "skilled-nursing-administration-of-blood-blood-products",
+          "label": "Administration of blood/blood products"
+        }
+      ]
+    },
+    {
+      "title": "Skin",
+      "skills": [
+        {
+          "id": "skilled-nursing-wound-care-surgical",
+          "label": "Wound care/surgical"
+        },
+        {
+          "id": "skilled-nursing-wound-care-medical",
+          "label": "Wound care/medical"
+        },
+        {
+          "id": "skilled-nursing-dressing-changes",
+          "label": "Dressing changes"
+        },
+        {
+          "id": "skilled-nursing-skin-assessment",
+          "label": "Skin assessment"
+        },
+        {
+          "id": "skilled-nursing-wound-vac",
+          "label": "Wound vac"
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Competencies",
+      "skills": [
+        {
+          "id": "skilled-nursing-newborn-neonate-birth-30-days",
+          "label": "Newborn/neonate (birth-30 days)"
+        },
+        {
+          "id": "skilled-nursing-infant-31-days-1-year",
+          "label": "Infant (31 days-1 year)"
+        },
+        {
+          "id": "skilled-nursing-toddler-2-3-years",
+          "label": "Toddler (2-3 years)"
+        },
+        {
+          "id": "skilled-nursing-preschool-ages-4-5-years",
+          "label": "Preschool (ages 4-5 years)"
+        },
+        {
+          "id": "skilled-nursing-school-age-ages-6-12-years",
+          "label": "School age (ages 6-12 years)"
+        },
+        {
+          "id": "skilled-nursing-adolescents-ages-13-21-years",
+          "label": "Adolescents (ages 13-21 years)"
+        },
+        {
+          "id": "skilled-nursing-young-adult-ages-22-39-years",
+          "label": "Young adult (ages 22-39 years)"
+        },
+        {
+          "id": "skilled-nursing-adults-ages-40-64-years",
+          "label": "Adults (ages 40-64 years)"
+        },
+        {
+          "id": "skilled-nursing-older-adult-ages-65-79-years",
+          "label": "Older adult (ages 65-79 years)"
+        },
+        {
+          "id": "skilled-nursing-elderly-ages-80-years",
+          "label": "Elderly (ages 80+ years)"
+        }
+      ]
+    }
+  ]
+}

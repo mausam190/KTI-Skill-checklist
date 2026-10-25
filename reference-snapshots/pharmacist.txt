@@ -1,0 +1,553 @@
+SOURCE SNAPSHOT
+URL: https://www.rehabilitycare.com/checklists/Pharmacist.html
+Index group: Other Skills Checklists
+Index title: Pharmacist
+Document title: Pharmacist Skills Checklist
+Fetched: 2026-10-25T00:46:10.903Z
+Rating panel count: 164
+Rendered widget count: 164
+Rated row count: 164
+Scrolled to bottom: true
+
+--- Rendered page text ---
+	 	Pharmacist Skills Checklist
+   NAME		 	 
+
+	
+	
+	
+
+   LAST 4 OF SSN		 	 	 
+
+	
+	
+	
+
+   DATE	
+	 	 
+
+	
+	
+	
+
+	I hereby certify that ALL information I have provided on this skills checklist and all other documentation, is true and accurate. I understand and acknowledge that any misrepresentation or omission may result in disqualification from employment and/or immediate termination.	 
+
+	
+
+Instructions: This checklist is meant to serve as a general guideline for our client facilities as to the level of your skills within your nursing specialty. Please use the scale below to describe your experience/expertise in each area listed below.	 
+Proficiency Scale:	1 = No Experience
+2 = Need Training
+3 = Able to perform with supervision
+4 = Able to perform independently
+
+	 
+ 	 	 	 
+Rating Stars (Click)	Practice Settings/Experience	1	2	3	4	 
+
+	Academia					 
+
+	Ambulatory Care					 
+
+	Clinic					 
+
+	Compounding					 
+
+	Consulting					 
+
+	Correctional Facility (Jail)					 
+
+	Diabetes					 
+
+	Drug Information					 
+
+	Formulary Management					 
+
+	Geriatrics					 
+
+	Home Health					 
+
+	Home Infusion					 
+
+	Hospital– Inpatient					 
+
+	Hospital– Outpatient					 
+
+	Infectious Disease					 
+
+	Long Term Care (LTC)					 
+
+	Mail Order					 
+
+	Military/Government/VA					 
+
+	Nuclear					 
+
+	Oncology					 
+
+	Pain Management					 
+
+	Pediatrics					 
+
+	Pharmaceutical Research					 
+
+	Pharmaceutical Sales					 
+
+	Pharmacy Benefits Management (PBM )					 
+
+	Poison Control					 
+
+	Psychiatric Patient Management					 
+
+	Public Health					 
+
+	Renal Patient Management					 
+
+	Retail– Chain					 
+
+	Retail– Independent					 
+
+	Sub-Acute Care					 
+
+	Veterinary					 
+
+	Other:						 
+
+	Other:						 
+
+	Other:						 
+Rating Stars (Click)	Pharmacy Software Systems	1	2	3	4	 
+
+	Etreby					 
+
+	HBS					 
+
+	JASRx					 
+
+	McKesson– 3PM					 
+
+	McKesson– Pharmserv					 
+
+	Meditech					 
+
+	NDC					 
+
+	OPUS– ISM					 
+
+	OSCOR					 
+
+	PDX					 
+
+	PharmNet					 
+
+	Pharmtrak					 
+
+	PROScript 2000					 
+
+	QS1					 
+
+	Renlar					 
+
+	Rescot– Omni-DX					 
+
+	Rx-Link					 
+
+	Speed Script					 
+
+	TechRx					 
+
+	WinPharm					 
+
+	Other:						 
+Rating Stars (Click)	Automation	1	2	3	4	 
+
+	Accumed/Baker Cells					 
+
+	BAXA– Rapid-Fill (ASF)					 
+
+	BAXA– Repeater Pump					 
+
+	Baxter					 
+
+	Baxter– AUTOMIX Compounder					 
+
+	Baxter– MICROMIX Compounder					 
+
+	Kirby Lester					 
+
+	McKesson– AcuDose-Rx					 
+
+	McKesson– Baker Scale					 
+
+	McKesson– IntelliShelf-Rx					 
+
+	McKesson– MedCarousel					 
+
+	McKesson– ROBOT– Rx					 
+
+	McKesson– PACMED					 
+
+	MTS– Automated Sealers					 
+
+	MTS– Prepackaging					 
+
+	Parata– PACMED					 
+
+	Parata– RDS					 
+
+	Parata– APM					 
+
+	PharmASSIST– RDS ROBOTx					 
+
+	PharmASSIST– ROBOTx					 
+
+	PharmASSIST– SmartCabinet					 
+
+	PharmASSIST– SmartScale					 
+
+	Pyxis					 
+
+	Other:						 
+
+	Other:						 
+Rating Stars (Click)	Disease State Management	1	2	3	4	 
+
+	AIDS/HIV					 
+
+	Anticoagulation					 
+
+	Asthma					 
+
+	Cardiovascular Disease					 
+
+	Chemotherapy					 
+
+	Cystic Fibrosis					 
+
+	Depression					 
+
+	Diabetes					 
+
+	Dyslipidemia					 
+
+	Hormone Replacement Therapy					 
+
+	Hypertension					 
+
+	Osteoporosis					 
+
+	Pain Management					 
+
+	Smoking Cessation					 
+
+	Transplant					 
+
+	Other:						 
+
+	Other:						 
+
+	Other:						 
+Rating Stars (Click)	Clinical and Job related Experience	1	2	3	4	 
+
+	Admixture					 
+
+	Adolescent Care					 
+
+	Aseptic Techniques					 
+
+	Blister Packs					 
+
+	Cart Check					 
+
+	Cart Fill					 
+
+	Chemotherapy					 
+
+	Computerized Physician Order Entry					 
+
+	Consulting					 
+
+	Discharge Counseling					 
+
+	DME Equipment					 
+
+	Drug Information					 
+
+	Drug Information Rounds					 
+
+	Drug Rehabilitation Programs					 
+
+	Emergency Room					 
+
+	Enteral Nutrition Products					 
+
+	Formulary Management					 
+
+	Geriatric Care					 
+
+	Hazardous Drug Handling					 
+
+	Homeopathic Treatments					 
+
+	Hyperalimentation Calculation					 
+
+	Immunizations					 
+
+	Immunoglobulin Therapy					 
+
+	Incontinence Supplies					 
+
+	Infectious Disease					 
+
+	Infusion Pumps and Systems					 
+
+	Intensive Care (ICU)					 
+
+	IV Preparation					 
+
+	Neonatal Intensive Care (NICU)					 
+
+	Oncology					 
+
+	Ostomy Supplies					 
+
+	OTC selection and recommendations					 
+
+	P&T committee participant					 
+
+	Pain Management					 
+
+	PCA Pumps					 
+
+	Pediatric Care					 
+
+	Poison Control					 
+
+	Psychiatric Care					 
+
+	Retail Compounding					 
+
+	Surgical Supplies					 
+
+	Tocolytic Therapy					 
+
+	TPN Preparation					 
+
+	Transplant Therapy					 
+
+	Urological Supplies					 
+
+	Other:						 
+
+	Other:						 
+
+	Other:						 
+Rating Stars (Click)	Age Specific Competencies	1	2	3	4	 
+
+	Infant (Birth - 1 year)					 
+
+	Preschooler (ages 2-5 years)					 
+
+	Childhood (ages 6-12 years)					 
+
+	Adolescents (ages 13-21 years)					 
+
+	Young Adults (ages 22-39 years)					 
+
+	Adults (ages 40-64 years)					 
+
+	Older Adults (ages 65-79 years)					 
+
+	Elderly (ages 80+ years)					 
+Rating Stars (Click)	Pharmacokinetic Dosing of	1	2	3	4	 
+
+	Aminoglycosides					 
+
+	Anticoagulation					 
+
+	Digoxin					 
+
+	Lithium					 
+
+	Theophylline					 
+
+	Vancomycin					 
+
+	Other:						 
+
+	Other:						 
+
+	Other:						 
+Reset	Print	Submit
+
+--- Counted proficiency content (rendered whitespace normalized) ---
+SECTION	Practice Settings/Experience
+SKILL	Academia
+SKILL	Ambulatory Care
+SKILL	Clinic
+SKILL	Compounding
+SKILL	Consulting
+SKILL	Correctional Facility (Jail)
+SKILL	Diabetes
+SKILL	Drug Information
+SKILL	Formulary Management
+SKILL	Geriatrics
+SKILL	Home Health
+SKILL	Home Infusion
+SKILL	Hospital– Inpatient
+SKILL	Hospital– Outpatient
+SKILL	Infectious Disease
+SKILL	Long Term Care (LTC)
+SKILL	Mail Order
+SKILL	Military/Government/VA
+SKILL	Nuclear
+SKILL	Oncology
+SKILL	Pain Management
+SKILL	Pediatrics
+SKILL	Pharmaceutical Research
+SKILL	Pharmaceutical Sales
+SKILL	Pharmacy Benefits Management (PBM )
+SKILL	Poison Control
+SKILL	Psychiatric Patient Management
+SKILL	Public Health
+SKILL	Renal Patient Management
+SKILL	Retail– Chain
+SKILL	Retail– Independent
+SKILL	Sub-Acute Care
+SKILL	Veterinary
+SKILL	Other:
+SKILL	Other:
+SKILL	Other:
+SECTION	Pharmacy Software Systems
+SKILL	Etreby
+SKILL	HBS
+SKILL	JASRx
+SKILL	McKesson– 3PM
+SKILL	McKesson– Pharmserv
+SKILL	Meditech
+SKILL	NDC
+SKILL	OPUS– ISM
+SKILL	OSCOR
+SKILL	PDX
+SKILL	PharmNet
+SKILL	Pharmtrak
+SKILL	PROScript 2000
+SKILL	QS1
+SKILL	Renlar
+SKILL	Rescot– Omni-DX
+SKILL	Rx-Link
+SKILL	Speed Script
+SKILL	TechRx
+SKILL	WinPharm
+SKILL	Other:
+SECTION	Automation
+SKILL	Accumed/Baker Cells
+SKILL	BAXA– Rapid-Fill (ASF)
+SKILL	BAXA– Repeater Pump
+SKILL	Baxter
+SKILL	Baxter– AUTOMIX Compounder
+SKILL	Baxter– MICROMIX Compounder
+SKILL	Kirby Lester
+SKILL	McKesson– AcuDose-Rx
+SKILL	McKesson– Baker Scale
+SKILL	McKesson– IntelliShelf-Rx
+SKILL	McKesson– MedCarousel
+SKILL	McKesson– ROBOT– Rx
+SKILL	McKesson– PACMED
+SKILL	MTS– Automated Sealers
+SKILL	MTS– Prepackaging
+SKILL	Parata– PACMED
+SKILL	Parata– RDS
+SKILL	Parata– APM
+SKILL	PharmASSIST– RDS ROBOTx
+SKILL	PharmASSIST– ROBOTx
+SKILL	PharmASSIST– SmartCabinet
+SKILL	PharmASSIST– SmartScale
+SKILL	Pyxis
+SKILL	Other:
+SKILL	Other:
+SECTION	Disease State Management
+SKILL	AIDS/HIV
+SKILL	Anticoagulation
+SKILL	Asthma
+SKILL	Cardiovascular Disease
+SKILL	Chemotherapy
+SKILL	Cystic Fibrosis
+SKILL	Depression
+SKILL	Diabetes
+SKILL	Dyslipidemia
+SKILL	Hormone Replacement Therapy
+SKILL	Hypertension
+SKILL	Osteoporosis
+SKILL	Pain Management
+SKILL	Smoking Cessation
+SKILL	Transplant
+SKILL	Other:
+SKILL	Other:
+SKILL	Other:
+SECTION	Clinical and Job related Experience
+SKILL	Admixture
+SKILL	Adolescent Care
+SKILL	Aseptic Techniques
+SKILL	Blister Packs
+SKILL	Cart Check
+SKILL	Cart Fill
+SKILL	Chemotherapy
+SKILL	Computerized Physician Order Entry
+SKILL	Consulting
+SKILL	Discharge Counseling
+SKILL	DME Equipment
+SKILL	Drug Information
+SKILL	Drug Information Rounds
+SKILL	Drug Rehabilitation Programs
+SKILL	Emergency Room
+SKILL	Enteral Nutrition Products
+SKILL	Formulary Management
+SKILL	Geriatric Care
+SKILL	Hazardous Drug Handling
+SKILL	Homeopathic Treatments
+SKILL	Hyperalimentation Calculation
+SKILL	Immunizations
+SKILL	Immunoglobulin Therapy
+SKILL	Incontinence Supplies
+SKILL	Infectious Disease
+SKILL	Infusion Pumps and Systems
+SKILL	Intensive Care (ICU)
+SKILL	IV Preparation
+SKILL	Neonatal Intensive Care (NICU)
+SKILL	Oncology
+SKILL	Ostomy Supplies
+SKILL	OTC selection and recommendations
+SKILL	P&T committee participant
+SKILL	Pain Management
+SKILL	PCA Pumps
+SKILL	Pediatric Care
+SKILL	Poison Control
+SKILL	Psychiatric Care
+SKILL	Retail Compounding
+SKILL	Surgical Supplies
+SKILL	Tocolytic Therapy
+SKILL	TPN Preparation
+SKILL	Transplant Therapy
+SKILL	Urological Supplies
+SKILL	Other:
+SKILL	Other:
+SKILL	Other:
+SECTION	Age Specific Competencies
+SKILL	Infant (Birth - 1 year)
+SKILL	Preschooler (ages 2-5 years)
+SKILL	Childhood (ages 6-12 years)
+SKILL	Adolescents (ages 13-21 years)
+SKILL	Young Adults (ages 22-39 years)
+SKILL	Adults (ages 40-64 years)
+SKILL	Older Adults (ages 65-79 years)
+SKILL	Elderly (ages 80+ years)
+SECTION	Pharmacokinetic Dosing of
+SKILL	Aminoglycosides
+SKILL	Anticoagulation
+SKILL	Digoxin
+SKILL	Lithium
+SKILL	Theophylline
+SKILL	Vancomycin
+SKILL	Other:
+SKILL	Other:
+SKILL	Other:

@@ -1,0 +1,572 @@
+{
+  "id": "surgical-technologist",
+  "slug": "surgical-technologist",
+  "title": "Surgical Tech",
+  "category": "Allied/Other",
+  "description": "Skills checklist covering Surgical Tech.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "Skill Level",
+      "skills": [
+        {
+          "id": "surgical-technologist-aka-bka-amputation",
+          "label": "AKA/BKA (amputation)"
+        },
+        {
+          "id": "surgical-technologist-abdominal-perineal-resection",
+          "label": "Abdominal-Perineal Resection"
+        },
+        {
+          "id": "surgical-technologist-cholecystectomy-open",
+          "label": "Cholecystectomy (Open)"
+        },
+        {
+          "id": "surgical-technologist-exploratory-laparotomy",
+          "label": "Exploratory Laparotomy"
+        },
+        {
+          "id": "surgical-technologist-appendectomy",
+          "label": "Appendectomy"
+        },
+        {
+          "id": "surgical-technologist-cholecystectomy",
+          "label": "Cholecystectomy"
+        },
+        {
+          "id": "surgical-technologist-appendectomy-b291919674",
+          "label": "Appendectomy"
+        },
+        {
+          "id": "surgical-technologist-hernia",
+          "label": "Hernia"
+        },
+        {
+          "id": "surgical-technologist-nissan",
+          "label": "Nissan"
+        },
+        {
+          "id": "surgical-technologist-colectomy",
+          "label": "Colectomy"
+        },
+        {
+          "id": "surgical-technologist-gastrectomy",
+          "label": "Gastrectomy"
+        },
+        {
+          "id": "surgical-technologist-inguinal-ventral-hernia-repair",
+          "label": "Inguinal / Ventral Hernia Repair"
+        },
+        {
+          "id": "surgical-technologist-spienectomy",
+          "label": "Spienectomy"
+        },
+        {
+          "id": "surgical-technologist-bowel-resection-colostomy",
+          "label": "Bowel Resection / Colostomy"
+        },
+        {
+          "id": "surgical-technologist-thyroidectomy",
+          "label": "Thyroidectomy"
+        },
+        {
+          "id": "surgical-technologist-rectal-procedures",
+          "label": "Rectal Procedures"
+        },
+        {
+          "id": "surgical-technologist-esophagascopy-gastroscopy",
+          "label": "Esophagascopy / Gastroscopy"
+        },
+        {
+          "id": "surgical-technologist-inguinal-hernia-repair",
+          "label": "Inguinal Hernia Repair"
+        },
+        {
+          "id": "surgical-technologist-pyloric-stenosis",
+          "label": "Pyloric Stenosis"
+        },
+        {
+          "id": "surgical-technologist-circumcision",
+          "label": "Circumcision"
+        },
+        {
+          "id": "surgical-technologist-exploratory-laparotomy-db177f8726",
+          "label": "Exploratory Laparotomy"
+        },
+        {
+          "id": "surgical-technologist-middle-ear-cases",
+          "label": "Middle Ear Cases"
+        },
+        {
+          "id": "surgical-technologist-t-a",
+          "label": "T&A"
+        },
+        {
+          "id": "surgical-technologist-myringotomy",
+          "label": "Myringotomy"
+        },
+        {
+          "id": "surgical-technologist-tympanoplasty",
+          "label": "Tympanoplasty"
+        },
+        {
+          "id": "surgical-technologist-radical-neck-dissection",
+          "label": "Radical Neck Dissection"
+        },
+        {
+          "id": "surgical-technologist-septoplasty",
+          "label": "Septoplasty"
+        },
+        {
+          "id": "surgical-technologist-sinus-endoscopy",
+          "label": "Sinus Endoscopy"
+        },
+        {
+          "id": "surgical-technologist-coronary-artery-by-pass",
+          "label": "Coronary Artery By-pass"
+        },
+        {
+          "id": "surgical-technologist-mitral-valve-repair-replacement",
+          "label": "Mitral Valve Repair / Replacement"
+        },
+        {
+          "id": "surgical-technologist-aortic-valve-replacement",
+          "label": "Aortic Valve Replacement"
+        },
+        {
+          "id": "surgical-technologist-multiple-valve-transposition",
+          "label": "Multiple Valve Transposition"
+        },
+        {
+          "id": "surgical-technologist-septal-defects",
+          "label": "Septal Defects"
+        },
+        {
+          "id": "surgical-technologist-ventricular-aneurysm-repair",
+          "label": "Ventricular Aneurysm Repair"
+        },
+        {
+          "id": "surgical-technologist-bring-back-heart",
+          "label": "Bring Back Heart"
+        },
+        {
+          "id": "surgical-technologist-pericardial-window",
+          "label": "Pericardial Window"
+        },
+        {
+          "id": "surgical-technologist-intra-aortic-balloon-insertion",
+          "label": "Intra-Aortic Balloon Insertion"
+        },
+        {
+          "id": "surgical-technologist-heartport-or-similar-cabg",
+          "label": "Heartport or Similar CABG"
+        },
+        {
+          "id": "surgical-technologist-thoraco-approach-mid-cab",
+          "label": "Thoraco Approach Mid-Cab"
+        },
+        {
+          "id": "surgical-technologist-aortic-arch-replacement",
+          "label": "Aortic Arch Replacement"
+        },
+        {
+          "id": "surgical-technologist-aortic-valve-conduit",
+          "label": "Aortic Valve Conduit"
+        },
+        {
+          "id": "surgical-technologist-mechanical-heart-lvad",
+          "label": "Mechanical Heart / LVAD"
+        },
+        {
+          "id": "surgical-technologist-pediatric-hearts",
+          "label": "Pediatric Hearts"
+        },
+        {
+          "id": "surgical-technologist-tetrology-of-fallot",
+          "label": "Tetrology of Fallot"
+        },
+        {
+          "id": "surgical-technologist-chamberlin-procedure",
+          "label": "Chamberlin Procedure"
+        },
+        {
+          "id": "surgical-technologist-aicd-insertion",
+          "label": "AICD Insertion"
+        },
+        {
+          "id": "surgical-technologist-saphenous-vein-harvest",
+          "label": "Saphenous Vein Harvest"
+        },
+        {
+          "id": "surgical-technologist-endoscopic-vein-harvest",
+          "label": "Endoscopic Vein Harvest"
+        },
+        {
+          "id": "surgical-technologist-gastric-artery-harvest",
+          "label": "Gastric Artery Harvest"
+        },
+        {
+          "id": "surgical-technologist-radial-vein-harvest",
+          "label": "Radial Vein Harvest"
+        },
+        {
+          "id": "surgical-technologist-insertion-vena-cava-filter",
+          "label": "Insertion Vena Cava Filter"
+        },
+        {
+          "id": "surgical-technologist-thoracotomy",
+          "label": "Thoracotomy"
+        },
+        {
+          "id": "surgical-technologist-thoracoscopy",
+          "label": "Thoracoscopy"
+        },
+        {
+          "id": "surgical-technologist-insertion-chest-tube",
+          "label": "Insertion Chest Tube"
+        },
+        {
+          "id": "surgical-technologist-esophageal-repair",
+          "label": "Esophageal Repair"
+        },
+        {
+          "id": "surgical-technologist-pneurnonectomy-lobectomy",
+          "label": "Pneurnonectomy / Lobectomy"
+        },
+        {
+          "id": "surgical-technologist-mediastinodcopy",
+          "label": "Mediastinodcopy"
+        },
+        {
+          "id": "surgical-technologist-desendind-aortic-repair",
+          "label": "Desendind Aortic Repair"
+        },
+        {
+          "id": "surgical-technologist-arterial-stenting",
+          "label": "Arterial Stenting"
+        },
+        {
+          "id": "surgical-technologist-intra-operative-angioplasty",
+          "label": "Intra-Operative Angioplasty"
+        },
+        {
+          "id": "surgical-technologist-carotid-endarterectomy",
+          "label": "Carotid Endarterectomy"
+        },
+        {
+          "id": "surgical-technologist-abdominal-aortic-aneurysm",
+          "label": "Abdominal Aortic Aneurysm"
+        },
+        {
+          "id": "surgical-technologist-popliteal-by-pass-graft-insitu",
+          "label": "Popliteal By-pass Graft (Insitu)"
+        },
+        {
+          "id": "surgical-technologist-popliteal-by-pass-graft-graph",
+          "label": "Popliteal By-pass Graft (Graph)"
+        },
+        {
+          "id": "surgical-technologist-portacath-tesio-hickman-placement",
+          "label": "Portacath, Tesio, Hickman Placement"
+        },
+        {
+          "id": "surgical-technologist-av-shunt",
+          "label": "AV Shunt"
+        },
+        {
+          "id": "surgical-technologist-thrombectomy",
+          "label": "Thrombectomy"
+        },
+        {
+          "id": "surgical-technologist-pacemaker-insertion",
+          "label": "Pacemaker Insertion"
+        },
+        {
+          "id": "surgical-technologist-arterial-stenting-b7fca64990",
+          "label": "Arterial Stenting"
+        },
+        {
+          "id": "surgical-technologist-intra-operative-angioplasty-3c998c2f19",
+          "label": "Intra-Operative Angioplasty"
+        },
+        {
+          "id": "surgical-technologist-subclavin-carotid-by-pass",
+          "label": "Subclavin / Carotid By-pass"
+        },
+        {
+          "id": "surgical-technologist-total-hip-replacement",
+          "label": "Total Hip Replacement"
+        },
+        {
+          "id": "surgical-technologist-bipolar-hip",
+          "label": "Bipolar Hip"
+        },
+        {
+          "id": "surgical-technologist-compression-hip-screw",
+          "label": "Compression Hip Screw"
+        },
+        {
+          "id": "surgical-technologist-total-knee-replacement",
+          "label": "Total Knee Replacement"
+        },
+        {
+          "id": "surgical-technologist-knee-arthroscopy",
+          "label": "Knee Arthroscopy"
+        },
+        {
+          "id": "surgical-technologist-acl-knee-repair",
+          "label": "ACL Knee Repair"
+        },
+        {
+          "id": "surgical-technologist-harrington-rod-or-similar",
+          "label": "Harrington Rod or Similar"
+        },
+        {
+          "id": "surgical-technologist-i-m-rodding",
+          "label": "I.M. Rodding"
+        },
+        {
+          "id": "surgical-technologist-hand-procedures",
+          "label": "Hand Procedures"
+        },
+        {
+          "id": "surgical-technologist-foot-procedures",
+          "label": "Foot Procedures"
+        },
+        {
+          "id": "surgical-technologist-screws-plates",
+          "label": "Screws & Plates"
+        },
+        {
+          "id": "surgical-technologist-external-fixation",
+          "label": "External Fixation"
+        },
+        {
+          "id": "surgical-technologist-shoulder-repair",
+          "label": "Shoulder Repair"
+        },
+        {
+          "id": "surgical-technologist-shoulder-arthroscopy",
+          "label": "Shoulder Arthroscopy"
+        },
+        {
+          "id": "surgical-technologist-spinal-fusion",
+          "label": "Spinal Fusion"
+        },
+        {
+          "id": "surgical-technologist-cast-application",
+          "label": "Cast Application"
+        },
+        {
+          "id": "surgical-technologist-fracture-table-set-up",
+          "label": "Fracture Table Set-up"
+        },
+        {
+          "id": "surgical-technologist-drills-saws-and-reamers",
+          "label": "Drills, Saws and Reamers"
+        },
+        {
+          "id": "surgical-technologist-radical-prostatectomy",
+          "label": "Radical Prostatectomy"
+        },
+        {
+          "id": "surgical-technologist-radical-lymph-node-dissection",
+          "label": "Radical Lymph Node Dissection"
+        },
+        {
+          "id": "surgical-technologist-ureteroscopy",
+          "label": "Ureteroscopy"
+        },
+        {
+          "id": "surgical-technologist-turp-turst",
+          "label": "TURP / TURST"
+        },
+        {
+          "id": "surgical-technologist-ultrasonic-lithotripsy",
+          "label": "Ultrasonic Lithotripsy"
+        },
+        {
+          "id": "surgical-technologist-hydrocelectomy",
+          "label": "Hydrocelectomy"
+        },
+        {
+          "id": "surgical-technologist-cystoscopy",
+          "label": "Cystoscopy"
+        },
+        {
+          "id": "surgical-technologist-insertion-penile-prosthesis",
+          "label": "Insertion Penile Prosthesis"
+        },
+        {
+          "id": "surgical-technologist-d-c",
+          "label": "D & C"
+        },
+        {
+          "id": "surgical-technologist-diagnostic-laparascope",
+          "label": "Diagnostic Laparascope"
+        },
+        {
+          "id": "surgical-technologist-laparoscopic-vaginal-hysterectomy",
+          "label": "Laparoscopic Vaginal Hysterectomy"
+        },
+        {
+          "id": "surgical-technologist-abdominal-hysterectomy",
+          "label": "Abdominal Hysterectomy"
+        },
+        {
+          "id": "surgical-technologist-vaginal-hysterectomy",
+          "label": "Vaginal Hysterectomy"
+        },
+        {
+          "id": "surgical-technologist-anterior-repair",
+          "label": "Anterior Repair"
+        },
+        {
+          "id": "surgical-technologist-posterior-repair",
+          "label": "Posterior Repair"
+        },
+        {
+          "id": "surgical-technologist-mmk-marshall-marchetti-krantz",
+          "label": "MMK (Marshall Marchetti Krantz)"
+        },
+        {
+          "id": "surgical-technologist-tuboplasty",
+          "label": "Tuboplasty"
+        },
+        {
+          "id": "surgical-technologist-btl-bilateral-tubal-ligation",
+          "label": "BTL (Bilateral Tubal Ligation)"
+        },
+        {
+          "id": "surgical-technologist-c-sections",
+          "label": "C-Sections"
+        },
+        {
+          "id": "surgical-technologist-cervical-laminectomy-anterior",
+          "label": "Cervical Laminectomy (Anterior)"
+        },
+        {
+          "id": "surgical-technologist-cervical-laminectomy-posterior",
+          "label": "Cervical Laminectomy (Posterior)"
+        },
+        {
+          "id": "surgical-technologist-lumbar-laminectomy-discectomy",
+          "label": "Lumbar Laminectomy Discectomy"
+        },
+        {
+          "id": "surgical-technologist-percutaneous-micro-discectomy",
+          "label": "Percutaneous Micro Discectomy"
+        },
+        {
+          "id": "surgical-technologist-craniotomy-for-tumor",
+          "label": "Craniotomy For Tumor"
+        },
+        {
+          "id": "surgical-technologist-craniotomy-for-aneurysm",
+          "label": "Craniotomy For Aneurysm"
+        },
+        {
+          "id": "surgical-technologist-burr-holes",
+          "label": "Burr Holes"
+        },
+        {
+          "id": "surgical-technologist-vp-shunts",
+          "label": "VP Shunts"
+        },
+        {
+          "id": "surgical-technologist-transphenoidal-hypothypectomy",
+          "label": "Transphenoidal Hypothypectomy"
+        },
+        {
+          "id": "surgical-technologist-carpal-tunnel-repair",
+          "label": "Carpal Tunnel Repair"
+        },
+        {
+          "id": "surgical-technologist-harrington-rod-or-similar-c29b10bbd1",
+          "label": "Harrington Rod or Similar"
+        },
+        {
+          "id": "surgical-technologist-transplant-surgery",
+          "label": "Transplant Surgery"
+        },
+        {
+          "id": "surgical-technologist-organ-procurement-harvest",
+          "label": "Organ Procurement (Harvest)"
+        },
+        {
+          "id": "surgical-technologist-mammoplasty",
+          "label": "Mammoplasty"
+        },
+        {
+          "id": "surgical-technologist-facelifts",
+          "label": "Facelifts"
+        },
+        {
+          "id": "surgical-technologist-skin-grafts",
+          "label": "Skin Grafts"
+        },
+        {
+          "id": "surgical-technologist-rhinoplasty",
+          "label": "Rhinoplasty"
+        },
+        {
+          "id": "surgical-technologist-cleft-lip-repair",
+          "label": "Cleft Lip Repair"
+        },
+        {
+          "id": "surgical-technologist-abdominalplasty",
+          "label": "Abdominalplasty"
+        },
+        {
+          "id": "surgical-technologist-blepharoplasty",
+          "label": "Blepharoplasty"
+        },
+        {
+          "id": "surgical-technologist-otoplasty",
+          "label": "Otoplasty"
+        },
+        {
+          "id": "surgical-technologist-muscle-flaps",
+          "label": "Muscle Flaps"
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Competencies",
+      "skills": [
+        {
+          "id": "surgical-technologist-infant-birth-1-year",
+          "label": "Infant (Birth - 1 year)"
+        },
+        {
+          "id": "surgical-technologist-preschooler-ages-2-5-years",
+          "label": "Preschooler (ages 2-5 years)"
+        },
+        {
+          "id": "surgical-technologist-childhood-ages-6-12-years",
+          "label": "Childhood (ages 6-12 years)"
+        },
+        {
+          "id": "surgical-technologist-adolescents-ages-13-21-years",
+          "label": "Adolescents (ages 13-21 years)"
+        },
+        {
+          "id": "surgical-technologist-young-adults-ages-22-39-years",
+          "label": "Young Adults (ages 22-39 years)"
+        },
+        {
+          "id": "surgical-technologist-adults-ages-40-64-years",
+          "label": "Adults (ages 40-64 years)"
+        },
+        {
+          "id": "surgical-technologist-older-adults-ages-65-79-years",
+          "label": "Older Adults (ages 65-79 years)"
+        },
+        {
+          "id": "surgical-technologist-elderly-ages-80-years",
+          "label": "Elderly (ages 80+ years)"
+        }
+      ]
+    }
+  ]
+}

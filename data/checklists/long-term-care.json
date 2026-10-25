@@ -1,0 +1,332 @@
+{
+  "id": "long-term-care",
+  "slug": "long-term-care",
+  "title": "Long Term Care",
+  "category": "Nurse",
+  "description": "Skills checklist covering Long Term Care.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "CARDIAC",
+      "skills": [
+        {
+          "id": "long-term-care-use-of-cardiac-monitors",
+          "label": "Use of cardiac monitors"
+        },
+        {
+          "id": "long-term-care-assessment-of-heart-sounds",
+          "label": "Assessment of heart sounds"
+        },
+        {
+          "id": "long-term-care-cardiac-arrest",
+          "label": "Cardiac Arrest"
+        },
+        {
+          "id": "long-term-care-cpr",
+          "label": "CPR"
+        },
+        {
+          "id": "long-term-care-care-of-patients-with-chf",
+          "label": "Care of patients with CHF"
+        },
+        {
+          "id": "long-term-care-atropine-administration",
+          "label": "Atropine administration"
+        },
+        {
+          "id": "long-term-care-digoxin-administration",
+          "label": "Digoxin administration"
+        },
+        {
+          "id": "long-term-care-dopamine-administration",
+          "label": "Dopamine administration"
+        },
+        {
+          "id": "long-term-care-inderal-administration",
+          "label": "Inderal administration"
+        },
+        {
+          "id": "long-term-care-lidocaine-administration",
+          "label": "Lidocaine administration"
+        }
+      ]
+    },
+    {
+      "title": "GENITOURINARY",
+      "skills": [
+        {
+          "id": "long-term-care-fluid-balance",
+          "label": "Fluid Balance"
+        },
+        {
+          "id": "long-term-care-foley-catheter-insertion",
+          "label": "Foley Catheter Insertion"
+        },
+        {
+          "id": "long-term-care-ileostomy",
+          "label": "Ileostomy"
+        },
+        {
+          "id": "long-term-care-gu-irrigations",
+          "label": "GU Irrigations"
+        },
+        {
+          "id": "long-term-care-nephrostomy-tube",
+          "label": "Nephrostomy Tube"
+        }
+      ]
+    },
+    {
+      "title": "ENDOCRINE",
+      "skills": [
+        {
+          "id": "long-term-care-blood-glucose-checks",
+          "label": "Blood Glucose Checks"
+        },
+        {
+          "id": "long-term-care-insulin-administration",
+          "label": "Insulin Administration"
+        },
+        {
+          "id": "long-term-care-care-of-patients-with-diabetes",
+          "label": "Care of patients with Diabetes"
+        }
+      ]
+    },
+    {
+      "title": "GASTROINTESTINAL",
+      "skills": [
+        {
+          "id": "long-term-care-ng-tube-care-and-feedings",
+          "label": "NG tube care and feedings"
+        },
+        {
+          "id": "long-term-care-gastrostomy-tube-care-and-feedings",
+          "label": "Gastrostomy tube care and feedings"
+        },
+        {
+          "id": "long-term-care-colostomy-care",
+          "label": "Colostomy Care"
+        },
+        {
+          "id": "long-term-care-assessment-of-bowel-sounds",
+          "label": "Assessment of Bowel Sounds"
+        }
+      ]
+    },
+    {
+      "title": "LEADERSHIP/PATIENT CARE",
+      "skills": [
+        {
+          "id": "long-term-care-taking-charge",
+          "label": "Taking Charge"
+        },
+        {
+          "id": "long-term-care-admission-procedures",
+          "label": "Admission Procedures"
+        },
+        {
+          "id": "long-term-care-discharge-procedures",
+          "label": "Discharge Procedures"
+        },
+        {
+          "id": "long-term-care-patient-education",
+          "label": "Patient Education"
+        },
+        {
+          "id": "long-term-care-patient-care-plans",
+          "label": "Patient Care Plans"
+        }
+      ]
+    },
+    {
+      "title": "MEDICATIONS/IV THERAPY",
+      "skills": [
+        {
+          "id": "long-term-care-medication-calculation",
+          "label": "Medication Calculation"
+        },
+        {
+          "id": "long-term-care-reconstitution",
+          "label": "Reconstitution"
+        },
+        {
+          "id": "long-term-care-oral-administration",
+          "label": "Oral Administration"
+        },
+        {
+          "id": "long-term-care-eye-administration",
+          "label": "Eye Administration"
+        },
+        {
+          "id": "long-term-care-im-administration",
+          "label": "IM Administration"
+        },
+        {
+          "id": "long-term-care-sq-administration",
+          "label": "SQ Administration"
+        },
+        {
+          "id": "long-term-care-rectal-administration",
+          "label": "Rectal Administration"
+        },
+        {
+          "id": "long-term-care-starting-iv-s",
+          "label": "Starting IV’s"
+        },
+        {
+          "id": "long-term-care-iv-medication-administration",
+          "label": "IV Medication Administration"
+        },
+        {
+          "id": "long-term-care-central-line-care",
+          "label": "Central Line Care"
+        }
+      ]
+    },
+    {
+      "title": "NEUROLOGY",
+      "skills": [
+        {
+          "id": "long-term-care-assessment-of-neurological-status",
+          "label": "Assessment of Neurological Status"
+        },
+        {
+          "id": "long-term-care-seizure-precautions",
+          "label": "Seizure Precautions"
+        },
+        {
+          "id": "long-term-care-care-of-a-patient-with-a-cva",
+          "label": "Care of a patient with a CVA"
+        },
+        {
+          "id": "long-term-care-care-of-a-patient-with-alzheimer-s",
+          "label": "Care of a patient with Alzheimer’s"
+        },
+        {
+          "id": "long-term-care-care-of-patients-with-spinal-cord-injury",
+          "label": "Care of patients with Spinal Cord Injury"
+        },
+        {
+          "id": "long-term-care-decadron-administration",
+          "label": "Decadron Administration"
+        },
+        {
+          "id": "long-term-care-dilantin-administration",
+          "label": "Dilantin Administration"
+        },
+        {
+          "id": "long-term-care-phenobarbital-administration",
+          "label": "Phenobarbital Administration"
+        },
+        {
+          "id": "long-term-care-valium-administration",
+          "label": "Valium Administration"
+        }
+      ]
+    },
+    {
+      "title": "ORTHO/SKIN",
+      "skills": [
+        {
+          "id": "long-term-care-assessment-of-skin",
+          "label": "Assessment of skin"
+        },
+        {
+          "id": "long-term-care-wound-care-and-treatments",
+          "label": "Wound Care and Treatments"
+        },
+        {
+          "id": "long-term-care-use-of-special-pressure-relief-devices",
+          "label": "Use of special pressure relief devices"
+        },
+        {
+          "id": "long-term-care-care-of-pts-with-a-total-hip-replacement",
+          "label": "Care of pts with a total hip replacement"
+        },
+        {
+          "id": "long-term-care-care-of-pts-with-a-total-knee-replacement",
+          "label": "Care of pts with a total knee replacement"
+        },
+        {
+          "id": "long-term-care-crutch-walking",
+          "label": "Crutch Walking"
+        }
+      ]
+    },
+    {
+      "title": "RESPIRATORY",
+      "skills": [
+        {
+          "id": "long-term-care-pulse-oximetry",
+          "label": "Pulse Oximetry"
+        },
+        {
+          "id": "long-term-care-oxygen-administration-via-nasal-cannuia",
+          "label": "Oxygen Administration via nasal cannuia"
+        },
+        {
+          "id": "long-term-care-oxygen-administration-via-face-mask",
+          "label": "Oxygen Administration via face mask"
+        },
+        {
+          "id": "long-term-care-principles-of-chest-percussion",
+          "label": "Principles of chest percussion"
+        },
+        {
+          "id": "long-term-care-care-of-patients-with-ventilator",
+          "label": "Care of patients with ventilator"
+        },
+        {
+          "id": "long-term-care-care-of-patients-with-copd",
+          "label": "Care of patients with COPD"
+        },
+        {
+          "id": "long-term-care-care-of-patients-with-ards",
+          "label": "Care of patients with ARDS"
+        },
+        {
+          "id": "long-term-care-care-of-patient-with-a-tracheotomy",
+          "label": "Care of patient with a Tracheotomy"
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Competencies",
+      "skills": [
+        {
+          "id": "long-term-care-infant-birth-1-year",
+          "label": "Infant (Birth - 1 year)"
+        },
+        {
+          "id": "long-term-care-preschooler-ages-2-5-years",
+          "label": "Preschooler (ages 2-5 years)"
+        },
+        {
+          "id": "long-term-care-childhood-ages-6-12-years",
+          "label": "Childhood (ages 6-12 years)"
+        },
+        {
+          "id": "long-term-care-adolescents-ages-13-21-years",
+          "label": "Adolescents (ages 13-21 years)"
+        },
+        {
+          "id": "long-term-care-young-adults-ages-22-39-years",
+          "label": "Young Adults (ages 22-39 years)"
+        },
+        {
+          "id": "long-term-care-adults-ages-40-64-years",
+          "label": "Adults (ages 40-64 years)"
+        },
+        {
+          "id": "long-term-care-older-adults-ages-65-79-years",
+          "label": "Older Adults (ages 65-79 years)"
+        },
+        {
+          "id": "long-term-care-elderly-ages-80-years",
+          "label": "Elderly (ages 80+ years)"
+        }
+      ]
+    }
+  ]
+}

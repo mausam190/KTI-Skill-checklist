@@ -1,0 +1,693 @@
+{
+  "id": "medical-laboratory",
+  "slug": "medical-laboratory",
+  "title": "Medical Laboratory",
+  "category": "Allied/Other",
+  "description": "Skills checklist covering Medical Laboratory.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "Medical Laboratory",
+      "skills": [
+        {
+          "id": "medical-laboratory-blood-bank",
+          "label": "Blood bank"
+        },
+        {
+          "id": "medical-laboratory-chem",
+          "label": "Chem"
+        },
+        {
+          "id": "medical-laboratory-hemo",
+          "label": "Hemo"
+        },
+        {
+          "id": "medical-laboratory-micro",
+          "label": "Micro"
+        },
+        {
+          "id": "medical-laboratory-serol",
+          "label": "Serol"
+        }
+      ]
+    },
+    {
+      "title": "Medical Laboratory",
+      "skills": [
+        {
+          "id": "medical-laboratory-patient-positioning",
+          "label": "Patient positioning"
+        },
+        {
+          "id": "medical-laboratory-fingerstick",
+          "label": "Fingerstick"
+        },
+        {
+          "id": "medical-laboratory-venipuncture",
+          "label": "Venipuncture"
+        },
+        {
+          "id": "medical-laboratory-warming-the-puncture-site",
+          "label": "Warming the puncture site"
+        },
+        {
+          "id": "medical-laboratory-tourniquet-application-removal",
+          "label": "Tourniquet application & removal"
+        },
+        {
+          "id": "medical-laboratory-decontamination-of-the-puncture-site",
+          "label": "Decontamination of the puncture site"
+        },
+        {
+          "id": "medical-laboratory-tuberculosis-exposure-control-plan",
+          "label": "Tuberculosis exposure control plan"
+        },
+        {
+          "id": "medical-laboratory-post-venipuncture-site-care",
+          "label": "Post venipuncture site care"
+        },
+        {
+          "id": "medical-laboratory-order-of-tube-collection",
+          "label": "Order of tube collection"
+        },
+        {
+          "id": "medical-laboratory-arterial-blood-gas-kits",
+          "label": "Arterial blood gas kits"
+        },
+        {
+          "id": "medical-laboratory-occult-blood-packets",
+          "label": "Occult blood packets"
+        },
+        {
+          "id": "medical-laboratory-heel-warmers",
+          "label": "Heel warmers"
+        },
+        {
+          "id": "medical-laboratory-pin-worm-kits",
+          "label": "Pin worm kits"
+        },
+        {
+          "id": "medical-laboratory-serum-separators",
+          "label": "Serum separators"
+        },
+        {
+          "id": "medical-laboratory-blood-culture-preparation-kits",
+          "label": "Blood culture preparation kits"
+        },
+        {
+          "id": "medical-laboratory-centrifuge",
+          "label": "Centrifuge"
+        },
+        {
+          "id": "medical-laboratory-capillary-blood-kits",
+          "label": "Capillary blood kits"
+        },
+        {
+          "id": "medical-laboratory-bacteria-media",
+          "label": "Bacteria media"
+        },
+        {
+          "id": "medical-laboratory-drug-screen-kits",
+          "label": "Drug screen kits"
+        },
+        {
+          "id": "medical-laboratory-ova-parasite-containers",
+          "label": "Ova parasite containers"
+        },
+        {
+          "id": "medical-laboratory-legal-blood-draw-kits",
+          "label": "Legal blood draw kits"
+        },
+        {
+          "id": "medical-laboratory-paternity-blood-draw-kits",
+          "label": "Paternity blood draw kits"
+        },
+        {
+          "id": "medical-laboratory-rsv-kits",
+          "label": "RSV kits"
+        }
+      ]
+    },
+    {
+      "title": "Chemistry",
+      "skills": [
+        {
+          "id": "medical-laboratory-acetone-analysis",
+          "label": "Acetone analysis"
+        },
+        {
+          "id": "medical-laboratory-atomic-absorption",
+          "label": "Atomic absorption"
+        },
+        {
+          "id": "medical-laboratory-b12-folates",
+          "label": "B12/folates"
+        },
+        {
+          "id": "medical-laboratory-csf-protein",
+          "label": "CSF protein"
+        },
+        {
+          "id": "medical-laboratory-drug-monitoring",
+          "label": "Drug monitoring"
+        },
+        {
+          "id": "medical-laboratory-electrolytes",
+          "label": "Electrolytes"
+        },
+        {
+          "id": "medical-laboratory-electrophoresis",
+          "label": "Electrophoresis"
+        },
+        {
+          "id": "medical-laboratory-gas-chromatography",
+          "label": "Gas chromatography"
+        },
+        {
+          "id": "medical-laboratory-hepatitis",
+          "label": "Hepatitis"
+        },
+        {
+          "id": "medical-laboratory-hormone-testing",
+          "label": "Hormone testing"
+        },
+        {
+          "id": "medical-laboratory-immunoelectrophoresis",
+          "label": "Immunoelectrophoresis"
+        },
+        {
+          "id": "medical-laboratory-include-blood-gas",
+          "label": "Include blood gas"
+        },
+        {
+          "id": "medical-laboratory-main-chemistry-unit",
+          "label": "Main chemistry unit"
+        },
+        {
+          "id": "medical-laboratory-osmolality",
+          "label": "Osmolality"
+        },
+        {
+          "id": "medical-laboratory-stool-analysis-fecal-fats",
+          "label": "Stool analysis (fecal fats)"
+        },
+        {
+          "id": "medical-laboratory-thin-layer-chromatography",
+          "label": "Thin layer chromatography"
+        },
+        {
+          "id": "medical-laboratory-thyroid-testing",
+          "label": "Thyroid testing"
+        },
+        {
+          "id": "medical-laboratory-tumor-markers",
+          "label": "Tumor markers"
+        }
+      ]
+    },
+    {
+      "title": "RIA",
+      "skills": [
+        {
+          "id": "medical-laboratory-background-counts",
+          "label": "Background counts"
+        },
+        {
+          "id": "medical-laboratory-counters",
+          "label": "Counters"
+        },
+        {
+          "id": "medical-laboratory-curves-regressions",
+          "label": "Curves/regressions"
+        },
+        {
+          "id": "medical-laboratory-data-reduction",
+          "label": "Data reduction"
+        },
+        {
+          "id": "medical-laboratory-instrumentation-gamma",
+          "label": "Instrumentation/gamma"
+        },
+        {
+          "id": "medical-laboratory-radiation-safety-techniques",
+          "label": "Radiation safety techniques"
+        },
+        {
+          "id": "medical-laboratory-scintillation-counter",
+          "label": "Scintillation counter"
+        }
+      ]
+    },
+    {
+      "title": "Blood Bank",
+      "skills": [
+        {
+          "id": "medical-laboratory-antibody-identification",
+          "label": "Antibody identification"
+        },
+        {
+          "id": "medical-laboratory-antibody-titer",
+          "label": "Antibody titer"
+        },
+        {
+          "id": "medical-laboratory-blood-irradiation",
+          "label": "Blood irradiation"
+        },
+        {
+          "id": "medical-laboratory-component-preparation",
+          "label": "Component preparation"
+        },
+        {
+          "id": "medical-laboratory-direct",
+          "label": "Direct"
+        },
+        {
+          "id": "medical-laboratory-indirect",
+          "label": "Indirect"
+        },
+        {
+          "id": "medical-laboratory-cross-match",
+          "label": "Cross match"
+        },
+        {
+          "id": "medical-laboratory-donor-unit-collections",
+          "label": "Donor unit collections"
+        },
+        {
+          "id": "medical-laboratory-emergency-release",
+          "label": "Emergency release"
+        },
+        {
+          "id": "medical-laboratory-freezing-blood",
+          "label": "Freezing blood"
+        },
+        {
+          "id": "medical-laboratory-immediate-spin-cross-match",
+          "label": "Immediate spin cross match"
+        },
+        {
+          "id": "medical-laboratory-patient-identification",
+          "label": "Patient identification"
+        },
+        {
+          "id": "medical-laboratory-plasmapheresis",
+          "label": "Plasmapheresis"
+        },
+        {
+          "id": "medical-laboratory-plateletpheresis",
+          "label": "Plateletpheresis"
+        },
+        {
+          "id": "medical-laboratory-procedures",
+          "label": "Procedures"
+        },
+        {
+          "id": "medical-laboratory-rhogam",
+          "label": "Rhogam"
+        },
+        {
+          "id": "medical-laboratory-antigen-typing",
+          "label": "Antigen typing"
+        },
+        {
+          "id": "medical-laboratory-type-rh",
+          "label": "Type, RH"
+        }
+      ]
+    },
+    {
+      "title": "Microbiology/Virology",
+      "skills": [
+        {
+          "id": "medical-laboratory-concentration-techniques",
+          "label": "Concentration techniques"
+        },
+        {
+          "id": "medical-laboratory-identification",
+          "label": "Identification"
+        },
+        {
+          "id": "medical-laboratory-acid-fast-stain-fluorescent",
+          "label": "Acid fast stain (fluorescent)"
+        },
+        {
+          "id": "medical-laboratory-acid-fast-stain-kinyoun",
+          "label": "Acid fast stain (kinyoun)"
+        },
+        {
+          "id": "medical-laboratory-anaerobic-culture",
+          "label": "Anaerobic culture"
+        },
+        {
+          "id": "medical-laboratory-anaerobic-identification",
+          "label": "Anaerobic identification"
+        },
+        {
+          "id": "medical-laboratory-blood-culture",
+          "label": "Blood culture"
+        },
+        {
+          "id": "medical-laboratory-c-difficile-assay",
+          "label": "C. difficile assay"
+        },
+        {
+          "id": "medical-laboratory-cell-culture-technique-viral",
+          "label": "Cell culture technique (viral)"
+        },
+        {
+          "id": "medical-laboratory-chlamydia-culture",
+          "label": "Chlamydia culture"
+        },
+        {
+          "id": "medical-laboratory-chlamydia-smear",
+          "label": "Chlamydia smear"
+        },
+        {
+          "id": "medical-laboratory-culture-plating",
+          "label": "Culture plating"
+        },
+        {
+          "id": "medical-laboratory-darkfield",
+          "label": "Darkfield"
+        },
+        {
+          "id": "medical-laboratory-gram-stain",
+          "label": "Gram stain"
+        },
+        {
+          "id": "medical-laboratory-india-ink",
+          "label": "India ink"
+        },
+        {
+          "id": "medical-laboratory-koh-prep",
+          "label": "KOH prep"
+        },
+        {
+          "id": "medical-laboratory-malarial-examination",
+          "label": "Malarial examination"
+        },
+        {
+          "id": "medical-laboratory-myobacteria-culture",
+          "label": "Myobacteria culture"
+        },
+        {
+          "id": "medical-laboratory-occult-blood",
+          "label": "Occult blood"
+        },
+        {
+          "id": "medical-laboratory-organism-identification",
+          "label": "Organism identification"
+        },
+        {
+          "id": "medical-laboratory-ova-parasite-concentration",
+          "label": "Ova & parasite concentration"
+        },
+        {
+          "id": "medical-laboratory-trichcone",
+          "label": "Trichcone"
+        },
+        {
+          "id": "medical-laboratory-wet-mount",
+          "label": "Wet mount"
+        },
+        {
+          "id": "medical-laboratory-k-b",
+          "label": "K.B."
+        },
+        {
+          "id": "medical-laboratory-m-i-c",
+          "label": "M.I.C."
+        },
+        {
+          "id": "medical-laboratory-virus-isolation",
+          "label": "Virus isolation"
+        },
+        {
+          "id": "medical-laboratory-wet-mount-motility",
+          "label": "Wet mount-motility"
+        }
+      ]
+    },
+    {
+      "title": "Urinalysis",
+      "skills": [
+        {
+          "id": "medical-laboratory-automated-instrumentation",
+          "label": "Automated instrumentation:"
+        },
+        {
+          "id": "medical-laboratory-large-volume-automation-equipment",
+          "label": "Large volume automation equipment"
+        },
+        {
+          "id": "medical-laboratory-small-volume-automation-equipment",
+          "label": "Small volume automation equipment"
+        },
+        {
+          "id": "medical-laboratory-crystal-identification",
+          "label": "Crystal identification"
+        },
+        {
+          "id": "medical-laboratory-macroscopic-u-a",
+          "label": "Macroscopic U.A"
+        },
+        {
+          "id": "medical-laboratory-microscopic-u-a",
+          "label": "Microscopic U.A"
+        },
+        {
+          "id": "medical-laboratory-semen-analysis",
+          "label": "Semen analysis"
+        }
+      ]
+    },
+    {
+      "title": "Hematology",
+      "skills": [
+        {
+          "id": "medical-laboratory-bleeding-time",
+          "label": "Bleeding time"
+        },
+        {
+          "id": "medical-laboratory-body-fluid-count",
+          "label": "Body fluid count"
+        },
+        {
+          "id": "medical-laboratory-cbc",
+          "label": "CBC"
+        },
+        {
+          "id": "medical-laboratory-d-dimer",
+          "label": "D-dimer"
+        },
+        {
+          "id": "medical-laboratory-differential",
+          "label": "Differential"
+        },
+        {
+          "id": "medical-laboratory-eosinophil-count",
+          "label": "Eosinophil count"
+        },
+        {
+          "id": "medical-laboratory-factor-assays",
+          "label": "Factor assays"
+        },
+        {
+          "id": "medical-laboratory-fetal-hemoglobin",
+          "label": "Fetal hemoglobin"
+        },
+        {
+          "id": "medical-laboratory-fibrin-split-products-fdp",
+          "label": "Fibrin split products/FDP"
+        },
+        {
+          "id": "medical-laboratory-fibrinogen",
+          "label": "Fibrinogen"
+        },
+        {
+          "id": "medical-laboratory-lee-white-clotting-time",
+          "label": "Lee-White clotting time"
+        },
+        {
+          "id": "medical-laboratory-platelet-aggregation",
+          "label": "Platelet aggregation"
+        },
+        {
+          "id": "medical-laboratory-platelet-count",
+          "label": "Platelet count"
+        },
+        {
+          "id": "medical-laboratory-pt-ptt",
+          "label": "PT & PTT"
+        },
+        {
+          "id": "medical-laboratory-reticulocyte-count",
+          "label": "Reticulocyte count"
+        },
+        {
+          "id": "medical-laboratory-sedimentation-rate",
+          "label": "Sedimentation rate"
+        },
+        {
+          "id": "medical-laboratory-special-stains-pas-peroxidase-leukocyte-alkaline-phosphatase",
+          "label": "Special stains (PAS, peroxidase, leukocyte alkaline phosphatase)"
+        },
+        {
+          "id": "medical-laboratory-sickle-cell-prep",
+          "label": "Sickle cell prep"
+        },
+        {
+          "id": "medical-laboratory-thrombin-time",
+          "label": "Thrombin time"
+        }
+      ]
+    },
+    {
+      "title": "Serology / Immunology",
+      "skills": [
+        {
+          "id": "medical-laboratory-ana",
+          "label": "ANA"
+        },
+        {
+          "id": "medical-laboratory-aso-titer",
+          "label": "ASO titer"
+        },
+        {
+          "id": "medical-laboratory-c3-c4-total-complement",
+          "label": "C3, C4, total complement"
+        },
+        {
+          "id": "medical-laboratory-cold-agglutinins",
+          "label": "Cold agglutinins"
+        },
+        {
+          "id": "medical-laboratory-c-reactive-protein",
+          "label": "C-reactive protein"
+        },
+        {
+          "id": "medical-laboratory-elisa-testing",
+          "label": "ELISA testing"
+        },
+        {
+          "id": "medical-laboratory-febrile-agglutinations",
+          "label": "Febrile agglutinations"
+        },
+        {
+          "id": "medical-laboratory-fluorescent-testing",
+          "label": "Fluorescent testing"
+        },
+        {
+          "id": "medical-laboratory-fta-abs",
+          "label": "FTA-ABS"
+        },
+        {
+          "id": "medical-laboratory-hemagglutination-inhibition",
+          "label": "Hemagglutination inhibition"
+        },
+        {
+          "id": "medical-laboratory-le-cell-prep",
+          "label": "LE cell prep"
+        },
+        {
+          "id": "medical-laboratory-monospot",
+          "label": "Monospot"
+        },
+        {
+          "id": "medical-laboratory-pregnancy-testing",
+          "label": "Pregnancy testing"
+        },
+        {
+          "id": "medical-laboratory-radial-immuno-diffusion",
+          "label": "Radial immuno diffusion"
+        },
+        {
+          "id": "medical-laboratory-rheumatoid-factor",
+          "label": "Rheumatoid factor"
+        },
+        {
+          "id": "medical-laboratory-rpr",
+          "label": "RPR"
+        },
+        {
+          "id": "medical-laboratory-rubella-serology",
+          "label": "Rubella serology"
+        },
+        {
+          "id": "medical-laboratory-torch-studies",
+          "label": "TORCH studies"
+        }
+      ]
+    },
+    {
+      "title": "National Patient Safety Goals",
+      "skills": [
+        {
+          "id": "medical-laboratory-accurate-patient-identification",
+          "label": "Accurate patient identification"
+        },
+        {
+          "id": "medical-laboratory-labeling",
+          "label": "Labeling"
+        },
+        {
+          "id": "medical-laboratory-infection-control",
+          "label": "Infection control"
+        },
+        {
+          "id": "medical-laboratory-quality-control-quality-assurance",
+          "label": "Quality control/quality assurance"
+        },
+        {
+          "id": "medical-laboratory-assist-with-on-site-procedure",
+          "label": "Assist with On-site procedure"
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Competencies",
+      "skills": [
+        {
+          "id": "medical-laboratory-newborn-neonate-birth-30-days",
+          "label": "Newborn / neonate (Birth-30 days)"
+        },
+        {
+          "id": "medical-laboratory-infant-31-days-1-year",
+          "label": "Infant (31 days-1 year)"
+        },
+        {
+          "id": "medical-laboratory-toddler-2-3-years",
+          "label": "Toddler (2-3 years)"
+        },
+        {
+          "id": "medical-laboratory-preschool-ages-4-5-years",
+          "label": "Preschool (ages 4-5 years)"
+        },
+        {
+          "id": "medical-laboratory-school-age-ages-6-12-years",
+          "label": "School Age (ages 6-12 years)"
+        },
+        {
+          "id": "medical-laboratory-adolescents-ages-13-21-years",
+          "label": "Adolescents (ages 13-21 years)"
+        },
+        {
+          "id": "medical-laboratory-young-adult-ages-22-39-years",
+          "label": "Young Adult (ages 22-39 years)"
+        },
+        {
+          "id": "medical-laboratory-adults-ages-40-64-years",
+          "label": "Adults (ages 40-64 years)"
+        },
+        {
+          "id": "medical-laboratory-older-adult-ages-65-79-years",
+          "label": "Older Adult (ages 65-79 years)"
+        },
+        {
+          "id": "medical-laboratory-elderly-80-years",
+          "label": "Elderly (80+ years)"
+        }
+      ]
+    }
+  ]
+}

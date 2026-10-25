@@ -1,0 +1,66 @@
+[
+  {
+    "slug": "emergency-department",
+    "width": 320,
+    "documentWidth": 323,
+    "overflow": [
+      {
+        "text": "INFECTIOUS DISEASE/IMMUNOSUPPRESSED PATIENTS",
+        "right": 323.0625,
+        "width": 282.0625,
+        "type": "section heading"
+      }
+    ]
+  },
+  {
+    "slug": "operating-room",
+    "width": 320,
+    "documentWidth": 327,
+    "overflow": [
+      {
+        "text": "CRANIOFACIAL/ORAL/PLASTICS",
+        "right": 327,
+        "width": 286,
+        "type": "section heading"
+      }
+    ]
+  },
+  {
+    "slug": "operating-room-surgical-technologist",
+    "width": 320,
+    "documentWidth": 327,
+    "overflow": [
+      {
+        "text": "CRANIOFACIAL/ORAL/PLASTICS",
+        "right": 327,
+        "width": 286,
+        "type": "section heading"
+      },
+      {
+        "text": "CRANIOFACIAL/ORAL/PLASTICS",
+        "right": 327,
+        "width": 286,
+        "type": "section heading"
+      }
+    ]
+  },
+  {
+    "slug": "pediatric-emergency-department",
+    "width": 320,
+    "documentWidth": 330,
+    "overflow": [
+      {
+        "text": "INFECTIOUS DISEASE/IMMUNOSUPPRESSION",
+        "right": 330.046875,
+        "width": 289.046875,
+        "type": "section heading"
+      }
+    ]
+  },
+  {
+    "slug": "peri-operative",
+    "width": 320,
+    "documentWidth": 320,
+    "overflow": []
+  }
+]

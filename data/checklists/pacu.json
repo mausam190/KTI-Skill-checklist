@@ -1,0 +1,484 @@
+{
+  "id": "pacu",
+  "slug": "pacu",
+  "title": "PACU",
+  "category": "Nurse",
+  "description": "Skills checklist covering PACU.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "CARDIOVASCULAR",
+      "skills": [
+        {
+          "id": "pacu-open-heart-recovery",
+          "label": "Open Heart Recovery"
+        },
+        {
+          "id": "pacu-aaa-repair",
+          "label": "AAA Repair"
+        },
+        {
+          "id": "pacu-vascular-surgery",
+          "label": "Vascular Surgery"
+        },
+        {
+          "id": "pacu-pacemaker-permanent-temporary",
+          "label": "Pacemaker-Permanent & Temporary"
+        },
+        {
+          "id": "pacu-cardioversion",
+          "label": "Cardioversion"
+        },
+        {
+          "id": "pacu-aicd-insertion",
+          "label": "AICD Insertion"
+        },
+        {
+          "id": "pacu-cardiac-arrest",
+          "label": "Cardiac Arrest"
+        },
+        {
+          "id": "pacu-cardiac-tamponade",
+          "label": "Cardiac Tamponade"
+        },
+        {
+          "id": "pacu-chf-pulmonary-edema",
+          "label": "CHF/Pulmonary Edema"
+        },
+        {
+          "id": "pacu-abnormal-heart-sounds-murmurs",
+          "label": "Abnormal Heart Sounds/Murmurs"
+        },
+        {
+          "id": "pacu-pulses-circulation-checks",
+          "label": "Pulses/Circulation Checks"
+        }
+      ]
+    },
+    {
+      "title": "PULMONARY",
+      "skills": [
+        {
+          "id": "pacu-ventilator-management",
+          "label": "Ventilator Management"
+        },
+        {
+          "id": "pacu-fresh-tracheostomy",
+          "label": "Fresh Tracheostomy"
+        },
+        {
+          "id": "pacu-thoracotomy-lobectomy-pneumonectomy",
+          "label": "Thoracotomy/Lobectomy/Pneumonectomy"
+        },
+        {
+          "id": "pacu-pneumothorax-hemothorax",
+          "label": "Pneumothorax/Hemothorax"
+        },
+        {
+          "id": "pacu-laryngospasm",
+          "label": "Laryngospasm"
+        },
+        {
+          "id": "pacu-pulmonary-embolism",
+          "label": "Pulmonary Embolism"
+        },
+        {
+          "id": "pacu-copd",
+          "label": "COPD"
+        },
+        {
+          "id": "pacu-abg-interpretation",
+          "label": "ABG Interpretation"
+        }
+      ]
+    },
+    {
+      "title": "NEUROLOGIC",
+      "skills": [
+        {
+          "id": "pacu-post-craniotomy",
+          "label": "Post Craniotomy"
+        },
+        {
+          "id": "pacu-anterior-posterior-spinal-fusion",
+          "label": "Anterior/Posterior Spinal Fusion"
+        },
+        {
+          "id": "pacu-carotid-endardarectomy",
+          "label": "Carotid Endardarectomy"
+        },
+        {
+          "id": "pacu-spine-surgery",
+          "label": "Spine Surgery"
+        },
+        {
+          "id": "pacu-cva",
+          "label": "CVA"
+        },
+        {
+          "id": "pacu-stroke-scale",
+          "label": "Stroke Scale"
+        },
+        {
+          "id": "pacu-glascow-coma-scale",
+          "label": "Glascow Coma Scale"
+        },
+        {
+          "id": "pacu-spinal-precautions",
+          "label": "Spinal Precautions"
+        },
+        {
+          "id": "pacu-hypothermia-protocol",
+          "label": "Hypothermia Protocol"
+        },
+        {
+          "id": "pacu-hypo-hyperthermia-blanket",
+          "label": "Hypo/Hyperthermia Blanket"
+        },
+        {
+          "id": "pacu-sedation-scales-levels",
+          "label": "Sedation Scales/Levels"
+        }
+      ]
+    },
+    {
+      "title": "GASTROINTESTINAL",
+      "skills": [
+        {
+          "id": "pacu-pancreas-liver-transplant",
+          "label": "Pancreas/Liver Transplant"
+        },
+        {
+          "id": "pacu-colon-surgery",
+          "label": "Colon Surgery"
+        },
+        {
+          "id": "pacu-colostomy-ileostomy",
+          "label": "Colostomy/Ileostomy"
+        },
+        {
+          "id": "pacu-ercp",
+          "label": "ERCP"
+        },
+        {
+          "id": "pacu-g-tube-j-tube-management",
+          "label": "G Tube/J Tube Management"
+        },
+        {
+          "id": "pacu-t-tube-management",
+          "label": "T Tube Management"
+        }
+      ]
+    },
+    {
+      "title": "RENAL/GENITOURINARY",
+      "skills": [
+        {
+          "id": "pacu-renal-surgery",
+          "label": "Renal Surgery"
+        },
+        {
+          "id": "pacu-turp",
+          "label": "TURP"
+        },
+        {
+          "id": "pacu-arteriovenous-fistula-shunt",
+          "label": "Arteriovenous Fistula/Shunt"
+        },
+        {
+          "id": "pacu-nephrostomy-tubes",
+          "label": "Nephrostomy Tubes"
+        }
+      ]
+    },
+    {
+      "title": "ENDOCRINE METABOLIC",
+      "skills": [
+        {
+          "id": "pacu-diabetes-hypo-hyperglycemic-crisis",
+          "label": "Diabetes - Hypo/Hyperglycemic Crisis"
+        },
+        {
+          "id": "pacu-iv-insulin-protocols",
+          "label": "IV Insulin Protocols"
+        }
+      ]
+    },
+    {
+      "title": "ORTHOPEDIC",
+      "skills": [
+        {
+          "id": "pacu-laminectomy",
+          "label": "Laminectomy"
+        },
+        {
+          "id": "pacu-total-joint-replacement",
+          "label": "Total Joint Replacement"
+        },
+        {
+          "id": "pacu-amputation",
+          "label": "Amputation"
+        },
+        {
+          "id": "pacu-open-reduction-internal-fixation",
+          "label": "Open Reduction/Internal Fixation"
+        },
+        {
+          "id": "pacu-general-orthopedic-surgeries",
+          "label": "General Orthopedic Surgeries"
+        },
+        {
+          "id": "pacu-cpm-traction",
+          "label": "CPM/Traction"
+        },
+        {
+          "id": "pacu-circulation-checks",
+          "label": "Circulation Checks"
+        }
+      ]
+    },
+    {
+      "title": "WOUND MANAGEMENT",
+      "skills": [
+        {
+          "id": "pacu-surgical-drains",
+          "label": "Surgical Drains"
+        },
+        {
+          "id": "pacu-wound-vac",
+          "label": "Wound Vac"
+        },
+        {
+          "id": "pacu-surgical-wound-assessment",
+          "label": "Surgical Wound Assessment"
+        },
+        {
+          "id": "pacu-skin-assessment-for-breakdown",
+          "label": "Skin Assessment for Breakdown"
+        },
+        {
+          "id": "pacu-staging-decubitus-ulcers",
+          "label": "Staging Decubitus Ulcers"
+        }
+      ]
+    },
+    {
+      "title": "MEDICATIONS",
+      "skills": [
+        {
+          "id": "pacu-procedural-sedation",
+          "label": "Procedural Sedation"
+        },
+        {
+          "id": "pacu-anesthesia-medications",
+          "label": "Anesthesia Medications"
+        },
+        {
+          "id": "pacu-anti-arrhythmics",
+          "label": "Anti-Arrhythmics"
+        },
+        {
+          "id": "pacu-anticoagulants",
+          "label": "Anticoagulants"
+        },
+        {
+          "id": "pacu-anti-hypertensives",
+          "label": "Anti-Hypertensives"
+        },
+        {
+          "id": "pacu-anti-seizure-medications",
+          "label": "Anti-Seizure Medications"
+        },
+        {
+          "id": "pacu-benzodiazepines",
+          "label": "Benzodiazepines"
+        },
+        {
+          "id": "pacu-emergency-medications",
+          "label": "Emergency Medications"
+        },
+        {
+          "id": "pacu-insulin",
+          "label": "Insulin"
+        },
+        {
+          "id": "pacu-narcotics-opioid-analgesics",
+          "label": "Narcotics/Opioid Analgesics"
+        },
+        {
+          "id": "pacu-nitrates",
+          "label": "Nitrates"
+        },
+        {
+          "id": "pacu-non-opioid-analgesics",
+          "label": "Non-Opioid Analgesics"
+        },
+        {
+          "id": "pacu-reversal-agents",
+          "label": "Reversal Agents"
+        },
+        {
+          "id": "pacu-steroids",
+          "label": "Steroids"
+        },
+        {
+          "id": "pacu-automated-medication-dispensing-i-e-pyxis-omnicell",
+          "label": "Automated Medication Dispensing (i.e. Pyxis, Omnicell)"
+        }
+      ]
+    },
+    {
+      "title": "IV THERAPY",
+      "skills": [
+        {
+          "id": "pacu-starting-ivs",
+          "label": "Starting Ivs"
+        },
+        {
+          "id": "pacu-central-line-blood-draws",
+          "label": "Central Line Blood Draws"
+        },
+        {
+          "id": "pacu-central-line-implanted-line-care",
+          "label": "Central Line/Implanted Line Care"
+        },
+        {
+          "id": "pacu-blood-product-administration",
+          "label": "Blood Product Administration"
+        }
+      ]
+    },
+    {
+      "title": "CARDIAC MONITORING & EMERG. RESPONSE",
+      "skills": [
+        {
+          "id": "pacu-malignant-hyperthermia",
+          "label": "Malignant Hyperthermia"
+        },
+        {
+          "id": "pacu-dysrhythmia-interpretation",
+          "label": "Dysrhythmia Interpretation"
+        },
+        {
+          "id": "pacu-dysrhythmia-management",
+          "label": "Dysrhythmia Management"
+        },
+        {
+          "id": "pacu-12-lead-ekg",
+          "label": "12 Lead EKG"
+        }
+      ]
+    },
+    {
+      "title": "PROFESSIONAL KNOWLEDGE AND SKILLS",
+      "skills": [
+        {
+          "id": "pacu-national-patient-safety-goals-core-measures",
+          "label": "National Patient Safety Goals/Core Measures"
+        },
+        {
+          "id": "pacu-fall-risk-assessment-prevention",
+          "label": "Fall Risk Assessment/Prevention"
+        },
+        {
+          "id": "pacu-pressure-ulcer-risk-assessment-prevention",
+          "label": "Pressure Ulcer Risk Assessment/Prevention"
+        },
+        {
+          "id": "pacu-age-specific-population-based-care",
+          "label": "Age Specific/Population-Based Care"
+        },
+        {
+          "id": "pacu-pain-assessment-management",
+          "label": "Pain Assessment & Management"
+        },
+        {
+          "id": "pacu-charge-experience",
+          "label": "Charge Experience"
+        },
+        {
+          "id": "pacu-specialty-beds",
+          "label": "Specialty Beds"
+        }
+      ]
+    },
+    {
+      "title": "EMR",
+      "skills": [
+        {
+          "id": "pacu-epic",
+          "label": "Epic"
+        },
+        {
+          "id": "pacu-cerner",
+          "label": "Cerner"
+        },
+        {
+          "id": "pacu-eclipsys",
+          "label": "Eclipsys"
+        },
+        {
+          "id": "pacu-mckesson",
+          "label": "McKesson"
+        },
+        {
+          "id": "pacu-meditech",
+          "label": "Meditech"
+        },
+        {
+          "id": "pacu-other-computerized-system",
+          "label": "Other Computerized System"
+        },
+        {
+          "id": "pacu-computerized-physician-order-entry",
+          "label": "Computerized Physician Order Entry"
+        },
+        {
+          "id": "pacu-bar-coding-for-medication-administration",
+          "label": "Bar Coding for Medication Administration"
+        },
+        {
+          "id": "pacu-pulmonary",
+          "label": "PULMONARY"
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Competencies",
+      "skills": [
+        {
+          "id": "pacu-infant-birth-1-year",
+          "label": "Infant (Birth - 1 year)"
+        },
+        {
+          "id": "pacu-preschooler-ages-2-5-years",
+          "label": "Preschooler (ages 2-5 years)"
+        },
+        {
+          "id": "pacu-childhood-ages-6-12-years",
+          "label": "Childhood (ages 6-12 years)"
+        },
+        {
+          "id": "pacu-adolescents-ages-13-21-years",
+          "label": "Adolescents (ages 13-21 years)"
+        },
+        {
+          "id": "pacu-young-adults-ages-22-39-years",
+          "label": "Young Adults (ages 22-39 years)"
+        },
+        {
+          "id": "pacu-adults-ages-40-64-years",
+          "label": "Adults (ages 40-64 years)"
+        },
+        {
+          "id": "pacu-older-adults-ages-65-79-years",
+          "label": "Older Adults (ages 65-79 years)"
+        },
+        {
+          "id": "pacu-elderly-ages-80-years",
+          "label": "Elderly (ages 80+ years)"
+        }
+      ]
+    }
+  ]
+}

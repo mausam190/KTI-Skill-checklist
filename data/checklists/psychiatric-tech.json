@@ -1,0 +1,478 @@
+{
+  "id": "psychiatric-tech",
+  "slug": "psychiatric-tech",
+  "title": "Psychiatric Tech",
+  "category": "Nurse",
+  "description": "Skills checklist covering Psychiatric Tech.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "Proficiency Scale",
+      "skills": [
+        {
+          "id": "psychiatric-tech-general-duties",
+          "label": "General Duties"
+        },
+        {
+          "id": "psychiatric-tech-admit-orient-involuntary-clients",
+          "label": "Admit/Orient Involuntary Clients"
+        },
+        {
+          "id": "psychiatric-tech-admit-orient-voluntary-clients",
+          "label": "Admit/Orient Voluntary Clients"
+        },
+        {
+          "id": "psychiatric-tech-advance-directives",
+          "label": "Advance Directives"
+        },
+        {
+          "id": "psychiatric-tech-ambulatory-cuffs",
+          "label": "Ambulatory Cuffs"
+        },
+        {
+          "id": "psychiatric-tech-assist-activities-of-daily-living",
+          "label": "Assist Activities of Daily Living"
+        },
+        {
+          "id": "psychiatric-tech-assist-with-personal-hygiene",
+          "label": "Assist with Personal Hygiene"
+        },
+        {
+          "id": "psychiatric-tech-cultural-diversity",
+          "label": "Cultural Diversity"
+        },
+        {
+          "id": "psychiatric-tech-discharge-clients",
+          "label": "Discharge Clients"
+        },
+        {
+          "id": "psychiatric-tech-discharge-planning",
+          "label": "Discharge Planning"
+        },
+        {
+          "id": "psychiatric-tech-documentation-computer",
+          "label": "Documentation-Computer"
+        },
+        {
+          "id": "psychiatric-tech-documentation-written",
+          "label": "Documentation-Written"
+        },
+        {
+          "id": "psychiatric-tech-full-restraints",
+          "label": "Full Restraints"
+        },
+        {
+          "id": "psychiatric-tech-hipaa-regulations",
+          "label": "HIPAA Regulations"
+        },
+        {
+          "id": "psychiatric-tech-initial-interview",
+          "label": "Initial Interview"
+        },
+        {
+          "id": "psychiatric-tech-initial-screening-assessment",
+          "label": "Initial Screening Assessment"
+        },
+        {
+          "id": "psychiatric-tech-isolation-techniques",
+          "label": "Isolation Techniques"
+        },
+        {
+          "id": "psychiatric-tech-mutli-disciplinary-planning",
+          "label": "Mutli-Disciplinary Planning"
+        },
+        {
+          "id": "psychiatric-tech-oxygen-administration",
+          "label": "Oxygen Administration"
+        },
+        {
+          "id": "psychiatric-tech-participate-in-interdisciplinary-team",
+          "label": "Participate in Interdisciplinary Team"
+        },
+        {
+          "id": "psychiatric-tech-patient-teaching",
+          "label": "Patient Teaching"
+        },
+        {
+          "id": "psychiatric-tech-reassess-update-plan-of-care",
+          "label": "Reassess/Update Plan of Care"
+        },
+        {
+          "id": "psychiatric-tech-referral-to-community-resources",
+          "label": "Referral to Community Resources"
+        },
+        {
+          "id": "psychiatric-tech-supervise-unlicensed-personnel",
+          "label": "Supervise Unlicensed Personnel"
+        },
+        {
+          "id": "psychiatric-tech-vital-signs",
+          "label": "Vital Signs"
+        },
+        {
+          "id": "psychiatric-tech-wrist-restraints",
+          "label": "Wrist Restraints"
+        }
+      ]
+    },
+    {
+      "title": "Eating Disorders",
+      "skills": [
+        {
+          "id": "psychiatric-tech-anorexia-nervosa",
+          "label": "Anorexia Nervosa"
+        },
+        {
+          "id": "psychiatric-tech-bulimia-nervosa",
+          "label": "Bulimia Nervosa"
+        },
+        {
+          "id": "psychiatric-tech-obesity",
+          "label": "Obesity"
+        },
+        {
+          "id": "psychiatric-tech-interventions-therapies",
+          "label": "Interventions/Therapies"
+        },
+        {
+          "id": "psychiatric-tech-assultive-behavior",
+          "label": "Assultive Behavior"
+        }
+      ]
+    },
+    {
+      "title": "Care of Psychiatric Disorders",
+      "skills": [
+        {
+          "id": "psychiatric-tech-anxiety-disorders",
+          "label": "Anxiety Disorders"
+        },
+        {
+          "id": "psychiatric-tech-bipolar-disorder",
+          "label": "Bipolar Disorder"
+        },
+        {
+          "id": "psychiatric-tech-catatonic-psychotic-disorder",
+          "label": "Catatonic Psychotic Disorder"
+        },
+        {
+          "id": "psychiatric-tech-delusional-disorders",
+          "label": "Delusional Disorders"
+        },
+        {
+          "id": "psychiatric-tech-depression",
+          "label": "Depression"
+        },
+        {
+          "id": "psychiatric-tech-dissociative-identity-disorder",
+          "label": "Dissociative Identity Disorder"
+        },
+        {
+          "id": "psychiatric-tech-hallucinations",
+          "label": "Hallucinations"
+        },
+        {
+          "id": "psychiatric-tech-obsessive-compulsive-disorder",
+          "label": "Obsessive/Compulsive Disorder"
+        },
+        {
+          "id": "psychiatric-tech-panic-attacks",
+          "label": "Panic Attacks"
+        },
+        {
+          "id": "psychiatric-tech-paranoid-psychotic-disorder",
+          "label": "Paranoid Psychotic Disorder"
+        },
+        {
+          "id": "psychiatric-tech-phobias",
+          "label": "Phobias"
+        },
+        {
+          "id": "psychiatric-tech-schizophrenia",
+          "label": "Schizophrenia"
+        },
+        {
+          "id": "psychiatric-tech-suicidal-ideation-attempts",
+          "label": "Suicidal Ideation/Attempts"
+        }
+      ]
+    },
+    {
+      "title": "Assist with Psychotherapy",
+      "skills": [
+        {
+          "id": "psychiatric-tech-behavioral",
+          "label": "Behavioral"
+        },
+        {
+          "id": "psychiatric-tech-couple-family",
+          "label": "Couple/Family"
+        },
+        {
+          "id": "psychiatric-tech-group",
+          "label": "Group"
+        },
+        {
+          "id": "psychiatric-tech-individual",
+          "label": "Individual"
+        }
+      ]
+    },
+    {
+      "title": "Personality Disorders",
+      "skills": [
+        {
+          "id": "psychiatric-tech-cluster-a-paranoid-schizoid",
+          "label": "Cluster A-Paranoid/Schizoid"
+        },
+        {
+          "id": "psychiatric-tech-cluster-b-antisocial-borderline",
+          "label": "Cluster B-Antisocial/Borderline"
+        },
+        {
+          "id": "psychiatric-tech-cluster-c-anxious-fearful",
+          "label": "Cluster C-Anxious/Fearful"
+        }
+      ]
+    },
+    {
+      "title": "Cognitive Disorders",
+      "skills": [
+        {
+          "id": "psychiatric-tech-alzheimer-s-dementia",
+          "label": "Alzheimer's (Dementia)"
+        },
+        {
+          "id": "psychiatric-tech-amnestic-disorders",
+          "label": "Amnestic Disorders"
+        },
+        {
+          "id": "psychiatric-tech-delirium",
+          "label": "Delirium"
+        },
+        {
+          "id": "psychiatric-tech-dementia",
+          "label": "Dementia"
+        }
+      ]
+    },
+    {
+      "title": "Certified \"Management of Assultive Behavior\"",
+      "skills": [
+        {
+          "id": "psychiatric-tech-crisis-intervention",
+          "label": "Crisis Intervention"
+        },
+        {
+          "id": "psychiatric-tech-drug-alcohol-education",
+          "label": "Drug & Alcohol Education"
+        },
+        {
+          "id": "psychiatric-tech-education-or-vocational-training",
+          "label": "Education or Vocational Training"
+        },
+        {
+          "id": "psychiatric-tech-teach-independent-living-skills",
+          "label": "Teach Independent Living Skills"
+        },
+        {
+          "id": "psychiatric-tech-therapeutic-milieu",
+          "label": "Therapeutic Milieu"
+        }
+      ]
+    },
+    {
+      "title": "Assist with Alternative Therapies:",
+      "skills": [
+        {
+          "id": "psychiatric-tech-biofeedback",
+          "label": "Biofeedback"
+        },
+        {
+          "id": "psychiatric-tech-electroconvulsive-therapy",
+          "label": "ElectroConvulsive Therapy"
+        },
+        {
+          "id": "psychiatric-tech-expressive-therapy-art-movement",
+          "label": "Expressive Therapy (Art, Movement)"
+        },
+        {
+          "id": "psychiatric-tech-guided-imagery",
+          "label": "Guided Imagery"
+        },
+        {
+          "id": "psychiatric-tech-massage-therapy",
+          "label": "Massage Therapy"
+        },
+        {
+          "id": "psychiatric-tech-mediation",
+          "label": "Mediation"
+        },
+        {
+          "id": "psychiatric-tech-recreational-therapy",
+          "label": "Recreational Therapy"
+        },
+        {
+          "id": "psychiatric-tech-therapeutic-touch",
+          "label": "Therapeutic Touch"
+        }
+      ]
+    },
+    {
+      "title": "Meds/IV Therapy",
+      "skills": [
+        {
+          "id": "psychiatric-tech-administer-im-sq-meds",
+          "label": "Administer IM & SQ Meds"
+        },
+        {
+          "id": "psychiatric-tech-administer-po-medications",
+          "label": "Administer PO Medications"
+        },
+        {
+          "id": "psychiatric-tech-administer-topical-medications",
+          "label": "Administer Topical Medications"
+        },
+        {
+          "id": "psychiatric-tech-identify-appropriate-level-of-care",
+          "label": "Identify Appropriate Level of Care"
+        },
+        {
+          "id": "psychiatric-tech-discontinue-peripheral-iv-s",
+          "label": "Discontinue Peripheral IV's"
+        },
+        {
+          "id": "psychiatric-tech-pain-assessment-management",
+          "label": "Pain Assessment/Management"
+        }
+      ]
+    },
+    {
+      "title": "Substance-Related Disorders:",
+      "skills": [
+        {
+          "id": "psychiatric-tech-adhd",
+          "label": "ADHD"
+        },
+        {
+          "id": "psychiatric-tech-alcohol-related",
+          "label": "Alcohol-Related"
+        },
+        {
+          "id": "psychiatric-tech-developemntal-autistic-disorders",
+          "label": "Developemntal/Autistic Disorders"
+        },
+        {
+          "id": "psychiatric-tech-drug-related",
+          "label": "Drug-Related"
+        },
+        {
+          "id": "psychiatric-tech-mental-retardation",
+          "label": "Mental Retardation"
+        },
+        {
+          "id": "psychiatric-tech-post-traumatic-stress-disorder",
+          "label": "Post Traumatic Stress Disorder"
+        },
+        {
+          "id": "psychiatric-tech-sexual-abuse-assault",
+          "label": "Sexual Abuse/Assault"
+        },
+        {
+          "id": "psychiatric-tech-sexual-disorders",
+          "label": "Sexual Disorders"
+        },
+        {
+          "id": "psychiatric-tech-somatoform-disorders-pain-etc",
+          "label": "Somatoform Disorders (Pain etc.)"
+        },
+        {
+          "id": "psychiatric-tech-survivor-of-abuse-violence",
+          "label": "Survivor of Abuse/Violence"
+        }
+      ]
+    },
+    {
+      "title": "Psychotropic Agents:",
+      "skills": [
+        {
+          "id": "psychiatric-tech-antianxiety-agents",
+          "label": "Antianxiety Agents"
+        },
+        {
+          "id": "psychiatric-tech-anticholinergics-antiparkinsons",
+          "label": "Anticholinergics/Antiparkinsons"
+        },
+        {
+          "id": "psychiatric-tech-anticonvulsants",
+          "label": "Anticonvulsants"
+        },
+        {
+          "id": "psychiatric-tech-antidepressants-mood-elevators",
+          "label": "Antidepressants/Mood Elevators"
+        },
+        {
+          "id": "psychiatric-tech-antimanic-agents",
+          "label": "Antimanic Agents"
+        },
+        {
+          "id": "psychiatric-tech-antipsychotic-agents",
+          "label": "Antipsychotic Agents"
+        },
+        {
+          "id": "psychiatric-tech-hypnotics",
+          "label": "Hypnotics"
+        },
+        {
+          "id": "psychiatric-tech-management-of-med-side-effects",
+          "label": "Management of Med Side Effects"
+        },
+        {
+          "id": "psychiatric-tech-recognition-of-med-side-effects",
+          "label": "Recognition of Med Side Effects"
+        }
+      ]
+    },
+    {
+      "title": "PROFICIENCY SCALE",
+      "skills": [
+        {
+          "id": "psychiatric-tech-newborn-birth-30-days",
+          "label": "Newborn (birth-30 days)"
+        },
+        {
+          "id": "psychiatric-tech-infant-30-days-1-yrs",
+          "label": "Infant (30 days-1 yrs)"
+        },
+        {
+          "id": "psychiatric-tech-toddler-1-3-yrs",
+          "label": "Toddler (1-3 yrs)"
+        },
+        {
+          "id": "psychiatric-tech-preschooler-3-5-yrs",
+          "label": "Preschooler (3-5 yrs)"
+        },
+        {
+          "id": "psychiatric-tech-school-age-5-12-yrs",
+          "label": "School Age (5-12 yrs)"
+        },
+        {
+          "id": "psychiatric-tech-adolescents-12-18-yrs",
+          "label": "Adolescents (12-18 yrs)"
+        },
+        {
+          "id": "psychiatric-tech-young-adults-18-39-yrs",
+          "label": "Young Adults (18-39 yrs)"
+        },
+        {
+          "id": "psychiatric-tech-middle-adults-39-64-yrs",
+          "label": "Middle Adults (39-64 yrs)"
+        },
+        {
+          "id": "psychiatric-tech-older-adults-64-yrs",
+          "label": "Older Adults (64 yrs +)"
+        }
+      ]
+    }
+  ]
+}

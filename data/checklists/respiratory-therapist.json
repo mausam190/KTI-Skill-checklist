@@ -1,0 +1,700 @@
+{
+  "id": "respiratory-therapist",
+  "slug": "respiratory-therapist",
+  "title": "RESPIRATORY THERAPIST",
+  "category": "Therapist",
+  "description": "Skills checklist covering RESPIRATORY THERAPIST.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "General Skills",
+      "skills": [
+        {
+          "id": "respiratory-therapist-care-of-patient-in-restraints",
+          "label": "Care of Patient in Restraints"
+        },
+        {
+          "id": "respiratory-therapist-electronic-documentation",
+          "label": "Electronic Documentation"
+        },
+        {
+          "id": "respiratory-therapist-isolation-precautions",
+          "label": "Isolation Precautions"
+        },
+        {
+          "id": "respiratory-therapist-medicare-documentation",
+          "label": "Medicare Documentation"
+        },
+        {
+          "id": "respiratory-therapist-patient-family-education",
+          "label": "Patient/Family Education"
+        },
+        {
+          "id": "respiratory-therapist-written-documentation",
+          "label": "Written Documentation"
+        }
+      ]
+    },
+    {
+      "title": "Care of Patients With",
+      "skills": [
+        {
+          "id": "respiratory-therapist-acute-chronic-bronchitis",
+          "label": "Acute/Chronic Bronchitis"
+        },
+        {
+          "id": "respiratory-therapist-ards",
+          "label": "ARDS"
+        },
+        {
+          "id": "respiratory-therapist-aspiration-pneumonia",
+          "label": "Aspiration Pneumonia"
+        },
+        {
+          "id": "respiratory-therapist-asthma",
+          "label": "Asthma"
+        },
+        {
+          "id": "respiratory-therapist-atelectasis",
+          "label": "Atelectasis"
+        },
+        {
+          "id": "respiratory-therapist-bacterial-viral-pneumonia",
+          "label": "Bacterial/Viral Pneumonia"
+        },
+        {
+          "id": "respiratory-therapist-bronchiectasis",
+          "label": "Bronchiectasis"
+        },
+        {
+          "id": "respiratory-therapist-broncho-pulmonary-dysplasia",
+          "label": "Broncho-Pulmonary Dysplasia"
+        },
+        {
+          "id": "respiratory-therapist-cardiac-surgery",
+          "label": "Cardiac Surgery"
+        },
+        {
+          "id": "respiratory-therapist-congestive-heart-failure",
+          "label": "Congestive Heart Failure"
+        },
+        {
+          "id": "respiratory-therapist-croup",
+          "label": "Croup"
+        },
+        {
+          "id": "respiratory-therapist-cystic-fibrosis",
+          "label": "Cystic Fibrosis"
+        },
+        {
+          "id": "respiratory-therapist-diabetic-ketoacidosis",
+          "label": "Diabetic Ketoacidosis"
+        },
+        {
+          "id": "respiratory-therapist-emphysema",
+          "label": "Emphysema"
+        },
+        {
+          "id": "respiratory-therapist-epiglottitis",
+          "label": "Epiglottitis"
+        },
+        {
+          "id": "respiratory-therapist-failure-to-thrive",
+          "label": "Failure to Thrive"
+        },
+        {
+          "id": "respiratory-therapist-fem-pop-bypass",
+          "label": "Fem-pop Bypass"
+        },
+        {
+          "id": "respiratory-therapist-gullian-barre",
+          "label": "Gullian Barre"
+        },
+        {
+          "id": "respiratory-therapist-hayaline-membrane-disease-hmd-irds",
+          "label": "Hayaline Membrane Disease (HMD/IRDS)"
+        },
+        {
+          "id": "respiratory-therapist-lung-cancer",
+          "label": "Lung Cancer"
+        },
+        {
+          "id": "respiratory-therapist-meconium-aspiration",
+          "label": "Meconium Aspiration"
+        },
+        {
+          "id": "respiratory-therapist-myasthenia-gravis",
+          "label": "Myasthenia Gravis"
+        },
+        {
+          "id": "respiratory-therapist-myesthena-gravis",
+          "label": "Myesthena Gravis"
+        },
+        {
+          "id": "respiratory-therapist-myocardial-infarction",
+          "label": "Myocardial Infarction"
+        },
+        {
+          "id": "respiratory-therapist-near-drowning",
+          "label": "Near Drowning"
+        },
+        {
+          "id": "respiratory-therapist-neonatal-pneumonia",
+          "label": "Neonatal Pneumonia"
+        },
+        {
+          "id": "respiratory-therapist-open-hearts",
+          "label": "Open Hearts"
+        },
+        {
+          "id": "respiratory-therapist-pacemakers",
+          "label": "Pacemakers"
+        },
+        {
+          "id": "respiratory-therapist-persistant-fetal-circulation",
+          "label": "Persistant Fetal Circulation"
+        },
+        {
+          "id": "respiratory-therapist-pulmonary-interstitial-emphysema-pie",
+          "label": "Pulmonary Interstitial Emphysema (PIE)"
+        },
+        {
+          "id": "respiratory-therapist-pleural-effusion",
+          "label": "Pleural Effusion"
+        },
+        {
+          "id": "respiratory-therapist-pulmonary-edema",
+          "label": "Pulmonary Edema"
+        },
+        {
+          "id": "respiratory-therapist-pulmonary-embolism",
+          "label": "Pulmonary Embolism"
+        },
+        {
+          "id": "respiratory-therapist-respiratory-failure",
+          "label": "Respiratory Failure"
+        },
+        {
+          "id": "respiratory-therapist-respiratory-syncytial-virus",
+          "label": "Respiratory Syncytial Virus"
+        },
+        {
+          "id": "respiratory-therapist-respiratory-distress-syndrome",
+          "label": "Respiratory Distress Syndrome"
+        },
+        {
+          "id": "respiratory-therapist-respiratory-distress-syndrome-4399d89c0e",
+          "label": "Respiratory Distress Syndrome"
+        },
+        {
+          "id": "respiratory-therapist-tracheo-esophageal-fistula",
+          "label": "Tracheo-Esophageal Fistula"
+        },
+        {
+          "id": "respiratory-therapist-transient-tachpnea",
+          "label": "Transient Tachpnea"
+        },
+        {
+          "id": "respiratory-therapist-thoracotomies",
+          "label": "Thoracotomies"
+        },
+        {
+          "id": "respiratory-therapist-tuberculosis",
+          "label": "Tuberculosis"
+        }
+      ]
+    },
+    {
+      "title": "Therapy and Procedures",
+      "skills": [
+        {
+          "id": "respiratory-therapist-apnea-monitor",
+          "label": "Apnea Monitor"
+        },
+        {
+          "id": "respiratory-therapist-assessment-of-breath-sounds",
+          "label": "Assessment of Breath Sounds"
+        },
+        {
+          "id": "respiratory-therapist-carbogen-delivery",
+          "label": "Carbogen Delivery"
+        },
+        {
+          "id": "respiratory-therapist-diaphragmatic-breathing",
+          "label": "Diaphragmatic Breathing"
+        },
+        {
+          "id": "respiratory-therapist-disinfection-and-sterilization",
+          "label": "Disinfection and Sterilization"
+        },
+        {
+          "id": "respiratory-therapist-end-tidal-co2-monitoring",
+          "label": "End-Tidal CO2 Monitoring"
+        },
+        {
+          "id": "respiratory-therapist-nasal-oral-airway-placement",
+          "label": "Nasal-Oral Airway Placement"
+        },
+        {
+          "id": "respiratory-therapist-oximetry",
+          "label": "Oximetry"
+        },
+        {
+          "id": "respiratory-therapist-pursed-lip-breathing",
+          "label": "Pursed Lip Breathing"
+        },
+        {
+          "id": "respiratory-therapist-transcutaneous-monitoring",
+          "label": "Transcutaneous Monitoring"
+        },
+        {
+          "id": "respiratory-therapist-acapella",
+          "label": "Acapella"
+        },
+        {
+          "id": "respiratory-therapist-aerosol-set-up-mask-trach",
+          "label": "Aerosol Set Up/Mask/Trach"
+        },
+        {
+          "id": "respiratory-therapist-analyze-oxygen",
+          "label": "Analyze Oxygen"
+        },
+        {
+          "id": "respiratory-therapist-bipap-nasal-mask",
+          "label": "BiPAP Nasal/Mask"
+        },
+        {
+          "id": "respiratory-therapist-bronchial-hygiene-therapy",
+          "label": "Bronchial Hygiene Therapy"
+        },
+        {
+          "id": "respiratory-therapist-chest-physical-therapy-postural-drainage",
+          "label": "Chest Physical Therapy/Postural Drainage"
+        },
+        {
+          "id": "respiratory-therapist-cpap-nasal-mask",
+          "label": "CPAP Nasal/Mask"
+        },
+        {
+          "id": "respiratory-therapist-continuous-medication-nebulizer",
+          "label": "Continuous Medication Nebulizer"
+        },
+        {
+          "id": "respiratory-therapist-cough-assisted-machine",
+          "label": "Cough Assisted machine"
+        },
+        {
+          "id": "respiratory-therapist-croup-tent-set-up",
+          "label": "Croup Tent Set Up"
+        },
+        {
+          "id": "respiratory-therapist-ezpap-expansion-therapy",
+          "label": "EzPAP Expansion Therapy"
+        },
+        {
+          "id": "respiratory-therapist-flutter-valve-therapy",
+          "label": "Flutter Valve Therapy"
+        },
+        {
+          "id": "respiratory-therapist-hand-held-nebulizer",
+          "label": "Hand Held Nebulizer"
+        },
+        {
+          "id": "respiratory-therapist-heated-aerosol-mask-trach-collar",
+          "label": "Heated Aerosol Mask/Trach Collar"
+        },
+        {
+          "id": "respiratory-therapist-heliox-delivery",
+          "label": "Heliox Delivery"
+        },
+        {
+          "id": "respiratory-therapist-incentive-spirometry-is",
+          "label": "Incentive Spirometry (IS)"
+        },
+        {
+          "id": "respiratory-therapist-infant-hood-set-up",
+          "label": "Infant Hood Set Up"
+        },
+        {
+          "id": "respiratory-therapist-intrapulmonary-percussive-ventilation-ipv",
+          "label": "Intrapulmonary Percussive Ventilation (IPV)"
+        },
+        {
+          "id": "respiratory-therapist-metered-dose-inhaler",
+          "label": "Metered Dose Inhaler"
+        },
+        {
+          "id": "respiratory-therapist-nasal-cannula",
+          "label": "Nasal Cannula"
+        },
+        {
+          "id": "respiratory-therapist-nitric-oxide-delivery",
+          "label": "Nitric Oxide Delivery"
+        },
+        {
+          "id": "respiratory-therapist-oxgen-tank-set-up-change-tank",
+          "label": "Oxgen Tank Set Up/Change Tank"
+        },
+        {
+          "id": "respiratory-therapist-partial-rebreather-non-rebreather-mask",
+          "label": "Partial Rebreather/Non-Rebreather Mask"
+        },
+        {
+          "id": "respiratory-therapist-pep-mask-pep-valve-therapy",
+          "label": "PEP Mask/PEP Valve Therapy"
+        },
+        {
+          "id": "respiratory-therapist-positive-pressure-breathing-ippb",
+          "label": "Positive Pressure Breathing (IPPB)"
+        },
+        {
+          "id": "respiratory-therapist-simple-mask",
+          "label": "Simple Mask"
+        },
+        {
+          "id": "respiratory-therapist-splint-cough",
+          "label": "Splint Cough"
+        },
+        {
+          "id": "respiratory-therapist-sputum-induction",
+          "label": "Sputum Induction"
+        },
+        {
+          "id": "respiratory-therapist-venturi-mask",
+          "label": "Venturi Mask"
+        },
+        {
+          "id": "respiratory-therapist-vest-airway-clearance",
+          "label": "Vest Airway Clearance"
+        },
+        {
+          "id": "respiratory-therapist-abg-interpretation-analyzer",
+          "label": "ABG Interpretation/Analyzer"
+        },
+        {
+          "id": "respiratory-therapist-airway-pressure-release-ventilation-arpv",
+          "label": "Airway Pressure Release Ventilation (ARPV)"
+        },
+        {
+          "id": "respiratory-therapist-allen-test",
+          "label": "Allen Test"
+        },
+        {
+          "id": "respiratory-therapist-arterial-blood-gas-analysis",
+          "label": "Arterial Blood Gas Analysis"
+        },
+        {
+          "id": "respiratory-therapist-arterial-line-insertion",
+          "label": "Arterial Line Insertion"
+        },
+        {
+          "id": "respiratory-therapist-arterial-line-maintenance",
+          "label": "Arterial Line Maintenance"
+        },
+        {
+          "id": "respiratory-therapist-bronchoscopies-assist",
+          "label": "Bronchoscopies/Assist"
+        },
+        {
+          "id": "respiratory-therapist-change-clean-trach-tubes",
+          "label": "Change, Clean Trach Tubes"
+        },
+        {
+          "id": "respiratory-therapist-check-intracuff-pressures",
+          "label": "Check Intracuff Pressures"
+        },
+        {
+          "id": "respiratory-therapist-continuous-positive-airway-pressure-cpap",
+          "label": "Continuous Positive Airway Pressure (CPAP)"
+        },
+        {
+          "id": "respiratory-therapist-endotracheal",
+          "label": "Endotracheal"
+        },
+        {
+          "id": "respiratory-therapist-extubations",
+          "label": "Extubations"
+        },
+        {
+          "id": "respiratory-therapist-perform-independently",
+          "label": "Perform Independently"
+        },
+        {
+          "id": "respiratory-therapist-assist-only",
+          "label": "Assist Only"
+        },
+        {
+          "id": "respiratory-therapist-femoral-artery",
+          "label": "Femoral Artery"
+        },
+        {
+          "id": "respiratory-therapist-flow-volume-pressure-waveform-interpretation",
+          "label": "Flow/Volume/Pressure Waveform Interpretation"
+        },
+        {
+          "id": "respiratory-therapist-high-frequency-ventilator",
+          "label": "High Frequency Ventilator"
+        },
+        {
+          "id": "respiratory-therapist-independent-sychronous-lung-ventilation",
+          "label": "Independent Sychronous Lung Ventilation"
+        },
+        {
+          "id": "respiratory-therapist-inhaler-reservoirs",
+          "label": "Inhaler Reservoirs"
+        },
+        {
+          "id": "respiratory-therapist-intra-aortic-balloon-pump-iabp",
+          "label": "Intra Aortic Balloon Pump (IABP)"
+        },
+        {
+          "id": "respiratory-therapist-intubations",
+          "label": "Intubations"
+        },
+        {
+          "id": "respiratory-therapist-perform-independently-8c8ad0c6ef",
+          "label": "Perform Independently"
+        },
+        {
+          "id": "respiratory-therapist-assist-only-e599803872",
+          "label": "Assist Only"
+        },
+        {
+          "id": "respiratory-therapist-inverse-ratio-ventilation",
+          "label": "Inverse Ratio Ventilation"
+        },
+        {
+          "id": "respiratory-therapist-nasotracheal",
+          "label": "Nasotracheal"
+        },
+        {
+          "id": "respiratory-therapist-negative-inspiratory-force",
+          "label": "Negative Inspiratory Force"
+        },
+        {
+          "id": "respiratory-therapist-peak-flow-rat-monitoring",
+          "label": "Peak Flow Rat Monitoring"
+        },
+        {
+          "id": "respiratory-therapist-positive-end-expiratory-pressure-peep",
+          "label": "Positive End Expiratory Pressure (PEEP)"
+        },
+        {
+          "id": "respiratory-therapist-pressure-assist-control",
+          "label": "Pressure Assist/Control"
+        },
+        {
+          "id": "respiratory-therapist-pressure-regulated-volume-control-prvc",
+          "label": "Pressure Regulated Volume Control (PRVC)"
+        },
+        {
+          "id": "respiratory-therapist-pressure-support-ventilation-psv",
+          "label": "Pressure Support Ventilation (PSV)"
+        },
+        {
+          "id": "respiratory-therapist-pulmonary-function-testing",
+          "label": "Pulmonary Function Testing"
+        },
+        {
+          "id": "respiratory-therapist-pulmonary-stress-testing",
+          "label": "Pulmonary Stress Testing"
+        },
+        {
+          "id": "respiratory-therapist-radial-brachial-artery",
+          "label": "Radial/Brachial Artery"
+        },
+        {
+          "id": "respiratory-therapist-intermittent-mandatory-ventilation-imv",
+          "label": "Intermittent Mandatory Ventilation (IMV)"
+        },
+        {
+          "id": "respiratory-therapist-inverse-ratio-ventilation-0dc0ae607a",
+          "label": "Inverse Ratio Ventilation"
+        },
+        {
+          "id": "respiratory-therapist-pressure-release-modes-techniques",
+          "label": "Pressure Release Modes/Techniques"
+        },
+        {
+          "id": "respiratory-therapist-suctioning",
+          "label": "Suctioning"
+        },
+        {
+          "id": "respiratory-therapist-synchronized-intermittent-mandatory-ventilation-simv",
+          "label": "Synchronized Intermittent Mandatory Ventilation (SIMV)"
+        },
+        {
+          "id": "respiratory-therapist-ventilate-patient-with-manual-resuscitator",
+          "label": "Ventilate Patient with Manual Resuscitator"
+        },
+        {
+          "id": "respiratory-therapist-ventilator-modes",
+          "label": "Ventilator Modes"
+        },
+        {
+          "id": "respiratory-therapist-ventilator-set-up-on-tanks",
+          "label": "Ventilator Set Up/On Tanks"
+        },
+        {
+          "id": "respiratory-therapist-volume-assist-control",
+          "label": "Volume Assist/Control"
+        },
+        {
+          "id": "respiratory-therapist-other",
+          "label": "Other:"
+        }
+      ]
+    },
+    {
+      "title": "Settings",
+      "skills": [
+        {
+          "id": "respiratory-therapist-acute-care",
+          "label": "Acute Care"
+        },
+        {
+          "id": "respiratory-therapist-adult-critical-care-unit",
+          "label": "Adult Critical Care Unit"
+        },
+        {
+          "id": "respiratory-therapist-burn-icu",
+          "label": "Burn ICU"
+        },
+        {
+          "id": "respiratory-therapist-emergency-room",
+          "label": "Emergency Room"
+        },
+        {
+          "id": "respiratory-therapist-home-care",
+          "label": "Home Care"
+        },
+        {
+          "id": "respiratory-therapist-medical-surgical-general-floor-care",
+          "label": "Medical/Surgical General Floor Care"
+        },
+        {
+          "id": "respiratory-therapist-neonatal-icu-level-ii",
+          "label": "Neonatal ICU Level II"
+        },
+        {
+          "id": "respiratory-therapist-neonatal-icu-level-iii",
+          "label": "Neonatal ICU Level III"
+        },
+        {
+          "id": "respiratory-therapist-pediatric-general-floor-care",
+          "label": "Pediatric General Floor Care"
+        },
+        {
+          "id": "respiratory-therapist-pediatric-icu",
+          "label": "Pediatric ICU"
+        },
+        {
+          "id": "respiratory-therapist-pediatric-icu-level-ii",
+          "label": "Pediatric ICU Level II"
+        },
+        {
+          "id": "respiratory-therapist-pediatric-icu-level-iii",
+          "label": "Pediatric ICU Level III"
+        },
+        {
+          "id": "respiratory-therapist-pulmonary-rehabilitation",
+          "label": "Pulmonary Rehabilitation"
+        },
+        {
+          "id": "respiratory-therapist-pulmonary-function-lab",
+          "label": "Pulmonary Function Lab"
+        },
+        {
+          "id": "respiratory-therapist-skilled-nursing",
+          "label": "Skilled Nursing"
+        },
+        {
+          "id": "respiratory-therapist-sleep-lab",
+          "label": "Sleep Lab"
+        },
+        {
+          "id": "respiratory-therapist-transplant",
+          "label": "Transplant"
+        },
+        {
+          "id": "respiratory-therapist-transports",
+          "label": "Transports"
+        }
+      ]
+    },
+    {
+      "title": "Equipment",
+      "skills": [
+        {
+          "id": "respiratory-therapist-bird-avea",
+          "label": "Bird/Avea"
+        },
+        {
+          "id": "respiratory-therapist-drager",
+          "label": "Drager"
+        },
+        {
+          "id": "respiratory-therapist-puritan-bennett",
+          "label": "Puritan-Bennett"
+        },
+        {
+          "id": "respiratory-therapist-sechrist-infant-star",
+          "label": "Sechrist-Infant Star"
+        },
+        {
+          "id": "respiratory-therapist-servo",
+          "label": "Servo"
+        },
+        {
+          "id": "respiratory-therapist-siemens",
+          "label": "Siemens"
+        },
+        {
+          "id": "respiratory-therapist-sims",
+          "label": "SIMS"
+        }
+      ]
+    },
+    {
+      "title": "Age",
+      "skills": [
+        {
+          "id": "respiratory-therapist-newborn-birth-30-days",
+          "label": "Newborn (birth – 30 days)"
+        },
+        {
+          "id": "respiratory-therapist-infant-30-days-1-year",
+          "label": "Infant (30 days – 1 year)"
+        },
+        {
+          "id": "respiratory-therapist-toddler-1-3-years",
+          "label": "Toddler (1 – 3 years)"
+        },
+        {
+          "id": "respiratory-therapist-preschooler-3-5-years",
+          "label": "Preschooler (3 – 5 years)"
+        },
+        {
+          "id": "respiratory-therapist-school-age-5-12-years",
+          "label": "School Age (5 – 12 years)"
+        },
+        {
+          "id": "respiratory-therapist-adolescents-12-18-years",
+          "label": "Adolescents (12 – 18 years)"
+        },
+        {
+          "id": "respiratory-therapist-young-adults-18-39-years",
+          "label": "Young Adults (18 – 39 years)"
+        },
+        {
+          "id": "respiratory-therapist-middle-adults-39-64-years",
+          "label": "Middle Adults (39 – 64 years)"
+        },
+        {
+          "id": "respiratory-therapist-older-adults-64-years",
+          "label": "Older Adults (64+ years)"
+        }
+      ]
+    }
+  ]
+}

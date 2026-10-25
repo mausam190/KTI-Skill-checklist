@@ -1,0 +1,582 @@
+{
+  "id": "pt-self-assessment",
+  "slug": "pt-self-assessment",
+  "title": "Physical Therapy",
+  "category": "Therapist",
+  "description": "Skills checklist covering Physical Therapy.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "Work Settings",
+      "skills": [
+        {
+          "id": "pt-self-assessment-adult-adult-icu",
+          "label": "Adult/adult ICU"
+        },
+        {
+          "id": "pt-self-assessment-children-s-hospital",
+          "label": "Children’s hospital"
+        },
+        {
+          "id": "pt-self-assessment-general-acute-care",
+          "label": "General acute care"
+        },
+        {
+          "id": "pt-self-assessment-home-health-care",
+          "label": "Home health care"
+        },
+        {
+          "id": "pt-self-assessment-outpatient-neuro",
+          "label": "Outpatient neuro"
+        },
+        {
+          "id": "pt-self-assessment-outpatient-ortho",
+          "label": "Outpatient ortho"
+        },
+        {
+          "id": "pt-self-assessment-pediatrics-picu",
+          "label": "Pediatrics/PICU"
+        },
+        {
+          "id": "pt-self-assessment-psychiatric-hospital",
+          "label": "Psychiatric hospital"
+        },
+        {
+          "id": "pt-self-assessment-rehabilitation-hospital",
+          "label": "Rehabilitation hospital"
+        },
+        {
+          "id": "pt-self-assessment-school-setting",
+          "label": "School setting"
+        },
+        {
+          "id": "pt-self-assessment-early-intervention",
+          "label": "Early intervention"
+        },
+        {
+          "id": "pt-self-assessment-skilled-care-facility",
+          "label": "Skilled care facility"
+        },
+        {
+          "id": "pt-self-assessment-subacute",
+          "label": "Subacute"
+        }
+      ]
+    },
+    {
+      "title": "Orthopedics",
+      "skills": [
+        {
+          "id": "pt-self-assessment-upper-extremities",
+          "label": "Upper extremities"
+        },
+        {
+          "id": "pt-self-assessment-arthritis-programs",
+          "label": "Arthritis programs"
+        },
+        {
+          "id": "pt-self-assessment-back-syndrome",
+          "label": "Back syndrome"
+        },
+        {
+          "id": "pt-self-assessment-cervical-injuries",
+          "label": "Cervical injuries"
+        },
+        {
+          "id": "pt-self-assessment-chronic-fatigue-syndrome",
+          "label": "Chronic fatigue syndrome"
+        },
+        {
+          "id": "pt-self-assessment-fibromyalgia",
+          "label": "Fibromyalgia"
+        },
+        {
+          "id": "pt-self-assessment-halo-traction",
+          "label": "Halo traction"
+        },
+        {
+          "id": "pt-self-assessment-hand-injury",
+          "label": "Hand injury"
+        },
+        {
+          "id": "pt-self-assessment-hip-fracture",
+          "label": "Hip fracture"
+        },
+        {
+          "id": "pt-self-assessment-kyphoplasty",
+          "label": "Kyphoplasty"
+        }
+      ]
+    },
+    {
+      "title": "Orthopedics - cont.",
+      "skills": [
+        {
+          "id": "pt-self-assessment-manual-therapy",
+          "label": "Manual therapy"
+        },
+        {
+          "id": "pt-self-assessment-mobilization-techniques",
+          "label": "Mobilization techniques"
+        },
+        {
+          "id": "pt-self-assessment-pelvic-fracture",
+          "label": "Pelvic fracture"
+        },
+        {
+          "id": "pt-self-assessment-postpolio-syndrome",
+          "label": "Postpolio syndrome"
+        },
+        {
+          "id": "pt-self-assessment-shoulder-injuries",
+          "label": "Shoulder injuries"
+        },
+        {
+          "id": "pt-self-assessment-tmj-dysfunction",
+          "label": "TMJ dysfunction"
+        },
+        {
+          "id": "pt-self-assessment-total-hip-total-knee",
+          "label": "Total hip/total knee"
+        },
+        {
+          "id": "pt-self-assessment-total-joint-replacement",
+          "label": "Total joint replacement"
+        },
+        {
+          "id": "pt-self-assessment-total-shoulder-cpm",
+          "label": "Total shoulder/CPM"
+        }
+      ]
+    },
+    {
+      "title": "Neurologic",
+      "skills": [
+        {
+          "id": "pt-self-assessment-als",
+          "label": "ALS"
+        },
+        {
+          "id": "pt-self-assessment-brain-tumors",
+          "label": "Brain tumors"
+        },
+        {
+          "id": "pt-self-assessment-cerebral-palsy",
+          "label": "Cerebral palsy"
+        },
+        {
+          "id": "pt-self-assessment-multiple-sclerosis",
+          "label": "Multiple sclerosis"
+        },
+        {
+          "id": "pt-self-assessment-muscular-dystrophy",
+          "label": "Muscular dystrophy"
+        },
+        {
+          "id": "pt-self-assessment-polio-post-polio-syndrome",
+          "label": "Polio/post polio syndrome"
+        },
+        {
+          "id": "pt-self-assessment-spinal-cord-injury",
+          "label": "Spinal cord injury"
+        },
+        {
+          "id": "pt-self-assessment-adaptive-equipment",
+          "label": "Adaptive equipment"
+        },
+        {
+          "id": "pt-self-assessment-functional-splinting",
+          "label": "Functional splinting"
+        },
+        {
+          "id": "pt-self-assessment-neurodevelopmental-testing-ndt",
+          "label": "Neurodevelopmental testing (NDT)"
+        },
+        {
+          "id": "pt-self-assessment-head-trauma",
+          "label": "Head trauma"
+        },
+        {
+          "id": "pt-self-assessment-glasgow-coma-scale",
+          "label": "Glasgow coma scale"
+        },
+        {
+          "id": "pt-self-assessment-stroke-rehabilitation",
+          "label": "Stroke rehabilitation"
+        },
+        {
+          "id": "pt-self-assessment-wheelchair-prescription",
+          "label": "Wheelchair prescription"
+        }
+      ]
+    },
+    {
+      "title": "Pediatrics",
+      "skills": [
+        {
+          "id": "pt-self-assessment-activities-of-daily-living",
+          "label": "Activities of daily living"
+        },
+        {
+          "id": "pt-self-assessment-adaptive",
+          "label": "Adaptive"
+        },
+        {
+          "id": "pt-self-assessment-developmental-disability",
+          "label": "Developmental disability"
+        },
+        {
+          "id": "pt-self-assessment-equipment-assessment",
+          "label": "Equipment assessment"
+        },
+        {
+          "id": "pt-self-assessment-individualized-education-programs",
+          "label": "Individualized education programs"
+        },
+        {
+          "id": "pt-self-assessment-neurodevelopmental-testing-ndt-c6b452074e",
+          "label": "Neurodevelopmental testing (NDT)"
+        },
+        {
+          "id": "pt-self-assessment-orthotics",
+          "label": "Orthotics"
+        },
+        {
+          "id": "pt-self-assessment-sequencing-testing",
+          "label": "Sequencing testing"
+        }
+      ]
+    },
+    {
+      "title": "Sports Medicine",
+      "skills": [
+        {
+          "id": "pt-self-assessment-biodex",
+          "label": "Biodex"
+        },
+        {
+          "id": "pt-self-assessment-bracing-joint",
+          "label": "Bracing/joint"
+        },
+        {
+          "id": "pt-self-assessment-cybex",
+          "label": "Cybex"
+        },
+        {
+          "id": "pt-self-assessment-immobilization",
+          "label": "Immobilization"
+        },
+        {
+          "id": "pt-self-assessment-lido",
+          "label": "Lido"
+        },
+        {
+          "id": "pt-self-assessment-medical-expenses-norwegian",
+          "label": "Medical expenses (Norwegian)"
+        },
+        {
+          "id": "pt-self-assessment-nautilus-eagle",
+          "label": "Nautilus/eagle"
+        },
+        {
+          "id": "pt-self-assessment-orthotron-kinetron",
+          "label": "Orthotron/kinetron"
+        },
+        {
+          "id": "pt-self-assessment-stabilization-techniques",
+          "label": "Stabilization techniques"
+        },
+        {
+          "id": "pt-self-assessment-swiss-ball",
+          "label": "Swiss ball"
+        },
+        {
+          "id": "pt-self-assessment-taping-strapping",
+          "label": "Taping/strapping"
+        }
+      ]
+    },
+    {
+      "title": "Prosthetics/Orthotics",
+      "skills": [
+        {
+          "id": "pt-self-assessment-dynamic-splints",
+          "label": "Dynamic splints"
+        },
+        {
+          "id": "pt-self-assessment-le-prosthetics",
+          "label": "LE prosthetics"
+        },
+        {
+          "id": "pt-self-assessment-protonics",
+          "label": "Protonics"
+        },
+        {
+          "id": "pt-self-assessment-removeable-rigid-dressings",
+          "label": "Removeable rigid dressings"
+        },
+        {
+          "id": "pt-self-assessment-serial-casting",
+          "label": "Serial casting"
+        },
+        {
+          "id": "pt-self-assessment-static-splints",
+          "label": "Static splints"
+        },
+        {
+          "id": "pt-self-assessment-ue-prosthetics",
+          "label": "UE prosthetics"
+        }
+      ]
+    },
+    {
+      "title": "Modalities",
+      "skills": [
+        {
+          "id": "pt-self-assessment-anodyne",
+          "label": "Anodyne"
+        },
+        {
+          "id": "pt-self-assessment-biofeedback",
+          "label": "Biofeedback"
+        },
+        {
+          "id": "pt-self-assessment-edema-massage",
+          "label": "Edema massage"
+        },
+        {
+          "id": "pt-self-assessment-fluidotherapy",
+          "label": "Fluidotherapy"
+        },
+        {
+          "id": "pt-self-assessment-iontophoresis",
+          "label": "Iontophoresis"
+        },
+        {
+          "id": "pt-self-assessment-jobst-compression-pump",
+          "label": "JOBST compression pump"
+        },
+        {
+          "id": "pt-self-assessment-muscle-stimulation",
+          "label": "Muscle stimulation"
+        },
+        {
+          "id": "pt-self-assessment-paraffin-bath",
+          "label": "Paraffin bath"
+        },
+        {
+          "id": "pt-self-assessment-phonophoresis",
+          "label": "Phonophoresis"
+        },
+        {
+          "id": "pt-self-assessment-tens",
+          "label": "TENS"
+        },
+        {
+          "id": "pt-self-assessment-therapeutic-pool",
+          "label": "Therapeutic pool"
+        },
+        {
+          "id": "pt-self-assessment-ultrasound",
+          "label": "Ultrasound"
+        }
+      ]
+    },
+    {
+      "title": "Other",
+      "skills": [
+        {
+          "id": "pt-self-assessment-burn-management",
+          "label": "Burn management"
+        },
+        {
+          "id": "pt-self-assessment-cardiac-rehabilitation",
+          "label": "Cardiac rehabilitation"
+        },
+        {
+          "id": "pt-self-assessment-chest-physical-therapy",
+          "label": "Chest physical therapy"
+        },
+        {
+          "id": "pt-self-assessment-dme-ordering",
+          "label": "DME ordering"
+        },
+        {
+          "id": "pt-self-assessment-fim-scoring",
+          "label": "FIM scoring"
+        },
+        {
+          "id": "pt-self-assessment-job-task-analysis",
+          "label": "Job task analysis"
+        },
+        {
+          "id": "pt-self-assessment-lymphedema-management",
+          "label": "Lymphedema management"
+        },
+        {
+          "id": "pt-self-assessment-oasis-assessment-for-home-care",
+          "label": "OASIS assessment for home care"
+        },
+        {
+          "id": "pt-self-assessment-obstetrics-in-physical-therapy",
+          "label": "Obstetrics in physical therapy"
+        },
+        {
+          "id": "pt-self-assessment-tone-management-spasticity",
+          "label": "Tone management/spasticity"
+        },
+        {
+          "id": "pt-self-assessment-wheelchair-ordering-for-sci-patients",
+          "label": "Wheelchair ordering for SCI patients"
+        },
+        {
+          "id": "pt-self-assessment-work-capacity-evaluation",
+          "label": "Work capacity evaluation"
+        },
+        {
+          "id": "pt-self-assessment-work-hardening",
+          "label": "Work hardening"
+        },
+        {
+          "id": "pt-self-assessment-wound-care",
+          "label": "Wound care"
+        },
+        {
+          "id": "pt-self-assessment-medicare",
+          "label": "Medicare"
+        },
+        {
+          "id": "pt-self-assessment-medicaid",
+          "label": "Medicaid"
+        },
+        {
+          "id": "pt-self-assessment-mds",
+          "label": "MDS"
+        }
+      ]
+    },
+    {
+      "title": "General Skills",
+      "skills": [
+        {
+          "id": "pt-self-assessment-patient-family-teaching",
+          "label": "Patient/family teaching"
+        },
+        {
+          "id": "pt-self-assessment-patients-in-isolation",
+          "label": "Patients in isolation"
+        },
+        {
+          "id": "pt-self-assessment-patients-in-restraints",
+          "label": "Patients in restraints"
+        },
+        {
+          "id": "pt-self-assessment-initial-evaluation",
+          "label": "Initial evaluation"
+        },
+        {
+          "id": "pt-self-assessment-lift-transfer-devices",
+          "label": "Lift/transfer devices"
+        },
+        {
+          "id": "pt-self-assessment-specialty-beds",
+          "label": "Specialty beds"
+        },
+        {
+          "id": "pt-self-assessment-end-of-life-care-palliative-care",
+          "label": "End of life care/palliative care"
+        },
+        {
+          "id": "pt-self-assessment-cerner",
+          "label": "Cerner"
+        },
+        {
+          "id": "pt-self-assessment-epic",
+          "label": "EPIC"
+        },
+        {
+          "id": "pt-self-assessment-mckesson",
+          "label": "McKesson"
+        },
+        {
+          "id": "pt-self-assessment-meditech",
+          "label": "Meditech"
+        },
+        {
+          "id": "pt-self-assessment-accurate-patient-identification",
+          "label": "Accurate patient identification"
+        }
+      ]
+    },
+    {
+      "title": "General Skills - cont.",
+      "skills": [
+        {
+          "id": "pt-self-assessment-pain-assessment-management",
+          "label": "Pain assessment & management"
+        },
+        {
+          "id": "pt-self-assessment-infection-control",
+          "label": "Infection control"
+        },
+        {
+          "id": "pt-self-assessment-universal-precautions",
+          "label": "Universal precautions"
+        },
+        {
+          "id": "pt-self-assessment-care-of-patients-in-isolation",
+          "label": "Care of patients in isolation"
+        },
+        {
+          "id": "pt-self-assessment-minimize-risk-of-falls",
+          "label": "Minimize risk of falls"
+        },
+        {
+          "id": "pt-self-assessment-prevention-of-pressure-ulcers",
+          "label": "Prevention of pressure ulcers"
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Competencies",
+      "skills": [
+        {
+          "id": "pt-self-assessment-infant-birth-to-1-year",
+          "label": "Infant (birth to 1 year)"
+        },
+        {
+          "id": "pt-self-assessment-toddler-ages-1-3-years",
+          "label": "Toddler (ages 1-3 years)"
+        },
+        {
+          "id": "pt-self-assessment-preschooler-ages-3-5-years",
+          "label": "Preschooler (ages 3-5 years)"
+        },
+        {
+          "id": "pt-self-assessment-childhood-ages-6-12-years",
+          "label": "Childhood (ages 6-12 years)"
+        },
+        {
+          "id": "pt-self-assessment-adolescents-ages-12-21-years",
+          "label": "Adolescents (ages 12-21 years)"
+        },
+        {
+          "id": "pt-self-assessment-young-adults-ages-21-39-years",
+          "label": "Young Adults (ages 21-39 years)"
+        },
+        {
+          "id": "pt-self-assessment-adults-ages-40-64-years",
+          "label": "Adults (ages 40-64 years)"
+        },
+        {
+          "id": "pt-self-assessment-older-adults-ages-65-79-years",
+          "label": "Older Adults (ages 65-79 years)"
+        },
+        {
+          "id": "pt-self-assessment-elderly-ages-80-years",
+          "label": "Elderly (ages 80+ years)"
+        }
+      ]
+    }
+  ]
+}

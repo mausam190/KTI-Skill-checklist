@@ -1,0 +1,43 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+model Submission {
+  referenceId    String    @id
+  idempotencyKey String    @unique
+  payloadHash    String
+  checklistSlug String
+  applicantName String    @default("")
+  // Immutable snapshot includes applicant details, certification, labels and ratings.
+  documentJson  String
+  createdAt     DateTime  @default(now())
+  emailStatus   String    @default("pending")
+  emailAttempts Int       @default(0)
+  emailLeaseAt  DateTime?
+  emailedAt     DateTime?
+
+  @@index([emailStatus, createdAt])
+  @@index([checklistSlug, createdAt])
+  @@index([createdAt])
+}
+
+model AdminSession {
+  tokenHash   String   @id
+  authVersion String
+  expiresAt   DateTime
+
+  @@index([expiresAt])
+}
+
+model RateLimitBucket {
+  key       String   @id
+  count     Int      @default(1)
+  expiresAt DateTime
+
+  @@index([expiresAt])
+}

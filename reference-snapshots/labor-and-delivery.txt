@@ -1,0 +1,499 @@
+SOURCE SNAPSHOT
+URL: https://www.rehabilitycare.com/checklists/Labor_Delivery.html
+Index group: Nurse Skills Checklists
+Index title: Labor and Delivery
+Document title: Labor and Delivery Skills Checklist
+Fetched: 2026-10-25T00:42:15.789Z
+Rating panel count: 133
+Rendered widget count: 133
+Rated row count: 133
+Scrolled to bottom: true
+
+--- Rendered page text ---
+	 	Labor and Delivery Skills Checklist
+   NAME		 	 
+
+	
+	
+	
+
+   LAST 4 OF SSN		 	 	 
+
+	
+	
+	
+
+   DATE	
+	 	 
+
+	
+	
+	
+
+	I hereby certify that ALL information I have provided to FILL IN THE BLANK on this skills checklist and all other documentation, is true and accurate. I understand and acknowledge that any misrepresentation or omission may result in disqualification from employment and/or immediate termination.	 
+
+	
+
+Instructions: This checklist is meant to serve as a general guideline for our client facilities as to the level of your skills within your nursing specialty. Please use the scale below to describe your experience/expertise in each area listed below.	 
+Proficiency Scale:	1 = No Experience
+2 = Need Training
+3 = Able to perform with supervision
+4 = Able to perform independently
+
+	 
+ 	 	 	 
+Rating Stars (Click)	WORK SETTINGS	1	2	3	4	 
+
+	L and D					 
+
+	LDRP					 
+
+	Antepartum					 
+
+	Mother Baby					 
+Rating Stars (Click)	ANTEPARTUM	1	2	3	4	 
+
+	Diabetes					 
+
+	Fetal Demise					 
+
+	HELLP Syndrome					 
+
+	Hyperemesis					 
+
+	Immunologic Disorder					 
+
+	Infectious Disease					 
+
+	Multiple Gestation					 
+
+	Placenta Previa/Abruptio					 
+
+	Pre-Term Labor					 
+
+	Premature Rupture of Membranes					 
+Rating Stars (Click)	SPECIAL PROCEDURES	1	2	3	4	 
+
+	Conduct Stress Test					 
+
+	Conduct Non-Stress Test					 
+
+	Assist with External Version					 
+
+	Assist with Umbilical Blood Sampling					 
+
+	Use of Nitrazine/Fern Test					 
+Rating Stars (Click)	PAIN MANAGEMENT	1	2	3	4	 
+
+	Epidural Anesthesia					 
+
+	General Anesthesia					 
+
+	Spinal Anesthesia					 
+
+	Response to Pain Management					 
+Rating Stars (Click)	FETAL MONITORING	1	2	3	4	 
+
+	External					 
+
+	IUPC Placement/Monitoring					 
+
+	Spiral Electrode Placement					 
+
+	Identify, Document & Treat Abnormal FHR Patterns					 
+Rating Stars (Click)	LABOR MANAGEMENT	1	2	3	4	 
+
+	Auscultate Fetal Heart Tones					 
+
+	Determine Fetal Position					 
+
+	Assess Contraction Characteristics					 
+
+	Assess Status of Membranes					 
+
+	Assess Station/Dilation/Effacement					 
+
+	Positioning					 
+
+	Leopold's Maneuver					 
+
+	Assess for Reflexes/Clonus					 
+
+	Bladder Catheterization					 
+
+	Amnioinfusion (Assist or Perform)					 
+
+	Recognize Complications of AROM					 
+Rating Stars (Click)	DELIVERY MANAGEMENT	1	2	3	4	 
+
+	Delivery Table Set Up					 
+
+	Circulate Vaginal Delivery					 
+
+	Circulate C - Section					 
+
+	Scrub C - Section					 
+Rating Stars (Click)	NEONATAL MANAGEMENT	1	2	3	4	 
+
+	Radiant Warmer					 
+
+	APGAR Scores					 
+
+	Neonatal Vital Signs					 
+
+	Neonatal Resuscitation					 
+
+	Naso/Oropharyngeal Suctioning					 
+
+	Bulb Syringe Suction					 
+Rating Stars (Click)	COMPLICATIONS	1	2	3	4	 
+
+	Placenta Previa/Abruptio					 
+
+	Asthma					 
+
+	Cardiac Disease					 
+
+	Chorioamnionitis					 
+
+	Diabetes					 
+
+	Pregnancy Induced Hypertension					 
+
+	HELLP					 
+
+	Hemolytic Anemia					 
+
+	Hemorrhage					 
+
+	HIV Positive					 
+
+	HBV Disease					 
+
+	Malpresentations					 
+
+	Multiple Gestation					 
+
+	Pre-Term Labo					 
+
+	Fetal Demise					 
+
+	Rh Disease					 
+Rating Stars (Click)	POST PARTUM CARE	1	2	3	4	 
+
+	Vaginal Delivery					 
+
+	Cesarean Section					 
+
+	Anesthesia - General					 
+
+	Anesthesia - Spinal					 
+
+	Bladder Distention					 
+
+	Breast Milk Collection and Storage					 
+
+	Breast Pump					 
+
+	Breastfeeding - Latch Score					 
+
+	Breastfeeding - Supplemental Feeding					 
+
+	Breastfeeding Support					 
+
+	Contraceptive Education					 
+
+	Epidural/PCA					 
+
+	Homan's Sign					 
+
+	Multiple Births					 
+
+	Parent/Infant Interaction/Attachment					 
+
+	Post Partum Hemorrhage					 
+
+	Pregnancy Induced Hypertension					 
+Rating Stars (Click)	MEDICATIONS	1	2	3	4	 
+
+	Antibiotics/Antivirals					 
+
+	Antihypertensives					 
+
+	Antiseizure					 
+
+	Betamethasone					 
+
+	Insulin					 
+
+	Magnesium Sulfate					 
+
+	Methergine					 
+
+	Opioids and Reversal Agents					 
+
+	Pitocin					 
+
+	Terbutaline					 
+Rating Stars (Click)	 IV THERAPY	1	2	3	4	 
+
+	Start Ivs					 
+
+	IV Management					 
+
+	Blood Product Administration					 
+Rating Stars (Click)	NEWBORN CARE	1	2	3	4	 
+
+	Newborn Assessment					 
+
+	Infant Vital Signs					 
+
+	Ballard Scale/Dubowitz					 
+
+	Car Seat Education					 
+
+	Circumcision Care/Teach to Parents					 
+
+	Cord Care/Teach to Parents					 
+
+	Immunizations - Infant					 
+
+	Infant Caretaking Skills					 
+
+	Infant Identification and Security					 
+
+	Metabolic Screen					 
+
+	Jaundice/Bilirubin					 
+
+	Phototherapy					 
+
+	Thermoregulation					 
+Rating Stars (Click)	PROFESSIONAL KNOWLEDGE AND SKILLS	1	2	3	4	 
+
+	National Patient Safety Goals/Core Measures					 
+
+	Experience in a "Baby Friendly" Facility					 
+
+	Fall Risk Assessment/Prevention					 
+
+	Restraints/Use of Least Restrictive Device					 
+
+	Parent/Family Teaching					 
+
+	Age Specific/Population-Based Care					 
+
+	Isolation Precautions					 
+
+	Infection Prevention					 
+
+	Charge Experience					 
+
+	Interpretation and Communication of Lab Values					 
+Rating Stars (Click)	EMR	1	2	3	4	 
+
+	Epic 					 
+
+	Cerner 					 
+
+	Eclipsys 					 
+
+	McKesson 					 
+
+	Meditech 					 
+
+	Other Computerized System					 
+
+	Computerized Physician Order Entry					 
+
+	Bar Coding for Medication Administration					 
+ 	EMR Conversion	
+YES
+NO
+	 	 
+Rating Stars (Click)	Age Specific Competencies	1	2	3	4	 
+
+	Infant (Birth - 1 year)					 
+
+	Preschooler (ages 2-5 years)					 
+
+	Childhood (ages 6-12 years)					 
+
+	Adolescents (ages 13-21 years)					 
+
+	Young Adults (ages 22-39 years)					 
+
+	Adults (ages 40-64 years)					 
+
+	Older Adults (ages 65-79 years)					 
+
+	Elderly (ages 80+ years)					 
+CERTIFICATIONS	 	Expiry Date : 	 
+	BLS	
+	 
+	NRP	
+	 
+	S.T.A.B.L.E.	
+	 
+	ACLS	
+	 
+	AWHONN FHM Intermediate	
+	 
+	AWHONN FHM Advanced	
+	 
+	NCC - EFM	
+	 
+	Other: Specify 		
+	 
+Reset	Print	Submit
+
+--- Counted proficiency content (rendered whitespace normalized) ---
+SECTION	WORK SETTINGS
+SKILL	L and D
+SKILL	LDRP
+SKILL	Antepartum
+SKILL	Mother Baby
+SECTION	ANTEPARTUM
+SKILL	Diabetes
+SKILL	Fetal Demise
+SKILL	HELLP Syndrome
+SKILL	Hyperemesis
+SKILL	Immunologic Disorder
+SKILL	Infectious Disease
+SKILL	Multiple Gestation
+SKILL	Placenta Previa/Abruptio
+SKILL	Pre-Term Labor
+SKILL	Premature Rupture of Membranes
+SECTION	SPECIAL PROCEDURES
+SKILL	Conduct Stress Test
+SKILL	Conduct Non-Stress Test
+SKILL	Assist with External Version
+SKILL	Assist with Umbilical Blood Sampling
+SKILL	Use of Nitrazine/Fern Test
+SECTION	PAIN MANAGEMENT
+SKILL	Epidural Anesthesia
+SKILL	General Anesthesia
+SKILL	Spinal Anesthesia
+SKILL	Response to Pain Management
+SECTION	FETAL MONITORING
+SKILL	External
+SKILL	IUPC Placement/Monitoring
+SKILL	Spiral Electrode Placement
+SKILL	Identify, Document & Treat Abnormal FHR Patterns
+SECTION	LABOR MANAGEMENT
+SKILL	Auscultate Fetal Heart Tones
+SKILL	Determine Fetal Position
+SKILL	Assess Contraction Characteristics
+SKILL	Assess Status of Membranes
+SKILL	Assess Station/Dilation/Effacement
+SKILL	Positioning
+SKILL	Leopold's Maneuver
+SKILL	Assess for Reflexes/Clonus
+SKILL	Bladder Catheterization
+SKILL	Amnioinfusion (Assist or Perform)
+SKILL	Recognize Complications of AROM
+SECTION	DELIVERY MANAGEMENT
+SKILL	Delivery Table Set Up
+SKILL	Circulate Vaginal Delivery
+SKILL	Circulate C - Section
+SKILL	Scrub C - Section
+SECTION	NEONATAL MANAGEMENT
+SKILL	Radiant Warmer
+SKILL	APGAR Scores
+SKILL	Neonatal Vital Signs
+SKILL	Neonatal Resuscitation
+SKILL	Naso/Oropharyngeal Suctioning
+SKILL	Bulb Syringe Suction
+SECTION	COMPLICATIONS
+SKILL	Placenta Previa/Abruptio
+SKILL	Asthma
+SKILL	Cardiac Disease
+SKILL	Chorioamnionitis
+SKILL	Diabetes
+SKILL	Pregnancy Induced Hypertension
+SKILL	HELLP
+SKILL	Hemolytic Anemia
+SKILL	Hemorrhage
+SKILL	HIV Positive
+SKILL	HBV Disease
+SKILL	Malpresentations
+SKILL	Multiple Gestation
+SKILL	Pre-Term Labo
+SKILL	Fetal Demise
+SKILL	Rh Disease
+SECTION	POST PARTUM CARE
+SKILL	Vaginal Delivery
+SKILL	Cesarean Section
+SKILL	Anesthesia - General
+SKILL	Anesthesia - Spinal
+SKILL	Bladder Distention
+SKILL	Breast Milk Collection and Storage
+SKILL	Breast Pump
+SKILL	Breastfeeding - Latch Score
+SKILL	Breastfeeding - Supplemental Feeding
+SKILL	Breastfeeding Support
+SKILL	Contraceptive Education
+SKILL	Epidural/PCA
+SKILL	Homan's Sign
+SKILL	Multiple Births
+SKILL	Parent/Infant Interaction/Attachment
+SKILL	Post Partum Hemorrhage
+SKILL	Pregnancy Induced Hypertension
+SECTION	MEDICATIONS
+SKILL	Antibiotics/Antivirals
+SKILL	Antihypertensives
+SKILL	Antiseizure
+SKILL	Betamethasone
+SKILL	Insulin
+SKILL	Magnesium Sulfate
+SKILL	Methergine
+SKILL	Opioids and Reversal Agents
+SKILL	Pitocin
+SKILL	Terbutaline
+SECTION	IV THERAPY
+SKILL	Start Ivs
+SKILL	IV Management
+SKILL	Blood Product Administration
+SECTION	NEWBORN CARE
+SKILL	Newborn Assessment
+SKILL	Infant Vital Signs
+SKILL	Ballard Scale/Dubowitz
+SKILL	Car Seat Education
+SKILL	Circumcision Care/Teach to Parents
+SKILL	Cord Care/Teach to Parents
+SKILL	Immunizations - Infant
+SKILL	Infant Caretaking Skills
+SKILL	Infant Identification and Security
+SKILL	Metabolic Screen
+SKILL	Jaundice/Bilirubin
+SKILL	Phototherapy
+SKILL	Thermoregulation
+SECTION	PROFESSIONAL KNOWLEDGE AND SKILLS
+SKILL	National Patient Safety Goals/Core Measures
+SKILL	Experience in a "Baby Friendly" Facility
+SKILL	Fall Risk Assessment/Prevention
+SKILL	Restraints/Use of Least Restrictive Device
+SKILL	Parent/Family Teaching
+SKILL	Age Specific/Population-Based Care
+SKILL	Isolation Precautions
+SKILL	Infection Prevention
+SKILL	Charge Experience
+SKILL	Interpretation and Communication of Lab Values
+SECTION	EMR
+SKILL	Epic
+SKILL	Cerner
+SKILL	Eclipsys
+SKILL	McKesson
+SKILL	Meditech
+SKILL	Other Computerized System
+SKILL	Computerized Physician Order Entry
+SKILL	Bar Coding for Medication Administration
+SECTION	Age Specific Competencies
+SKILL	Infant (Birth - 1 year)
+SKILL	Preschooler (ages 2-5 years)
+SKILL	Childhood (ages 6-12 years)
+SKILL	Adolescents (ages 13-21 years)
+SKILL	Young Adults (ages 22-39 years)
+SKILL	Adults (ages 40-64 years)
+SKILL	Older Adults (ages 65-79 years)
+SKILL	Elderly (ages 80+ years)

@@ -1,0 +1,811 @@
+{
+  "id": "home-health",
+  "slug": "home-health",
+  "title": "Home Health",
+  "category": "Nurse",
+  "description": "Skills checklist covering Home Health.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "CARDIOVASCULAR",
+      "skills": [
+        {
+          "id": "home-health-acs-post-mi",
+          "label": "ACS/Post MI"
+        },
+        {
+          "id": "home-health-heart-failure",
+          "label": "Heart Failure"
+        },
+        {
+          "id": "home-health-post-cardiac-surgery",
+          "label": "Post Cardiac Surgery"
+        },
+        {
+          "id": "home-health-cardiac-auscultation-rate-rhythm",
+          "label": "Cardiac Auscultation (Rate/Rhythm)"
+        },
+        {
+          "id": "home-health-peripheral-pulse-circulation-checks",
+          "label": "Peripheral Pulse/Circulation Checks"
+        }
+      ]
+    },
+    {
+      "title": "PULMONARY",
+      "skills": [
+        {
+          "id": "home-health-asthma",
+          "label": "Asthma"
+        },
+        {
+          "id": "home-health-copd",
+          "label": "COPD"
+        },
+        {
+          "id": "home-health-pneumonia",
+          "label": "Pneumonia"
+        },
+        {
+          "id": "home-health-lung-cancer",
+          "label": "Lung Cancer"
+        },
+        {
+          "id": "home-health-pulmonary-emboli",
+          "label": "Pulmonary Emboli"
+        },
+        {
+          "id": "home-health-auscultate-lung-sounds",
+          "label": "Auscultate Lung Sounds"
+        },
+        {
+          "id": "home-health-oxygen-administration",
+          "label": "Oxygen Administration"
+        },
+        {
+          "id": "home-health-oxygen-safety",
+          "label": "Oxygen Safety"
+        },
+        {
+          "id": "home-health-oro-nasotracheal-suctioning",
+          "label": "Oro/Nasotracheal Suctioning"
+        },
+        {
+          "id": "home-health-cpap-bipap",
+          "label": "CPAP/BiPAP"
+        },
+        {
+          "id": "home-health-ventilator-management-specify",
+          "label": "Ventilator Management (Specify):"
+        }
+      ]
+    },
+    {
+      "title": "NEUROLOGICAL",
+      "skills": [
+        {
+          "id": "home-health-cva",
+          "label": "CVA"
+        },
+        {
+          "id": "home-health-alzheimer-s-disease-dementia",
+          "label": "Alzheimer's Disease/Dementia"
+        },
+        {
+          "id": "home-health-parkinson-s",
+          "label": "Parkinson's"
+        },
+        {
+          "id": "home-health-degenerative-neurologic-disorders-als-ms-etc",
+          "label": "Degenerative Neurologic Disorders (ALS, MS, etc.)"
+        },
+        {
+          "id": "home-health-brain-tumor",
+          "label": "Brain Tumor"
+        },
+        {
+          "id": "home-health-brain-injury",
+          "label": "Brain Injury"
+        },
+        {
+          "id": "home-health-para-quadriplegia",
+          "label": "Para/Quadriplegia"
+        },
+        {
+          "id": "home-health-seizure-disorder",
+          "label": "Seizure Disorder"
+        },
+        {
+          "id": "home-health-level-of-consciousness-neuro-changes",
+          "label": "Level of Consciousness/Neuro Changes"
+        }
+      ]
+    },
+    {
+      "title": "ORTHOPEDICS",
+      "skills": [
+        {
+          "id": "home-health-joint-replacement",
+          "label": "Joint Replacement"
+        },
+        {
+          "id": "home-health-dvt-prophylaxis-recognition",
+          "label": "DVT Prophylaxis/Recognition"
+        },
+        {
+          "id": "home-health-incision-checks",
+          "label": "Incision Checks"
+        },
+        {
+          "id": "home-health-staple-removal",
+          "label": "Staple Removal"
+        },
+        {
+          "id": "home-health-fractures",
+          "label": "Fractures"
+        },
+        {
+          "id": "home-health-cast-brace",
+          "label": "Cast/Brace"
+        },
+        {
+          "id": "home-health-amputation",
+          "label": "Amputation"
+        },
+        {
+          "id": "home-health-arthritis",
+          "label": "Arthritis"
+        },
+        {
+          "id": "home-health-assistive-equipment-lift-devices",
+          "label": "Assistive Equipment/Lift Devices"
+        },
+        {
+          "id": "home-health-in-home-pt-inr-specify",
+          "label": "In Home PT/INR (Specify):"
+        }
+      ]
+    },
+    {
+      "title": "GASTROINTESTINAL",
+      "skills": [
+        {
+          "id": "home-health-nutritional-assessment",
+          "label": "Nutritional Assessment"
+        },
+        {
+          "id": "home-health-colostomy-ileostomy-management",
+          "label": "Colostomy/Ileostomy Management"
+        },
+        {
+          "id": "home-health-fecal-incontinence-diarrhea",
+          "label": "Fecal Incontinence/Diarrhea"
+        },
+        {
+          "id": "home-health-bowel-obstruction",
+          "label": "Bowel Obstruction"
+        },
+        {
+          "id": "home-health-gi-bleed",
+          "label": "GI Bleed"
+        },
+        {
+          "id": "home-health-post-gi-surgery",
+          "label": "Post GI Surgery"
+        },
+        {
+          "id": "home-health-hepatitis-liver-failure",
+          "label": "Hepatitis Liver Failure"
+        },
+        {
+          "id": "home-health-ng-tubes",
+          "label": "NG Tubes"
+        },
+        {
+          "id": "home-health-feeding-tubes",
+          "label": "Feeding Tubes"
+        },
+        {
+          "id": "home-health-feeding-pumps-specify",
+          "label": "Feeding Pumps (Specify):"
+        },
+        {
+          "id": "home-health-drainage-devices",
+          "label": "Drainage Devices"
+        }
+      ]
+    },
+    {
+      "title": "RENAL/GENITOURINARY",
+      "skills": [
+        {
+          "id": "home-health-hemodialysis",
+          "label": "Hemodialysis"
+        },
+        {
+          "id": "home-health-av-fistula-shunt",
+          "label": "AV Fistula/Shunt"
+        },
+        {
+          "id": "home-health-peritoneal-dialysis",
+          "label": "Peritoneal Dialysis"
+        },
+        {
+          "id": "home-health-post-bladder-surgery",
+          "label": "Post Bladder Surgery"
+        },
+        {
+          "id": "home-health-post-prostate-surgery",
+          "label": "Post Prostate Surgery"
+        },
+        {
+          "id": "home-health-urostomy",
+          "label": "Urostomy"
+        },
+        {
+          "id": "home-health-urinary-incontinence",
+          "label": "Urinary Incontinence"
+        },
+        {
+          "id": "home-health-bladder-catheter-insertion-maintenance",
+          "label": "Bladder Catheter Insertion/Maintenance"
+        },
+        {
+          "id": "home-health-suprapubic-catheter-insertion-maintenance",
+          "label": "Suprapubic Catheter Insertion/Maintenance"
+        }
+      ]
+    },
+    {
+      "title": "ENDOCRINE/METABOLIC",
+      "skills": [
+        {
+          "id": "home-health-diabetes",
+          "label": "Diabetes"
+        },
+        {
+          "id": "home-health-hyper-hypoglycemia",
+          "label": "Hyper/Hypoglycemia"
+        },
+        {
+          "id": "home-health-diabetic-skin-assessment",
+          "label": "Diabetic Skin Assessment"
+        },
+        {
+          "id": "home-health-cushing-s-addison-s-disease",
+          "label": "Cushing's / Addison's Disease"
+        },
+        {
+          "id": "home-health-thyroid-disease",
+          "label": "Thyroid Disease"
+        },
+        {
+          "id": "home-health-insulin-pumps",
+          "label": "Insulin Pumps"
+        },
+        {
+          "id": "home-health-glucometers",
+          "label": "Glucometers"
+        }
+      ]
+    },
+    {
+      "title": "WOUND/SKIN CARE",
+      "skills": [
+        {
+          "id": "home-health-braden-scale",
+          "label": "Braden Scale"
+        },
+        {
+          "id": "home-health-pressure-ulcer-prevention",
+          "label": "Pressure Ulcer Prevention"
+        },
+        {
+          "id": "home-health-pressure-ulcer-staging",
+          "label": "Pressure Ulcer Staging"
+        },
+        {
+          "id": "home-health-pressure-ulcer-management",
+          "label": "Pressure Ulcer Management"
+        },
+        {
+          "id": "home-health-burns",
+          "label": "Burns"
+        },
+        {
+          "id": "home-health-wound-care",
+          "label": "Wound Care"
+        },
+        {
+          "id": "home-health-wound-cultures",
+          "label": "Wound Cultures"
+        },
+        {
+          "id": "home-health-wound-vac",
+          "label": "Wound Vac"
+        }
+      ]
+    },
+    {
+      "title": "ONCOLOGY",
+      "skills": [
+        {
+          "id": "home-health-risk-for-infection",
+          "label": "Risk for Infection"
+        },
+        {
+          "id": "home-health-symptom-management",
+          "label": "Symptom Management"
+        },
+        {
+          "id": "home-health-side-effects-of-treatment",
+          "label": "Side Effects of Treatment"
+        },
+        {
+          "id": "home-health-terminal-disease",
+          "label": "Terminal Disease"
+        }
+      ]
+    },
+    {
+      "title": "INFECTIOUS DISEASE",
+      "skills": [
+        {
+          "id": "home-health-mrsa",
+          "label": "MRSA"
+        },
+        {
+          "id": "home-health-vre",
+          "label": "VRE"
+        },
+        {
+          "id": "home-health-c-difficile",
+          "label": "C. Difficile"
+        },
+        {
+          "id": "home-health-hiv",
+          "label": "HIV"
+        },
+        {
+          "id": "home-health-tuberculosis",
+          "label": "Tuberculosis"
+        },
+        {
+          "id": "home-health-isolation-precautions",
+          "label": "Isolation Precautions"
+        }
+      ]
+    },
+    {
+      "title": "PHLEBOTOMY/IV THERAPY",
+      "skills": [
+        {
+          "id": "home-health-peripheral-venipuncture-for-labs",
+          "label": "Peripheral Venipuncture for Labs"
+        },
+        {
+          "id": "home-health-start-ivs",
+          "label": "Start Ivs"
+        },
+        {
+          "id": "home-health-peripheral-ivs",
+          "label": "Peripheral Ivs"
+        },
+        {
+          "id": "home-health-picc-cvp-lines",
+          "label": "PICC/CVP Lines"
+        },
+        {
+          "id": "home-health-venous-access-ports",
+          "label": "Venous Access Ports"
+        },
+        {
+          "id": "home-health-infusion-pump-set-up-and-management",
+          "label": "Infusion Pump Set up and Management"
+        },
+        {
+          "id": "home-health-specify-infusion-pump-type",
+          "label": "Specify Infusion Pump Type:"
+        }
+      ]
+    },
+    {
+      "title": "PSYCHIATRIC",
+      "skills": [
+        {
+          "id": "home-health-cognitive-disorders",
+          "label": "Cognitive Disorders"
+        },
+        {
+          "id": "home-health-mood-disorders",
+          "label": "Mood Disorders"
+        },
+        {
+          "id": "home-health-schizophrenia-psychotic-disorders",
+          "label": "Schizophrenia/Psychotic Disorders"
+        },
+        {
+          "id": "home-health-medication-compliance",
+          "label": "Medication Compliance"
+        }
+      ]
+    },
+    {
+      "title": "WOMEN'S HEALTH/MATERNAL-INFANT CARE",
+      "skills": [
+        {
+          "id": "home-health-pregnancy-related-complications",
+          "label": "Pregnancy Related Complications"
+        },
+        {
+          "id": "home-health-fetal-heart-tones",
+          "label": "Fetal Heart Tones"
+        },
+        {
+          "id": "home-health-contractions",
+          "label": "Contractions"
+        },
+        {
+          "id": "home-health-post-partum-mother-baby-visit",
+          "label": "Post Partum Mother/Baby Visit"
+        },
+        {
+          "id": "home-health-newborn-care",
+          "label": "Newborn Care"
+        },
+        {
+          "id": "home-health-phototherapy",
+          "label": "Phototherapy"
+        },
+        {
+          "id": "home-health-breast-feeding-support",
+          "label": "Breast Feeding Support"
+        }
+      ]
+    },
+    {
+      "title": "PEDIATRICS",
+      "skills": [
+        {
+          "id": "home-health-growth-and-development",
+          "label": "Growth and Development"
+        },
+        {
+          "id": "home-health-respiratory-distress-syndrome",
+          "label": "Respiratory Distress Syndrome"
+        },
+        {
+          "id": "home-health-bronchopulmonary-dysplasia",
+          "label": "Bronchopulmonary Dysplasia"
+        },
+        {
+          "id": "home-health-cystic-fibrosis",
+          "label": "Cystic Fibrosis"
+        },
+        {
+          "id": "home-health-muscular-dystrophy",
+          "label": "Muscular Dystrophy"
+        },
+        {
+          "id": "home-health-spina-bifida",
+          "label": "Spina Bifida"
+        },
+        {
+          "id": "home-health-spinal-surgery",
+          "label": "Spinal Surgery"
+        },
+        {
+          "id": "home-health-sickle-cell-disease",
+          "label": "Sickle Cell Disease"
+        },
+        {
+          "id": "home-health-trach-care-suctioning",
+          "label": "Trach Care/Suctioning"
+        },
+        {
+          "id": "home-health-ventilator-management",
+          "label": "Ventilator Management"
+        },
+        {
+          "id": "home-health-ventilator-type-specify",
+          "label": "Ventilator Type (Specify):"
+        }
+      ]
+    },
+    {
+      "title": "PAIN MANAGEMENT",
+      "skills": [
+        {
+          "id": "home-health-verbal-nonverbal-pain-scales",
+          "label": "Verbal/Nonverbal Pain Scales"
+        },
+        {
+          "id": "home-health-response-to-pain-management-interventions",
+          "label": "Response to Pain Management Interventions"
+        },
+        {
+          "id": "home-health-pca-pump",
+          "label": "PCA Pump"
+        },
+        {
+          "id": "home-health-epidural-cath-site-monitoring-pump",
+          "label": "Epidural Cath/Site Monitoring/Pump"
+        },
+        {
+          "id": "home-health-non-pharmacologic-pain-measures",
+          "label": "Non-Pharmacologic Pain Measures"
+        }
+      ]
+    },
+    {
+      "title": "PALLIATIVE AND END OF LIFE CARE",
+      "skills": [
+        {
+          "id": "home-health-palliative-symptom-management",
+          "label": "Palliative Symptom Management"
+        },
+        {
+          "id": "home-health-pain-management-response",
+          "label": "Pain Management/Response"
+        },
+        {
+          "id": "home-health-family-support-teaching",
+          "label": "Family Support/Teaching"
+        },
+        {
+          "id": "home-health-after-death-protocols",
+          "label": "After Death Protocols"
+        }
+      ]
+    },
+    {
+      "title": "MEDICATIONS",
+      "skills": [
+        {
+          "id": "home-health-alzheimer-s-medications",
+          "label": "Alzheimer's Medications"
+        },
+        {
+          "id": "home-health-antiarrhythmics",
+          "label": "Antiarrhythmics"
+        },
+        {
+          "id": "home-health-antibiotics-antivirals",
+          "label": "Antibiotics/Antivirals"
+        },
+        {
+          "id": "home-health-anti-depressants",
+          "label": "Anti-Depressants"
+        },
+        {
+          "id": "home-health-anti-hypertensives",
+          "label": "Anti-Hypertensives"
+        },
+        {
+          "id": "home-health-anti-psychotics",
+          "label": "Anti-Psychotics"
+        },
+        {
+          "id": "home-health-anti-seizure-medications",
+          "label": "Anti-Seizure Medications"
+        },
+        {
+          "id": "home-health-benzodiazepines",
+          "label": "Benzodiazepines"
+        },
+        {
+          "id": "home-health-calculation-of-pediatric-dosages",
+          "label": "Calculation of Pediatric Dosages"
+        },
+        {
+          "id": "home-health-coumadin",
+          "label": "Coumadin"
+        },
+        {
+          "id": "home-health-diuretics",
+          "label": "Diuretics"
+        },
+        {
+          "id": "home-health-enoxaparin",
+          "label": "Enoxaparin"
+        },
+        {
+          "id": "home-health-inhaled-medications",
+          "label": "Inhaled Medications"
+        },
+        {
+          "id": "home-health-nebulizer-medications",
+          "label": "Nebulizer Medications"
+        },
+        {
+          "id": "home-health-insulin",
+          "label": "Insulin"
+        },
+        {
+          "id": "home-health-opioid-and-non-opioid-analgesics",
+          "label": "Opioid and Non-Opioid Analgesics"
+        },
+        {
+          "id": "home-health-oral-chemotherapy",
+          "label": "Oral Chemotherapy"
+        },
+        {
+          "id": "home-health-oral-hypoglycemics",
+          "label": "Oral Hypoglycemics"
+        },
+        {
+          "id": "home-health-oral-topics-nitrates",
+          "label": "Oral & Topics Nitrates"
+        },
+        {
+          "id": "home-health-rivaroxaban",
+          "label": "Rivaroxaban"
+        },
+        {
+          "id": "home-health-sedative-hypnotics",
+          "label": "Sedative/Hypnotics"
+        },
+        {
+          "id": "home-health-steroids",
+          "label": "Steroids"
+        }
+      ]
+    },
+    {
+      "title": "HOME HEALTH",
+      "skills": [
+        {
+          "id": "home-health-intake-admissions",
+          "label": "Intake/Admissions"
+        },
+        {
+          "id": "home-health-case-manager",
+          "label": "Case Manager"
+        },
+        {
+          "id": "home-health-case-load-pts-day-specify",
+          "label": "Case Load - Pts/Day(specify)"
+        },
+        {
+          "id": "home-health-supervise-lvns-hhas",
+          "label": "Supervise LVNs/HHAs"
+        },
+        {
+          "id": "home-health-medicare-medicaid",
+          "label": "Medicare/Medicaid"
+        },
+        {
+          "id": "home-health-long-short-term-disability",
+          "label": "Long/Short Term Disability"
+        },
+        {
+          "id": "home-health-private-insurance",
+          "label": "Private Insurance"
+        },
+        {
+          "id": "home-health-telephonic-assessments",
+          "label": "Telephonic Assessments"
+        },
+        {
+          "id": "home-health-management-of-complaints",
+          "label": "Management of Complaints"
+        },
+        {
+          "id": "home-health-aps-reports",
+          "label": "APS Reports"
+        },
+        {
+          "id": "home-health-oasis",
+          "label": "OASIS"
+        },
+        {
+          "id": "home-health-diagnosis-coding",
+          "label": "Diagnosis Coding"
+        },
+        {
+          "id": "home-health-document-plan-of-care",
+          "label": "Document Plan of Care"
+        },
+        {
+          "id": "home-health-clinical-assessment-documentation",
+          "label": "Clinical Assessment Documentation"
+        }
+      ]
+    },
+    {
+      "title": "PROFESSIONAL KNOWLEDGE AND SKILLS",
+      "skills": [
+        {
+          "id": "home-health-national-patient-safety-goals-core-measures",
+          "label": "National Patient Safety Goals/Core Measures"
+        },
+        {
+          "id": "home-health-safety-assessment",
+          "label": "Safety Assessment"
+        },
+        {
+          "id": "home-health-fall-assessment-and-prevention",
+          "label": "Fall Assessment and Prevention"
+        },
+        {
+          "id": "home-health-patient-family-teaching",
+          "label": "Patient/Family Teaching"
+        },
+        {
+          "id": "home-health-age-specific-population-based-care",
+          "label": "Age Specific/Population Based Care"
+        }
+      ]
+    },
+    {
+      "title": "EMR",
+      "skills": [
+        {
+          "id": "home-health-allscripts",
+          "label": "Allscripts"
+        },
+        {
+          "id": "home-health-cerner",
+          "label": "Cerner"
+        },
+        {
+          "id": "home-health-epic",
+          "label": "Epic"
+        },
+        {
+          "id": "home-health-homecare-home-base",
+          "label": "HomeCare Home Base"
+        },
+        {
+          "id": "home-health-mckesson",
+          "label": "McKesson"
+        },
+        {
+          "id": "home-health-meditech",
+          "label": "Meditech"
+        },
+        {
+          "id": "home-health-other-computerized-documentation-system",
+          "label": "Other Computerized Documentation System"
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Competencies",
+      "skills": [
+        {
+          "id": "home-health-infant-birth-1-year",
+          "label": "Infant (Birth - 1 year)"
+        },
+        {
+          "id": "home-health-preschooler-ages-2-5-years",
+          "label": "Preschooler (ages 2-5 years)"
+        },
+        {
+          "id": "home-health-childhood-ages-6-12-years",
+          "label": "Childhood (ages 6-12 years)"
+        },
+        {
+          "id": "home-health-adolescents-ages-13-21-years",
+          "label": "Adolescents (ages 13-21 years)"
+        },
+        {
+          "id": "home-health-young-adults-ages-22-39-years",
+          "label": "Young Adults (ages 22-39 years)"
+        },
+        {
+          "id": "home-health-adults-ages-40-64-years",
+          "label": "Adults (ages 40-64 years)"
+        },
+        {
+          "id": "home-health-older-adults-ages-65-79-years",
+          "label": "Older Adults (ages 65-79 years)"
+        },
+        {
+          "id": "home-health-elderly-ages-80-years",
+          "label": "Elderly (ages 80+ years)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,652 @@
+{
+  "id": "patient-care-technician",
+  "slug": "patient-care-technician",
+  "title": "PATIENT CARE TECHNICIAN",
+  "category": "Nurse",
+  "description": "Skills checklist covering PATIENT CARE TECHNICIAN.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "OBTAINING AND RECORDING:",
+      "skills": [
+        {
+          "id": "patient-care-technician-bp-including-orthostatic",
+          "label": "BP, including Orthostatic"
+        },
+        {
+          "id": "patient-care-technician-vital-signs-and-weights",
+          "label": "VITAL SIGNS AND WEIGHTS"
+        },
+        {
+          "id": "patient-care-technician-administering-an-enema",
+          "label": "Administering an Enema"
+        },
+        {
+          "id": "patient-care-technician-applying-ted-hose",
+          "label": "Applying Ted Hose"
+        },
+        {
+          "id": "patient-care-technician-asssessing-respirations",
+          "label": "Asssessing Respirations"
+        },
+        {
+          "id": "patient-care-technician-assisting-with-ambulation",
+          "label": "Assisting with Ambulation"
+        },
+        {
+          "id": "patient-care-technician-assist-with-dressing",
+          "label": "Assist with Dressing"
+        },
+        {
+          "id": "patient-care-technician-colostomy-care",
+          "label": "Colostomy Care"
+        },
+        {
+          "id": "patient-care-technician-denture-care",
+          "label": "Denture Care"
+        },
+        {
+          "id": "patient-care-technician-ekg",
+          "label": "EKG"
+        },
+        {
+          "id": "patient-care-technician-incentive-spirometer",
+          "label": "Incentive Spirometer"
+        },
+        {
+          "id": "patient-care-technician-isolation-techniques",
+          "label": "Isolation Techniques"
+        },
+        {
+          "id": "patient-care-technician-making-an-unoccupied-bed",
+          "label": "Making an Unoccupied Bed"
+        },
+        {
+          "id": "patient-care-technician-making-an-occupied-bed",
+          "label": "Making an Occupied Bed"
+        },
+        {
+          "id": "patient-care-technician-massaging",
+          "label": "Massaging"
+        },
+        {
+          "id": "patient-care-technician-measuring-height",
+          "label": "Measuring Height"
+        },
+        {
+          "id": "patient-care-technician-measuring-intake-and-output",
+          "label": "Measuring Intake and Output"
+        },
+        {
+          "id": "patient-care-technician-moving-the-patient",
+          "label": "Moving the Patient"
+        },
+        {
+          "id": "patient-care-technician-mouth-care",
+          "label": "Mouth Care"
+        },
+        {
+          "id": "patient-care-technician-perineal-care",
+          "label": "Perineal Care"
+        },
+        {
+          "id": "patient-care-technician-phlebotomy",
+          "label": "Phlebotomy"
+        },
+        {
+          "id": "patient-care-technician-placing-restraints",
+          "label": "Placing Restraints"
+        },
+        {
+          "id": "patient-care-technician-positioning-the-patient",
+          "label": "Positioning the Patient"
+        },
+        {
+          "id": "patient-care-technician-postmortem-care",
+          "label": "Postmortem Care"
+        },
+        {
+          "id": "patient-care-technician-range-of-motion",
+          "label": "Range of Motion"
+        },
+        {
+          "id": "patient-care-technician-sterile-technique",
+          "label": "Sterile Technique"
+        },
+        {
+          "id": "patient-care-technician-transferring-the-client",
+          "label": "Transferring the Client"
+        },
+        {
+          "id": "patient-care-technician-universal-precautions",
+          "label": "Universal Precautions"
+        },
+        {
+          "id": "patient-care-technician-using-a-mechanical-lift",
+          "label": "Using a Mechanical Lift"
+        },
+        {
+          "id": "patient-care-technician-recognizing-cardiac-arrest",
+          "label": "Recognizing Cardiac Arrest"
+        },
+        {
+          "id": "patient-care-technician-activating-code-team",
+          "label": "Activating Code Team"
+        },
+        {
+          "id": "patient-care-technician-bringing-emergency-equipment-to-room",
+          "label": "Bringing Emergency Equipment to Room"
+        },
+        {
+          "id": "patient-care-technician-providing-appropriate-code-support",
+          "label": "Providing Appropriate Code Support"
+        },
+        {
+          "id": "patient-care-technician-gi-gu",
+          "label": "GI/GU"
+        },
+        {
+          "id": "patient-care-technician-report-abnormal-findings",
+          "label": "Report Abnormal Findings"
+        },
+        {
+          "id": "patient-care-technician-bowel-function",
+          "label": "Bowel Function"
+        },
+        {
+          "id": "patient-care-technician-bladder-function",
+          "label": "Bladder Function"
+        },
+        {
+          "id": "patient-care-technician-placing-and-removing-bed-pan",
+          "label": "Placing and Removing Bed Pan"
+        },
+        {
+          "id": "patient-care-technician-clamping-catheter",
+          "label": "Clamping Catheter"
+        },
+        {
+          "id": "patient-care-technician-emptying-foley-bag",
+          "label": "Emptying Foley Bag"
+        },
+        {
+          "id": "patient-care-technician-placing-condom-catheter",
+          "label": "Placing Condom Catheter"
+        },
+        {
+          "id": "patient-care-technician-emptying-and-replacing-ostomy-bag-established-ostomy",
+          "label": "Emptying and Replacing Ostomy Bag (Established Ostomy)"
+        }
+      ]
+    },
+    {
+      "title": "Assessing Pulse",
+      "skills": [
+        {
+          "id": "patient-care-technician-apical",
+          "label": "Apical"
+        },
+        {
+          "id": "patient-care-technician-radial",
+          "label": "Radial"
+        }
+      ]
+    },
+    {
+      "title": "Assessing Temperature",
+      "skills": [
+        {
+          "id": "patient-care-technician-axillary",
+          "label": "Axillary"
+        },
+        {
+          "id": "patient-care-technician-oral",
+          "label": "Oral"
+        },
+        {
+          "id": "patient-care-technician-rectal",
+          "label": "Rectal"
+        },
+        {
+          "id": "patient-care-technician-tympanic",
+          "label": "Tympanic"
+        }
+      ]
+    },
+    {
+      "title": "Medication Administration",
+      "skills": [
+        {
+          "id": "patient-care-technician-buccal",
+          "label": "Buccal"
+        },
+        {
+          "id": "patient-care-technician-oral-f1c73c6338",
+          "label": "Oral"
+        },
+        {
+          "id": "patient-care-technician-rectal-1239ca3b2c",
+          "label": "Rectal"
+        },
+        {
+          "id": "patient-care-technician-topical",
+          "label": "Topical"
+        },
+        {
+          "id": "patient-care-technician-vaginal",
+          "label": "Vaginal"
+        }
+      ]
+    },
+    {
+      "title": "Weighing the Client",
+      "skills": [
+        {
+          "id": "patient-care-technician-chair",
+          "label": "Chair"
+        },
+        {
+          "id": "patient-care-technician-bed",
+          "label": "Bed"
+        },
+        {
+          "id": "patient-care-technician-sliding-scale",
+          "label": "Sliding Scale"
+        }
+      ]
+    },
+    {
+      "title": "Use of Electronic VS Equipment:",
+      "skills": [
+        {
+          "id": "patient-care-technician-automatic-bp-machine-dynamap",
+          "label": "Automatic BP machine (Dynamap)"
+        },
+        {
+          "id": "patient-care-technician-electronic-thermometer",
+          "label": "Electronic Thermometer"
+        },
+        {
+          "id": "patient-care-technician-applying-oximeter",
+          "label": "Applying Oximeter"
+        }
+      ]
+    },
+    {
+      "title": "Administering Edemas:",
+      "skills": [
+        {
+          "id": "patient-care-technician-tap-water",
+          "label": "Tap Water"
+        },
+        {
+          "id": "patient-care-technician-fleets",
+          "label": "Fleets"
+        },
+        {
+          "id": "patient-care-technician-return-flow",
+          "label": "Return Flow"
+        }
+      ]
+    },
+    {
+      "title": "Nutrition:",
+      "skills": [
+        {
+          "id": "patient-care-technician-estimating-intake",
+          "label": "Estimating Intake"
+        },
+        {
+          "id": "patient-care-technician-setting-up-for-meals",
+          "label": "Setting up for Meals"
+        },
+        {
+          "id": "patient-care-technician-feeding-patients",
+          "label": "Feeding Patients"
+        },
+        {
+          "id": "patient-care-technician-aspiration-precautions",
+          "label": "Aspiration Precautions"
+        },
+        {
+          "id": "patient-care-technician-nourishments",
+          "label": "Nourishments"
+        },
+        {
+          "id": "patient-care-technician-counting-calories",
+          "label": "Counting Calories"
+        },
+        {
+          "id": "patient-care-technician-fluid-restriction",
+          "label": "Fluid Restriction"
+        },
+        {
+          "id": "patient-care-technician-npo",
+          "label": "NPO"
+        }
+      ]
+    },
+    {
+      "title": "Specimens:",
+      "skills": [
+        {
+          "id": "patient-care-technician-collecting-stool",
+          "label": "Collecting Stool"
+        },
+        {
+          "id": "patient-care-technician-collecting-sputum",
+          "label": "Collecting Sputum"
+        },
+        {
+          "id": "patient-care-technician-labeling-specimens-and-preparing-for-transport",
+          "label": "Labeling Specimens and Preparing for Transport"
+        }
+      ]
+    },
+    {
+      "title": "Collecting Urine:",
+      "skills": [
+        {
+          "id": "patient-care-technician-clean-catch",
+          "label": "Clean catch"
+        },
+        {
+          "id": "patient-care-technician-24-hour",
+          "label": "24 hour"
+        }
+      ]
+    },
+    {
+      "title": "Hygiene/Skin:",
+      "skills": [
+        {
+          "id": "patient-care-technician-risk-factors-for-skin-breakdown",
+          "label": "Risk Factors for Skin Breakdown"
+        },
+        {
+          "id": "patient-care-technician-observing-pressure-points-for-redness-or-breakdown",
+          "label": "Observing Pressure Points for Redness or Breakdown"
+        }
+      ]
+    },
+    {
+      "title": "Bathing/Daisy Hygiene:",
+      "skills": [
+        {
+          "id": "patient-care-technician-bathing-shower-tub-arjo",
+          "label": "Bathing (Shower/Tub/Arjo)"
+        },
+        {
+          "id": "patient-care-technician-oral-care-including-patients-who-are-npo-comatose",
+          "label": "Oral Care, including Patients who are NPO, Comatose"
+        },
+        {
+          "id": "patient-care-technician-pen-care",
+          "label": "Pen Care"
+        },
+        {
+          "id": "patient-care-technician-foot-care-for-patients-with-impaired-circulation-or-sensation",
+          "label": "Foot Care for Patients with Impaired Circulation or Sensation"
+        },
+        {
+          "id": "patient-care-technician-incontinence-care",
+          "label": "Incontinence Care"
+        },
+        {
+          "id": "patient-care-technician-shaving-and-precautions",
+          "label": "Shaving and Precautions"
+        },
+        {
+          "id": "patient-care-technician-reducing-pressure-and-friction",
+          "label": "Reducing Pressure and Friction"
+        }
+      ]
+    },
+    {
+      "title": "Use of Pressure and Friction Reduction Services:",
+      "skills": [
+        {
+          "id": "patient-care-technician-special-beds-mattresses",
+          "label": "Special Beds/Mattresses"
+        },
+        {
+          "id": "patient-care-technician-heels-and-elbow-protection",
+          "label": "Heels and Elbow Protection"
+        },
+        {
+          "id": "patient-care-technician-foot-cradles",
+          "label": "Foot Cradles"
+        },
+        {
+          "id": "patient-care-technician-use-of-shower-chair",
+          "label": "Use of Shower Chair"
+        },
+        {
+          "id": "patient-care-technician-use-of-bath-shower-boat",
+          "label": "Use of Bath/Shower Boat"
+        }
+      ]
+    },
+    {
+      "title": "Infection Control:",
+      "skills": [
+        {
+          "id": "patient-care-technician-reverse-isolation",
+          "label": "Reverse Isolation"
+        },
+        {
+          "id": "patient-care-technician-body-substance-isolation",
+          "label": "Body Substance Isolation"
+        },
+        {
+          "id": "patient-care-technician-tb-precautions",
+          "label": "TB Precautions"
+        },
+        {
+          "id": "patient-care-technician-mrsa-precautions",
+          "label": "MRSA Precautions"
+        },
+        {
+          "id": "patient-care-technician-hand-washing",
+          "label": "Hand washing"
+        },
+        {
+          "id": "patient-care-technician-infectious-hazardous-waste-disposal",
+          "label": "Infectious/Hazardous Waste Disposal"
+        },
+        {
+          "id": "patient-care-technician-supply-equipment-disposal",
+          "label": "Supply/Equipment Disposal"
+        },
+        {
+          "id": "patient-care-technician-use-of-disposable-thermometer",
+          "label": "Use of Disposable Thermometer"
+        },
+        {
+          "id": "patient-care-technician-use-of-cpr-mask-bag",
+          "label": "Use of CPR Mask/Bag"
+        }
+      ]
+    },
+    {
+      "title": "Proper Use of Specific Barrier, Methods:",
+      "skills": [
+        {
+          "id": "patient-care-technician-gloves",
+          "label": "Gloves"
+        },
+        {
+          "id": "patient-care-technician-gown",
+          "label": "Gown"
+        },
+        {
+          "id": "patient-care-technician-mask-goggles",
+          "label": "Mask/Goggles"
+        }
+      ]
+    },
+    {
+      "title": "Safety and Activity:",
+      "skills": [
+        {
+          "id": "patient-care-technician-determining-patient-id",
+          "label": "Determining Patient ID"
+        },
+        {
+          "id": "patient-care-technician-identifying-safety-hazards",
+          "label": "Identifying Safety Hazards"
+        },
+        {
+          "id": "patient-care-technician-determining-need-for-additional-help",
+          "label": "Determining Need for Additional Help"
+        },
+        {
+          "id": "patient-care-technician-assessing-safety-and-adl-needs",
+          "label": "Assessing Safety and ADL Needs"
+        },
+        {
+          "id": "patient-care-technician-recognizing-abuse-substance-physical-emotional-etc",
+          "label": "Recognizing Abuse: Substance, Physical, Emotional etc"
+        },
+        {
+          "id": "patient-care-technician-maintaining-clean-orderly-work-area",
+          "label": "Maintaining clean, orderly work area"
+        },
+        {
+          "id": "patient-care-technician-disposing-of-sharps",
+          "label": "Disposing of Sharps"
+        },
+        {
+          "id": "patient-care-technician-handling-hazardous-materials",
+          "label": "Handling hazardous materials"
+        },
+        {
+          "id": "patient-care-technician-proper-body-mechanics",
+          "label": "Proper body mechanics"
+        },
+        {
+          "id": "patient-care-technician-rom-exercises",
+          "label": "ROM Exercises"
+        },
+        {
+          "id": "patient-care-technician-transferring-to-bed-wc-commode-etc",
+          "label": "Transferring to bed, WC, Commode etc"
+        },
+        {
+          "id": "patient-care-technician-turning-and-positioning",
+          "label": "Turning and positioning"
+        },
+        {
+          "id": "patient-care-technician-patient-safety-module",
+          "label": "Patient Safety Module"
+        },
+        {
+          "id": "patient-care-technician-reporting-broken-equipment",
+          "label": "Reporting Broken Equipment"
+        },
+        {
+          "id": "patient-care-technician-responding-to-safety-hazards",
+          "label": "Responding to Safety Hazards"
+        },
+        {
+          "id": "patient-care-technician-use-of-hoyerlift-dextra-maxi",
+          "label": "Use of HoyerLift (Dextra/Maxi)"
+        },
+        {
+          "id": "patient-care-technician-bed-operation",
+          "label": "Bed Operation"
+        },
+        {
+          "id": "patient-care-technician-use-of-wheel-locks",
+          "label": "Use of Wheel Locks"
+        },
+        {
+          "id": "patient-care-technician-use-of-alarms-bed-patient-unit",
+          "label": "Use of Alarms: Bed, Patient, Unit"
+        },
+        {
+          "id": "patient-care-technician-use-of-call-light",
+          "label": "Use of Call Light"
+        },
+        {
+          "id": "patient-care-technician-documenting-use-of-restraints",
+          "label": "Documenting Use of Restraints"
+        },
+        {
+          "id": "patient-care-technician-use-of-transfer-belt",
+          "label": "Use of Transfer Belt"
+        },
+        {
+          "id": "patient-care-technician-use-of-gait-belt-for-ambulation",
+          "label": "Use of Gait Belt for Ambulation"
+        },
+        {
+          "id": "patient-care-technician-use-of-seizure-pads",
+          "label": "Use of Seizure Pads"
+        }
+      ]
+    },
+    {
+      "title": "Application of Restraints:",
+      "skills": [
+        {
+          "id": "patient-care-technician-belt-including-seat-belt",
+          "label": "Belt including seat belt"
+        },
+        {
+          "id": "patient-care-technician-wrist-ankle",
+          "label": "Wrist/Ankle"
+        },
+        {
+          "id": "patient-care-technician-vest",
+          "label": "Vest"
+        }
+      ]
+    },
+    {
+      "title": "AGE SPECIFIC COMPETENCIES",
+      "skills": [
+        {
+          "id": "patient-care-technician-newborn-birth-to-30-days",
+          "label": "Newborn (birth to 30 days)"
+        },
+        {
+          "id": "patient-care-technician-infant-31-days-to-1-year",
+          "label": "Infant (31 days to 1 year)"
+        },
+        {
+          "id": "patient-care-technician-toddler-ages-2-3-years",
+          "label": "Toddler (ages 2-3 years)"
+        },
+        {
+          "id": "patient-care-technician-preschooler-ages-4-5-years",
+          "label": "Preschooler (ages 4-5 years)"
+        },
+        {
+          "id": "patient-care-technician-childhood-ages-6-12-years",
+          "label": "Childhood (ages 6-12 years)"
+        },
+        {
+          "id": "patient-care-technician-adolescents-ages-13-21-years",
+          "label": "Adolescents (ages 13-21 years)"
+        },
+        {
+          "id": "patient-care-technician-young-adults-ages-22-39-years",
+          "label": "Young Adults (ages 22-39 years)"
+        },
+        {
+          "id": "patient-care-technician-adults-ages-40-64-years",
+          "label": "Adults (ages 40-64 years)"
+        },
+        {
+          "id": "patient-care-technician-older-adults-ages-65-79-years",
+          "label": "Older Adults (ages 65 -79 years)"
+        },
+        {
+          "id": "patient-care-technician-elderly-ages-80-years",
+          "label": "Elderly (ages 80+ years)"
+        }
+      ]
+    }
+  ]
+}

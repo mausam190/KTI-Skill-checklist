@@ -1,0 +1,736 @@
+{
+  "id": "registered-nurse-general",
+  "slug": "registered-nurse-general",
+  "title": "Registered Nurse",
+  "category": "Nurse",
+  "description": "Skills checklist covering Registered Nurse.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "Medication Administration",
+      "skills": [
+        {
+          "id": "registered-nurse-general-documentation-on-m-a-r",
+          "label": "Documentation on M.A.R."
+        },
+        {
+          "id": "registered-nurse-general-dose-calculation",
+          "label": "Dose calculation"
+        },
+        {
+          "id": "registered-nurse-general-generic-equivalents",
+          "label": "Generic equivalents"
+        },
+        {
+          "id": "registered-nurse-general-usage-of-pdr",
+          "label": "Usage of PDR"
+        },
+        {
+          "id": "registered-nurse-general-knowledge-of-drug-actions-interactions",
+          "label": "Knowledge of drug actions/interactions"
+        },
+        {
+          "id": "registered-nurse-general-verification-of-narcotic-wastage",
+          "label": "Verification of narcotic wastage"
+        },
+        {
+          "id": "registered-nurse-general-oral-medications",
+          "label": "Oral medications"
+        },
+        {
+          "id": "registered-nurse-general-sublingual-medications",
+          "label": "Sublingual medications"
+        },
+        {
+          "id": "registered-nurse-general-intradermal-medications",
+          "label": "Intradermal medications"
+        },
+        {
+          "id": "registered-nurse-general-parenteral-medications",
+          "label": "Parenteral medications"
+        },
+        {
+          "id": "registered-nurse-general-subcutaneous-medications",
+          "label": "Subcutaneous medications"
+        },
+        {
+          "id": "registered-nurse-general-intramuscular-medications",
+          "label": "Intramuscular medications"
+        },
+        {
+          "id": "registered-nurse-general-topical-medications",
+          "label": "Topical medications"
+        },
+        {
+          "id": "registered-nurse-general-eye-drops",
+          "label": "Eye drops"
+        },
+        {
+          "id": "registered-nurse-general-ear-drops",
+          "label": "Ear drops"
+        },
+        {
+          "id": "registered-nurse-general-swallowing-precautions",
+          "label": "Swallowing precautions"
+        },
+        {
+          "id": "registered-nurse-general-inventory-and-storage-control",
+          "label": "Inventory and storage control"
+        }
+      ]
+    },
+    {
+      "title": "Infectious Control",
+      "skills": [
+        {
+          "id": "registered-nurse-general-aids-hiv-interaction",
+          "label": "AIDS/HIV interaction"
+        },
+        {
+          "id": "registered-nurse-general-hepatitis-interaction",
+          "label": "Hepatitis interaction"
+        },
+        {
+          "id": "registered-nurse-general-hospice",
+          "label": "Hospice"
+        },
+        {
+          "id": "registered-nurse-general-mrsa",
+          "label": "MRSA"
+        },
+        {
+          "id": "registered-nurse-general-vre",
+          "label": "VRE"
+        },
+        {
+          "id": "registered-nurse-general-fever-management",
+          "label": "Fever management"
+        },
+        {
+          "id": "registered-nurse-general-interpretation-of-labs",
+          "label": "Interpretation of labs"
+        },
+        {
+          "id": "registered-nurse-general-decubitus-wound-care-contaminated",
+          "label": "Decubitus/Wound care (Contaminated)"
+        },
+        {
+          "id": "registered-nurse-general-linen-transporting-storing-handling",
+          "label": "Linen -Transporting, storing, & Handling"
+        },
+        {
+          "id": "registered-nurse-general-cleaned",
+          "label": "Cleaned"
+        },
+        {
+          "id": "registered-nurse-general-soiled",
+          "label": "Soiled"
+        },
+        {
+          "id": "registered-nurse-general-personal-clothing",
+          "label": "Personal clothing"
+        },
+        {
+          "id": "registered-nurse-general-proper-disposal-of-sharpes-and-waste",
+          "label": "Proper disposal of sharpes and waste"
+        },
+        {
+          "id": "registered-nurse-general-standard-precautions",
+          "label": "Standard precautions"
+        }
+      ]
+    },
+    {
+      "title": "Pain Management",
+      "skills": [
+        {
+          "id": "registered-nurse-general-documentation-and-assessment-of-site-character-frequency-of-pain",
+          "label": "Documentation and assessment of site, character, & frequency of pain"
+        },
+        {
+          "id": "registered-nurse-general-assessment-of-pain-levels",
+          "label": "Assessment of pain levels"
+        },
+        {
+          "id": "registered-nurse-general-documentation-of-response-to-pain-medications",
+          "label": "Documentation of response to pain medications"
+        }
+      ]
+    },
+    {
+      "title": "Intraveneous Therapy",
+      "skills": [
+        {
+          "id": "registered-nurse-general-i-v-certified-check-4",
+          "label": "I.V. certified (Check \"4\")"
+        },
+        {
+          "id": "registered-nurse-general-administration-of-i-v-antibiotics",
+          "label": "Administration of I.V. antibiotics"
+        },
+        {
+          "id": "registered-nurse-general-administration-of-i-v-fluids",
+          "label": "Administration of I.V. fluids"
+        },
+        {
+          "id": "registered-nurse-general-administration-of-i-v-pain-medications",
+          "label": "Administration of I.V. pain medications"
+        },
+        {
+          "id": "registered-nurse-general-administration-of-i-v-cardiac-meds",
+          "label": "Administration of I.V. cardiac meds"
+        },
+        {
+          "id": "registered-nurse-general-blood-draws-peripheral",
+          "label": "Blood draws - peripheral"
+        },
+        {
+          "id": "registered-nurse-general-blood-draws-central-line",
+          "label": "Blood draws - central line"
+        },
+        {
+          "id": "registered-nurse-general-blood-draws-implanted-catheter",
+          "label": "Blood draws - implanted catheter"
+        },
+        {
+          "id": "registered-nurse-general-care-of-i-v-site-peripheral",
+          "label": "Care of I.V. site - peripheral"
+        },
+        {
+          "id": "registered-nurse-general-care-of-i-v-site-central-line",
+          "label": "Care of I.V. site - central line"
+        },
+        {
+          "id": "registered-nurse-general-care-of-i-v-site-implanted-catheter",
+          "label": "Care of I.V. site - implanted catheter"
+        },
+        {
+          "id": "registered-nurse-general-i-v-dose-calculations",
+          "label": "I.V. dose calculations"
+        },
+        {
+          "id": "registered-nurse-general-i-v-insertion-peripheral",
+          "label": "I.V. insertion - peripheral"
+        },
+        {
+          "id": "registered-nurse-general-use-of-infusion-pumps",
+          "label": "Use of infusion pumps"
+        }
+      ]
+    },
+    {
+      "title": "Diabetic Care",
+      "skills": [
+        {
+          "id": "registered-nurse-general-diabetic-monitoring",
+          "label": "Diabetic monitoring"
+        },
+        {
+          "id": "registered-nurse-general-s-s-hyper-hypoglycemia",
+          "label": "S/S hyper/hypoglycemia"
+        },
+        {
+          "id": "registered-nurse-general-diabetic-patient-teaching",
+          "label": "Diabetic patient teaching"
+        },
+        {
+          "id": "registered-nurse-general-performing-fingersticks",
+          "label": "Performing fingersticks"
+        },
+        {
+          "id": "registered-nurse-general-use-of-glucometers",
+          "label": "Use of glucometers"
+        },
+        {
+          "id": "registered-nurse-general-insulin-infusions",
+          "label": "Insulin infusions"
+        },
+        {
+          "id": "registered-nurse-general-regular-long-acting-insulin",
+          "label": "Regular, long-acting insulin"
+        },
+        {
+          "id": "registered-nurse-general-mixed-insulin",
+          "label": "Mixed insulin"
+        }
+      ]
+    },
+    {
+      "title": "Psychosocial Problems",
+      "skills": [
+        {
+          "id": "registered-nurse-general-assessment-and-documentation-of-behavioral-problems-target-behaviors",
+          "label": "Assessment and documentation of behavioral problems (target behaviors)"
+        },
+        {
+          "id": "registered-nurse-general-assessment-and-documentation-of-s-s-of-depression",
+          "label": "Assessment and documentation of s/s of depression"
+        },
+        {
+          "id": "registered-nurse-general-assessment-and-documentation-of-patient-response-to-psychotropic-medications",
+          "label": "Assessment and documentation of patient response to psychotropic medications"
+        },
+        {
+          "id": "registered-nurse-general-parameters-for-use-of-restraints-in-long-term-care-settings",
+          "label": "Parameters for use of restraints in long-term care settings"
+        },
+        {
+          "id": "registered-nurse-general-assessment-and-documentation-of-effectiveness-of-preventive-medicine-medications",
+          "label": "Assessment and documentation of effectiveness of preventive medicine medications"
+        }
+      ]
+    },
+    {
+      "title": "Orthopedics",
+      "skills": [
+        {
+          "id": "registered-nurse-general-assessment-of-circulation",
+          "label": "Assessment of circulation"
+        },
+        {
+          "id": "registered-nurse-general-assessment-of-gait",
+          "label": "Assessment of gait"
+        },
+        {
+          "id": "registered-nurse-general-assessment-of-range-of-motion",
+          "label": "Assessment of range of motion"
+        },
+        {
+          "id": "registered-nurse-general-amputation-care",
+          "label": "Amputation care"
+        },
+        {
+          "id": "registered-nurse-general-post-arthroscopy-care",
+          "label": "Post-arthroscopy care"
+        },
+        {
+          "id": "registered-nurse-general-casts-and-related-care",
+          "label": "Casts and related care"
+        },
+        {
+          "id": "registered-nurse-general-osteoporosis",
+          "label": "Osteoporosis"
+        },
+        {
+          "id": "registered-nurse-general-pinned-fractures",
+          "label": "Pinned fractures"
+        },
+        {
+          "id": "registered-nurse-general-total-hip-replacement",
+          "label": "Total hip replacement"
+        },
+        {
+          "id": "registered-nurse-general-total-knee-replacement",
+          "label": "Total knee replacement"
+        },
+        {
+          "id": "registered-nurse-general-rheumatic-arthritic-disease",
+          "label": "Rheumatic/Arthritic disease"
+        },
+        {
+          "id": "registered-nurse-general-continuous-passive-motion",
+          "label": "Continuous passive motion"
+        },
+        {
+          "id": "registered-nurse-general-canes",
+          "label": "Canes"
+        },
+        {
+          "id": "registered-nurse-general-cervical-collars",
+          "label": "Cervical collars"
+        },
+        {
+          "id": "registered-nurse-general-gait-belts",
+          "label": "Gait belts"
+        },
+        {
+          "id": "registered-nurse-general-prostheses",
+          "label": "Prostheses"
+        },
+        {
+          "id": "registered-nurse-general-slings",
+          "label": "Slings"
+        },
+        {
+          "id": "registered-nurse-general-transfer-board",
+          "label": "Transfer board"
+        },
+        {
+          "id": "registered-nurse-general-walker",
+          "label": "Walker"
+        },
+        {
+          "id": "registered-nurse-general-wheelchair",
+          "label": "Wheelchair"
+        }
+      ]
+    },
+    {
+      "title": "Cardiovascular Problems",
+      "skills": [
+        {
+          "id": "registered-nurse-general-auscultation-of-rate-rythym",
+          "label": "Auscultation of rate/rythym"
+        },
+        {
+          "id": "registered-nurse-general-blood-pressure",
+          "label": "Blood pressure"
+        },
+        {
+          "id": "registered-nurse-general-doppler",
+          "label": "Doppler"
+        },
+        {
+          "id": "registered-nurse-general-pulses",
+          "label": "Pulses"
+        },
+        {
+          "id": "registered-nurse-general-circulation-checks",
+          "label": "Circulation checks"
+        },
+        {
+          "id": "registered-nurse-general-cpr",
+          "label": "CPR"
+        },
+        {
+          "id": "registered-nurse-general-post-abdominal-aortic-bypass",
+          "label": "Post-abdominal aortic bypass"
+        },
+        {
+          "id": "registered-nurse-general-aneurysm",
+          "label": "Aneurysm"
+        },
+        {
+          "id": "registered-nurse-general-angina",
+          "label": "Angina"
+        },
+        {
+          "id": "registered-nurse-general-post-carotic-endarterectomy",
+          "label": "Post carotic endarterectomy"
+        },
+        {
+          "id": "registered-nurse-general-fem-pop-bypass",
+          "label": "Fem-pop bypass"
+        },
+        {
+          "id": "registered-nurse-general-permanent-pacemaker",
+          "label": "Permanent pacemaker"
+        },
+        {
+          "id": "registered-nurse-general-post-acute-m-i",
+          "label": "Post acute M.I."
+        },
+        {
+          "id": "registered-nurse-general-post-cardiac-surgery",
+          "label": "Post cardiac surgery"
+        },
+        {
+          "id": "registered-nurse-general-thrombophlebitis",
+          "label": "Thrombophlebitis"
+        },
+        {
+          "id": "registered-nurse-general-dvt",
+          "label": "DVT"
+        },
+        {
+          "id": "registered-nurse-general-congestive-heart-failure",
+          "label": "Congestive heart failure"
+        },
+        {
+          "id": "registered-nurse-general-administration-of-post-op-cardiac-meds",
+          "label": "Administration of post-op cardiac meds"
+        }
+      ]
+    },
+    {
+      "title": "Gastrointestinal Problems",
+      "skills": [
+        {
+          "id": "registered-nurse-general-administration-of-tube-feedings",
+          "label": "Administration of tube feedings"
+        },
+        {
+          "id": "registered-nurse-general-administration-of-medications-via-tube",
+          "label": "Administration of medications via tube"
+        },
+        {
+          "id": "registered-nurse-general-inflammatory-bowel-disease",
+          "label": "Inflammatory bowel disease"
+        },
+        {
+          "id": "registered-nurse-general-bowel-prep",
+          "label": "Bowel prep"
+        },
+        {
+          "id": "registered-nurse-general-g-i-bleeding",
+          "label": "G.I. bleeding"
+        },
+        {
+          "id": "registered-nurse-general-gualac",
+          "label": "Gualac"
+        },
+        {
+          "id": "registered-nurse-general-nutritional-status",
+          "label": "Nutritional status"
+        },
+        {
+          "id": "registered-nurse-general-colostomy-care",
+          "label": "Colostomy care"
+        },
+        {
+          "id": "registered-nurse-general-post-abdominal-surgery",
+          "label": "Post abdominal surgery"
+        },
+        {
+          "id": "registered-nurse-general-ng-tube-placement-and-care",
+          "label": "NG tube placement and care"
+        },
+        {
+          "id": "registered-nurse-general-nasointestinal-tube-care",
+          "label": "Nasointestinal tube care"
+        },
+        {
+          "id": "registered-nurse-general-assessment-of-bowel-tones",
+          "label": "Assessment of bowel tones"
+        },
+        {
+          "id": "registered-nurse-general-assessment-of-abdomen",
+          "label": "Assessment of abdomen"
+        },
+        {
+          "id": "registered-nurse-general-enema-administration",
+          "label": "Enema administration"
+        },
+        {
+          "id": "registered-nurse-general-assessment-of-bowel-incontinence",
+          "label": "Assessment of bowel incontinence"
+        },
+        {
+          "id": "registered-nurse-general-signs-and-symptoms-of-fecal-impaction",
+          "label": "Signs and symptoms of fecal impaction"
+        }
+      ]
+    },
+    {
+      "title": "Neurological Problems",
+      "skills": [
+        {
+          "id": "registered-nurse-general-post-op-anticonvulsant-medications",
+          "label": "Post-Op anticonvulsant medications"
+        },
+        {
+          "id": "registered-nurse-general-assessing-levels-of-consciousness",
+          "label": "Assessing levels of consciousness"
+        },
+        {
+          "id": "registered-nurse-general-dementias-re-direction-validation",
+          "label": "Dementias (Re-direction/Validation)"
+        },
+        {
+          "id": "registered-nurse-general-neuromuscular-disease",
+          "label": "Neuromuscular disease"
+        },
+        {
+          "id": "registered-nurse-general-cva",
+          "label": "CVA"
+        },
+        {
+          "id": "registered-nurse-general-pupil-check",
+          "label": "Pupil check"
+        },
+        {
+          "id": "registered-nurse-general-a-i-m-s",
+          "label": "A.I.M.S."
+        },
+        {
+          "id": "registered-nurse-general-seizure-precautions",
+          "label": "Seizure precautions"
+        },
+        {
+          "id": "registered-nurse-general-administration-of-anticonvulsant",
+          "label": "Administration of anticonvulsant"
+        },
+        {
+          "id": "registered-nurse-general-medications",
+          "label": "Medications"
+        },
+        {
+          "id": "registered-nurse-general-aneurysm-precautions",
+          "label": "Aneurysm precautions"
+        },
+        {
+          "id": "registered-nurse-general-spinal-cord-injuries-long-term",
+          "label": "Spinal cord injuries - long term"
+        }
+      ]
+    },
+    {
+      "title": "Urinary Problems",
+      "skills": [
+        {
+          "id": "registered-nurse-general-assessment-and-care-of-av-shunt",
+          "label": "Assessment and care of AV shunt"
+        },
+        {
+          "id": "registered-nurse-general-post-renal-surgery",
+          "label": "Post renal surgery"
+        },
+        {
+          "id": "registered-nurse-general-renal-failure",
+          "label": "Renal failure"
+        },
+        {
+          "id": "registered-nurse-general-assessment-of-urinary-incontinence",
+          "label": "Assessment of urinary incontinence"
+        },
+        {
+          "id": "registered-nurse-general-assessment-of-i-and-o-data",
+          "label": "Assessment of I and O data"
+        },
+        {
+          "id": "registered-nurse-general-use-of-bladder-scanne",
+          "label": "Use of bladder scanne"
+        },
+        {
+          "id": "registered-nurse-general-signs-and-symptoms-of-uti",
+          "label": "Signs and symptoms of UTI"
+        },
+        {
+          "id": "registered-nurse-general-indwelling-catheter-insertion",
+          "label": "Indwelling catheter insertion"
+        },
+        {
+          "id": "registered-nurse-general-indwelling-catheter-care",
+          "label": "Indwelling catheter care"
+        },
+        {
+          "id": "registered-nurse-general-straight-catheter-insertion",
+          "label": "Straight catheter insertion"
+        },
+        {
+          "id": "registered-nurse-general-suprapubic-catheter-care",
+          "label": "Suprapubic catheter care"
+        },
+        {
+          "id": "registered-nurse-general-screening-for-uti-via-urine-dipstick",
+          "label": "Screening for UTI via urine dipstick"
+        }
+      ]
+    },
+    {
+      "title": "Wounds, Pressure Sores, and Skin Impairments",
+      "skills": [
+        {
+          "id": "registered-nurse-general-assessment-and-care-of-post-surgical-wounds",
+          "label": "Assessment and care of post-surgical wounds"
+        },
+        {
+          "id": "registered-nurse-general-assessment-prevention-and-care-of-pressure-ulcers",
+          "label": "Assessment, prevention, and care of pressure ulcers"
+        },
+        {
+          "id": "registered-nurse-general-assessment-and-documentation-of-skin-conditions-wounds",
+          "label": "Assessment and documentation of skin conditions/wounds"
+        },
+        {
+          "id": "registered-nurse-general-dressing-changes-asceptic",
+          "label": "Dressing changes - asceptic"
+        },
+        {
+          "id": "registered-nurse-general-dressing-changes-sterile",
+          "label": "Dressing changes - sterile"
+        },
+        {
+          "id": "registered-nurse-general-wound-irrigation",
+          "label": "Wound irrigation"
+        },
+        {
+          "id": "registered-nurse-general-application-of-wound-care-products",
+          "label": "Application of wound care products"
+        },
+        {
+          "id": "registered-nurse-general-use-of-air-fluidized-low-air-loss-beds",
+          "label": "Use of air fluidized, low air-loss beds"
+        },
+        {
+          "id": "registered-nurse-general-use-of-pressure-relieving-seat-cushions",
+          "label": "Use of pressure-relieving seat cushions"
+        },
+        {
+          "id": "registered-nurse-general-staple-and-suture-removal",
+          "label": "Staple and suture removal"
+        }
+      ]
+    },
+    {
+      "title": "Other Skills",
+      "skills": [
+        {
+          "id": "registered-nurse-general-alert-charting-system",
+          "label": "Alert charting system"
+        },
+        {
+          "id": "registered-nurse-general-use-of-24-hour-written-and-verbal-reporting-systems",
+          "label": "Use of 24-hour written and verbal reporting systems"
+        },
+        {
+          "id": "registered-nurse-general-use-of-911-in-ltc-setting",
+          "label": "Use of \"911\" in LTC setting"
+        },
+        {
+          "id": "registered-nurse-general-regulatory-guidelines-related-to-the-prevention-of-abuse-and-neglect-of-residents",
+          "label": "Regulatory guidelines related to the prevention of abuse and neglect of residents"
+        },
+        {
+          "id": "registered-nurse-general-regulatory-guidelines-related-to-resident-rights-in-ltc-setting",
+          "label": "Regulatory guidelines related to resident rights in LTC setting"
+        },
+        {
+          "id": "registered-nurse-general-discerning-code-status",
+          "label": "Discerning code status"
+        },
+        {
+          "id": "registered-nurse-general-incident-and-accident-reporting",
+          "label": "Incident and accident reporting"
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Competencies",
+      "skills": [
+        {
+          "id": "registered-nurse-general-infant-birth-1-year",
+          "label": "Infant (Birth - 1 year)"
+        },
+        {
+          "id": "registered-nurse-general-preschooler-ages-2-5-years",
+          "label": "Preschooler (ages 2-5 years)"
+        },
+        {
+          "id": "registered-nurse-general-childhood-ages-6-12-years",
+          "label": "Childhood (ages 6-12 years)"
+        },
+        {
+          "id": "registered-nurse-general-adolescents-ages-13-21-years",
+          "label": "Adolescents (ages 13-21 years)"
+        },
+        {
+          "id": "registered-nurse-general-young-adults-ages-22-39-years",
+          "label": "Young Adults (ages 22-39 years)"
+        },
+        {
+          "id": "registered-nurse-general-adults-ages-40-64-years",
+          "label": "Adults (ages 40-64 years)"
+        },
+        {
+          "id": "registered-nurse-general-older-adults-ages-65-79-years",
+          "label": "Older Adults (ages 65-79 years)"
+        },
+        {
+          "id": "registered-nurse-general-elderly-ages-80-years",
+          "label": "Elderly (ages 80+ years)"
+        }
+      ]
+    }
+  ]
+}

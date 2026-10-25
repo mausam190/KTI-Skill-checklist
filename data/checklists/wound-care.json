@@ -1,0 +1,434 @@
+{
+  "id": "wound-care",
+  "slug": "wound-care",
+  "title": "Wound Care & Ostomy",
+  "category": "Nurse",
+  "description": "Skills checklist covering Wound Care & Ostomy.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "WORK SETTINGS",
+      "skills": [
+        {
+          "id": "wound-care-acute-care-adult",
+          "label": "Acute Care – Adult"
+        },
+        {
+          "id": "wound-care-clinic-adult",
+          "label": "Clinic – Adult"
+        },
+        {
+          "id": "wound-care-snf-ltac-subacute",
+          "label": "SNF/LTAC/Subacute"
+        },
+        {
+          "id": "wound-care-hospice-palliative-care",
+          "label": "Hospice / Palliative Care"
+        },
+        {
+          "id": "wound-care-acute-long-term-care-pediatrics",
+          "label": "Acute/Long Term Care – Pediatrics"
+        },
+        {
+          "id": "wound-care-clinic-pediatrics",
+          "label": "Clinic – Pediatrics"
+        }
+      ]
+    },
+    {
+      "title": "PRESSURE ULCERS",
+      "skills": [
+        {
+          "id": "wound-care-assessment",
+          "label": "Assessment"
+        },
+        {
+          "id": "wound-care-staging",
+          "label": "Staging"
+        },
+        {
+          "id": "wound-care-prevention-risk-assessment-tools-adult",
+          "label": "Prevention/ Risk Assessment Tools – Adult"
+        },
+        {
+          "id": "wound-care-prevention-risk-assessment-tools-pediatrics",
+          "label": "Prevention/ Risk Assessment Tools -Pediatrics"
+        },
+        {
+          "id": "wound-care-support-surface-selection",
+          "label": "Support Surface Selection"
+        }
+      ]
+    },
+    {
+      "title": "NEUROPATHIC ULCERS",
+      "skills": [
+        {
+          "id": "wound-care-assessment-24bcaaa12b",
+          "label": "Assessment"
+        },
+        {
+          "id": "wound-care-management",
+          "label": "Management"
+        }
+      ]
+    },
+    {
+      "title": "VENOUS STASIS ULCERS",
+      "skills": [
+        {
+          "id": "wound-care-assessment-edf249e656",
+          "label": "Assessment"
+        },
+        {
+          "id": "wound-care-management-63d7805183",
+          "label": "Management"
+        }
+      ]
+    },
+    {
+      "title": "PERIPHERAL ARTERIAL ULCERS",
+      "skills": [
+        {
+          "id": "wound-care-assessment-711de59bb4",
+          "label": "Assessment"
+        },
+        {
+          "id": "wound-care-ankle-brachial-index",
+          "label": "Ankle Brachial Index"
+        },
+        {
+          "id": "wound-care-management-a468ea95c2",
+          "label": "Management"
+        }
+      ]
+    },
+    {
+      "title": "OTHER WOUNDS",
+      "skills": [
+        {
+          "id": "wound-care-fistulae-pouching-skin-care",
+          "label": "Fistulae – Pouching / Skin Care"
+        },
+        {
+          "id": "wound-care-skin-care-management-of-drains",
+          "label": "Skin Care/ Management of Drains"
+        }
+      ]
+    },
+    {
+      "title": "WOUND DEBRIDEMENT",
+      "skills": [
+        {
+          "id": "wound-care-autolytic",
+          "label": "Autolytic"
+        },
+        {
+          "id": "wound-care-enzymatic",
+          "label": "Enzymatic"
+        },
+        {
+          "id": "wound-care-mechanical",
+          "label": "Mechanical"
+        },
+        {
+          "id": "wound-care-sharp",
+          "label": "Sharp"
+        }
+      ]
+    },
+    {
+      "title": "DRESSINGS/ TREATMENTS",
+      "skills": [
+        {
+          "id": "wound-care-hydrogels",
+          "label": "Hydrogels"
+        },
+        {
+          "id": "wound-care-hydrocolloids",
+          "label": "Hydrocolloids"
+        },
+        {
+          "id": "wound-care-silver-products",
+          "label": "Silver Products"
+        },
+        {
+          "id": "wound-care-foams",
+          "label": "Foams"
+        },
+        {
+          "id": "wound-care-alginates",
+          "label": "Alginates"
+        },
+        {
+          "id": "wound-care-vacuum-assisted-closure",
+          "label": "Vacuum Assisted Closure"
+        },
+        {
+          "id": "wound-care-growth-factors",
+          "label": "Growth Factors"
+        },
+        {
+          "id": "wound-care-skin-substitutes",
+          "label": "Skin Substitutes"
+        },
+        {
+          "id": "wound-care-hyperbaric-oxygen-therapy",
+          "label": "Hyperbaric Oxygen Therapy"
+        },
+        {
+          "id": "wound-care-wound-cultures",
+          "label": "Wound Cultures"
+        },
+        {
+          "id": "wound-care-electrical-stimulation",
+          "label": "Electrical Stimulation"
+        },
+        {
+          "id": "wound-care-enzymatic-debriding-agents",
+          "label": "Enzymatic Debriding Agents"
+        },
+        {
+          "id": "wound-care-mist-therapy",
+          "label": "Mist Therapy"
+        }
+      ]
+    },
+    {
+      "title": "COLOSTOMY / ILEOSTOMY",
+      "skills": [
+        {
+          "id": "wound-care-ostomy-equipment-selection",
+          "label": "Ostomy Equipment Selection"
+        },
+        {
+          "id": "wound-care-continence-skin-care-management",
+          "label": "Continence Skin Care Management"
+        },
+        {
+          "id": "wound-care-loop-with-rod-stoma",
+          "label": "Loop with Rod Stoma"
+        },
+        {
+          "id": "wound-care-end-stoma",
+          "label": "End Stoma"
+        },
+        {
+          "id": "wound-care-mucous-fistula",
+          "label": "Mucous Fistula"
+        },
+        {
+          "id": "wound-care-double-barrel-stoma",
+          "label": "Double Barrel Stoma"
+        },
+        {
+          "id": "wound-care-irrigation",
+          "label": "Irrigation"
+        },
+        {
+          "id": "wound-care-ileal-lavage",
+          "label": "Ileal Lavage"
+        }
+      ]
+    },
+    {
+      "title": "CONTINENT ILEOSTOMY",
+      "skills": [
+        {
+          "id": "wound-care-knock-pouch",
+          "label": "Knock pouch"
+        },
+        {
+          "id": "wound-care-pelvic-pouch",
+          "label": "Pelvic Pouch"
+        }
+      ]
+    },
+    {
+      "title": "UROSTOMY / CONTINENT",
+      "skills": [
+        {
+          "id": "wound-care-catherization-for-c-s",
+          "label": "Catherization for C&S"
+        },
+        {
+          "id": "wound-care-knock-pouch-8cd11d5087",
+          "label": "Knock Pouch"
+        },
+        {
+          "id": "wound-care-neobladder",
+          "label": "Neobladder"
+        }
+      ]
+    },
+    {
+      "title": "CONTINENCE THERAPEUTIC DEVICES",
+      "skills": [
+        {
+          "id": "wound-care-vaginal-cones",
+          "label": "Vaginal Cones"
+        },
+        {
+          "id": "wound-care-penile-clamps",
+          "label": "Penile Clamps"
+        },
+        {
+          "id": "wound-care-male-external-catheters",
+          "label": "Male External Catheters"
+        },
+        {
+          "id": "wound-care-internal-urethral-inserts",
+          "label": "Internal Urethral Inserts"
+        },
+        {
+          "id": "wound-care-catheters-mgmt-self-care-teaching",
+          "label": "Catheters –Mgmt & Self Care Teaching"
+        },
+        {
+          "id": "wound-care-magnetic-therapy",
+          "label": "Magnetic Therapy"
+        },
+        {
+          "id": "wound-care-urinary-incontinence-program",
+          "label": "Urinary Incontinence Program"
+        },
+        {
+          "id": "wound-care-fecal-incontinence-program",
+          "label": "Fecal Incontinence Program"
+        }
+      ]
+    },
+    {
+      "title": "BURNS",
+      "skills": [
+        {
+          "id": "wound-care-burn-management",
+          "label": "Burn Management"
+        }
+      ]
+    },
+    {
+      "title": "PROFESSIONAL KNOWLEDGE AND SKILLS",
+      "skills": [
+        {
+          "id": "wound-care-national-patient-safety-goals-core-measures",
+          "label": "National Patient Safety Goals/ Core Measures"
+        },
+        {
+          "id": "wound-care-patient-family-teaching",
+          "label": "Patient Family Teaching"
+        },
+        {
+          "id": "wound-care-age-specific-population-based-care",
+          "label": "Age Specific/Population Based Care"
+        },
+        {
+          "id": "wound-care-isolation-precautions",
+          "label": "Isolation Precautions"
+        },
+        {
+          "id": "wound-care-infection-precautions",
+          "label": "Infection Precautions"
+        },
+        {
+          "id": "wound-care-pain-assessment-management",
+          "label": "Pain assessment & Management"
+        },
+        {
+          "id": "wound-care-emr",
+          "label": "EMR"
+        },
+        {
+          "id": "wound-care-epic",
+          "label": "EPIC"
+        },
+        {
+          "id": "wound-care-cerner",
+          "label": "Cerner"
+        },
+        {
+          "id": "wound-care-eclipsys",
+          "label": "Eclipsys"
+        },
+        {
+          "id": "wound-care-mckesson",
+          "label": "McKesson"
+        },
+        {
+          "id": "wound-care-other-computerized-system",
+          "label": "Other Computerized System"
+        },
+        {
+          "id": "wound-care-computerized-physician-order-entry",
+          "label": "Computerized Physician Order Entry"
+        },
+        {
+          "id": "wound-care-bar-coding-for-medication",
+          "label": "Bar coding for Medication"
+        },
+        {
+          "id": "wound-care-culture",
+          "label": "Culture"
+        }
+      ]
+    },
+    {
+      "title": "OTHER / MISC.",
+      "skills": [
+        {
+          "id": "wound-care-pain-management-assessment-of-pain-levels-without-intervention",
+          "label": "Pain Management Assessment of Pain Levels without intervention"
+        },
+        {
+          "id": "wound-care-pain-management-response-assessment-with-intervention",
+          "label": "Pain Management Response Assessment with Intervention"
+        },
+        {
+          "id": "wound-care-experience-charge-duty",
+          "label": "Experience: Charge Duty"
+        },
+        {
+          "id": "wound-care-experience-preceptor",
+          "label": "Experience: Preceptor"
+        }
+      ]
+    },
+    {
+      "title": "AGE SPECIFIC CARE",
+      "skills": [
+        {
+          "id": "wound-care-infant-birth-to-1-year",
+          "label": "Infant (Birth to 1 year)"
+        },
+        {
+          "id": "wound-care-toddler-1-3-years",
+          "label": "Toddler (1-3 years)"
+        },
+        {
+          "id": "wound-care-pre-school-3-6-years",
+          "label": "Pre-school (3-6 years)"
+        },
+        {
+          "id": "wound-care-school-age-6-12-years",
+          "label": "School Age (6-12 years)"
+        },
+        {
+          "id": "wound-care-adolescent-12-18-years",
+          "label": "Adolescent (12-18 years)"
+        },
+        {
+          "id": "wound-care-young-adult-18-30-years",
+          "label": "Young Adult (18-30 years)"
+        },
+        {
+          "id": "wound-care-mature-adult-30-60-years",
+          "label": "Mature Adult (30-60 years)"
+        },
+        {
+          "id": "wound-care-elderly-60-years",
+          "label": "Elderly (>60 years)"
+        }
+      ]
+    }
+  ]
+}

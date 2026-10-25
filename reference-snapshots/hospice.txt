@@ -1,0 +1,325 @@
+SOURCE SNAPSHOT
+URL: https://www.rehabilitycare.com/checklists/Hospice.html
+Index group: Nurse Skills Checklists
+Index title: Hospice
+Document title: Hospice Skills Checklist
+Fetched: 2026-10-25T00:41:52.003Z
+Rating panel count: 79
+Rendered widget count: 79
+Rated row count: 79
+Scrolled to bottom: true
+
+--- Rendered page text ---
+	 	Hospice Skills Checklist
+   NAME		 	 
+
+	
+	
+	
+
+   LAST 4 OF SSN		 	 	 
+
+	
+	
+	
+
+   DATE	
+	 	 
+
+	
+	
+	
+
+	I hereby certify that ALL information I have provided on this skills checklist and all other documentation, is true and accurate. I understand and acknowledge that any misrepresentation or omission may result in disqualification from employment and/or immediate termination.	 
+
+	
+
+Instructions: This checklist is meant to serve as a general guideline for our client facilities as to the level of your skills within your nursing specialty. Please use the scale below to describe your experience/expertise in each area listed below.	 
+Proficiency Scale:	1 = No Experience
+2 = Need Training
+3 = Able to perform with supervision
+4 = Able to perform independently
+
+	 
+ 	 	 	 
+Rating Stars (Click)	WORK SETTINGS	1	2	3	4	 
+
+	Home Hospice					 
+
+	Inpatient Hospice 					 
+
+	Pediatric Hospice					 
+
+	Home Health/Hospice Setting					 
+Rating Stars (Click)	ASSESSMENT	1	2	3	4	 
+
+	Intake Assessment 					 
+
+	Assessment Interview 					 
+
+	Physical Exam					 
+
+	Coping Status 					 
+
+	Environmental Status					 
+Rating Stars (Click)	PLAN OF CARE	1	2	3	4	 
+
+	Set Goals with Pt/Family 					 
+
+	Collaborate with Other Team Members 					 
+
+	Ensure Continuity of Care					 
+Rating Stars (Click)	SYMPTOM MANAGEMENT	1	2	3	4	 
+
+	Urgent Assessment of Symptoms 					 
+
+	Reduce Symptoms to Level Acceptable to Pt. 					 
+
+	Report Symptoms/Management to Provider 					 
+
+	Treat Underlying Cause 					 
+
+	Severity Scale 					 
+
+	Management of Nausea					 
+
+	Management of Constipation 					 
+
+	Management of Fatigue 					 
+
+	Anorexia/Cachexia 					 
+
+	Restlessness 					 
+
+	Educate Family on Symptom Management					 
+Rating Stars (Click)	PAIN MANAGEMENT	1	2	3	4	 
+
+	Identify Source of Pain 					 
+
+	Pain Severity 					 
+
+	PAINAD Scale for Non Verbal Patient 					 
+
+	Reduce Pain to Level Acceptable to Patient					 
+
+	WHO 3 Step Ladder 					 
+
+	Non-Pharmacologic Management of Pain 					 
+
+	Pharmacologic Management of Pain 					 
+
+	Effects of Pharmacologic Treatment 					 
+
+	Nociceptive/Neuropathic/Mixed Pain 					 
+
+	Management of Nociceptive Pain 					 
+
+	Management of Neuropathic Pain					 
+
+	Educate Family on Pain Management					 
+Rating Stars (Click)	WOUND CARE	1	2	3	4	 
+
+	Positioning Techniques 					 
+
+	Bed/Support Surface Selection 					 
+
+	Pressure Ulcer Staging/Management 					 
+
+	Response to Treatment 					 
+
+	Evaluate Factors that Impede Healing 					 
+
+	Educate Family on Positioning/Shearing					 
+Rating Stars (Click)	PEDIATRICS	1	2	3	4	 
+
+	Developmentally Appropriate Assessment 					 
+
+	Parental/Sibling Support 					 
+
+	Pediatric Support Team Collaboration					 
+Rating Stars (Click)	MEDICATION ADMIN	1	2	3	4	 
+
+	Equianalgesic Conversion Formula 					 
+
+	Titration of opioids 					 
+
+	IV Pump Management 					 
+
+	Evaluate Effectiveness of Medications 					 
+
+	Family Management of Medications 					 
+
+	Disposal of Medications					 
+Rating Stars (Click)	AFTER DEATH	1	2	3	4	 
+
+	Facility Family/Cultural Rituals/Rites 					 
+
+	Patient Care after Death 					 
+
+	Coordinate Mortuary Services 					 
+
+	Bereavement Services					 
+Rating Stars (Click)	COMPLIANCE	1	2	3	4	 
+
+	Scope and Frequency of Services 					 
+
+	Medicare/State Regulations for Hospice 					 
+
+	Document Progression of Decline 					 
+
+	DME Authorization & Documentation of Need/Order 					 
+
+	OASIS-C					 
+Rating Stars (Click)	PROFESSIONAL KNOWLEDGE AND SKILLS	1	2	3	4	 
+
+	Identify Source of Suffering 					 
+
+	Palliative Care Philosophy 					 
+
+	Patient/Family Directs Goals of Care 					 
+
+	Maximize Quality of Life 					 
+
+	Cultural Diversity					 
+
+	Supervision of Ancillary Staff					 
+
+	National Patient Safety Goals/Core Measures 					 
+
+	Fall Risk Assessment/Prevention					 
+
+	Infection Prevention 					 
+
+	Isolation Precautions 					 
+
+	Interpretation and Communication of Lab Values					 
+Rating Stars (Click)	EMR	1	2	3	4	 
+
+	Epic 					 
+
+	Cerner 					 
+
+	Eclipsys 					 
+
+	Allscripts 					 
+
+	McKesson					 
+
+	Meditech 					 
+
+	Other Computerized System 					 
+
+	Computerized Physician Order Entry 					 
+
+	Bar Coding for Medication Administration					 
+ 	EMR Conversion	
+YES
+NO
+	 	 
+CERTIFICATIONS	 	 	Expiry Date : 	 
+	BLS	
+	 
+	CHPN	
+	 
+	ACHPN	
+	 
+	CHPPN	
+	 
+ 	Other: Specify 		
+	 
+ 	Other: Specify 		
+	 
+Reset	Print	Submit
+
+--- Counted proficiency content (rendered whitespace normalized) ---
+SECTION	WORK SETTINGS
+SKILL	Home Hospice
+SKILL	Inpatient Hospice
+SKILL	Pediatric Hospice
+SKILL	Home Health/Hospice Setting
+SECTION	ASSESSMENT
+SKILL	Intake Assessment
+SKILL	Assessment Interview
+SKILL	Physical Exam
+SKILL	Coping Status
+SKILL	Environmental Status
+SECTION	PLAN OF CARE
+SKILL	Set Goals with Pt/Family
+SKILL	Collaborate with Other Team Members
+SKILL	Ensure Continuity of Care
+SECTION	SYMPTOM MANAGEMENT
+SKILL	Urgent Assessment of Symptoms
+SKILL	Reduce Symptoms to Level Acceptable to Pt.
+SKILL	Report Symptoms/Management to Provider
+SKILL	Treat Underlying Cause
+SKILL	Severity Scale
+SKILL	Management of Nausea
+SKILL	Management of Constipation
+SKILL	Management of Fatigue
+SKILL	Anorexia/Cachexia
+SKILL	Restlessness
+SKILL	Educate Family on Symptom Management
+SECTION	PAIN MANAGEMENT
+SKILL	Identify Source of Pain
+SKILL	Pain Severity
+SKILL	PAINAD Scale for Non Verbal Patient
+SKILL	Reduce Pain to Level Acceptable to Patient
+SKILL	WHO 3 Step Ladder
+SKILL	Non-Pharmacologic Management of Pain
+SKILL	Pharmacologic Management of Pain
+SKILL	Effects of Pharmacologic Treatment
+SKILL	Nociceptive/Neuropathic/Mixed Pain
+SKILL	Management of Nociceptive Pain
+SKILL	Management of Neuropathic Pain
+SKILL	Educate Family on Pain Management
+SECTION	WOUND CARE
+SKILL	Positioning Techniques
+SKILL	Bed/Support Surface Selection
+SKILL	Pressure Ulcer Staging/Management
+SKILL	Response to Treatment
+SKILL	Evaluate Factors that Impede Healing
+SKILL	Educate Family on Positioning/Shearing
+SECTION	PEDIATRICS
+SKILL	Developmentally Appropriate Assessment
+SKILL	Parental/Sibling Support
+SKILL	Pediatric Support Team Collaboration
+SECTION	MEDICATION ADMIN
+SKILL	Equianalgesic Conversion Formula
+SKILL	Titration of opioids
+SKILL	IV Pump Management
+SKILL	Evaluate Effectiveness of Medications
+SKILL	Family Management of Medications
+SKILL	Disposal of Medications
+SECTION	AFTER DEATH
+SKILL	Facility Family/Cultural Rituals/Rites
+SKILL	Patient Care after Death
+SKILL	Coordinate Mortuary Services
+SKILL	Bereavement Services
+SECTION	COMPLIANCE
+SKILL	Scope and Frequency of Services
+SKILL	Medicare/State Regulations for Hospice
+SKILL	Document Progression of Decline
+SKILL	DME Authorization & Documentation of Need/Order
+SKILL	OASIS-C
+SECTION	PROFESSIONAL KNOWLEDGE AND SKILLS
+SKILL	Identify Source of Suffering
+SKILL	Palliative Care Philosophy
+SKILL	Patient/Family Directs Goals of Care
+SKILL	Maximize Quality of Life
+SKILL	Cultural Diversity
+SKILL	Supervision of Ancillary Staff
+SKILL	National Patient Safety Goals/Core Measures
+SKILL	Fall Risk Assessment/Prevention
+SKILL	Infection Prevention
+SKILL	Isolation Precautions
+SKILL	Interpretation and Communication of Lab Values
+SECTION	EMR
+SKILL	Epic
+SKILL	Cerner
+SKILL	Eclipsys
+SKILL	Allscripts
+SKILL	McKesson
+SKILL	Meditech
+SKILL	Other Computerized System
+SKILL	Computerized Physician Order Entry
+SKILL	Bar Coding for Medication Administration

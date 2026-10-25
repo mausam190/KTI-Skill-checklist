@@ -1,0 +1,926 @@
+{
+  "id": "urgent-care",
+  "slug": "urgent-care",
+  "title": "Urgent Care & Clinic",
+  "category": "Nurse",
+  "description": "Skills checklist covering Urgent Care & Clinic.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "CARDIOVASCULAR",
+      "skills": [
+        {
+          "id": "urgent-care-auscultation-irregular-heart-sounds",
+          "label": "Auscultation/Irregular Heart Sounds"
+        },
+        {
+          "id": "urgent-care-peripheral-edema",
+          "label": "Peripheral Edema"
+        },
+        {
+          "id": "urgent-care-pqrst-assessment",
+          "label": "PQRST Assessment"
+        },
+        {
+          "id": "urgent-care-ekg",
+          "label": "EKG"
+        },
+        {
+          "id": "urgent-care-lab-tests-cardiac-enzymes-troponin-bnp",
+          "label": "Lab Tests (Cardiac Enzymes, Troponin, BNP)"
+        },
+        {
+          "id": "urgent-care-arrhythmia-interpretation",
+          "label": "Arrhythmia Interpretation"
+        },
+        {
+          "id": "urgent-care-12-lead-set-up",
+          "label": "12-Lead Set Up"
+        },
+        {
+          "id": "urgent-care-12-lead-basic-interpretation",
+          "label": "12-Lead Basic Interpretation"
+        },
+        {
+          "id": "urgent-care-defibrillation",
+          "label": "Defibrillation"
+        },
+        {
+          "id": "urgent-care-external-pacer",
+          "label": "External Pacer"
+        },
+        {
+          "id": "urgent-care-chest-pain-acs",
+          "label": "Chest Pain/ACS"
+        },
+        {
+          "id": "urgent-care-arrhythmias",
+          "label": "Arrhythmias"
+        },
+        {
+          "id": "urgent-care-chf",
+          "label": "CHF"
+        },
+        {
+          "id": "urgent-care-aed",
+          "label": "AED"
+        },
+        {
+          "id": "urgent-care-cardiac-arrest-cpr",
+          "label": "Cardiac Arrest/CPR"
+        },
+        {
+          "id": "urgent-care-nitroglycerin",
+          "label": "Nitroglycerin"
+        },
+        {
+          "id": "urgent-care-morphine",
+          "label": "Morphine"
+        },
+        {
+          "id": "urgent-care-heparin",
+          "label": "Heparin"
+        },
+        {
+          "id": "urgent-care-als-epinephrine-atropine-anti-arrhythmics",
+          "label": "ALS (Epinephrine, Atropine, Anti-Arrhythmics)"
+        }
+      ]
+    },
+    {
+      "title": "PULMONARY",
+      "skills": [
+        {
+          "id": "urgent-care-abnormal-breath-sounds-wheezing-stridor-crackles",
+          "label": "Abnormal Breath Sounds (Wheezing, Stridor, Crackles)"
+        },
+        {
+          "id": "urgent-care-abnormal-breathing-pattern-rapid-labored-slow",
+          "label": "Abnormal Breathing Pattern (Rapid, Labored, Slow)"
+        },
+        {
+          "id": "urgent-care-pulse-oximetry",
+          "label": "Pulse Oximetry"
+        },
+        {
+          "id": "urgent-care-abgs",
+          "label": "ABGs"
+        },
+        {
+          "id": "urgent-care-oxygen-therapy-nasal-cannula-face-mask",
+          "label": "Oxygen Therapy (Nasal Cannula, Face Mask)"
+        },
+        {
+          "id": "urgent-care-manual-resuscitation-bag-mrb-ambu-bag",
+          "label": "Manual Resuscitation Bag (MRB, Ambu Bag)"
+        },
+        {
+          "id": "urgent-care-metered-dose-inhaler-mdi",
+          "label": "Metered-Dose Inhaler (MDI)"
+        },
+        {
+          "id": "urgent-care-nebulizers",
+          "label": "Nebulizers"
+        },
+        {
+          "id": "urgent-care-aspiration",
+          "label": "Aspiration"
+        },
+        {
+          "id": "urgent-care-asthma-reactive-airway-disease",
+          "label": "Asthma/Reactive Airway Disease"
+        },
+        {
+          "id": "urgent-care-copd",
+          "label": "COPD"
+        },
+        {
+          "id": "urgent-care-pneumonia",
+          "label": "Pneumonia"
+        },
+        {
+          "id": "urgent-care-pulmonary-edema",
+          "label": "Pulmonary Edema"
+        },
+        {
+          "id": "urgent-care-pulmonary-embolism",
+          "label": "Pulmonary Embolism"
+        },
+        {
+          "id": "urgent-care-bronchodilators",
+          "label": "Bronchodilators"
+        },
+        {
+          "id": "urgent-care-steroids",
+          "label": "Steroids"
+        },
+        {
+          "id": "urgent-care-diuretics",
+          "label": "Diuretics"
+        }
+      ]
+    },
+    {
+      "title": "NEUROLOGICAL",
+      "skills": [
+        {
+          "id": "urgent-care-signs-symptoms-of-stroke",
+          "label": "Signs & Symptoms of Stroke"
+        },
+        {
+          "id": "urgent-care-altered-loc",
+          "label": "Altered LOC"
+        },
+        {
+          "id": "urgent-care-assist-with-lumbar-puncture",
+          "label": "Assist with Lumbar Puncture"
+        },
+        {
+          "id": "urgent-care-cervical-collar",
+          "label": "Cervical Collar"
+        },
+        {
+          "id": "urgent-care-spinal-immobilization",
+          "label": "Spinal Immobilization"
+        },
+        {
+          "id": "urgent-care-head-injury",
+          "label": "Head Injury"
+        },
+        {
+          "id": "urgent-care-meningitis",
+          "label": "Meningitis"
+        },
+        {
+          "id": "urgent-care-migraine",
+          "label": "Migraine"
+        },
+        {
+          "id": "urgent-care-seizures",
+          "label": "Seizures"
+        },
+        {
+          "id": "urgent-care-tia-stroke",
+          "label": "TIA/Stroke"
+        },
+        {
+          "id": "urgent-care-imitrex-sumatriptan-succinate",
+          "label": "Imitrex (Sumatriptan Succinate)"
+        },
+        {
+          "id": "urgent-care-phenobarbitol",
+          "label": "Phenobarbitol"
+        },
+        {
+          "id": "urgent-care-dilantin-phenytoin",
+          "label": "Dilantin (Phenytoin)"
+        },
+        {
+          "id": "urgent-care-depakote",
+          "label": "Depakote"
+        },
+        {
+          "id": "urgent-care-analgesics",
+          "label": "Analgesics"
+        }
+      ]
+    },
+    {
+      "title": "ORTHOPEDICS",
+      "skills": [
+        {
+          "id": "urgent-care-range-of-motion",
+          "label": "Range of Motion"
+        },
+        {
+          "id": "urgent-care-color-warmth-movement-sensation",
+          "label": "Color, Warmth, Movement, Sensation"
+        },
+        {
+          "id": "urgent-care-fracture-dislocation",
+          "label": "Fracture/Dislocation"
+        },
+        {
+          "id": "urgent-care-apply-splints",
+          "label": "Apply Splints"
+        },
+        {
+          "id": "urgent-care-assist-with-casting",
+          "label": "Assist with Casting"
+        },
+        {
+          "id": "urgent-care-assist-with-reduction-of-dislocation",
+          "label": "Assist with Reduction of Dislocation"
+        },
+        {
+          "id": "urgent-care-spinal-immobilization-4dbc72a368",
+          "label": "Spinal Immobilization"
+        },
+        {
+          "id": "urgent-care-transfer-boards",
+          "label": "Transfer Boards"
+        },
+        {
+          "id": "urgent-care-cast-splint",
+          "label": "Cast/Splint"
+        },
+        {
+          "id": "urgent-care-dislocation",
+          "label": "Dislocation"
+        },
+        {
+          "id": "urgent-care-external-appliance",
+          "label": "External Appliance"
+        },
+        {
+          "id": "urgent-care-sprain-fracture",
+          "label": "Sprain/Fracture"
+        },
+        {
+          "id": "urgent-care-analgesia-sedation",
+          "label": "Analgesia/Sedation"
+        }
+      ]
+    },
+    {
+      "title": "GASTROINTESTINAL",
+      "skills": [
+        {
+          "id": "urgent-care-bowel-sounds",
+          "label": "Bowel Sounds"
+        },
+        {
+          "id": "urgent-care-distention",
+          "label": "Distention"
+        },
+        {
+          "id": "urgent-care-fluid-balance",
+          "label": "Fluid Balance"
+        },
+        {
+          "id": "urgent-care-nutritional-status",
+          "label": "Nutritional Status"
+        },
+        {
+          "id": "urgent-care-enemas",
+          "label": "Enemas"
+        },
+        {
+          "id": "urgent-care-gastric-lavage",
+          "label": "Gastric Lavage"
+        },
+        {
+          "id": "urgent-care-g-tubes",
+          "label": "G-Tubes"
+        },
+        {
+          "id": "urgent-care-ng-tubes",
+          "label": "NG Tubes"
+        },
+        {
+          "id": "urgent-care-colostomy",
+          "label": "Colostomy"
+        },
+        {
+          "id": "urgent-care-constipation-impaction",
+          "label": "Constipation/Impaction"
+        },
+        {
+          "id": "urgent-care-diarrhea",
+          "label": "Diarrhea"
+        },
+        {
+          "id": "urgent-care-g-tube-reinsertion-replacement",
+          "label": "G-Tube (Reinsertion/Replacement)"
+        },
+        {
+          "id": "urgent-care-nausea-vomiting",
+          "label": "Nausea/Vomiting"
+        },
+        {
+          "id": "urgent-care-ipecac",
+          "label": "Ipecac"
+        },
+        {
+          "id": "urgent-care-charcoal",
+          "label": "Charcoal"
+        },
+        {
+          "id": "urgent-care-antiemetics",
+          "label": "Antiemetics"
+        },
+        {
+          "id": "urgent-care-antispasmodics",
+          "label": "Antispasmodics"
+        }
+      ]
+    },
+    {
+      "title": "RENAL/GENITOURINARY",
+      "skills": [
+        {
+          "id": "urgent-care-fluid-status",
+          "label": "Fluid Status"
+        },
+        {
+          "id": "urgent-care-shunt-fistula-thrill-bruit",
+          "label": "Shunt/Fistula (Thrill/Bruit)"
+        },
+        {
+          "id": "urgent-care-bun-creatinine-electrolytes",
+          "label": "BUN/Creatinine/Electrolytes"
+        },
+        {
+          "id": "urgent-care-urine-dipstick-c-s",
+          "label": "Urine Dipstick/C&S"
+        },
+        {
+          "id": "urgent-care-placement-management-of-bladder-catheters",
+          "label": "Placement & Management of Bladder Catheters"
+        },
+        {
+          "id": "urgent-care-pyelonephritis-uti",
+          "label": "Pyelonephritis/UTI"
+        },
+        {
+          "id": "urgent-care-obstruction",
+          "label": "Obstruction"
+        },
+        {
+          "id": "urgent-care-renal-calculi",
+          "label": "Renal Calculi"
+        },
+        {
+          "id": "urgent-care-renal-trauma",
+          "label": "Renal Trauma"
+        },
+        {
+          "id": "urgent-care-testicular-torsion",
+          "label": "Testicular Torsion"
+        },
+        {
+          "id": "urgent-care-priapism",
+          "label": "Priapism"
+        },
+        {
+          "id": "urgent-care-antibiotics",
+          "label": "Antibiotics"
+        }
+      ]
+    },
+    {
+      "title": "ENDOCRINE/METABOLIC",
+      "skills": [
+        {
+          "id": "urgent-care-hypo-hyperglycemia",
+          "label": "Hypo/Hyperglycemia"
+        },
+        {
+          "id": "urgent-care-blood-glucose",
+          "label": "Blood Glucose"
+        },
+        {
+          "id": "urgent-care-urine-ketones",
+          "label": "Urine Ketones"
+        },
+        {
+          "id": "urgent-care-bedside-blood-glucose-monitoring",
+          "label": "Bedside Blood Glucose Monitoring"
+        },
+        {
+          "id": "urgent-care-hypoglycemia-insulin-shock",
+          "label": "Hypoglycemia/Insulin Shock"
+        },
+        {
+          "id": "urgent-care-hyperglycemia-dka",
+          "label": "Hyperglycemia/DKA"
+        },
+        {
+          "id": "urgent-care-dextrose",
+          "label": "Dextrose"
+        },
+        {
+          "id": "urgent-care-insulin",
+          "label": "Insulin"
+        },
+        {
+          "id": "urgent-care-oral-hypoglycemics",
+          "label": "Oral Hypoglycemics"
+        }
+      ]
+    },
+    {
+      "title": "EENT",
+      "skills": [
+        {
+          "id": "urgent-care-visual-acuity",
+          "label": "Visual Acuity"
+        },
+        {
+          "id": "urgent-care-foreign-body",
+          "label": "Foreign Body"
+        },
+        {
+          "id": "urgent-care-enlarged-tonsils",
+          "label": "Enlarged Tonsils"
+        },
+        {
+          "id": "urgent-care-ear-irrigation-removal-foreign-body",
+          "label": "Ear Irrigation/Removal Foreign Body"
+        },
+        {
+          "id": "urgent-care-eye-injury-foreign-body-detached-retina",
+          "label": "Eye Injury/Foreign Body/Detached Retina"
+        },
+        {
+          "id": "urgent-care-assist-with-removal-of-nasal-foreign-body",
+          "label": "Assist with Removal of Nasal Foreign Body"
+        },
+        {
+          "id": "urgent-care-epistaxis",
+          "label": "Epistaxis"
+        },
+        {
+          "id": "urgent-care-set-up-assist-cautery",
+          "label": "Set Up/Assist Cautery"
+        },
+        {
+          "id": "urgent-care-set-up-slit-lamp",
+          "label": "Set Up Slit Lamp"
+        },
+        {
+          "id": "urgent-care-silver-nitrate",
+          "label": "Silver Nitrate"
+        },
+        {
+          "id": "urgent-care-liquid-cocaine",
+          "label": "Liquid Cocaine"
+        },
+        {
+          "id": "urgent-care-anti-hypertensives",
+          "label": "Anti-Hypertensives"
+        }
+      ]
+    },
+    {
+      "title": "INFECTIOUS DISEASE",
+      "skills": [
+        {
+          "id": "urgent-care-communicable-disease",
+          "label": "Communicable Disease"
+        },
+        {
+          "id": "urgent-care-interpret-culture-results",
+          "label": "Interpret Culture Results"
+        },
+        {
+          "id": "urgent-care-obtain-cultures",
+          "label": "Obtain Cultures"
+        },
+        {
+          "id": "urgent-care-fever-management",
+          "label": "Fever Management"
+        },
+        {
+          "id": "urgent-care-isolation",
+          "label": "Isolation"
+        },
+        {
+          "id": "urgent-care-reverse-isolation-hepa-filter",
+          "label": "Reverse Isolation/Hepa Filter"
+        },
+        {
+          "id": "urgent-care-use-of-personal-protective-equipment",
+          "label": "Use of Personal Protective Equipment"
+        },
+        {
+          "id": "urgent-care-communicable-disease-6bcda13c33",
+          "label": "Communicable Disease"
+        },
+        {
+          "id": "urgent-care-infectious-disease",
+          "label": "Infectious Disease"
+        },
+        {
+          "id": "urgent-care-immunosuppression-neutropenia",
+          "label": "Immunosuppression/Neutropenia"
+        },
+        {
+          "id": "urgent-care-antibiotics-4277d43820",
+          "label": "Antibiotics"
+        },
+        {
+          "id": "urgent-care-antivirals",
+          "label": "Antivirals"
+        }
+      ]
+    },
+    {
+      "title": "WOUND MANAGEMENT",
+      "skills": [
+        {
+          "id": "urgent-care-burn-care",
+          "label": "Burn Care"
+        },
+        {
+          "id": "urgent-care-dressing-change",
+          "label": "Dressing Change"
+        },
+        {
+          "id": "urgent-care-ostomy-care",
+          "label": "Ostomy Care"
+        },
+        {
+          "id": "urgent-care-wound-repair-staples-sutures-etc",
+          "label": "Wound Repair (Staples/Sutures, etc.)"
+        }
+      ]
+    },
+    {
+      "title": "PAIN MANAGEMENT",
+      "skills": [
+        {
+          "id": "urgent-care-assessment-of-pain-level-use-of-pain-scale",
+          "label": "Assessment of Pain Level/Use of Pain Scale"
+        },
+        {
+          "id": "urgent-care-assessment-of-response-to-pain-management-interventions",
+          "label": "Assessment of Response to Pain Management Interventions"
+        },
+        {
+          "id": "urgent-care-monitoring-of-patients-after-pain-medication",
+          "label": "Monitoring of Patients after Pain Medication"
+        },
+        {
+          "id": "urgent-care-comfort-care",
+          "label": "Comfort Care"
+        },
+        {
+          "id": "urgent-care-moderate-sedation",
+          "label": "Moderate Sedation"
+        }
+      ]
+    },
+    {
+      "title": "PSYCHIATRIC",
+      "skills": [
+        {
+          "id": "urgent-care-behavior",
+          "label": "Behavior"
+        },
+        {
+          "id": "urgent-care-drug-etoh",
+          "label": "Drug/ETOH"
+        },
+        {
+          "id": "urgent-care-risk-for-violence",
+          "label": "Risk for Violence"
+        },
+        {
+          "id": "urgent-care-managing-threatening-violent-behavior",
+          "label": "Managing Threatening/Violent Behavior"
+        },
+        {
+          "id": "urgent-care-psychiatric-hold",
+          "label": "Psychiatric Hold"
+        },
+        {
+          "id": "urgent-care-drug-od",
+          "label": "Drug OD"
+        },
+        {
+          "id": "urgent-care-etoh-od",
+          "label": "ETOH OD"
+        },
+        {
+          "id": "urgent-care-depression-anxiety",
+          "label": "Depression/Anxiety"
+        },
+        {
+          "id": "urgent-care-restraints",
+          "label": "Restraints"
+        },
+        {
+          "id": "urgent-care-suicide-risk",
+          "label": "Suicide Risk"
+        },
+        {
+          "id": "urgent-care-antipsychotics-antidepressants",
+          "label": "Antipsychotics/Antidepressants"
+        },
+        {
+          "id": "urgent-care-reversal-agents",
+          "label": "Reversal Agents"
+        }
+      ]
+    },
+    {
+      "title": "WOMEN'S HEALTH",
+      "skills": [
+        {
+          "id": "urgent-care-vaginal-bleeding",
+          "label": "Vaginal Bleeding"
+        },
+        {
+          "id": "urgent-care-doppler-fetal-heart-tones",
+          "label": "Doppler/Fetal Heart Tones"
+        },
+        {
+          "id": "urgent-care-ectopic-pregnancy",
+          "label": "Ectopic Pregnancy"
+        },
+        {
+          "id": "urgent-care-obtain-cultures-e5dc693607",
+          "label": "Obtain Cultures"
+        },
+        {
+          "id": "urgent-care-pelvic-tray",
+          "label": "Pelvic Tray"
+        },
+        {
+          "id": "urgent-care-ectopic-pregnancy-ff4db22ad0",
+          "label": "Ectopic Pregnancy"
+        },
+        {
+          "id": "urgent-care-hemorrhage",
+          "label": "Hemorrhage"
+        },
+        {
+          "id": "urgent-care-pelvic-inflammatory-disease",
+          "label": "Pelvic Inflammatory Disease"
+        },
+        {
+          "id": "urgent-care-placenta-abruptio-previa",
+          "label": "Placenta Abruptio/Previa"
+        },
+        {
+          "id": "urgent-care-precipitous-delivery",
+          "label": "Precipitous Delivery"
+        },
+        {
+          "id": "urgent-care-pregnancy-induced-hypertension",
+          "label": "Pregnancy-Induced Hypertension"
+        },
+        {
+          "id": "urgent-care-spontaneous-abortion",
+          "label": "Spontaneous Abortion"
+        }
+      ]
+    },
+    {
+      "title": "PEDIATRICS",
+      "skills": [
+        {
+          "id": "urgent-care-child-abuse-recognition-reporting",
+          "label": "Child Abuse Recognition/Reporting"
+        },
+        {
+          "id": "urgent-care-shaken-baby-syndrome",
+          "label": "Shaken Baby Syndrome"
+        },
+        {
+          "id": "urgent-care-obtaining-consent-to-treat",
+          "label": "Obtaining Consent to Treat"
+        },
+        {
+          "id": "urgent-care-normal-vs-for-age-groups",
+          "label": "Normal VS for age groups"
+        },
+        {
+          "id": "urgent-care-use-of-dynamap-doppler-leg-cuffs-for-b-p",
+          "label": "Use of Dynamap/Doppler Leg Cuffs for B/P"
+        },
+        {
+          "id": "urgent-care-failure-to-thrive",
+          "label": "Failure to Thrive"
+        },
+        {
+          "id": "urgent-care-assist-with-fracture-stabilization",
+          "label": "Assist with Fracture Stabilization"
+        },
+        {
+          "id": "urgent-care-cooling-warming-measures",
+          "label": "Cooling/Warming Measures"
+        },
+        {
+          "id": "urgent-care-draw-labs-venous-butterfly",
+          "label": "Draw Labs (Venous/Butterfly)"
+        },
+        {
+          "id": "urgent-care-ear-care-assist-with-cleaning-wash-insert-ear-drops",
+          "label": "Ear Care-Assist with Cleaning/Wash, Insert Ear Drops"
+        },
+        {
+          "id": "urgent-care-im-sq-medications-in-pediatric-patients",
+          "label": "IM/SQ Medications in Pediatric Patients"
+        },
+        {
+          "id": "urgent-care-obtain-rsv-culture",
+          "label": "Obtain RSV Culture"
+        },
+        {
+          "id": "urgent-care-obtain-urine-culture-cath-bag",
+          "label": "Obtain Urine Culture (Cath/Bag)"
+        },
+        {
+          "id": "urgent-care-lumbar-puncture",
+          "label": "Lumbar Puncture"
+        },
+        {
+          "id": "urgent-care-papoose-board-therapeutic-hold",
+          "label": "Papoose Board/Therapeutic Hold"
+        },
+        {
+          "id": "urgent-care-start-iv-in-pediatric-patient",
+          "label": "Start IV in Pediatric Patient"
+        },
+        {
+          "id": "urgent-care-abdominal-pain",
+          "label": "Abdominal Pain"
+        },
+        {
+          "id": "urgent-care-aspiration-18df3b17a7",
+          "label": "Aspiration"
+        },
+        {
+          "id": "urgent-care-asthma-reactive-airway-disease-3c0df7ad6c",
+          "label": "Asthma/Reactive Airway Disease"
+        },
+        {
+          "id": "urgent-care-burns",
+          "label": "Burns"
+        },
+        {
+          "id": "urgent-care-dehydration",
+          "label": "Dehydration"
+        },
+        {
+          "id": "urgent-care-epiglottitis",
+          "label": "Epiglottitis"
+        },
+        {
+          "id": "urgent-care-fever",
+          "label": "Fever"
+        },
+        {
+          "id": "urgent-care-foreign-object",
+          "label": "Foreign Object"
+        },
+        {
+          "id": "urgent-care-fracture",
+          "label": "Fracture"
+        },
+        {
+          "id": "urgent-care-head-injury-6742d36082",
+          "label": "Head Injury"
+        },
+        {
+          "id": "urgent-care-hypo-hyperglycemia-4e989b4cd2",
+          "label": "Hypo/Hyperglycemia"
+        },
+        {
+          "id": "urgent-care-hypo-hyperthermia",
+          "label": "Hypo/Hyperthermia"
+        },
+        {
+          "id": "urgent-care-lacerations",
+          "label": "Lacerations"
+        },
+        {
+          "id": "urgent-care-near-drowning",
+          "label": "Near Drowning"
+        },
+        {
+          "id": "urgent-care-nursemaid-s-elbow",
+          "label": "Nursemaid's Elbow"
+        },
+        {
+          "id": "urgent-care-ipecac-charcoal",
+          "label": "Ipecac/Charcoal"
+        },
+        {
+          "id": "urgent-care-bronchodilators-nebulizers",
+          "label": "Bronchodilators/Nebulizers"
+        },
+        {
+          "id": "urgent-care-fluid-replacement",
+          "label": "Fluid Replacement"
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Competencies",
+      "skills": [
+        {
+          "id": "urgent-care-infant-birth-1-year",
+          "label": "Infant (Birth - 1 year)"
+        },
+        {
+          "id": "urgent-care-preschooler-ages-2-5-years",
+          "label": "Preschooler (ages 2-5 years)"
+        },
+        {
+          "id": "urgent-care-childhood-ages-6-12-years",
+          "label": "Childhood (ages 6-12 years)"
+        },
+        {
+          "id": "urgent-care-adolescents-ages-13-21-years",
+          "label": "Adolescents (ages 13-21 years)"
+        },
+        {
+          "id": "urgent-care-young-adults-ages-22-39-years",
+          "label": "Young Adults (ages 22-39 years)"
+        },
+        {
+          "id": "urgent-care-adults-ages-40-64-years",
+          "label": "Adults (ages 40-64 years)"
+        },
+        {
+          "id": "urgent-care-older-adults-ages-65-79-years",
+          "label": "Older Adults (ages 65-79 years)"
+        },
+        {
+          "id": "urgent-care-elderly-ages-80-years",
+          "label": "Elderly (ages 80+ years)"
+        }
+      ]
+    },
+    {
+      "title": "MISCELLANEOUS",
+      "skills": [
+        {
+          "id": "urgent-care-intake-and-triage",
+          "label": "Intake and Triage"
+        },
+        {
+          "id": "urgent-care-national-patient-safety-goals",
+          "label": "National Patient Safety Goals"
+        },
+        {
+          "id": "urgent-care-ama-procedures",
+          "label": "AMA procedures"
+        },
+        {
+          "id": "urgent-care-disaster-management",
+          "label": "Disaster Management"
+        },
+        {
+          "id": "urgent-care-computerized-charting",
+          "label": "Computerized Charting"
+        },
+        {
+          "id": "urgent-care-bites",
+          "label": "Bites"
+        },
+        {
+          "id": "urgent-care-hazardous-materials-exposure",
+          "label": "Hazardous Materials Exposure"
+        },
+        {
+          "id": "urgent-care-victims-of-acts-of-violence",
+          "label": "Victims of Acts of Violence"
+        }
+      ]
+    }
+  ]
+}

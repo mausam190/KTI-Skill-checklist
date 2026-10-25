@@ -1,0 +1,136 @@
+{
+  "id": "rn-appeals-writer",
+  "slug": "rn-appeals-writer",
+  "title": "RN APPEALS WRITER",
+  "category": "Nurse",
+  "description": "Skills checklist covering RN APPEALS WRITER.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "KNOWLEDGE, SKILLS, ABILITIES",
+      "skills": [
+        {
+          "id": "rn-appeals-writer-review-analysis-and-extraction-of-clinical-information-from-patient-records",
+          "label": "Review, analysis and extraction of clinical information from patient records"
+        },
+        {
+          "id": "rn-appeals-writer-drafting-of-effective-narratives-for-medicare-and-medicaid-appeals-documentation",
+          "label": "Drafting of effective narratives for Medicare and Medicaid appeals documentation"
+        },
+        {
+          "id": "rn-appeals-writer-drafted-briefs-in-support-of-denied-cases-under-appeal-at-all-levels-of-the-government-appeals-process",
+          "label": "Drafted briefs in support of denied cases under appeal at all levels of the government appeals process"
+        },
+        {
+          "id": "rn-appeals-writer-maintained-current-knowledge-base-of-medical-coding",
+          "label": "Maintained current knowledge base of medical coding"
+        },
+        {
+          "id": "rn-appeals-writer-knowledge-of-federal-and-state-hopsital-utilization-review-ur-regulations",
+          "label": "Knowledge of federal and state hopsital Utilization Review (\"UR\") regulations"
+        },
+        {
+          "id": "rn-appeals-writer-knowledge-of-of-medicare-guidelines-regarding-medical-necessity",
+          "label": "Knowledge of of Medicare guidelines regarding medical necessity"
+        },
+        {
+          "id": "rn-appeals-writer-knowledge-of-of-medicare-guidelines-regarding-inpatient-and-outpatient-observation",
+          "label": "Knowledge of of Medicare guidelines regarding inpatient and outpatient observation"
+        },
+        {
+          "id": "rn-appeals-writer-research-and-preparation-for-beneficiary-hearings",
+          "label": "Research and preparation for beneficiary hearings"
+        },
+        {
+          "id": "rn-appeals-writer-experience-testifying-as-expert-witness-in-hearings",
+          "label": "Experience testifying as expert witness in hearings"
+        },
+        {
+          "id": "rn-appeals-writer-collaborated-with-internal-and-external-legal-sources",
+          "label": "Collaborated with internal and external legal sources"
+        },
+        {
+          "id": "rn-appeals-writer-chart-review-skills",
+          "label": "Chart review skills"
+        },
+        {
+          "id": "rn-appeals-writer-ability-to-quickly-research-and-extract-relevant-data-from-a-medical-record",
+          "label": "Ability to quickly research and extract relevant data from a medical record"
+        },
+        {
+          "id": "rn-appeals-writer-develop-and-draft-clear-narratives-for-a-solid-case-in-support-of-medical-claims-for-appeals",
+          "label": "Develop and Draft clear narratives for a solid case in support of medical claims for appeals"
+        },
+        {
+          "id": "rn-appeals-writer-experience-with-electronic-medical-record",
+          "label": "Experience with electronic medical record"
+        },
+        {
+          "id": "rn-appeals-writer-knowledge-and-experience-with-acute-hospital-utilization-review-using-interqual-and-or-milliman",
+          "label": "Knowledge and experience with acute hospital utilization review using InterQual and/or Milliman"
+        },
+        {
+          "id": "rn-appeals-writer-working-knowledge-of-medical-coding",
+          "label": "Working knowledge of medical coding"
+        },
+        {
+          "id": "rn-appeals-writer-knowledge-and-experience-with-case-management",
+          "label": "Knowledge and experience with case management"
+        },
+        {
+          "id": "rn-appeals-writer-knowledge-and-experience-with-government-and-contacted-payers",
+          "label": "Knowledge and experience with government and contacted payers"
+        },
+        {
+          "id": "rn-appeals-writer-attention-to-details-timeliness-and-accuracy",
+          "label": "Attention to details, timeliness and accuracy"
+        },
+        {
+          "id": "rn-appeals-writer-ability-to-work-independently-while-working-efficiently",
+          "label": "Ability to work independently while working efficiently"
+        },
+        {
+          "id": "rn-appeals-writer-ability-to-work-comfortably-within-a-high-production-team",
+          "label": "Ability to work comfortably within a high production team"
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Competencies",
+      "skills": [
+        {
+          "id": "rn-appeals-writer-infant-birth-1-year",
+          "label": "Infant (Birth - 1 year)"
+        },
+        {
+          "id": "rn-appeals-writer-preschooler-ages-2-5-years",
+          "label": "Preschooler (ages 2-5 years)"
+        },
+        {
+          "id": "rn-appeals-writer-childhood-ages-6-12-years",
+          "label": "Childhood (ages 6-12 years)"
+        },
+        {
+          "id": "rn-appeals-writer-adolescents-ages-13-21-years",
+          "label": "Adolescents (ages 13-21 years)"
+        },
+        {
+          "id": "rn-appeals-writer-young-adults-ages-22-39-years",
+          "label": "Young Adults (ages 22-39 years)"
+        },
+        {
+          "id": "rn-appeals-writer-adults-ages-40-64-years",
+          "label": "Adults (ages 40-64 years)"
+        },
+        {
+          "id": "rn-appeals-writer-older-adults-ages-65-79-years",
+          "label": "Older Adults (ages 65-79 years)"
+        },
+        {
+          "id": "rn-appeals-writer-elderly-ages-80-years",
+          "label": "Elderly (ages 80+ years)"
+        }
+      ]
+    }
+  ]
+}

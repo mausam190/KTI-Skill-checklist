@@ -1,0 +1,886 @@
+{
+  "id": "critical-care",
+  "slug": "critical-care",
+  "title": "Critical Care",
+  "category": "Nurse",
+  "description": "Skills checklist covering Critical Care.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "General Skills",
+      "skills": [
+        {
+          "id": "critical-care-advanced-directives",
+          "label": "Advanced directives"
+        },
+        {
+          "id": "critical-care-patient-family-teaching",
+          "label": "Patient/family teaching"
+        },
+        {
+          "id": "critical-care-restrictive-devices-restraints",
+          "label": "Restrictive devices (restraints)"
+        },
+        {
+          "id": "critical-care-lift-transfer-devices",
+          "label": "Lift/transfer devices"
+        },
+        {
+          "id": "critical-care-specialty-beds",
+          "label": "Specialty beds"
+        },
+        {
+          "id": "critical-care-end-of-life-care-palliative-care",
+          "label": "End of life care/palliative care"
+        },
+        {
+          "id": "critical-care-wound-assessment-care",
+          "label": "Wound assessment & care"
+        },
+        {
+          "id": "critical-care-automated-medication-dispensing-system-pyxis-omnicell-or-other",
+          "label": "Automated Medication Dispensing System, Pyxis, Omnicell, or other"
+        },
+        {
+          "id": "critical-care-bar-coding-for-medication-administration",
+          "label": "Bar coding for medication administration"
+        },
+        {
+          "id": "critical-care-blood-glucose-monitor-bgm",
+          "label": "Blood Glucose Monitor (BGM)"
+        },
+        {
+          "id": "critical-care-cardioversion-defibrillation",
+          "label": "Cardioversion/defibrillation"
+        },
+        {
+          "id": "critical-care-electronic-icu",
+          "label": "Electronic ICU"
+        },
+        {
+          "id": "critical-care-national-patient-safety-goals",
+          "label": "National Patient Safety Goals"
+        },
+        {
+          "id": "critical-care-accurate-patient-identification",
+          "label": "Accurate patient identification"
+        },
+        {
+          "id": "critical-care-medication-administration",
+          "label": "Medication administration"
+        },
+        {
+          "id": "critical-care-medication-reconciliation",
+          "label": "Medication reconciliation"
+        },
+        {
+          "id": "critical-care-labeling-medications-specimens",
+          "label": "Labeling (medications & specimens)"
+        },
+        {
+          "id": "critical-care-anticoagulation-therapy",
+          "label": "Anticoagulation therapy"
+        },
+        {
+          "id": "critical-care-monitoring-conscious-sedation",
+          "label": "Monitoring conscious sedation"
+        },
+        {
+          "id": "critical-care-pain-assessment-management",
+          "label": "Pain assessment & management"
+        },
+        {
+          "id": "critical-care-infection-control",
+          "label": "Infection control"
+        },
+        {
+          "id": "critical-care-universal-precautions",
+          "label": "Universal precautions"
+        },
+        {
+          "id": "critical-care-isolation",
+          "label": "Isolation"
+        },
+        {
+          "id": "critical-care-minimize-risk-for-falls",
+          "label": "Minimize risk for falls"
+        },
+        {
+          "id": "critical-care-prevention-of-pressure-ulcers",
+          "label": "Prevention of pressure ulcers"
+        },
+        {
+          "id": "critical-care-use-of-rapid-response-teams",
+          "label": "Use of rapid response teams"
+        },
+        {
+          "id": "critical-care-awareness-of-hcahps",
+          "label": "Awareness of HCAHPS"
+        }
+      ]
+    },
+    {
+      "title": "Cardiovascular",
+      "skills": [
+        {
+          "id": "critical-care-assessment-of-heart-sounds",
+          "label": "Assessment of heart sounds"
+        },
+        {
+          "id": "critical-care-interpretation-of-arrhythmias",
+          "label": "Interpretation of arrhythmias"
+        },
+        {
+          "id": "critical-care-performing-12-lead-ekg-s",
+          "label": "Performing 12 lead EKG’s"
+        },
+        {
+          "id": "critical-care-interpretation-of-12-lead-ekg",
+          "label": "Interpretation of 12 lead EKG"
+        },
+        {
+          "id": "critical-care-interpretation-of-hemodynamic-monitoring",
+          "label": "Interpretation of hemodynamic monitoring"
+        },
+        {
+          "id": "critical-care-cvc-central-venous-catheter",
+          "label": "CVC (Central Venous Catheter)"
+        },
+        {
+          "id": "critical-care-arterial-line",
+          "label": "Arterial line"
+        },
+        {
+          "id": "critical-care-swanz-ganz-catheter",
+          "label": "Swanz Ganz catheter"
+        },
+        {
+          "id": "critical-care-flow-trac-or-vigileo-monitoring-caths",
+          "label": "Flow trac or Vigileo monitoring caths"
+        },
+        {
+          "id": "critical-care-intra-aortic-balloon-pump-iabp",
+          "label": "Intra-Aortic Balloon Pump (IABP)"
+        },
+        {
+          "id": "critical-care-ventricular-assist-device-lvad-rvad",
+          "label": "Ventricular Assist Device (LVAD, RVAD)"
+        },
+        {
+          "id": "critical-care-permanent-pacemakers",
+          "label": "Permanent pacemakers"
+        },
+        {
+          "id": "critical-care-implantable-cardioverter-defibrillator-icd",
+          "label": "Implantable Cardioverter Defibrillator (ICD)"
+        },
+        {
+          "id": "critical-care-external-pacemakers",
+          "label": "External pacemakers"
+        },
+        {
+          "id": "critical-care-epicardial-pacemaker-wires",
+          "label": "Epicardial pacemaker wires"
+        },
+        {
+          "id": "critical-care-discontinuing-venous-arterial-sheaths",
+          "label": "Discontinuing venous/arterial sheaths"
+        },
+        {
+          "id": "critical-care-femostop-vasoseal",
+          "label": "Femostop/vasoseal"
+        },
+        {
+          "id": "critical-care-acute-myocardial-infarction",
+          "label": "Acute myocardial infarction"
+        },
+        {
+          "id": "critical-care-pre-post-cardiac-catheterization",
+          "label": "Pre/post: cardiac catheterization"
+        },
+        {
+          "id": "critical-care-congestive-heart-failure",
+          "label": "Congestive heart failure"
+        },
+        {
+          "id": "critical-care-cardiomyopathy",
+          "label": "Cardiomyopathy"
+        },
+        {
+          "id": "critical-care-dysrhythmias-conduction-disturbances",
+          "label": "Dysrhythmias/conduction disturbances"
+        },
+        {
+          "id": "critical-care-aortic-aneurysm",
+          "label": "Aortic aneurysm"
+        },
+        {
+          "id": "critical-care-thoracic-abdominal-surgery",
+          "label": "Thoracic/abdominal surgery"
+        },
+        {
+          "id": "critical-care-endoluminal-graft",
+          "label": "Endoluminal graft"
+        },
+        {
+          "id": "critical-care-cardiogenic-shock",
+          "label": "Cardiogenic shock"
+        },
+        {
+          "id": "critical-care-hypertensive-crisis",
+          "label": "Hypertensive crisis"
+        },
+        {
+          "id": "critical-care-pericarditis-endocarditis",
+          "label": "Pericarditis/endocarditis"
+        },
+        {
+          "id": "critical-care-maze-procedure",
+          "label": "MAZE procedure"
+        },
+        {
+          "id": "critical-care-post-open-heart-cabg-valve",
+          "label": "Post open heart (CABG/valve)"
+        },
+        {
+          "id": "critical-care-cardiac-contusion-trauma",
+          "label": "Cardiac contusion/trauma"
+        },
+        {
+          "id": "critical-care-heart-transplant",
+          "label": "Heart transplant"
+        },
+        {
+          "id": "critical-care-cardiac-tamponade",
+          "label": "Cardiac tamponade"
+        },
+        {
+          "id": "critical-care-acls-medications-and-protocols",
+          "label": "ACLS medications and protocols"
+        },
+        {
+          "id": "critical-care-antidysrythmics",
+          "label": "Antidysrythmics"
+        },
+        {
+          "id": "critical-care-antihypertensives",
+          "label": "Antihypertensives"
+        },
+        {
+          "id": "critical-care-vasoactive-vasopressor-agents",
+          "label": "Vasoactive/vasopressor agents"
+        },
+        {
+          "id": "critical-care-anesthetics-propofol-presedex",
+          "label": "Anesthetics (propofol/presedex)"
+        },
+        {
+          "id": "critical-care-thrombolytics-retavase-activase",
+          "label": "Thrombolytics (retavase/activase)"
+        },
+        {
+          "id": "critical-care-platelet-inhibitors-reopro-integrilin-aggrastat",
+          "label": "Platelet inhibitors (ReoPro/Integrilin/Aggrastat)"
+        },
+        {
+          "id": "critical-care-flolan-for-pulmonary-hypertension",
+          "label": "Flolan for pulmonary hypertension"
+        }
+      ]
+    },
+    {
+      "title": "Pulmonary",
+      "skills": [
+        {
+          "id": "critical-care-assessment-of-breath-sounds",
+          "label": "Assessment of breath sounds"
+        },
+        {
+          "id": "critical-care-oral-nt-et-airway",
+          "label": "Oral/NT/ET airway"
+        },
+        {
+          "id": "critical-care-tracheostomy",
+          "label": "Tracheostomy"
+        },
+        {
+          "id": "critical-care-arterial-blood-gas-analysis-interpretation",
+          "label": "Arterial blood gas analysis/interpretation"
+        },
+        {
+          "id": "critical-care-obtaining-abg-blood-sample-arterial-line",
+          "label": "Obtaining ABG blood sample/arterial line"
+        },
+        {
+          "id": "critical-care-pulse-oximetry",
+          "label": "Pulse oximetry"
+        },
+        {
+          "id": "critical-care-bipap-bi-level-positive-airway-pressure",
+          "label": "BiPAP (Bi-level Positive Airway Pressure)"
+        },
+        {
+          "id": "critical-care-oscillation-high-frequency-ventilation",
+          "label": "Oscillation/high-frequency ventilation"
+        },
+        {
+          "id": "critical-care-nitric",
+          "label": "Nitric"
+        },
+        {
+          "id": "critical-care-interpretation-of-weaning-parameters",
+          "label": "Interpretation of weaning parameters"
+        },
+        {
+          "id": "critical-care-maintenance-management-of-pleural-chest-tubes",
+          "label": "Maintenance & management of pleural chest tubes"
+        },
+        {
+          "id": "critical-care-acute-respiratory-failure",
+          "label": "Acute respiratory failure"
+        },
+        {
+          "id": "critical-care-adult-respiratory-distress-syndrome-ards",
+          "label": "Adult Respiratory Distress Syndrome (ARDS)"
+        },
+        {
+          "id": "critical-care-sudden-inflammation-respiratory-syndrome-sirs",
+          "label": "Sudden Inflammation Respiratory Syndrome (SIRS)"
+        },
+        {
+          "id": "critical-care-inhalation-injuries",
+          "label": "Inhalation injuries"
+        },
+        {
+          "id": "critical-care-pneumonia",
+          "label": "Pneumonia"
+        },
+        {
+          "id": "critical-care-pulmonary-edema",
+          "label": "Pulmonary edema"
+        },
+        {
+          "id": "critical-care-near-drowning",
+          "label": "Near drowning"
+        },
+        {
+          "id": "critical-care-chronic-obstructive-pulmonary-disease-copd",
+          "label": "Chronic Obstructive Pulmonary Disease (COPD)"
+        },
+        {
+          "id": "critical-care-pre-post-thoracic-surgery",
+          "label": "Pre/post thoracic surgery"
+        },
+        {
+          "id": "critical-care-pulmonary-embolism",
+          "label": "Pulmonary embolism"
+        },
+        {
+          "id": "critical-care-pulmonary-chest-trauma",
+          "label": "Pulmonary/chest trauma"
+        },
+        {
+          "id": "critical-care-pulmonary-hypertension",
+          "label": "Pulmonary hypertension"
+        },
+        {
+          "id": "critical-care-status-asthmaticus",
+          "label": "Status asthmaticus"
+        },
+        {
+          "id": "critical-care-rapid-sequence-intubation-drugs-protocols",
+          "label": "Rapid sequence intubation drugs/protocols"
+        },
+        {
+          "id": "critical-care-nebulizer-treatments-ventolin-atrovent",
+          "label": "Nebulizer treatments: Ventolin, Atrovent"
+        }
+      ]
+    },
+    {
+      "title": "Neurology",
+      "skills": [
+        {
+          "id": "critical-care-cranial-nerve-assessment",
+          "label": "Cranial nerve assessment"
+        },
+        {
+          "id": "critical-care-glasgow-coma-scale",
+          "label": "Glasgow coma scale"
+        },
+        {
+          "id": "critical-care-nih-stroke-scale",
+          "label": "NIH stroke scale"
+        },
+        {
+          "id": "critical-care-nih-stroke-certification",
+          "label": "NIH stroke certification"
+        },
+        {
+          "id": "critical-care-seizure-precautions",
+          "label": "Seizure precautions"
+        },
+        {
+          "id": "critical-care-skeletal-traction",
+          "label": "Skeletal traction"
+        },
+        {
+          "id": "critical-care-cervical-spine-precautions-logroll-positioning",
+          "label": "Cervical spine precautions/logroll positioning"
+        },
+        {
+          "id": "critical-care-halo-vest-halo-traction",
+          "label": "Halo vest/halo traction"
+        },
+        {
+          "id": "critical-care-monitoring-of-neuromuscular-blocking-agents-paralytics",
+          "label": "Monitoring of neuromuscular blocking agents/paralytics"
+        },
+        {
+          "id": "critical-care-assist-with-lumbar-puncture",
+          "label": "Assist with lumbar puncture"
+        },
+        {
+          "id": "critical-care-ventriculostomy",
+          "label": "Ventriculostomy"
+        },
+        {
+          "id": "critical-care-subarachnoid-screw-bolt",
+          "label": "Subarachnoid screw/bolt"
+        },
+        {
+          "id": "critical-care-lumbar-drains",
+          "label": "Lumbar drains"
+        },
+        {
+          "id": "critical-care-cerebral-aneurysm",
+          "label": "Cerebral aneurysm"
+        },
+        {
+          "id": "critical-care-subarachnoid-hemorrhage",
+          "label": "Subarachnoid hemorrhage"
+        },
+        {
+          "id": "critical-care-status-epilepticus",
+          "label": "Status epilepticus"
+        },
+        {
+          "id": "critical-care-tbi-traumatic-brain-injury",
+          "label": "TBI (Traumatic Brain Injury)"
+        },
+        {
+          "id": "critical-care-spinal-cord-injury",
+          "label": "Spinal cord injury"
+        },
+        {
+          "id": "critical-care-cerebrovascular-accident-cva",
+          "label": "CerebroVascular Accident (CVA)"
+        },
+        {
+          "id": "critical-care-pre-post-cranial-surgery",
+          "label": "Pre/post cranial surgery"
+        },
+        {
+          "id": "critical-care-meningitis",
+          "label": "Meningitis"
+        },
+        {
+          "id": "critical-care-myasthenia-gravis",
+          "label": "Myasthenia gravis"
+        },
+        {
+          "id": "critical-care-clipping-and-or-coilings-of-aneurysms",
+          "label": "Clipping and/or coilings of aneurysms"
+        },
+        {
+          "id": "critical-care-pituitary-tumor",
+          "label": "Pituitary Tumor"
+        },
+        {
+          "id": "critical-care-steroids-decadron-solu-medrol",
+          "label": "Steroids: Decadron, Solu-Medrol"
+        },
+        {
+          "id": "critical-care-anticonvulsants-dilantin-phenobarbital",
+          "label": "Anticonvulsants: Dilantin, phenobarbital"
+        },
+        {
+          "id": "critical-care-paralytic-agents-norcuron-pavalon-nimbex-tracrium-vecuronium",
+          "label": "Paralytic Agents: Norcuron, Pavalon, Nimbex, Tracrium, vecuronium"
+        },
+        {
+          "id": "critical-care-mannitol",
+          "label": "Mannitol"
+        },
+        {
+          "id": "critical-care-antipsychotics-haldol",
+          "label": "Antipsychotics: Haldol"
+        }
+      ]
+    },
+    {
+      "title": "Trauma & Burns",
+      "skills": [
+        {
+          "id": "critical-care-mass-casualty",
+          "label": "Mass casualty"
+        },
+        {
+          "id": "critical-care-electrocution",
+          "label": "Electrocution"
+        },
+        {
+          "id": "critical-care-amputation",
+          "label": "Amputation"
+        },
+        {
+          "id": "critical-care-gangrene",
+          "label": "Gangrene"
+        },
+        {
+          "id": "critical-care-multiple-fractures",
+          "label": "Multiple fractures"
+        },
+        {
+          "id": "critical-care-thermoregulation-hypothermia-hyperthermia",
+          "label": "Thermoregulation: hypothermia/hyperthermia"
+        },
+        {
+          "id": "critical-care-berdow-formula-rule-of-nines",
+          "label": "Berdow Formula/ “Rule of Nines”"
+        },
+        {
+          "id": "critical-care-lund-and-browder-chart",
+          "label": "Lund and Browder chart"
+        },
+        {
+          "id": "critical-care-fluid-resuscitation",
+          "label": "Fluid resuscitation"
+        },
+        {
+          "id": "critical-care-care-management-of-burns",
+          "label": "Care & management of burns"
+        }
+      ]
+    },
+    {
+      "title": "Gastrointestinal",
+      "skills": [
+        {
+          "id": "critical-care-small-bore-feeding-tube-insertion-dobhoff-or-keofeed",
+          "label": "Small bore feeding tube insertion (Dobhoff or Keofeed)"
+        },
+        {
+          "id": "critical-care-nasogastric-tube-insertion",
+          "label": "Nasogastric tube insertion"
+        },
+        {
+          "id": "critical-care-post-pyloric-feeding-tube-insertion",
+          "label": "Post pyloric feeding tube insertion"
+        },
+        {
+          "id": "critical-care-gastric-lavage",
+          "label": "Gastric lavage"
+        },
+        {
+          "id": "critical-care-use-of-activated-charcoal",
+          "label": "Use of activated charcoal"
+        },
+        {
+          "id": "critical-care-maintenance-of-gastric-jejunostomy-tube",
+          "label": "Maintenance of gastric/jejunostomy tube"
+        },
+        {
+          "id": "critical-care-stoma-care",
+          "label": "Stoma care"
+        },
+        {
+          "id": "critical-care-maintenance-management-of-enteral-tube-feedings",
+          "label": "Maintenance & management of enteral tube feedings"
+        },
+        {
+          "id": "critical-care-assisting-monitoring-bedside-procedures-endo-chest-tubes-bronchs-trach-insertion-peg-tubes",
+          "label": "Assisting/monitoring bedside procedures: endo/chest tubes/bronchs/trach insertion/PEG tubes"
+        },
+        {
+          "id": "critical-care-abdominal-trauma",
+          "label": "Abdominal trauma"
+        },
+        {
+          "id": "critical-care-acute-gastrointestinal-hemorrhage",
+          "label": "Acute gastrointestinal hemorrhage"
+        },
+        {
+          "id": "critical-care-esophageal-varices",
+          "label": "Esophageal varices"
+        },
+        {
+          "id": "critical-care-balloon-tamponade-devices-i-e-blakemore-tube",
+          "label": "Balloon tamponade devices (i.e. Blakemore tube)"
+        },
+        {
+          "id": "critical-care-peritonitis",
+          "label": "Peritonitis"
+        },
+        {
+          "id": "critical-care-acute-pancreatitis",
+          "label": "Acute pancreatitis"
+        },
+        {
+          "id": "critical-care-bowel-obstruction",
+          "label": "Bowel obstruction"
+        },
+        {
+          "id": "critical-care-liver-pancreas-transplant",
+          "label": "Liver/pancreas transplant"
+        },
+        {
+          "id": "critical-care-antiemetics-reglan-zofran",
+          "label": "Antiemetics: Reglan, Zofran"
+        },
+        {
+          "id": "critical-care-h2-receptor-antagonists",
+          "label": "H2 receptor antagonists"
+        }
+      ]
+    },
+    {
+      "title": "Renal",
+      "skills": [
+        {
+          "id": "critical-care-foley-catheter-insertion",
+          "label": "Foley catheter insertion"
+        },
+        {
+          "id": "critical-care-suprapubic-tube",
+          "label": "Suprapubic tube"
+        },
+        {
+          "id": "critical-care-nephrostomy-tube",
+          "label": "Nephrostomy tube"
+        },
+        {
+          "id": "critical-care-peritoneal-dialysis",
+          "label": "Peritoneal dialysis"
+        },
+        {
+          "id": "critical-care-continuous-arteriovenous-hemofiltration-cavhd-cvvhd-scuf-crrt",
+          "label": "Continuous Arteriovenous Hemofiltration (CAVHD, CVVHD, SCUF, CRRT)"
+        },
+        {
+          "id": "critical-care-hemodialysis-of-the-critically-ill-patient",
+          "label": "Hemodialysis of the critically ill patient"
+        },
+        {
+          "id": "critical-care-acute-renal-failure",
+          "label": "Acute renal failure"
+        },
+        {
+          "id": "critical-care-chronic-renal-failure",
+          "label": "Chronic renal failure"
+        },
+        {
+          "id": "critical-care-av-fistulas-shunts-dialysis-catheters",
+          "label": "AV fistulas, shunts & dialysis catheters"
+        },
+        {
+          "id": "critical-care-nephrectomy",
+          "label": "Nephrectomy"
+        },
+        {
+          "id": "critical-care-renal-transplant",
+          "label": "Renal transplant"
+        },
+        {
+          "id": "critical-care-renal-urinary-tract-trauma",
+          "label": "Renal/urinary tract trauma"
+        }
+      ]
+    },
+    {
+      "title": "Endocrine",
+      "skills": [
+        {
+          "id": "critical-care-diabetic-ketoacidosis-dka",
+          "label": "Diabetic Ketoacidosis (DKA)"
+        },
+        {
+          "id": "critical-care-hyperosmolar-hyperglycemic-nonketotic-coma-hhnk",
+          "label": "Hyperosmolar Hyperglycemic Nonketotic Coma (HHNK)"
+        },
+        {
+          "id": "critical-care-diabetes-insipidus-di",
+          "label": "Diabetes Insipidus (DI)"
+        },
+        {
+          "id": "critical-care-syndrome-of-inappropriate-antidiuretic-hormone-siadh",
+          "label": "Syndrome of Inappropriate Antidiuretic Hormone (SIADH)"
+        },
+        {
+          "id": "critical-care-administration-monitoring-of-insulin-infusion",
+          "label": "Administration & monitoring of insulin infusion"
+        },
+        {
+          "id": "critical-care-use-of-endo-tool",
+          "label": "Use of Endo tool"
+        }
+      ]
+    },
+    {
+      "title": "Intravenous Management",
+      "skills": [
+        {
+          "id": "critical-care-starting-peripheral-iv-s",
+          "label": "Starting peripheral IV’s"
+        },
+        {
+          "id": "critical-care-care-of-patient-with-peripherally-inserted-central-catheter-picc",
+          "label": "Care of patient with Peripherally-Inserted Central Catheter (PICC)"
+        },
+        {
+          "id": "critical-care-administration-monitoring-of-total-parenteral-nutrition-tpn",
+          "label": "Administration/monitoring of Total Parenteral Nutrition (TPN)"
+        },
+        {
+          "id": "critical-care-administration-of-blood-blood-products",
+          "label": "Administration of blood/blood products"
+        },
+        {
+          "id": "critical-care-administration-of-narcotics-sedatives-fentanyl-valium-ativan-versed-morphine",
+          "label": "Administration of narcotics/sedatives: (fentanyl, Valium, Ativan, Versed, morphine)"
+        },
+        {
+          "id": "critical-care-bispectral-monitoring",
+          "label": "Bispectral monitoring"
+        }
+      ]
+    },
+    {
+      "title": "Tele-ICU (ICU-E)",
+      "skills": [
+        {
+          "id": "critical-care-mentoring",
+          "label": "Mentoring"
+        },
+        {
+          "id": "critical-care-video-assessment",
+          "label": "Video assessment"
+        },
+        {
+          "id": "critical-care-utilize-tele-icu-system",
+          "label": "Utilize tele-ICU system"
+        },
+        {
+          "id": "critical-care-multi-tasking",
+          "label": "Multi-tasking"
+        },
+        {
+          "id": "critical-care-troubleshoot-equipment",
+          "label": "Troubleshoot equipment"
+        },
+        {
+          "id": "critical-care-giving-directions-over-av-system",
+          "label": "Giving directions over AV system"
+        },
+        {
+          "id": "critical-care-interpretation-of-data",
+          "label": "Interpretation of data"
+        },
+        {
+          "id": "critical-care-critical-thinking",
+          "label": "Critical thinking"
+        },
+        {
+          "id": "critical-care-diplomacy",
+          "label": "Diplomacy"
+        }
+      ]
+    },
+    {
+      "title": "Other",
+      "skills": [
+        {
+          "id": "critical-care-drug-or-chemical-overdose-tca-ethanol-asa",
+          "label": "Drug or chemical overdose (TCA, ethanol, ASA)"
+        },
+        {
+          "id": "critical-care-poisoning-co-cyanide",
+          "label": "Poisoning (CO, cyanide)"
+        },
+        {
+          "id": "critical-care-substance-abuse-etoh-stimulants-narcotics",
+          "label": "Substance abuse (ETOH, stimulants, narcotics)"
+        },
+        {
+          "id": "critical-care-human-immunodeficiency-virus-hiv",
+          "label": "Human Immunodeficiency Virus (HIV)"
+        },
+        {
+          "id": "critical-care-multisystem-organ-dysfunction-syndrome-mods",
+          "label": "Multisystem Organ Dysfunction Syndrome (MODS)"
+        },
+        {
+          "id": "critical-care-anaphylaxis",
+          "label": "Anaphylaxis"
+        },
+        {
+          "id": "critical-care-disseminated-intravascular-coagulation-dic",
+          "label": "Disseminated Intravascular Coagulation (DIC)"
+        },
+        {
+          "id": "critical-care-septic-shock",
+          "label": "Septic shock"
+        },
+        {
+          "id": "critical-care-cancer",
+          "label": "Cancer"
+        },
+        {
+          "id": "critical-care-administration-of-chemotherapy",
+          "label": "Administration of chemotherapy"
+        },
+        {
+          "id": "critical-care-monitoring-of-chemotherapy-does-not-initiate",
+          "label": "Monitoring of chemotherapy (does not initiate)"
+        },
+        {
+          "id": "critical-care-hyperbaric-oxygenation",
+          "label": "Hyperbaric oxygenation"
+        },
+        {
+          "id": "critical-care-organ-tissue-donation-procedures",
+          "label": "Organ/tissue donation procedures"
+        },
+        {
+          "id": "critical-care-suicide-precautions",
+          "label": "Suicide precautions"
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Competencies",
+      "skills": [
+        {
+          "id": "critical-care-adolescent-ages-13-21-years",
+          "label": "Adolescent (ages 13-21 years)"
+        },
+        {
+          "id": "critical-care-young-adult-ages-22-39-years",
+          "label": "Young adult (ages 22-39 years)"
+        },
+        {
+          "id": "critical-care-adult-ages-40-64-years",
+          "label": "Adult (ages 40-64 years)"
+        },
+        {
+          "id": "critical-care-older-adult-ages-65-79-years",
+          "label": "Older adult (ages 65-79 years)"
+        },
+        {
+          "id": "critical-care-elderly-ages-80-years",
+          "label": "Elderly (ages 80+ years)"
+        }
+      ]
+    }
+  ]
+}

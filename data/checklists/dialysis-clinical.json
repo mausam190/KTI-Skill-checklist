@@ -1,0 +1,370 @@
+{
+  "id": "dialysis-clinical",
+  "slug": "dialysis-clinical",
+  "title": "Dialysis RN Clinical",
+  "category": "Nurse",
+  "description": "Skills checklist covering Dialysis RN Clinical.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "RENAL/GENITOURINARY:",
+      "skills": [
+        {
+          "id": "dialysis-clinical-assessment-of-renal-gu-system",
+          "label": "Assessment of Renal/GU System"
+        },
+        {
+          "id": "dialysis-clinical-insertion-of-foley",
+          "label": "Insertion of Foley"
+        },
+        {
+          "id": "dialysis-clinical-nephrostomy-tube",
+          "label": "Nephrostomy Tube"
+        },
+        {
+          "id": "dialysis-clinical-av-fistula-av-graft",
+          "label": "AV Fistula / AV Graft"
+        },
+        {
+          "id": "dialysis-clinical-tunneled-non-tunneled-catheter",
+          "label": "Tunneled/Non-Tunneled Catheter"
+        },
+        {
+          "id": "dialysis-clinical-ileal-conduit",
+          "label": "Ileal Conduit"
+        },
+        {
+          "id": "dialysis-clinical-supra-pubic-catheter",
+          "label": "Supra-Pubic Catheter"
+        },
+        {
+          "id": "dialysis-clinical-chronic-renal-failure",
+          "label": "Chronic Renal Failure"
+        },
+        {
+          "id": "dialysis-clinical-acute-renal-failure",
+          "label": "Acute Renal Failure"
+        },
+        {
+          "id": "dialysis-clinical-nephrectomy",
+          "label": "Nephrectomy"
+        },
+        {
+          "id": "dialysis-clinical-turp",
+          "label": "Turp"
+        },
+        {
+          "id": "dialysis-clinical-peritoneal-dialysis",
+          "label": "Peritoneal Dialysis"
+        },
+        {
+          "id": "dialysis-clinical-hemodialysis",
+          "label": "Hemodialysis"
+        }
+      ]
+    },
+    {
+      "title": "HEMODIALYSIS / PROCEDURES",
+      "skills": [
+        {
+          "id": "dialysis-clinical-acute-inpatient-dialysis",
+          "label": "Acute/Inpatient Dialysis"
+        },
+        {
+          "id": "dialysis-clinical-chronic-outpatient-dialysis",
+          "label": "Chronic/Outpatient Dialysis"
+        },
+        {
+          "id": "dialysis-clinical-dialysis-home-care",
+          "label": "Dialysis Home Care"
+        },
+        {
+          "id": "dialysis-clinical-pediatric-dialysis",
+          "label": "Pediatric Dialysis"
+        },
+        {
+          "id": "dialysis-clinical-predialysis-nursing-assessment",
+          "label": "Predialysis Nursing Assessment"
+        },
+        {
+          "id": "dialysis-clinical-teaching-the-dialysis-patient-and-family",
+          "label": "Teaching the Dialysis Patient and Family"
+        }
+      ]
+    },
+    {
+      "title": "SET-UP / STARTING DIALYSIS TREATMENT",
+      "skills": [
+        {
+          "id": "dialysis-clinical-collect-blood-specimens",
+          "label": "Collect Blood Specimens"
+        },
+        {
+          "id": "dialysis-clinical-anticoagulation",
+          "label": "Anticoagulation"
+        },
+        {
+          "id": "dialysis-clinical-dialysis",
+          "label": "Dialysis"
+        },
+        {
+          "id": "dialysis-clinical-fistula-gortex-bovine-graft",
+          "label": "Fistula Gortex / Bovine Graft"
+        },
+        {
+          "id": "dialysis-clinical-prep-vascular-access",
+          "label": "Prep Vascular Access"
+        },
+        {
+          "id": "dialysis-clinical-checking-alarm-settings-machine",
+          "label": "Checking Alarm Settings/Machine"
+        },
+        {
+          "id": "dialysis-clinical-priming-dialyzer",
+          "label": "Priming Dialyzer"
+        },
+        {
+          "id": "dialysis-clinical-conductivity-testing",
+          "label": "Conductivity Testing"
+        },
+        {
+          "id": "dialysis-clinical-bicarbonate-dialysis",
+          "label": "Bicarbonate Dialysis"
+        }
+      ]
+    },
+    {
+      "title": "ASSESS PATIENT AND EQUIPMENT DURING DIALYSIS:",
+      "skills": [
+        {
+          "id": "dialysis-clinical-systems-assessment-of-patient",
+          "label": "Systems Assessment of Patient"
+        },
+        {
+          "id": "dialysis-clinical-volume-status",
+          "label": "Volume Status"
+        },
+        {
+          "id": "dialysis-clinical-vascular-access-function",
+          "label": "Vascular Access Function"
+        },
+        {
+          "id": "dialysis-clinical-arterial-and-venous-pressures",
+          "label": "Arterial and Venous Pressures"
+        },
+        {
+          "id": "dialysis-clinical-blood-flow-rate",
+          "label": "Blood Flow Rate"
+        },
+        {
+          "id": "dialysis-clinical-subjective-response-to-treatment",
+          "label": "Subjective Response to Treatment"
+        },
+        {
+          "id": "dialysis-clinical-management-of-anticoagulation",
+          "label": "Management of Anticoagulation"
+        },
+        {
+          "id": "dialysis-clinical-conductivity",
+          "label": "Conductivity"
+        },
+        {
+          "id": "dialysis-clinical-ultrafiltration-calculation",
+          "label": "Ultrafiltration Calculation"
+        },
+        {
+          "id": "dialysis-clinical-operation-of-myron-l-meter",
+          "label": "Operation of Myron L Meter"
+        },
+        {
+          "id": "dialysis-clinical-administration-of-blood-blood-products",
+          "label": "Administration of Blood/Blood Products"
+        },
+        {
+          "id": "dialysis-clinical-administration-of-mannitol",
+          "label": "Administration of Mannitol"
+        },
+        {
+          "id": "dialysis-clinical-sequential-ultrafiltration-puf",
+          "label": "Sequential Ultrafiltration / PUF"
+        },
+        {
+          "id": "dialysis-clinical-documentation-of-treatment",
+          "label": "Documentation of Treatment"
+        }
+      ]
+    },
+    {
+      "title": "CARE OF PATIENT WITH:",
+      "skills": [
+        {
+          "id": "dialysis-clinical-fluid-overload",
+          "label": "Fluid Overload"
+        },
+        {
+          "id": "dialysis-clinical-hypertension",
+          "label": "Hypertension"
+        },
+        {
+          "id": "dialysis-clinical-hypotension",
+          "label": "Hypotension"
+        },
+        {
+          "id": "dialysis-clinical-disequilibrium-syndrome",
+          "label": "Disequilibrium Syndrome"
+        },
+        {
+          "id": "dialysis-clinical-hyperkalemia",
+          "label": "Hyperkalemia"
+        },
+        {
+          "id": "dialysis-clinical-seizures",
+          "label": "Seizures"
+        },
+        {
+          "id": "dialysis-clinical-muscle-cramps",
+          "label": "Muscle Cramps"
+        },
+        {
+          "id": "dialysis-clinical-clotted-access-poor-blood-flow-rate-from-catheter",
+          "label": "Clotted Access/Poor Blood Flow Rate From Catheter"
+        },
+        {
+          "id": "dialysis-clinical-pyrogenic-reaction",
+          "label": "Pyrogenic Reaction"
+        },
+        {
+          "id": "dialysis-clinical-hemolysis",
+          "label": "Hemolysis"
+        },
+        {
+          "id": "dialysis-clinical-air-embolus",
+          "label": "Air Embolus"
+        },
+        {
+          "id": "dialysis-clinical-chest-pain",
+          "label": "Chest Pain"
+        },
+        {
+          "id": "dialysis-clinical-anemia",
+          "label": "Anemia"
+        },
+        {
+          "id": "dialysis-clinical-neuropathy",
+          "label": "Neuropathy"
+        },
+        {
+          "id": "dialysis-clinical-pericarditis",
+          "label": "Pericarditis"
+        },
+        {
+          "id": "dialysis-clinical-filter-blood-leak",
+          "label": "Filter Blood Leak"
+        },
+        {
+          "id": "dialysis-clinical-cardiopulmonary-arrest",
+          "label": "Cardiopulmonary Arrest"
+        }
+      ]
+    },
+    {
+      "title": "DISCONTINUE DIALYSIS:",
+      "skills": [
+        {
+          "id": "dialysis-clinical-dialysis-catheter",
+          "label": "Dialysis Catheter"
+        },
+        {
+          "id": "dialysis-clinical-fistula-vein-graft",
+          "label": "Fistula / Vein Graft"
+        },
+        {
+          "id": "dialysis-clinical-return-of-blood",
+          "label": "Return of Blood"
+        },
+        {
+          "id": "dialysis-clinical-post-treatment-access-care",
+          "label": "Post Treatment Access Care"
+        },
+        {
+          "id": "dialysis-clinical-equipment-clean-up",
+          "label": "Equipment Clean Up"
+        },
+        {
+          "id": "dialysis-clinical-sterilization-procedures",
+          "label": "Sterilization Procedures"
+        }
+      ]
+    },
+    {
+      "title": "MISCELLANEOUS:",
+      "skills": [
+        {
+          "id": "dialysis-clinical-care-of-immunosupressed-patient",
+          "label": "Care of Immunosupressed Patient"
+        },
+        {
+          "id": "dialysis-clinical-care-of-patient-with-aids",
+          "label": "Care of Patient with AIDS"
+        },
+        {
+          "id": "dialysis-clinical-isolation-techniques",
+          "label": "Isolation Techniques"
+        },
+        {
+          "id": "dialysis-clinical-assessment-of-wound-healing",
+          "label": "Assessment of Wound Healing"
+        },
+        {
+          "id": "dialysis-clinical-sterile-dressing-changes",
+          "label": "Sterile Dressing Changes"
+        },
+        {
+          "id": "dialysis-clinical-phlebotomy-venous-blood-draw",
+          "label": "Phlebotomy / Venous Blood Draw"
+        },
+        {
+          "id": "dialysis-clinical-discussing-organ-tissue-donation",
+          "label": "Discussing Organ & Tissue Donation"
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Competencies",
+      "skills": [
+        {
+          "id": "dialysis-clinical-infant-birth-1-year",
+          "label": "Infant (Birth - 1 year)"
+        },
+        {
+          "id": "dialysis-clinical-preschooler-ages-2-5-years",
+          "label": "Preschooler (ages 2-5 years)"
+        },
+        {
+          "id": "dialysis-clinical-childhood-ages-6-12-years",
+          "label": "Childhood (ages 6-12 years)"
+        },
+        {
+          "id": "dialysis-clinical-adolescents-ages-13-21-years",
+          "label": "Adolescents (ages 13-21 years)"
+        },
+        {
+          "id": "dialysis-clinical-young-adults-ages-22-39-years",
+          "label": "Young Adults (ages 22-39 years)"
+        },
+        {
+          "id": "dialysis-clinical-adults-ages-40-64-years",
+          "label": "Adults (ages 40-64 years)"
+        },
+        {
+          "id": "dialysis-clinical-older-adults-ages-65-79-years",
+          "label": "Older Adults (ages 65-79 years)"
+        },
+        {
+          "id": "dialysis-clinical-elderly-ages-80-years",
+          "label": "Elderly (ages 80+ years)"
+        }
+      ]
+    }
+  ]
+}

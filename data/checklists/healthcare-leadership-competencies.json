@@ -1,0 +1,196 @@
+{
+  "id": "healthcare-leadership-competencies",
+  "slug": "healthcare-leadership-competencies",
+  "title": "Healthcare Leadership Competencies",
+  "category": "Nurse",
+  "description": "Skills checklist covering Healthcare Leadership Competencies.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "RELATIONSHIP MANAGEMENT",
+      "skills": [
+        {
+          "id": "healthcare-leadership-competencies-organizational-structure-and-relationship",
+          "label": "Organizational structure and relationship"
+        },
+        {
+          "id": "healthcare-leadership-competencies-build-collaborative-relationships",
+          "label": "Build collaborative relationships"
+        },
+        {
+          "id": "healthcare-leadership-competencies-develop-and-maintain-medical-staff-relationships",
+          "label": "Develop and maintain medical staff relationships"
+        },
+        {
+          "id": "healthcare-leadership-competencies-provide-internal-customer-service",
+          "label": "Provide internal customer service"
+        },
+        {
+          "id": "healthcare-leadership-competencies-practice-and-value-shared-decision-making",
+          "label": "Practice and value shared decision making"
+        }
+      ]
+    },
+    {
+      "title": "FACILITATION AND NEGOTIATION",
+      "skills": [
+        {
+          "id": "healthcare-leadership-competencies-mediation-negotiation-and-dispute-resolution-techniques",
+          "label": "Mediation, negotiation, and dispute resolution techniques"
+        },
+        {
+          "id": "healthcare-leadership-competencies-team-building-techniques",
+          "label": "Team building techniques"
+        },
+        {
+          "id": "healthcare-leadership-competencies-create-participate-in-and-lead-teams",
+          "label": "Create, participate in, and lead teams"
+        },
+        {
+          "id": "healthcare-leadership-competencies-facilitate-group-dynamics-process-meetings-and-discussions",
+          "label": "Facilitate group dynamics, process, meetings, and discussions"
+        }
+      ]
+    },
+    {
+      "title": "LEADERSHIP",
+      "skills": [
+        {
+          "id": "healthcare-leadership-competencies-leadership-styles-techniques",
+          "label": "Leadership styles/techniques"
+        },
+        {
+          "id": "healthcare-leadership-competencies-potential-impacts-and-consequences-of-decision-making",
+          "label": "Potential impacts and consequences of decision making"
+        },
+        {
+          "id": "healthcare-leadership-competencies-establish-a-compelling-organizational-vision-and-goals",
+          "label": "Establish a compelling organizational vision and goals"
+        },
+        {
+          "id": "healthcare-leadership-competencies-hold-self-and-others-accountable-for-organizational-goal-attainment",
+          "label": "Hold self and others accountable for organizational goal attainment"
+        },
+        {
+          "id": "healthcare-leadership-competencies-promote-and-manage-change",
+          "label": "Promote and manage change"
+        },
+        {
+          "id": "healthcare-leadership-competencies-promote-continuous-organization-learning-improvement",
+          "label": "Promote continuous organization learning/improvement"
+        }
+      ]
+    },
+    {
+      "title": "HEALTHCARE SYSTEMS AND ORGANIZATIONS",
+      "skills": [
+        {
+          "id": "healthcare-leadership-competencies-managed-care-models-structures-and-environment",
+          "label": "Managed care models, structures, and environment"
+        },
+        {
+          "id": "healthcare-leadership-competencies-levels-of-healthcare-along-the-continuum-of-care",
+          "label": "Levels of healthcare along the continuum of care"
+        },
+        {
+          "id": "healthcare-leadership-competencies-evidence-based-management-practice",
+          "label": "Evidence-based management practice"
+        },
+        {
+          "id": "healthcare-leadership-competencies-the-interrelationships-among-access-quality-cost-resource-allocation-accountability-and-community",
+          "label": "The interrelationships among access, quality, cost, resource allocation, accountability, and community"
+        },
+        {
+          "id": "healthcare-leadership-competencies-the-patient-experience-e-g-cultural-differences-expectations",
+          "label": "The patient experience (e.g., cultural differences, expectations)"
+        },
+        {
+          "id": "healthcare-leadership-competencies-healthcare-technological-research-and-advancements",
+          "label": "Healthcare technological research and advancements"
+        },
+        {
+          "id": "healthcare-leadership-competencies-organization-and-delivery-of-healthcare",
+          "label": "Organization and delivery of healthcare"
+        },
+        {
+          "id": "healthcare-leadership-competencies-regulatory-and-administrative-environment-in-which-the-organization-functions",
+          "label": "Regulatory and administrative environment in which the organization functions"
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Competencies",
+      "skills": [
+        {
+          "id": "healthcare-leadership-competencies-infant-birth-1-year",
+          "label": "Infant (Birth - 1 year)"
+        },
+        {
+          "id": "healthcare-leadership-competencies-preschooler-ages-2-5-years",
+          "label": "Preschooler (ages 2-5 years)"
+        },
+        {
+          "id": "healthcare-leadership-competencies-childhood-ages-6-12-years",
+          "label": "Childhood (ages 6-12 years)"
+        },
+        {
+          "id": "healthcare-leadership-competencies-adolescents-ages-13-21-years",
+          "label": "Adolescents (ages 13-21 years)"
+        },
+        {
+          "id": "healthcare-leadership-competencies-young-adults-ages-22-39-years",
+          "label": "Young Adults (ages 22-39 years)"
+        },
+        {
+          "id": "healthcare-leadership-competencies-adults-ages-40-64-years",
+          "label": "Adults (ages 40-64 years)"
+        },
+        {
+          "id": "healthcare-leadership-competencies-older-adults-ages-65-79-years",
+          "label": "Older Adults (ages 65-79 years)"
+        },
+        {
+          "id": "healthcare-leadership-competencies-elderly-ages-80-years",
+          "label": "Elderly (ages 80+ years)"
+        }
+      ]
+    },
+    {
+      "title": "BUSINESS SKILLS AND KNOWLEDGE",
+      "skills": [
+        {
+          "id": "healthcare-leadership-competencies-ability-to-analyze-and-evaluate-information-to-support-a-decision-or-recommendation",
+          "label": "Ability to analyze and evaluate information to support a decision or recommendation"
+        },
+        {
+          "id": "healthcare-leadership-competencies-collect-and-analyze-data-from-internal-and-external-sources-relevant-to-each-situation",
+          "label": "Collect and analyze data from internal and external sources relevant to each situation"
+        },
+        {
+          "id": "healthcare-leadership-competencies-techniques-for-business-plan-development-implementation-and-assessment",
+          "label": "Techniques for business plan development, implementation, and assessment"
+        },
+        {
+          "id": "healthcare-leadership-competencies-the-functions-of-organizational-policies-and-procedures",
+          "label": "The functions of organizational policies and procedures"
+        },
+        {
+          "id": "healthcare-leadership-competencies-promote-and-apply-problem-solving-philosophies",
+          "label": "Promote and apply problem-solving philosophies"
+        },
+        {
+          "id": "healthcare-leadership-competencies-demonstrate-critical-thinking-and-analysis",
+          "label": "Demonstrate critical thinking and analysis"
+        },
+        {
+          "id": "healthcare-leadership-competencies-systems-thinking",
+          "label": "Systems thinking"
+        },
+        {
+          "id": "healthcare-leadership-competencies-facilities-planning",
+          "label": "Facilities planning"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,432 @@
+SOURCE SNAPSHOT
+URL: https://www.rehabilitycare.com/checklists/Cath_Lab_Interventional_Radiology.html
+Index group: Nurse Skills Checklists
+Index title: Cath Lab Interventional Radiology
+Document title: Cath Lab / Interventional Radiology Nursing Skills Checklist
+Fetched: 2026-10-25T00:41:11.840Z
+Rating panel count: 114
+Rendered widget count: 114
+Rated row count: 114
+Scrolled to bottom: true
+
+--- Rendered page text ---
+	 	Cath Lab / Interventional Radiology Nursing Skills Checklist
+   NAME		 	 
+
+	
+	
+	
+
+   LAST 4 OF SSN		 	 	 
+
+	
+	
+	
+
+   DATE	
+	 	 
+
+	
+	
+	
+
+	I hereby certify that ALL information I have provided on this skills checklist and all other documentation, is true and accurate. I understand and acknowledge that any misrepresentation or omission may result in disqualification from employment and/or immediate termination.	 
+
+	
+
+Instructions: This checklist is meant to serve as a general guideline for our client facilities as to the level of your skills within your nursing specialty. Please use the scale below to describe your experience/expertise in each area listed below.	 
+Proficiency Scale:	1 = No Experience
+2 = Need Training
+3 = Able to perform with supervision
+4 = Able to perform independently
+
+	 
+ 	 	 	 
+Rating Stars (Click)	WORK SETTING	1	2	3	4	 
+
+	Procedural Cath Lab					 
+
+	lnterventional Cath Lab					 
+
+	EP Lab					 
+
+	Interventional Radiology					 
+
+	Pre/Post Procedural Setting					 
+
+	Charge Experience					 
+
+	Other Setting (List)					 
+Rating Stars (Click)	EQUIPMENT	1	2	3	4	 
+
+	Automatic Implantable Cardiac Defibrillator					 
+
+	Cardioversion					 
+
+	Cardioversion					 
+
+	Intra Aortic Balloon Pump (IABP)					 
+
+	SV02 Recording					 
+
+	Ventilator Management					 
+Rating Stars (Click)	CARDIAC CATH LAB PROCEDURES	1	2	3	4	 
+
+	AICD Placement					 
+
+	Aortography					 
+
+	Cardiac Biopsy					 
+
+	Cardiac Implant Closure Device					 
+
+	Cardiac Stent Placement					 
+
+	Diagnostic Cardiac Catheterization Adult					 
+
+	Diagnostic Cardiac Catheterization-Pediatric/Neonatal					 
+
+	Directional Coronary Atherectomy					 
+
+	IABP Placement/Removal					 
+
+	Internal Mammary Angiography					 
+
+	Laser Assisted Procedures					 
+
+	Percutaneous Transluminal Coronary Angioplasty					 
+
+	Pericardiocentesis					 
+
+	Permanent Pacemaker Placement					 
+
+	Pulmonary Angiography					 
+
+	Rotational Coronary Atherectomy					 
+
+	Saphenous Vein Graft Angiography					 
+
+	Transluminal Extraction Catheter					 
+
+	Valvuloplasty					 
+
+	Ventricular Assist Device Insertion		 			 
+Rating Stars (Click)	ELECTROPHYSIOLOGY PROCEDURES	1	2	3	4	 
+
+	Electrophysiology Evaluation					 
+
+	Baseline Measurements					 
+
+	Cardiac Ablation					 
+
+	Cardiac Mapping					 
+
+	Cardioversion					 
+
+	Conduction Study					 
+
+	Internal Cardioverter Defibrillator Implant					 
+
+	Tilt Table Study					 
+Rating Stars (Click)	IR-GASTROINTESTINAL STUDIES	1	2	3	4	 
+
+	Angioplasty					 
+
+	Chemoembolization					 
+
+	Cholecystostomy					 
+
+	Embolization					 
+
+	ERCP					 
+
+	Esophageal Stent Placement					 
+
+	Gastrojejunostomy					 
+
+	Gastrostomy Tube Placement					 
+
+	Liver Ablation					 
+
+	Pericentesis					 
+
+	Percutaneous Hepatic Angiography					 
+
+	TIPS					 
+Rating Stars (Click)	IR-GENITOURINARY STUDIES	1	2	3	4	 
+
+	Adrenal Angiography					 
+
+	Angiography of Female GU System					 
+
+	Angiography of Male GU System					 
+
+	Cystostomy					 
+
+	Embolization					 
+
+	Nephrostomy					 
+
+	Percutaneous Stone Extraction					 
+
+	Renal Angiography					 
+
+	Renal Artery Angioplasty					 
+
+	Renal Artery Stent Placement					 
+
+	Ureteral Stent					 
+Rating Stars (Click)	IR-NEUROLOGIC STUDIES	 	 	 	 	 
+
+	Cerebral Angiography					 
+
+	Carotid Angiography					 
+
+	Neurologic Angioplasty					 
+
+	Neurologic Thrombolysis					 
+
+	Vertebroplasty					 
+Rating Stars (Click)	IR-PERIPHERAL VASCULAR STUDIES	 	 	 	 	 
+
+	IR-PERIPHERAL VASCULAR STUDIES					 
+
+	Angioplasty					 
+
+	Central Venous Access/Port Placement					 
+
+	Dialysis Graft Creation/Revision					 
+
+	Dialysis Graft lnterventional					 
+
+	Peripheral Vascular Embolization					 
+
+	Stent Graft Placement					 
+
+	SVC/IVC Venograph					 
+
+	Thoracic Aortography					 
+
+	Upper and Lower Extremity Angiography					 
+Rating Stars (Click)	IR-PULMONARY PROCEDURES	 	 	 	 	 
+
+	Chest Tube Placement					 
+
+	Pulmonary Embolization					 
+
+	Pulmonary Angiography					 
+
+	Thoracentesis					 
+Rating Stars (Click)	PROFESSIONAL KNOWLEDGE AND SKILLS	 	 	 	 	 
+
+	Conscious/Procedural Sedation					 
+
+	Assist w/Central Line/Venous Line Insertion					 
+
+	Venous Sampling					 
+
+	Topical Hemostasis (D-Stat, Chito-Seal, Syvek Patch, etc.)					 
+
+	Vascular Closure Systems (Perclose, StarClose, etc.)					 
+
+	External Compression Devices (C-Clamp, Sandbags,etc.)					 
+
+	Physiologic Monitoring/Recording					 
+
+	Sheath Removal and Monitoring					 
+
+	National Patient Safety Goals/Core Measures					 
+
+	Universal Protocol Procedures					 
+
+	Isolation Precautions					 
+
+	Infection Prevention					 
+
+	Age Specific/Population-Based Care					 
+
+	Fall Risk Assessment/Prevention					 
+Rating Stars (Click)	EMR	 	 	 	 	 
+
+	Cerner					 
+
+	Eclipsys					 
+
+	Epic					 
+
+	GE					 
+
+	McKesson					 
+
+	Meditech					 
+
+	Other Computerized System					 
+
+	Computerized Physician Order Entry					 
+
+	Medication Administration using Bar Coding Technology					 
+ 	EMR Conversion	
+YES
+NO
+	 	 
+CERTIFICATIONS	 	 	Expiry Date :	 
+	BLS	
+	 
+	ACLS	
+	 
+	PALS	
+	 
+	CCRN	
+	 
+	Telemetry Certificate	
+	 
+	Arrhythmia Course	
+	 
+ 	Other: Specify		
+	 
+Rating Stars (Click)	Age Specific Competencies	 	 	 	 	 
+
+	Infant (Birth - 1 year)					 
+
+	Preschooler (ages 2-5 years)					 
+
+	Childhood (ages 6-12 years)					 
+
+	Adolescents (ages 13-21 years)					 
+
+	Young Adults (ages 22-39 years)					 
+
+	Adults (ages 40-64 years)					 
+
+	Older Adults (ages 65-79 years)					 
+
+	Elderly (ages 80+ years)					 
+Reset	Print	Submit
+
+--- Counted proficiency content (rendered whitespace normalized) ---
+SECTION	WORK SETTING
+SKILL	Procedural Cath Lab
+SKILL	lnterventional Cath Lab
+SKILL	EP Lab
+SKILL	Interventional Radiology
+SKILL	Pre/Post Procedural Setting
+SKILL	Charge Experience
+SKILL	Other Setting (List)
+SECTION	EQUIPMENT
+SKILL	Automatic Implantable Cardiac Defibrillator
+SKILL	Cardioversion
+SKILL	Cardioversion
+SKILL	Intra Aortic Balloon Pump (IABP)
+SKILL	SV02 Recording
+SKILL	Ventilator Management
+SECTION	CARDIAC CATH LAB PROCEDURES
+SKILL	AICD Placement
+SKILL	Aortography
+SKILL	Cardiac Biopsy
+SKILL	Cardiac Implant Closure Device
+SKILL	Cardiac Stent Placement
+SKILL	Diagnostic Cardiac Catheterization Adult
+SKILL	Diagnostic Cardiac Catheterization-Pediatric/Neonatal
+SKILL	Directional Coronary Atherectomy
+SKILL	IABP Placement/Removal
+SKILL	Internal Mammary Angiography
+SKILL	Laser Assisted Procedures
+SKILL	Percutaneous Transluminal Coronary Angioplasty
+SKILL	Pericardiocentesis
+SKILL	Permanent Pacemaker Placement
+SKILL	Pulmonary Angiography
+SKILL	Rotational Coronary Atherectomy
+SKILL	Saphenous Vein Graft Angiography
+SKILL	Transluminal Extraction Catheter
+SKILL	Valvuloplasty
+SKILL	Ventricular Assist Device Insertion
+SECTION	ELECTROPHYSIOLOGY PROCEDURES
+SKILL	Electrophysiology Evaluation
+SKILL	Baseline Measurements
+SKILL	Cardiac Ablation
+SKILL	Cardiac Mapping
+SKILL	Cardioversion
+SKILL	Conduction Study
+SKILL	Internal Cardioverter Defibrillator Implant
+SKILL	Tilt Table Study
+SECTION	IR-GASTROINTESTINAL STUDIES
+SKILL	Angioplasty
+SKILL	Chemoembolization
+SKILL	Cholecystostomy
+SKILL	Embolization
+SKILL	ERCP
+SKILL	Esophageal Stent Placement
+SKILL	Gastrojejunostomy
+SKILL	Gastrostomy Tube Placement
+SKILL	Liver Ablation
+SKILL	Pericentesis
+SKILL	Percutaneous Hepatic Angiography
+SKILL	TIPS
+SECTION	IR-GENITOURINARY STUDIES
+SKILL	Adrenal Angiography
+SKILL	Angiography of Female GU System
+SKILL	Angiography of Male GU System
+SKILL	Cystostomy
+SKILL	Embolization
+SKILL	Nephrostomy
+SKILL	Percutaneous Stone Extraction
+SKILL	Renal Angiography
+SKILL	Renal Artery Angioplasty
+SKILL	Renal Artery Stent Placement
+SKILL	Ureteral Stent
+SECTION	IR-NEUROLOGIC STUDIES
+SKILL	Cerebral Angiography
+SKILL	Carotid Angiography
+SKILL	Neurologic Angioplasty
+SKILL	Neurologic Thrombolysis
+SKILL	Vertebroplasty
+SECTION	IR-PERIPHERAL VASCULAR STUDIES
+SKILL	IR-PERIPHERAL VASCULAR STUDIES
+SKILL	Angioplasty
+SKILL	Central Venous Access/Port Placement
+SKILL	Dialysis Graft Creation/Revision
+SKILL	Dialysis Graft lnterventional
+SKILL	Peripheral Vascular Embolization
+SKILL	Stent Graft Placement
+SKILL	SVC/IVC Venograph
+SKILL	Thoracic Aortography
+SKILL	Upper and Lower Extremity Angiography
+SECTION	IR-PULMONARY PROCEDURES
+SKILL	Chest Tube Placement
+SKILL	Pulmonary Embolization
+SKILL	Pulmonary Angiography
+SKILL	Thoracentesis
+SECTION	PROFESSIONAL KNOWLEDGE AND SKILLS
+SKILL	Conscious/Procedural Sedation
+SKILL	Assist w/Central Line/Venous Line Insertion
+SKILL	Venous Sampling
+SKILL	Topical Hemostasis (D-Stat, Chito-Seal, Syvek Patch, etc.)
+SKILL	Vascular Closure Systems (Perclose, StarClose, etc.)
+SKILL	External Compression Devices (C-Clamp, Sandbags,etc.)
+SKILL	Physiologic Monitoring/Recording
+SKILL	Sheath Removal and Monitoring
+SKILL	National Patient Safety Goals/Core Measures
+SKILL	Universal Protocol Procedures
+SKILL	Isolation Precautions
+SKILL	Infection Prevention
+SKILL	Age Specific/Population-Based Care
+SKILL	Fall Risk Assessment/Prevention
+SECTION	EMR
+SKILL	Cerner
+SKILL	Eclipsys
+SKILL	Epic
+SKILL	GE
+SKILL	McKesson
+SKILL	Meditech
+SKILL	Other Computerized System
+SKILL	Computerized Physician Order Entry
+SKILL	Medication Administration using Bar Coding Technology
+SECTION	Age Specific Competencies
+SKILL	Infant (Birth - 1 year)
+SKILL	Preschooler (ages 2-5 years)
+SKILL	Childhood (ages 6-12 years)
+SKILL	Adolescents (ages 13-21 years)
+SKILL	Young Adults (ages 22-39 years)
+SKILL	Adults (ages 40-64 years)
+SKILL	Older Adults (ages 65-79 years)
+SKILL	Elderly (ages 80+ years)

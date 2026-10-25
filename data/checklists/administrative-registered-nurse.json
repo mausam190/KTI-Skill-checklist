@@ -1,0 +1,221 @@
+{
+  "id": "administrative-registered-nurse",
+  "slug": "administrative-registered-nurse",
+  "title": "ADMINISTRATIVE REGISTERED NURSE",
+  "category": "Nurse",
+  "description": "Skills checklist covering ADMINISTRATIVE REGISTERED NURSE.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "Administrative Duties",
+      "skills": [
+        {
+          "id": "administrative-registered-nurse-data-entry",
+          "label": "Data Entry"
+        },
+        {
+          "id": "administrative-registered-nurse-medical-records-entry",
+          "label": "Medical Records - Entry"
+        },
+        {
+          "id": "administrative-registered-nurse-medical-records-maintenance",
+          "label": "Medical Records - Maintenance"
+        },
+        {
+          "id": "administrative-registered-nurse-electronic-medical-records-entry",
+          "label": "Electronic Medical Records - Entry"
+        },
+        {
+          "id": "administrative-registered-nurse-electronic-medical-records-maintenance",
+          "label": "Electronic Medical Records - Maintenance"
+        },
+        {
+          "id": "administrative-registered-nurse-gathers-data-and-runs-reports",
+          "label": "Gathers data and runs reports"
+        },
+        {
+          "id": "administrative-registered-nurse-patient-files-set-up-report-and-record",
+          "label": "Patient Files - Set up, report and record"
+        },
+        {
+          "id": "administrative-registered-nurse-completion-and-filing-distribution-of-reports",
+          "label": "Completion and filing/distribution of reports"
+        },
+        {
+          "id": "administrative-registered-nurse-schedules-appointments-tests",
+          "label": "Schedules appointments/tests"
+        },
+        {
+          "id": "administrative-registered-nurse-takes-distributes-and-prioritizes-messages",
+          "label": "Takes, distributes and prioritizes messages"
+        },
+        {
+          "id": "administrative-registered-nurse-assists-physicians-with-procedures",
+          "label": "Assists physicians with procedures"
+        },
+        {
+          "id": "administrative-registered-nurse-assists-nursing-staff",
+          "label": "Assists nursing staff"
+        },
+        {
+          "id": "administrative-registered-nurse-prepares-patients-for-appointments-and-exams",
+          "label": "Prepares patients for appointments and exams"
+        },
+        {
+          "id": "administrative-registered-nurse-gathers-patient-history-and-vs",
+          "label": "Gathers patient history and VS"
+        },
+        {
+          "id": "administrative-registered-nurse-gives-injections-as-directed",
+          "label": "Gives injections as directed"
+        },
+        {
+          "id": "administrative-registered-nurse-performs-phlebotomy-skills",
+          "label": "Performs phlebotomy skills"
+        },
+        {
+          "id": "administrative-registered-nurse-collects-lab-specimens",
+          "label": "Collects lab. Specimens"
+        },
+        {
+          "id": "administrative-registered-nurse-administer-ekgs",
+          "label": "Administer EKGs"
+        },
+        {
+          "id": "administrative-registered-nurse-completes-specimen-testing-i-e-glucose-strep-mono-flu",
+          "label": "Completes specimen testing, i.e. glucose, strep, mono, flu"
+        },
+        {
+          "id": "administrative-registered-nurse-prepares-and-maintains-supplies-and-equipment",
+          "label": "Prepares and maintains supplies and equipment"
+        },
+        {
+          "id": "administrative-registered-nurse-knows-utilization-of-patient-care-equipment-instruments",
+          "label": "Knows utilization of patient care equipment/instruments"
+        },
+        {
+          "id": "administrative-registered-nurse-develops-patient-physician-and-peer-relationships",
+          "label": "Develops patient, physician and peer relationships"
+        },
+        {
+          "id": "administrative-registered-nurse-maintains-protects-patient-confidentiality",
+          "label": "Maintains/protects patient confidentiality"
+        },
+        {
+          "id": "administrative-registered-nurse-adheres-to-facility-policies-and-procedures",
+          "label": "Adheres to facility policies and procedures"
+        },
+        {
+          "id": "administrative-registered-nurse-adheres-to-osha-hippa-legal-and-ethical-guidelines",
+          "label": "Adheres to OSHA, HIPPA, legal and ethical guidelines"
+        },
+        {
+          "id": "administrative-registered-nurse-adheres-to-quality-protocol-and-standards",
+          "label": "Adheres to quality protocol and standards"
+        },
+        {
+          "id": "administrative-registered-nurse-attends-and-participates-in-required-meetings",
+          "label": "Attends and participates in required meetings"
+        },
+        {
+          "id": "administrative-registered-nurse-schedules-appointments-tests-and-treatments",
+          "label": "Schedules appointments, tests and treatments"
+        },
+        {
+          "id": "administrative-registered-nurse-responds-to-emergencies-in-a-calm-organized-manner",
+          "label": "Responds to emergencies in a calm organized manner"
+        },
+        {
+          "id": "administrative-registered-nurse-understands-follows-the-reporting-process-acording-to-the-chain-of-command",
+          "label": "Understands/follows the reporting process acording to the chain of command"
+        }
+      ]
+    },
+    {
+      "title": "Computer Skills:",
+      "skills": [
+        {
+          "id": "administrative-registered-nurse-medic-medic-soft",
+          "label": "Medic, Medic Soft"
+        },
+        {
+          "id": "administrative-registered-nurse-centricity",
+          "label": "Centricity"
+        },
+        {
+          "id": "administrative-registered-nurse-medical-manager",
+          "label": "Medical Manager"
+        },
+        {
+          "id": "administrative-registered-nurse-his",
+          "label": "HIS"
+        },
+        {
+          "id": "administrative-registered-nurse-word-word-perfect",
+          "label": "Word, Word Perfect"
+        },
+        {
+          "id": "administrative-registered-nurse-soft",
+          "label": "Soft"
+        },
+        {
+          "id": "administrative-registered-nurse-windows",
+          "label": "Windows"
+        },
+        {
+          "id": "administrative-registered-nurse-idx",
+          "label": "IDX"
+        },
+        {
+          "id": "administrative-registered-nurse-meditech",
+          "label": "Meditech"
+        }
+      ]
+    },
+    {
+      "title": "AGE SPECIFIC COMPETENCIES",
+      "skills": [
+        {
+          "id": "administrative-registered-nurse-newborn-birth-to-30-days",
+          "label": "Newborn (birth to 30 days)"
+        },
+        {
+          "id": "administrative-registered-nurse-infant-31-days-to-1-year",
+          "label": "Infant (31 days to 1 year)"
+        },
+        {
+          "id": "administrative-registered-nurse-toddler-ages-2-3-years",
+          "label": "Toddler (ages 2-3 years)"
+        },
+        {
+          "id": "administrative-registered-nurse-preschooler-ages-4-5-years",
+          "label": "Preschooler (ages 4-5 years)"
+        },
+        {
+          "id": "administrative-registered-nurse-childhood-ages-6-12-years",
+          "label": "Childhood (ages 6-12 years)"
+        },
+        {
+          "id": "administrative-registered-nurse-adolescents-ages-13-21-years",
+          "label": "Adolescents (ages 13-21 years)"
+        },
+        {
+          "id": "administrative-registered-nurse-young-adults-ages-22-39-years",
+          "label": "Young Adults (ages 22-39 years)"
+        },
+        {
+          "id": "administrative-registered-nurse-adults-ages-40-64-years",
+          "label": "Adults (ages 40-64 years)"
+        },
+        {
+          "id": "administrative-registered-nurse-older-adults-ages-65-79-years",
+          "label": "Older Adults (ages 65 -79 years)"
+        },
+        {
+          "id": "administrative-registered-nurse-elderly-ages-80-years",
+          "label": "Elderly (ages 80+ years)"
+        }
+      ]
+    }
+  ]
+}

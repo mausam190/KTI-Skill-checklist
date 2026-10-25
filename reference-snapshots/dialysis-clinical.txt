@@ -1,0 +1,304 @@
+SOURCE SNAPSHOT
+URL: https://www.rehabilitycare.com/checklists/Dialysis_Clinical.html
+Index group: Nurse Skills Checklists
+Index title: Dialysis Clinical
+Document title: Dialysis RN Clinical Skills Checklist
+Fetched: 2026-10-25T00:41:29.559Z
+Rating panel count: 80
+Rendered widget count: 80
+Rated row count: 80
+Scrolled to bottom: true
+
+--- Rendered page text ---
+	 	Dialysis RN Clinical Skills Checklist
+   NAME		 	 
+
+	
+	
+	
+
+   LAST 4 OF SSN		 	 	 
+
+	
+	
+	
+
+   DATE	
+	 	 
+
+	
+	
+	
+
+	I hereby certify that ALL information I have provided on this skills checklist and all other documentation, is true and accurate. I understand and acknowledge that any misrepresentation or omission may result in disqualification from employment and/or immediate termination.	 
+
+	
+
+Instructions: This checklist is meant to serve as a general guideline for our client facilities as to the level of your skills within your nursing specialty. Please use the scale below to describe your experience/expertise in each area listed below.	 
+Proficiency Scale:	1 = No Experience
+2 = Need Training
+3 = Able to perform with supervision
+4 = Able to perform independently
+
+	 
+ 	 	 	 
+Rating Stars (Click)	RENAL/GENITOURINARY:	1	2	3	4	 
+
+	Assessment of Renal/GU System					 
+
+	Insertion of Foley					 
+ 	Care of Patient with:	 	 
+
+	Nephrostomy Tube					 
+
+	AV Fistula / AV Graft					 
+
+	Tunneled/Non-Tunneled Catheter					 
+
+	Ileal Conduit					 
+
+	Supra-Pubic Catheter					 
+
+	Chronic Renal Failure					 
+
+	Acute Renal Failure					 
+
+	Nephrectomy					 
+
+	Turp					 
+
+	Peritoneal Dialysis					 
+
+	Hemodialysis					 
+Rating Stars (Click)	HEMODIALYSIS / PROCEDURES	1	2	3	4	 
+
+	Acute/Inpatient Dialysis					 
+
+	Chronic/Outpatient Dialysis					 
+
+	Dialysis Home Care					 
+
+	Pediatric Dialysis					 
+
+	Predialysis Nursing Assessment					 
+
+	Teaching the Dialysis Patient and Family					 
+Rating Stars (Click)	SET-UP / STARTING DIALYSIS TREATMENT	1	2	3	4	 
+
+	Collect Blood Specimens					 
+
+	Anticoagulation					 
+
+	Dialysis					 
+
+	Fistula Gortex / Bovine Graft					 
+
+	Prep Vascular Access					 
+
+	Checking Alarm Settings/Machine					 
+
+	Priming Dialyzer					 
+
+	Conductivity Testing					 
+
+	Bicarbonate Dialysis					 
+Rating Stars (Click)	ASSESS PATIENT AND EQUIPMENT DURING DIALYSIS:	1	2	3	4	 
+
+	Systems Assessment of Patient					 
+
+	Volume Status					 
+
+	Vascular Access Function					 
+
+	Arterial and Venous Pressures					 
+
+	Blood Flow Rate					 
+
+	Subjective Response to Treatment					 
+
+	Management of Anticoagulation					 
+
+	Conductivity					 
+
+	Ultrafiltration Calculation					 
+
+	Operation of Myron L Meter					 
+
+	Administration of Blood/Blood Products					 
+
+	Administration of Mannitol					 
+
+	Sequential Ultrafiltration / PUF					 
+
+	Documentation of Treatment					 
+Rating Stars (Click)	CARE OF PATIENT WITH:	1	2	3	4	 
+
+	Fluid Overload					 
+
+	Hypertension					 
+
+	Hypotension					 
+
+	Disequilibrium Syndrome					 
+
+	Hyperkalemia					 
+
+	Seizures					 
+
+	Muscle Cramps					 
+
+	Clotted Access/Poor Blood Flow Rate From Catheter					 
+
+	Pyrogenic Reaction	 	 	 	 	 
+
+	Hemolysis	 	 	 	 	 
+
+	Air Embolus	 	 	 	 	 
+
+	Chest Pain	 	 	 	 	 
+
+	Anemia	 	 	 	 	 
+
+	Neuropathy	 	 	 	 	 
+
+	Pericarditis	 	 	 	 	 
+
+	Filter Blood Leak	 	 	 	 	 
+
+	Cardiopulmonary Arrest	 	 	 	 	 
+Rating Stars (Click)	DISCONTINUE DIALYSIS:	1	2	3	4	 
+
+	Dialysis Catheter	 	 	 	 	 
+
+	Fistula / Vein Graft	 	 	 	 	 
+
+	Return of Blood	 	 	 	 	 
+
+	Post Treatment Access Care	 	 	 	 	 
+
+	Equipment Clean Up	 	 	 	 	 
+
+	Sterilization Procedures	 	 	 	 	 
+Rating Stars (Click)	MISCELLANEOUS:	1	2	3	4	 
+
+	Care of Immunosupressed Patient					 
+
+	Care of Patient with AIDS					 
+
+	Isolation Techniques					 
+
+	Assessment of Wound Healing					 
+
+	Sterile Dressing Changes					 
+
+	Phlebotomy / Venous Blood Draw					 
+
+	Discussing Organ & Tissue Donation					 
+Rating Stars (Click)	Age Specific Competencies	1	2	3	4	 
+
+	Infant (Birth - 1 year)					 
+
+	Preschooler (ages 2-5 years)					 
+
+	Childhood (ages 6-12 years)					 
+
+	Adolescents (ages 13-21 years)					 
+
+	Young Adults (ages 22-39 years)					 
+
+	Adults (ages 40-64 years)					 
+
+	Older Adults (ages 65-79 years)					 
+
+	Elderly (ages 80+ years)					 
+Reset	Print	Submit
+
+--- Counted proficiency content (rendered whitespace normalized) ---
+SECTION	RENAL/GENITOURINARY:
+SKILL	Assessment of Renal/GU System
+SKILL	Insertion of Foley
+SKILL	Nephrostomy Tube
+SKILL	AV Fistula / AV Graft
+SKILL	Tunneled/Non-Tunneled Catheter
+SKILL	Ileal Conduit
+SKILL	Supra-Pubic Catheter
+SKILL	Chronic Renal Failure
+SKILL	Acute Renal Failure
+SKILL	Nephrectomy
+SKILL	Turp
+SKILL	Peritoneal Dialysis
+SKILL	Hemodialysis
+SECTION	HEMODIALYSIS / PROCEDURES
+SKILL	Acute/Inpatient Dialysis
+SKILL	Chronic/Outpatient Dialysis
+SKILL	Dialysis Home Care
+SKILL	Pediatric Dialysis
+SKILL	Predialysis Nursing Assessment
+SKILL	Teaching the Dialysis Patient and Family
+SECTION	SET-UP / STARTING DIALYSIS TREATMENT
+SKILL	Collect Blood Specimens
+SKILL	Anticoagulation
+SKILL	Dialysis
+SKILL	Fistula Gortex / Bovine Graft
+SKILL	Prep Vascular Access
+SKILL	Checking Alarm Settings/Machine
+SKILL	Priming Dialyzer
+SKILL	Conductivity Testing
+SKILL	Bicarbonate Dialysis
+SECTION	ASSESS PATIENT AND EQUIPMENT DURING DIALYSIS:
+SKILL	Systems Assessment of Patient
+SKILL	Volume Status
+SKILL	Vascular Access Function
+SKILL	Arterial and Venous Pressures
+SKILL	Blood Flow Rate
+SKILL	Subjective Response to Treatment
+SKILL	Management of Anticoagulation
+SKILL	Conductivity
+SKILL	Ultrafiltration Calculation
+SKILL	Operation of Myron L Meter
+SKILL	Administration of Blood/Blood Products
+SKILL	Administration of Mannitol
+SKILL	Sequential Ultrafiltration / PUF
+SKILL	Documentation of Treatment
+SECTION	CARE OF PATIENT WITH:
+SKILL	Fluid Overload
+SKILL	Hypertension
+SKILL	Hypotension
+SKILL	Disequilibrium Syndrome
+SKILL	Hyperkalemia
+SKILL	Seizures
+SKILL	Muscle Cramps
+SKILL	Clotted Access/Poor Blood Flow Rate From Catheter
+SKILL	Pyrogenic Reaction
+SKILL	Hemolysis
+SKILL	Air Embolus
+SKILL	Chest Pain
+SKILL	Anemia
+SKILL	Neuropathy
+SKILL	Pericarditis
+SKILL	Filter Blood Leak
+SKILL	Cardiopulmonary Arrest
+SECTION	DISCONTINUE DIALYSIS:
+SKILL	Dialysis Catheter
+SKILL	Fistula / Vein Graft
+SKILL	Return of Blood
+SKILL	Post Treatment Access Care
+SKILL	Equipment Clean Up
+SKILL	Sterilization Procedures
+SECTION	MISCELLANEOUS:
+SKILL	Care of Immunosupressed Patient
+SKILL	Care of Patient with AIDS
+SKILL	Isolation Techniques
+SKILL	Assessment of Wound Healing
+SKILL	Sterile Dressing Changes
+SKILL	Phlebotomy / Venous Blood Draw
+SKILL	Discussing Organ & Tissue Donation
+SECTION	Age Specific Competencies
+SKILL	Infant (Birth - 1 year)
+SKILL	Preschooler (ages 2-5 years)
+SKILL	Childhood (ages 6-12 years)
+SKILL	Adolescents (ages 13-21 years)
+SKILL	Young Adults (ages 22-39 years)
+SKILL	Adults (ages 40-64 years)
+SKILL	Older Adults (ages 65-79 years)
+SKILL	Elderly (ages 80+ years)

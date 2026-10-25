@@ -1,0 +1,378 @@
+{
+  "id": "cardiac-echo",
+  "slug": "cardiac-echo",
+  "title": "Cardiac Echo",
+  "category": "Nurse",
+  "description": "Skills checklist covering Cardiac Echo.",
+  "reviewStatus": "draft",
+  "sections": [
+    {
+      "title": "WORK SETTINGS",
+      "skills": [
+        {
+          "id": "cardiac-echo-adult-acute-care",
+          "label": "Adult Acute Care"
+        },
+        {
+          "id": "cardiac-echo-ed-icu",
+          "label": "ED/ICU"
+        },
+        {
+          "id": "cardiac-echo-adult-outpatient",
+          "label": "Adult Outpatient"
+        },
+        {
+          "id": "cardiac-echo-pediatric-acute-care",
+          "label": "Pediatric Acute Care"
+        },
+        {
+          "id": "cardiac-echo-pediatric-outpatient",
+          "label": "Pediatric Outpatient"
+        }
+      ]
+    },
+    {
+      "title": "ADULT ECHO",
+      "skills": [
+        {
+          "id": "cardiac-echo-routine",
+          "label": "Routine"
+        },
+        {
+          "id": "cardiac-echo-3-d-echo",
+          "label": "3-D Echo"
+        },
+        {
+          "id": "cardiac-echo-pedoff-probe",
+          "label": "Pedoff Probe"
+        },
+        {
+          "id": "cardiac-echo-transesophageal-echo",
+          "label": "Transesophageal Echo"
+        },
+        {
+          "id": "cardiac-echo-stress-echo",
+          "label": "Stress Echo"
+        },
+        {
+          "id": "cardiac-echo-pharmacologic-stress-echo",
+          "label": "Pharmacologic Stress Echo"
+        },
+        {
+          "id": "cardiac-echo-post-cath-echo",
+          "label": "Post-Cath Echo"
+        },
+        {
+          "id": "cardiac-echo-post-surgical-echo",
+          "label": "Post-Surgical Echo"
+        },
+        {
+          "id": "cardiac-echo-imaging-with-contrast-agents",
+          "label": "Imaging with Contrast Agents"
+        },
+        {
+          "id": "cardiac-echo-sterilization-procedures",
+          "label": "Sterilization Procedures"
+        }
+      ]
+    },
+    {
+      "title": "SPECIAL VIEWS",
+      "skills": [
+        {
+          "id": "cardiac-echo-pulmonary-veins",
+          "label": "Pulmonary Veins"
+        },
+        {
+          "id": "cardiac-echo-hepatic-veins",
+          "label": "Hepatic Veins"
+        },
+        {
+          "id": "cardiac-echo-suprasternal-notch",
+          "label": "Suprasternal Notch"
+        }
+      ]
+    },
+    {
+      "title": "CALCULATIONS",
+      "skills": [
+        {
+          "id": "cardiac-echo-simpson-s-rule",
+          "label": "Simpson's Rule"
+        },
+        {
+          "id": "cardiac-echo-proximal-isovelocity-surface-area",
+          "label": "Proximal Isovelocity Surface Area"
+        },
+        {
+          "id": "cardiac-echo-distology-with-tdi",
+          "label": "Distology with TDI"
+        },
+        {
+          "id": "cardiac-echo-lv-strain-lv-volume",
+          "label": "LV Strain/LV Volume"
+        }
+      ]
+    },
+    {
+      "title": "PEDIATRIC ECHO",
+      "skills": [
+        {
+          "id": "cardiac-echo-routine-5a645bef94",
+          "label": "Routine"
+        },
+        {
+          "id": "cardiac-echo-3-d-echo-aed411865c",
+          "label": "3-D Echo"
+        },
+        {
+          "id": "cardiac-echo-pedoff-probe-092e8505e4",
+          "label": "Pedoff Probe"
+        },
+        {
+          "id": "cardiac-echo-transesophageal-echo-c4fd5343db",
+          "label": "Transesophageal Echo"
+        }
+      ]
+    },
+    {
+      "title": "PEDIATRIC ANOMALIES",
+      "skills": [
+        {
+          "id": "cardiac-echo-aortic-arch-abnormalities-vascular-ring",
+          "label": "Aortic Arch Abnormalities/Vascular Ring"
+        },
+        {
+          "id": "cardiac-echo-arch-sidedness",
+          "label": "Arch Sidedness"
+        },
+        {
+          "id": "cardiac-echo-coarctation-of-the-aorta",
+          "label": "Coarctation of the Aorta"
+        },
+        {
+          "id": "cardiac-echo-coronary-artery-anomalies",
+          "label": "Coronary Artery Anomalies"
+        },
+        {
+          "id": "cardiac-echo-double-outlet-ventricle",
+          "label": "Double Outlet Ventricle"
+        },
+        {
+          "id": "cardiac-echo-hypoplastic-heart-syndrome",
+          "label": "Hypoplastic Heart Syndrome"
+        },
+        {
+          "id": "cardiac-echo-pulmonary-venous-return-anomalies",
+          "label": "Pulmonary Venous Return Anomalies"
+        },
+        {
+          "id": "cardiac-echo-tetralogy-of-fallot",
+          "label": "Tetralogy of Fallot"
+        },
+        {
+          "id": "cardiac-echo-transposition-of-the-great-vessels",
+          "label": "Transposition of the Great Vessels"
+        },
+        {
+          "id": "cardiac-echo-triscupid-and-pulmonary-atresia",
+          "label": "Triscupid and Pulmonary Atresia"
+        },
+        {
+          "id": "cardiac-echo-truncus-arteriosis",
+          "label": "Truncus Arteriosis"
+        },
+        {
+          "id": "cardiac-echo-univentricular-heart-anomalies",
+          "label": "Univentricular Heart Anomalies"
+        }
+      ]
+    },
+    {
+      "title": "PEDIATRIC POST-SURGICAL SCANS",
+      "skills": [
+        {
+          "id": "cardiac-echo-arterial-switch",
+          "label": "Arterial Switch"
+        },
+        {
+          "id": "cardiac-echo-blalock-taussig",
+          "label": "Blalock - Taussig"
+        },
+        {
+          "id": "cardiac-echo-damus-kaye-stansel",
+          "label": "Damus-Kaye-Stansel"
+        },
+        {
+          "id": "cardiac-echo-fontan",
+          "label": "Fontan"
+        },
+        {
+          "id": "cardiac-echo-glenn",
+          "label": "Glenn"
+        },
+        {
+          "id": "cardiac-echo-konno",
+          "label": "Konno"
+        },
+        {
+          "id": "cardiac-echo-mustard",
+          "label": "Mustard"
+        },
+        {
+          "id": "cardiac-echo-norwood",
+          "label": "Norwood"
+        },
+        {
+          "id": "cardiac-echo-rastelli",
+          "label": "Rastelli"
+        },
+        {
+          "id": "cardiac-echo-sano",
+          "label": "Sano"
+        },
+        {
+          "id": "cardiac-echo-sennig",
+          "label": "Sennig"
+        }
+      ]
+    },
+    {
+      "title": "EQUIPMENT",
+      "skills": [
+        {
+          "id": "cardiac-echo-phillips-atl-list-types",
+          "label": "Phillips/ATL (List Types)"
+        },
+        {
+          "id": "cardiac-echo-ge-list-types",
+          "label": "GE (List Types)"
+        },
+        {
+          "id": "cardiac-echo-siemens-list-types",
+          "label": "Siemens (List Types)"
+        },
+        {
+          "id": "cardiac-echo-toshiba-list-types",
+          "label": "Toshiba (List Types)"
+        },
+        {
+          "id": "cardiac-echo-hitachi-list-types",
+          "label": "Hitachi (List Types)"
+        },
+        {
+          "id": "cardiac-echo-sonosite-list-types",
+          "label": "SonoSite (List Types)"
+        },
+        {
+          "id": "cardiac-echo-other-list",
+          "label": "Other: List"
+        }
+      ]
+    },
+    {
+      "title": "TECHNOLOGY",
+      "skills": [
+        {
+          "id": "cardiac-echo-mckesson",
+          "label": "McKesson"
+        },
+        {
+          "id": "cardiac-echo-epic",
+          "label": "Epic"
+        },
+        {
+          "id": "cardiac-echo-horizon",
+          "label": "Horizon"
+        },
+        {
+          "id": "cardiac-echo-sci-imaging",
+          "label": "SCI- Imaging"
+        },
+        {
+          "id": "cardiac-echo-online-reporting",
+          "label": "Online Reporting"
+        },
+        {
+          "id": "cardiac-echo-emr-conversion",
+          "label": "EMR Conversion"
+        }
+      ]
+    },
+    {
+      "title": "MISCELLANEOUS",
+      "skills": [
+        {
+          "id": "cardiac-echo-12-lead-ecg",
+          "label": "12 Lead ECG"
+        },
+        {
+          "id": "cardiac-echo-stress-testing",
+          "label": "Stress Testing"
+        },
+        {
+          "id": "cardiac-echo-holter-monitor",
+          "label": "Holter Monitor"
+        }
+      ]
+    },
+    {
+      "title": "PROFESSIONAL KNOWLEDGE AND SKILLS",
+      "skills": [
+        {
+          "id": "cardiac-echo-national-patient-safety-goals",
+          "label": "National Patient Safety Goals"
+        },
+        {
+          "id": "cardiac-echo-supervisory-management-experience",
+          "label": "Supervisory /Management Experience"
+        },
+        {
+          "id": "cardiac-echo-isolation-infection-prevention",
+          "label": "Isolation/Infection Prevention"
+        },
+        {
+          "id": "cardiac-echo-procedures-for-patients-on-ventilators",
+          "label": "Procedures for Patients on Ventilators"
+        }
+      ]
+    },
+    {
+      "title": "Age Specific Competencies",
+      "skills": [
+        {
+          "id": "cardiac-echo-infant-birth-1-year",
+          "label": "Infant (Birth - 1 year)"
+        },
+        {
+          "id": "cardiac-echo-preschooler-ages-2-5-years",
+          "label": "Preschooler (ages 2-5 years)"
+        },
+        {
+          "id": "cardiac-echo-childhood-ages-6-12-years",
+          "label": "Childhood (ages 6-12 years)"
+        },
+        {
+          "id": "cardiac-echo-adolescents-ages-13-21-years",
+          "label": "Adolescents (ages 13-21 years)"
+        },
+        {
+          "id": "cardiac-echo-young-adults-ages-22-39-years",
+          "label": "Young Adults (ages 22-39 years)"
+        },
+        {
+          "id": "cardiac-echo-adults-ages-40-64-years",
+          "label": "Adults (ages 40-64 years)"
+        },
+        {
+          "id": "cardiac-echo-older-adults-ages-65-79-years",
+          "label": "Older Adults (ages 65-79 years)"
+        },
+        {
+          "id": "cardiac-echo-elderly-ages-80-years",
+          "label": "Elderly (ages 80+ years)"
+        }
+      ]
+    }
+  ]
+}
