@@ -104,13 +104,23 @@ npm start
 
 See [the audit report](docs/AUDIT.md) for scope, evidence, fixes and remaining manual checks. Run `npm run build` before `npm run test:e2e`; browser tests exercise the production build. ESLint checks Next.js, React hooks, TypeScript and JSX accessibility, and forbids console logging in application source. Its version is pinned to the major supported by the Next.js lint plugins.
 
-All routes receive anti-framing, no-sniff, no-referrer, HSTS and restricted browser-permission headers. HTML receives a fresh cryptographic CSP nonce for scripts on every request. Page rendering is dynamic and private/no-store to prevent nonce reuse; inline styles remain allowed for the print layout, but inline scripts need a nonce. Development alone allows eval/WebSocket connections for Next.js tooling. The implementation follows the [Next.js CSP guide](https://nextjs.org/docs/app/guides/content-security-policy).
+All routes receive anti-framing, no-sniff, no-referrer, HSTS and restricted browser-permission headers. Public pages are prerendered, with SHA-256 hashes authorizing their exact inline scripts; scripts from the same origin are allowed, but arbitrary inline scripts and event handlers are blocked. Admin and thank-you pages remain dynamic with fresh cryptographic CSP nonces and private/no-store responses. Inline styles remain allowed for printing. Development alone allows eval/WebSocket connections. See the [Next.js CSP guide](https://nextjs.org/docs/app/guides/content-security-policy). Run the full `npm run build` lifecycle: its required `postbuild` step writes CSP headers into prerender metadata and verifies every checklist path. Do not deploy a bare `next build` result that bypasses this step. Recheck build metadata and CSP browser tests when upgrading Next.js.
 
 CSRF protection combines a non-simple AJAX header, exact configured Origin checks, Fetch Metadata checks, JSON-only bodies, and Strict admin cookies. This uses [OWASP's custom-header API defense](https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html#employing-custom-request-headers-for-ajaxapi), not a secret token. Do not add permissive CORS or relax missing-origin checks. HTML form fallbacks use POST so disabling JavaScript cannot put applicant details or passwords into URLs; the JSON API rejects these fallback submissions.
 
 Applicant text is normalized to Unicode NFC and trimmed; markup, control characters and bidirectional override characters are rejected. International names and ordinary punctuation are preserved. React escapes HTML output, Prisma binds SQL values, and CSV export neutralizes spreadsheet formula prefixes. Validation errors do not echo unknown property names or submitted values. URLs contain domain slugs and opaque references, never applicant filters or fields. Prisma/SMTP logging stays disabled. Keep infrastructure body capture, session replay, request-header logging and debug tracing disabled for applicant/admin traffic as well.
 
 ## Deploying to Vercel
+
+Indexing is blocked by default. Unless `ALLOW_INDEXING` is exactly `true`, public pages emit `noindex, nofollow` robots metadata, `/robots.txt` disallows all user agents from `/`, and every route receives `X-Robots-Tag: noindex, nofollow`. With `ALLOW_INDEXING=true`, public metadata becomes `index, follow`, robots.txt allows `/`, and the global blocking header is removed. Existing admin/API and thank-you indexing restrictions remain in place.
+
+To go live commercially, set ALLOW_INDEXING=true in Vercel project settings and redeploy.
+
+Leave the variable unset or `false` for demo/preview environments. This setting is applied during the build; changing it requires a redeploy to update static pages, robots.txt, and headers together.
+
+Build preparation is documented in [docs/VERCEL-PREPARATION.md](docs/VERCEL-PREPARATION.md). Run `node scripts/check-path-case.mjs` to check import and public-asset capitalization on Windows before a Linux build.
+
+The reference archive is local-only: `/reference-snapshots/` is ignored and removed from the Git index while local files are retained. Ordinary catalog integrity tests always run. The historical snapshot comparison runs when the archive is present and explicitly skips on clean checkouts without it. Generated catalog/Prisma code, environment secrets, database files, browser artifacts, logs, and editor/Vercel state are ignored; `.env.example` is the intentional non-secret template exception.
 
 **Storage prerequisite:** this checkout uses local SQLite. It is suitable for a persistent Node.js host, but cannot accept durable submissions on Vercel as-is. Vercel Functions do not share a persistent local filesystem; do not point SQLite at `/tmp` or bundle a live database. [Vercel's SQLite guidance](https://vercel.com/kb/guide/is-sqlite-supported-in-vercel) explains the limitation. No Vercel deployment or Postgres migration has been performed by this project audit.
 
@@ -229,7 +239,7 @@ To add a domain, add one JSON file directly inside `data/checklists/`. No import
 
 The interfaces in `lib/checklist-types.ts` define `Checklist`, `ChecklistSection`, `ChecklistSkill`, and `ChecklistCategory`. Categories are exactly `Nurse`, `Therapist`, or `Allied/Other`. Checklist IDs and slugs must be unique across files; skill IDs must be unique within a checklist. Slugs use lowercase letters, numbers, and single hyphens. Sections and skills may be empty while drafting.
 
-The server-only loader in `lib/checklists.ts` reads and validates all JSON files on each call. It ignores non-JSON files and directories, reports malformed data with its filename, and rejects duplicate identifiers. Import it only from Server Components, route handlers, or other Node.js server code:
+The filesystem loader in `lib/build/checklists.ts` reads and validates JSON only during catalog generation. It ignores non-JSON files and directories, reports malformed data with its filename, and rejects duplicate identifiers. `scripts/generate-checklists.ts` emits the ignored `generated/checklists.json`; the bundler embeds that validated catalog in `lib/checklists.ts`. Pages, the submission API, and admin all use this server-only catalog without runtime access to `data/checklists`. Import the catalog API from Server Components, route handlers, or other Node.js server code:
 
 ```ts
 import { getAllChecklists, getChecklistBySlug } from "@/lib/checklists";
@@ -238,7 +248,7 @@ const checklists = await getAllChecklists(); // Checklist[], sorted by title
 const icu = await getChecklistBySlug("icu"); // Checklist | undefined
 ```
 
-An unknown slug returns `undefined`; malformed data throws an error. The Next.js file tracing configuration includes the JSON files for server deployment bundles.
+An unknown slug returns `undefined`; malformed source data fails catalog generation. `generateStaticParams()` renders every checklist at build time; `dynamicParams = false` returns 404 for unknown slugs, with no ISR. Only the submission PDF logo needs explicit file tracing. Adding or editing JSON requires a new production build. Catalog generation runs automatically during install, build, development startup, type checking, and unit tests; restart development or run `npm run catalog:generate` after editing JSON in a running development session.
 
 ## Shared proficiency scale
 

@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { readdir, readFile } from "node:fs/promises";
+import { access, readdir, readFile } from "node:fs/promises";
 import { test } from "node:test";
 import path from "node:path";
 import { CHECKLIST_CATEGORIES, type Checklist } from "../lib/checklist-types";
@@ -50,7 +50,14 @@ test("all checklist files have valid categories, unique identifiers, nonempty co
   }
 });
 
-test("catalog matches the counted source snapshots except for explicitly recorded exclusions", async () => {
+test("catalog matches the counted source snapshots except for explicitly recorded exclusions", async (context) => {
+  try {
+    await access("reference-snapshots");
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException).code !== "ENOENT") throw error;
+    context.skip("Optional local reference archive is not included in deployment checkouts.");
+    return;
+  }
   type SourceSection = { title: string; skills: { label: string; sourceRow: number }[] };
   type Source = { slug: string; title: string; category: string; referenceSkillCount: number; ratingPanelCount: number; renderedWidgetCount: number; sections: SourceSection[] };
   type Conversion = { slug: string; excludedSkills: { sourceRow: number; label: string; section: string }[] };

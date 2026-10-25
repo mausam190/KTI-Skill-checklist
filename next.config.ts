@@ -13,12 +13,14 @@ const nextConfig: NextConfig = {
       { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=(), payment=()" },
       { key: "X-Robots-Tag", value: "noindex, nofollow" },
     ];
-    return [{ source: "/:path*", headers: headers.filter(({ key }) => key !== "Cache-Control" && key !== "X-Robots-Tag") },
+    // The demo blocks every route by default; private routes retain their
+    // existing noindex policy even after public indexing is enabled.
+    return [{ source: "/:path*", headers: headers.filter(({ key }) => key !== "Cache-Control" && (key !== "X-Robots-Tag" || process.env.ALLOW_INDEXING !== "true")) },
       { source: "/admin/:path*", headers: headers.filter(({ key }) => key !== "Content-Security-Policy") },
       { source: "/api/:path*", headers }];
   },
   outputFileTracingIncludes: {
-    "/*": ["./data/checklists/*.json", "./public/images/kti-health-logo.png"],
+    "/api/submit": ["./public/images/kti-health-logo.png"],
   },
 };
 

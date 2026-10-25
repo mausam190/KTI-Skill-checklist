@@ -7,6 +7,11 @@ import { SiteHeader } from "@/components/site-header";
 
 type Props = { params: Promise<{ slug: string }> };
 
+export const dynamicParams = false;
+// Fail the build if request-specific data is accidentally introduced here.
+export const dynamic = "error";
+export const revalidate = false;
+
 export async function generateStaticParams() {
   return (await getAllChecklists()).map(({ slug }) => ({ slug }));
 }

@@ -2,8 +2,14 @@ import { randomBytes } from "node:crypto";
 import { NextResponse, type NextRequest } from "next/server";
 
 export function proxy(request: NextRequest) {
-  const nonce = randomBytes(16).toString("base64");
   const development = process.env.NODE_ENV === "development";
+  const pathname = request.nextUrl.pathname;
+  const privatePage = pathname === "/admin" || pathname.startsWith("/admin/") || pathname.startsWith("/thank-you/");
+  // Public HTML has build-time CSP hashes in its prerender metadata. A fresh
+  // nonce here would block its already-generated scripts. Private pages remain
+  // dynamic and receive a fresh nonce with private/no-store on every response.
+  if (!development && !privatePage) return NextResponse.next();
+  const nonce = randomBytes(16).toString("base64");
   const policy = [
     "default-src 'self'",
     `script-src 'self' 'nonce-${nonce}' 'strict-dynamic'${development ? " 'unsafe-eval'" : ""}`,

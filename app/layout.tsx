@@ -3,12 +3,10 @@ import type { ReactNode } from "react";
 import { SiteFooter } from "@/components/site-footer";
 import "./globals.css";
 
-// Per-request CSP nonces must never be reused from prerendered HTML.
-export const dynamic = "force-dynamic";
-
 export const metadata: Metadata = {
   title: { default: "Skills Checklists | KTI Health", template: "%s | KTI Health" },
   description: "The skills checklist workspace for KTI Health healthcare staffing and services.",
+  robots: { index: process.env.ALLOW_INDEXING === "true", follow: process.env.ALLOW_INDEXING === "true" },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: ReactNode }>) {

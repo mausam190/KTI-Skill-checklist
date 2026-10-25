@@ -3,7 +3,7 @@ import { after, before, test } from "node:test";
 import { mkdir, mkdtemp, readdir, readFile, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import path from "node:path";
-import { getAllChecklists, getChecklistBySlug } from "../lib/checklists";
+import { getAllChecklists, getChecklistBySlug } from "../lib/build/checklists";
 import type { Checklist } from "../lib/checklist-types";
 
 const projectDirectory = process.cwd();

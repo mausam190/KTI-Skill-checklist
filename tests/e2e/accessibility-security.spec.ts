@@ -42,7 +42,7 @@ test("invalid form, expanded text spacing, and forced colors retain accessible c
   await expect(row).toBeFocused();
 });
 
-test("headers enforce fresh script nonces and block injected scripts without breaking the form", async ({ page, request }) => {
+test("static CSP hashes block injected scripts and private pages retain fresh nonces", async ({ page, request }) => {
   // Insert an attacker-controlled parser script into HTML. DevTools evaluate()
   // runs with browser automation privileges and is not an HTML injection test.
   await page.route("**/checklists/icu", async route => {
@@ -58,10 +58,18 @@ test("headers enforce fresh script nonces and block injected scripts without bre
   expect(headers["strict-transport-security"]).toContain("max-age=31536000");
   expect(headers["permissions-policy"]).toContain("camera=()");
   const csp = headers["content-security-policy"];
-  expect(csp).toContain("'strict-dynamic'");
+  expect(csp).toContain("'sha256-");
+  expect(csp).not.toContain("'nonce-");
+  expect(csp.split(";").find(directive => directive.trim().startsWith("script-src "))).not.toContain("'unsafe-inline'");
   expect(csp).not.toContain("'unsafe-eval'");
   const second = await request.get("/checklists/icu");
-  expect(second.headers()["content-security-policy"]).not.toEqual(csp);
+  expect(second.headers()["content-security-policy"]).toEqual(csp);
+  const login = await request.get("/admin/login");
+  const secondLogin = await request.get("/admin/login");
+  expect(login.headers()["content-security-policy"]).toContain("'strict-dynamic'");
+  expect(login.headers()["content-security-policy"]).toContain("'nonce-");
+  expect(secondLogin.headers()["content-security-policy"]).not.toEqual(login.headers()["content-security-policy"]);
+  expect(login.headers()["cache-control"]).toContain("no-store");
   expect(await page.locator("html").getAttribute("data-injected")).toBeNull();
   await page.getByRole("button", { name: "Submit", exact: true }).click();
   await expect(page.getByLabel("Full name", { exact: true })).toBeFocused();
