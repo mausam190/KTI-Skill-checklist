@@ -8,9 +8,9 @@ export function SiteFooter() {
           <h2 className="text-lg font-bold">Contact KTI Health</h2>
           <p className="mt-2 text-sm text-slate-600">Healthcare staffing &amp; services</p>
           <address className="mt-4 space-y-1 text-sm leading-relaxed text-slate-600 not-italic">
-            <p>Email: to be provided</p>
-            <p>Phone: to be provided</p>
-            <p>Office address: to be provided</p>
+            <p>Email: <a href="mailto:hr@ktihealth.com" className="underline underline-offset-4 hover:text-primary-dark">hr@ktihealth.com</a></p>
+            <p>Phone: <a href="tel:+18322515160" className="underline underline-offset-4 hover:text-primary-dark">832-251-5160</a></p>
+            <p>Office address: KNITTECH INC, 2901 Wilcrest Dr, Houston, TX 77042</p>
           </address>
           <p className="mt-3 text-xs text-slate-600">Placeholder contact details.</p>
         </div>
